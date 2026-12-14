@@ -2,140 +2,219 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>AI SECOND SIGNAL Agent Office</title>
-<meta name="claude:search" content="A live command center for an automated AI news studio, drawn as a dark sci-fi newsroom floor with thirteen AI agent workstations. Each desk shows the agent's real status from the system log; click a desk for its current task, last activity and next action. Below are daily production and publishing progress, the content queue, the activity log and free-tier usage.">
+<meta name="claude:search" content="A one-screen cyberpunk command center for an automated AI news studio: thirteen punk robot agents sit at neon desks inside one office scene, each showing its real status from the system log. Side panels show today's production, publishing, content queue, activity log and free-tier usage.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=JetBrains+Mono:wght@500;700&family=Permanent+Marker&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#060b12;--panel:#0b1520;--line:#15303d;--ink:#e8f6ff;--dim:#86a3b3;--cy:#3ce6ff;--red:#ff3b4a;--ok:#4dffa0;--amb:#ffc247}
+:root{color-scheme:dark;--bg:#07040d;--panel:rgba(14,9,28,.88);--line:#2a1d4a;--ink:#f2ecff;--dim:#9a8fb8;--cy:#3ce6ff;--mg:#ff2bd6;--lime:#b6ff3c;--red:#ff3b4a;--ok:#4dffa0;--amb:#ffc247}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html,body{margin:0;height:100%;overflow:hidden;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+body{background:radial-gradient(ellipse at 20% 0%,rgba(255,43,214,.18),transparent 55%),radial-gradient(ellipse at 90% 100%,rgba(60,230,255,.16),transparent 55%),var(--bg)}
 .mono{font-family:"JetBrains Mono",ui-monospace,monospace}
-header{display:flex;align-items:center;gap:14px;padding:14px clamp(16px,3vw,32px);border-bottom:1px solid var(--line);background:linear-gradient(90deg,rgba(60,230,255,.08),transparent 40%,rgba(255,59,74,.08))}
-header img{width:52px;height:52px}
-header h1{font-size:clamp(20px,3vw,28px);line-height:1.05;margin:0;font-weight:800}
-header p{margin:2px 0 0;color:var(--dim);font-size:14px}
-.fresh{margin-left:auto;text-align:right;font-size:13px;color:var(--dim)}
-.fresh b{display:block;color:var(--ink);font-size:14px}
+#stage{position:absolute;left:50%;top:50%;transform-origin:center;display:grid;gap:12px;padding:14px}
+#stage.L{font-size:15px;grid-template-columns:minmax(0,1fr) 470px;grid-template-rows:64px minmax(0,1fr) 46px;grid-template-areas:"hd hd" "sc side" "sy side"}
+#stage.P{font-size:23px;gap:14px;grid-template-columns:minmax(0,1fr);grid-template-rows:96px 960px auto minmax(0,1fr);grid-template-areas:"hd" "sc" "sy" "side"}
+.P .hd .tag{display:none}.P .hd h1{font-size:1.5em}
+.hd{grid-area:hd;display:flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:12px;padding:0 16px;background:linear-gradient(90deg,rgba(255,43,214,.16),rgba(14,9,28,.9) 45%,rgba(60,230,255,.14));position:relative;overflow:hidden}
+.hd img{height:70%;aspect-ratio:1}
+.hd h1{margin:0;font:900 1.9em/1 Inter;letter-spacing:.04em;text-transform:uppercase;position:relative;white-space:nowrap}
+.hd h1::before,.hd h1::after{content:attr(data-t);position:absolute;inset:0;opacity:.75}
+.hd h1::before{color:var(--mg);transform:translate(2px,0);clip-path:inset(0 0 55% 0);animation:gl 3.2s steps(1) infinite}
+.hd h1::after{color:var(--cy);transform:translate(-2px,0);clip-path:inset(55% 0 0 0);animation:gl 2.7s steps(1) infinite reverse}
+@keyframes gl{0%,86%{transform:translate(0,0)}88%{transform:translate(4px,-1px)}91%{transform:translate(-3px,1px)}94%{transform:translate(2px,0)}}
+.hd .tag{font:400 1.05em "Permanent Marker",cursive;color:var(--lime);transform:rotate(-4deg);white-space:nowrap}
+.fresh{margin-left:auto;text-align:right;font-size:.82em;color:var(--dim);white-space:nowrap}
+.fresh b{display:block;color:var(--ink);font-size:1.05em}
 .stale b{color:var(--amb)}
-main{max-width:1240px;margin:0 auto;padding:20px clamp(16px,3vw,32px) 48px}
-.floor{position:relative;border:1px solid var(--line);border-radius:14px;padding:22px 16px 18px;background:
- radial-gradient(ellipse at 50% 0%,rgba(60,230,255,.13),transparent 60%),
- repeating-linear-gradient(0deg,transparent 0 47px,rgba(60,230,255,.05) 47px 48px),
- repeating-linear-gradient(90deg,transparent 0 47px,rgba(60,230,255,.05) 47px 48px),#08111b;overflow:hidden}
-.floor h2{margin:0 0 4px;font-size:clamp(22px,3vw,32px);line-height:1.1}
-.floor .sub{color:var(--dim);font-size:14px;margin:0 0 16px}
-.ambient{position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 30%,rgba(60,230,255,.06) 50%,transparent 70%);animation:sweep 9s linear infinite}
-@keyframes sweep{from{transform:translateX(-60%)}to{transform:translateX(60%)}}
-@media (prefers-reduced-motion:reduce){.ambient{animation:none}}
-.pods{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px;position:relative}
-.pod{position:relative;background:rgba(9,22,33,.92);border:1px solid var(--line);border-radius:12px;padding:10px 12px 12px;cursor:pointer;text-align:left;color:inherit;font:inherit;min-height:44px}
-.pod:hover,.pod:focus-visible{border-color:var(--cy);outline:none;box-shadow:0 0 0 1px var(--cy),0 0 22px rgba(60,230,255,.25)}
-.pod.lead{grid-column:1/-1;display:flex;gap:16px;align-items:center}
-.pod svg{width:100%;height:auto;display:block}
-.pod.lead svg{width:180px;flex:none}
-.pod .n{font-weight:600;font-size:15px;line-height:1.25;margin-top:6px}
-.pod .t{color:var(--dim);font-size:13px;margin-top:2px}
-.pill{display:inline-block;margin-top:6px;font:700 12px/1 "JetBrains Mono",monospace;padding:5px 8px;border-radius:99px;border:1px solid currentColor}
-.s-COMPLETED{color:var(--ok)}.s-IDLE{color:var(--dim)}.s-BLOCKED{color:var(--amb)}.s-ERROR{color:var(--red)}.s-WORKING,.s-RENDERING,.s-RESEARCHING,.s-VERIFYING,.s-REVIEWING,.s-PUBLISHING{color:var(--cy)}
-.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px;margin-top:18px}
-section.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
-section.card h3{margin:0 0 12px;font-size:20px;line-height:1.2}
-.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 44px;gap:10px;align-items:center;margin:9px 0;font-size:14px}
-.trk{height:12px;background:#10202b;border-radius:99px;overflow:hidden}
-.trk i{display:block;height:100%;background:linear-gradient(90deg,var(--cy),#9af3ff);border-radius:99px}
-.trk.r i{background:linear-gradient(90deg,var(--red),#ff8a93)}
-.big{font:800 40px/1 Inter;margin:4px 0}
-.kv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;font-size:14px}
-.kv span:nth-child(odd){color:var(--dim)}
-table{width:100%;border-collapse:collapse;font-size:14px}
-th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
-th{color:var(--dim);font-weight:600}
-.scroll{overflow-x:auto}
-.log{max-height:420px;overflow:auto;font-size:13px}
-.log div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
-.log time{color:var(--dim)}
-.log em{font-style:normal;color:var(--cy)}
-dialog{background:#0b1724;color:var(--ink);border:1px solid var(--cy);border-radius:14px;max-width:min(560px,92vw);padding:20px}
-dialog::backdrop{background:rgba(0,0,0,.6)}
-dialog h4{margin:0 0 6px;font-size:22px}
-dialog button{margin-top:14px;background:var(--cy);color:#00131a;border:0;border-radius:10px;padding:12px 18px;font:700 15px Inter;cursor:pointer;min-height:44px}
-.note{color:var(--dim);font-size:13px;margin-top:10px}
-@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--dim)}.stack td:empty{display:none}.pod.lead{display:block}.pod.lead svg{width:100%}}
+.sc{grid-area:sc;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#0a0614;position:relative}
+.sc svg{width:100%;height:100%;display:block}
+.sy{grid-area:sy;display:flex;gap:8px;align-items:center;flex-wrap:wrap;overflow:hidden}
+.chip{border:1px solid var(--line);background:var(--panel);border-radius:99px;padding:.35em .8em;font-size:.82em;white-space:nowrap}
+.chip b{color:var(--cy);font-family:"JetBrains Mono",monospace}
+.side{grid-area:side;display:grid;gap:10px;min-height:0}
+.L .side{grid-template-rows:auto auto auto minmax(0,1fr) minmax(0,.8fr)}
+.P .side{grid-template-columns:1fr 1fr;grid-template-rows:auto auto auto minmax(0,1fr);grid-template-areas:"st st" "pr pu" "qu qu" "lg lg"}
+.P .c-st{grid-area:st}.P .c-pr{grid-area:pr}.P .c-pu{grid-area:pu}.P .c-qu{grid-area:qu}.P .c-lg{grid-area:lg}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px;overflow:hidden;position:relative}
+.card::after{content:"";position:absolute;right:0;top:0;width:14px;height:14px;background:linear-gradient(225deg,var(--mg) 50%,transparent 50%)}
+.card h3{margin:0 0 6px;font:800 .8em/1.2 "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mg)}
+.counts{display:flex;gap:8px;flex-wrap:wrap}
+.cnt{flex:1;border:1px solid currentColor;border-radius:10px;padding:4px 8px;text-align:center;font:700 .78em "JetBrains Mono",monospace}
+.cnt b{display:block;font:900 1.7em/1.1 Inter}
+.bar{display:grid;grid-template-columns:6.6em minmax(0,1fr) 2.6em;gap:8px;align-items:center;margin:4px 0;font-size:.86em}
+.trk{height:.62em;background:#1b1233;border-radius:99px;overflow:hidden;transform:skewX(-20deg)}
+.trk i{display:block;height:100%;background:linear-gradient(90deg,var(--cy),#9af3ff)}
+.trk.r i{background:linear-gradient(90deg,var(--mg),#ff8ff0)}
+.big{font:900 2em/1 Inter;margin:2px 0;color:var(--mg)}
+.mini{color:var(--dim);font-size:.78em}
+.q{display:grid;grid-template-columns:2.2em 2.2em minmax(0,1fr) auto;gap:8px;align-items:center;padding:3px 0;border-bottom:1px solid var(--line);font-size:.84em}
+.q span:nth-child(3){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tg{font:700 .78em "JetBrains Mono",monospace;padding:2px 6px;border-radius:6px;border:1px solid currentColor;white-space:nowrap}
+.lg div{display:grid;grid-template-columns:4.4em minmax(0,1fr);gap:8px;padding:2px 0;font-size:.78em;white-space:nowrap}
+.lg span{overflow:hidden;text-overflow:ellipsis}
+.lg time{color:var(--dim)}.lg em{font-style:normal;color:var(--cy)}
+.s-COMPLETED{color:var(--ok)}.s-IDLE{color:var(--dim)}.s-BLOCKED{color:var(--amb)}.s-ERROR{color:var(--red)}.s-WORKING{color:var(--cy)}
+.ag{cursor:pointer;outline:none}
+.ag:hover .desk-edge,.ag:focus-visible .desk-edge{filter:drop-shadow(0 0 6px #fff)}
+.ag:focus-visible .hit{stroke:#fff;stroke-width:3;stroke-dasharray:8 6}
+.bob{animation:bob 4s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-3px)}}
+.holo{animation:fl 5s steps(1) infinite}
+@keyframes fl{0%,92%,100%{opacity:.9}93%{opacity:.35}95%{opacity:.8}96%{opacity:.25}}
+.neon{animation:ne 7s steps(1) infinite}
+@keyframes ne{0%,70%,74%,100%{opacity:1}71%{opacity:.3}73%{opacity:.6}}
+.led{animation:led 1.6s steps(1) infinite}
+@keyframes led{50%{opacity:.2}}
+.scan{pointer-events:none;position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px);mix-blend-mode:multiply}
+@media (prefers-reduced-motion:reduce){.bob,.holo,.neon,.led,.hd h1::before,.hd h1::after{animation:none}}
+dialog{background:#0f0920;color:var(--ink);border:1px solid var(--mg);border-radius:14px;width:min(520px,92vw);max-height:92dvh;padding:18px;font-size:15px;box-shadow:0 0 40px rgba(255,43,214,.35)}
+dialog::backdrop{background:rgba(5,0,12,.7)}
+dialog h4{margin:0 0 6px;font-size:20px}
+dialog .kv{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:5px 12px;margin-top:12px;font-size:14px;line-height:1.4}
+dialog .kv span:nth-child(odd){color:var(--dim)}
+dialog button{margin-top:14px;background:var(--mg);color:#14001a;border:0;border-radius:10px;padding:10px 18px;font:800 15px Inter;cursor:pointer;min-height:44px}
 </style>
-<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<header>
- <img src="__LOGO__" alt="AI SECOND SIGNAL logo">
- <div><h1>Agent Office</h1><p>AI SECOND SIGNAL · live command center</p></div>
- <div class="fresh" id="fresh"><b>Loading…</b></div>
-</header>
-<main>
- <div class="floor">
-  <div class="ambient"></div>
-  <h2 id="headline">Newsroom floor</h2>
-  <p class="sub">Thirteen agent desks. Each status comes from the system activity log; click a desk for details.</p>
-  <div class="pods" id="pods"></div>
+<div id="stage">
+ <div class="hd"><img src="__LOGO__" alt="AI SECOND SIGNAL logo"><h1 data-t="Agent Office">Agent Office</h1><span class="tag">see beyond the headlines</span><div class="fresh" id="fresh"><b>Loading…</b></div></div>
+ <div class="sc" id="sc"><div class="scan"></div></div>
+ <div class="sy" id="sy"></div>
+ <div class="side">
+  <div class="card c-st"><h3>Floor status</h3><div class="counts" id="counts"></div></div>
+  <div class="card c-pr"><h3>Today · production</h3><div id="prod"></div></div>
+  <div class="card c-pu"><h3>Today · publishing</h3><div id="pub"></div></div>
+  <div class="card c-qu"><h3>Content queue · today</h3><div id="queue"></div></div>
+  <div class="card c-lg"><h3>Activity log</h3><div class="lg mono" id="log"></div></div>
  </div>
- <div class="grid2">
-  <section class="card"><h3>Daily production</h3><div id="prod"></div></section>
-  <section class="card"><h3>Daily publishing</h3><div id="pub"></div></section>
-  <section class="card"><h3>System health and free tier</h3><div class="kv" id="sys"></div></section>
- </div>
- <div class="grid2">
-  <section class="card"><h3>Content queue</h3><div class="scroll"><table class="stack" id="queue"></table></div></section>
-  <section class="card"><h3>Activity log</h3><div class="log mono" id="log"></div></section>
- </div>
- <p class="note">This page is a snapshot written by the pipeline after each run. It contains no keys, tokens or account details.</p>
-</main>
+</div>
 <dialog id="dlg"><div id="dbody"></div><button id="dclose">Close</button></dialog>
 <script>
 {
 const D=__DATA__;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const bkk=iso=>iso?new Date(iso).toLocaleString('en-GB',{timeZone:'Asia/Bangkok',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}):'-';
+const hm=iso=>iso?new Date(iso).toLocaleTimeString('en-GB',{timeZone:'Asia/Bangkok',hour:'2-digit',minute:'2-digit'}):'-';
 const ago=iso=>{if(!iso)return'never';const m=Math.round((Date.now()-new Date(iso))/60000);return m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'};
 const age=(Date.now()-new Date(D.generated))/3600000;
 const fr=document.getElementById('fresh');
-fr.innerHTML='<b>Data as of '+esc(bkk(D.generated))+' (Bangkok)</b>'+esc(ago(D.generated))+(age>26?' · older than one daily cycle':'');
+fr.innerHTML='<b>Data as of '+esc(bkk(D.generated))+' BKK</b>'+esc(ago(D.generated))+(age>26?' · older than one daily cycle':'');
 if(age>26)fr.classList.add('stale');
-const col={COMPLETED:'#4dffa0',IDLE:'#86a3b3',BLOCKED:'#ffc247',ERROR:'#ff3b4a'};
-const desk=(a)=>{const c=col[a.status]||'#3ce6ff';return `<svg viewBox="0 0 200 120" aria-hidden="true">
-<ellipse cx="100" cy="112" rx="88" ry="7" fill="#04080d"/>
-<rect x="18" y="78" width="164" height="12" rx="3" fill="#13283a" stroke="#1d4256"/>
-<rect x="30" y="90" width="6" height="20" fill="#0f1f2c"/><rect x="164" y="90" width="6" height="20" fill="#0f1f2c"/>
-<rect x="58" y="22" width="84" height="50" rx="5" fill="#04121b" stroke="${c}" stroke-width="2"/>
-<rect x="66" y="31" width="44" height="4" fill="${c}" opacity=".7"/><rect x="66" y="40" width="64" height="4" fill="${c}" opacity=".45"/><rect x="66" y="49" width="36" height="4" fill="${c}" opacity=".45"/>
-<rect x="96" y="72" width="8" height="6" fill="#1d4256"/>
-<circle cx="160" cy="44" r="13" fill="none" stroke="#3ce6ff" stroke-width="2" opacity=".8"/>
-<path d="M141 78 q19 -26 38 0" fill="none" stroke="#3ce6ff" stroke-width="2" opacity=".8"/>
-<circle cx="155" cy="43" r="2" fill="#e8f6ff"/><circle cx="165" cy="43" r="2" fill="#e8f6ff"/>
-<circle cx="184" cy="14" r="5" fill="${c}"/></svg>`};
-const pods=document.getElementById('pods');
-pods.innerHTML=D.agents.map((a,i)=>`<button class="pod${a.id==='01'?' lead':''}" data-i="${i}" aria-label="${esc(a.name)}, ${esc(a.status)}">${desk(a)}<div><div class="n">${esc(a.id)} · ${esc(a.name)}</div><div class="t">${esc(a.task)}${a.last?' · '+esc(ago(a.last)):''}</div><span class="pill s-${esc(a.status)}">${esc(a.status)}</span></div></button>`).join('');
+const SC={COMPLETED:'#4dffa0',IDLE:'#7d7398',BLOCKED:'#ffc247',ERROR:'#ff3b4a',WORKING:'#3ce6ff'};
+const SH={COMPLETED:'DONE',IDLE:'IDLE',BLOCKED:'WAIT',ERROR:'ERR',WORKING:'RUN'};
+const SHORT={'01':'Director','02':'News Scout','03':'Threat Analyst','04':'Fact-Check','05':'Scriptwriter','06':'Art Director','07':'Production','08':'Editorial QC','09':'Tech QC','10':'Compliance','11':'Publishing','12':'Growth','13':'Learning'};
+const ACC=['#ff2bd6','#3ce6ff','#b6ff3c','#ffd23c','#ff6a3c','#9b5cff'];
+
+// one agent at a desk; origin = bottom centre of desk front
+function agent(a,i,x,y,s,fs){
+ const acc=ACC[i%ACC.length],hair=ACC[(i+2)%ACC.length],c=SC[a.status]||'#3ce6ff',off=a.status==='IDLE';
+ const icon={COMPLETED:'<path d="M58 -118 l8 8 l16 -18" fill="none" stroke="'+c+'" stroke-width="4"/>',BLOCKED:'<text x="70" y="-104" text-anchor="middle" font-size="26" font-weight="900" fill="'+c+'">!</text>',ERROR:'<path d="M60 -126 l20 18 M80 -126 l-20 18" stroke="'+c+'" stroke-width="4"/>'}[a.status]||'';
+ const lead=a.id==='01'?`<path d="M-16 -176 l8 -14 l8 10 l8 -10 l8 14z" fill="#ffd23c"/>`:'';
+ return `<g class="ag" data-i="${i}" tabindex="0" role="button" aria-label="${esc(a.name)}: ${esc(a.status)}" transform="translate(${x} ${y}) scale(${s})">
+<rect class="hit" x="-108" y="-190" width="216" height="196" rx="14" fill="transparent"/>
+<ellipse cx="0" cy="4" rx="112" ry="12" fill="#000" opacity=".55"/>
+<rect x="-42" y="-152" width="84" height="96" rx="16" fill="#1c1236" stroke="${acc}" stroke-opacity=".35"/>
+<g class="bob" style="animation-delay:-${(i*0.37)%4}s">
+ <path d="M-50 -44 Q-48 -94 0 -98 Q48 -94 50 -44Z" fill="#171a2c" stroke="${acc}" stroke-width="2"/>
+ <path d="M-44 -82 l-12 -10 l16 2z M44 -82 l12 -10 l-16 2z" fill="#d8deea"/>
+ <path d="M-10 -96 l10 18 l10 -18" fill="none" stroke="${acc}" stroke-width="2"/>
+ <circle cx="-22" cy="-62" r="2.5" fill="#d8deea"/><circle cx="-12" cy="-58" r="2.5" fill="#d8deea"/><circle cx="22" cy="-62" r="2.5" fill="#d8deea"/>
+ <rect x="-8" y="-108" width="16" height="12" fill="#2a3150"/>
+ <rect x="-27" y="-154" width="54" height="50" rx="16" fill="#2a3150" stroke="#46527a"/>
+ <rect x="-23" y="-136" width="46" height="12" rx="6" fill="${off?'#3a3352':acc}" opacity="${off?1:.95}"/>
+ <rect x="-17" y="-133" width="10" height="5" rx="2" fill="#fff" opacity="${off?.15:.8}"/>
+ <path d="M-15 -152 L-11 -176 L-5 -154 L0 -182 L5 -154 L11 -176 L15 -152Z" fill="${hair}"/>
+ <circle cx="29" cy="-122" r="3" fill="none" stroke="#d8deea" stroke-width="2"/>
+ ${lead}
+</g>
+<g class="holo" opacity=".9" style="animation-delay:-${(i*0.9)%5}s"><path d="M42 -144 L102 -150 L102 -98 L42 -94Z" fill="${c}" fill-opacity="${off?.06:.16}" stroke="${c}" stroke-width="2" stroke-opacity="${off?.4:.9}"/>${icon}<text x="72" y="-84" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="15" fill="${c}">${SH[a.status]||esc(a.status)}</text></g>
+<path d="M-104 -52 L104 -52 L96 -42 L-96 -42Z" fill="#2a1b4a"/>
+<rect x="-34" y="-51" width="68" height="6" rx="2" fill="${acc}" opacity=".55"/>
+<rect x="-96" y="-42" width="192" height="44" fill="#120b24" stroke="${acc}" stroke-opacity=".55"/>
+<rect class="desk-edge" x="-96" y="-42" width="192" height="3" fill="${acc}"/>
+<text x="-86" y="-24" font-family="JetBrains Mono" font-weight="700" font-size="13" fill="${acc}">${esc(a.id)}</text>
+<circle class="${a.status==='COMPLETED'?'':'led'}" cx="84" cy="-28" r="6" fill="${c}"/>
+<text x="0" y="-8" text-anchor="middle" font-family="Inter" font-weight="800" font-size="${fs}" fill="#f2ecff">${esc(SHORT[a.id]||a.name)}</text>
+</g>`}
+
+function room(W,H,wallH){
+ let r=7;const rnd=()=>(r=(r*9301+49297)%233280)/233280;
+ const wx=W*.30,ww=W*.40,wy=34,wh=wallH-70;let city='';
+ for(let x=wx;x<wx+ww;){const bw=24+rnd()*46,bh=wh*(.35+rnd()*.6);city+=`<rect x="${x}" y="${wy+wh-bh}" width="${bw}" height="${bh}" fill="#120a26"/>`;
+  for(let yy=wy+wh-bh+8;yy<wy+wh-6;yy+=12)for(let xx=x+5;xx<x+bw-6;xx+=9)if(rnd()<.32)city+=`<rect x="${xx}" y="${yy}" width="4" height="5" fill="${rnd()<.5?'#ff2bd6':'#3ce6ff'}" opacity=".7"/>`;x+=bw+3}
+ let bricks='';for(let yy=8;yy<wallH;yy+=22)bricks+=`<path d="M0 ${yy}H${W}" stroke="#1b1033" stroke-width="2"/>`;
+ let grid='';const vx=W/2;for(let k=-10;k<=10;k++)grid+=`<path d="M${vx+k*30} ${wallH} L${vx+k*W*.18} ${H}" stroke="#ff2bd6" stroke-opacity=".16"/>`;
+ for(let k=0;k<9;k++){const yy=wallH+(H-wallH)*Math.pow(k/8,1.7);grid+=`<path d="M0 ${yy}H${W}" stroke="#3ce6ff" stroke-opacity=".12"/>`}
+ const sw=Math.min(ww+40,W*.5);
+ let leds='';for(let k=0;k<8;k++)leds+=`<circle class="led" style="animation-delay:-${k*.37}s" cx="${30+(k%2)*18}" cy="${wallH*.25+k*16}" r="3" fill="${k%3?'#4dffa0':'#3ce6ff'}"/>`;
+ return `<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a0b4a"/><stop offset="1" stop-color="#ff2bd6" stop-opacity=".55"/></linearGradient>
+<linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#140a2a"/><stop offset="1" stop-color="#07040d"/></linearGradient>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect width="${W}" height="${wallH}" fill="#0d0720"/>${bricks}
+<rect x="${wx-6}" y="${wy-6}" width="${ww+12}" height="${wh+12}" fill="#2a1b4a"/><rect x="${wx}" y="${wy}" width="${ww}" height="${wh}" fill="url(#sky)"/>
+<circle cx="${wx+ww*.75}" cy="${wy+wh*.35}" r="${wh*.18}" fill="#ffd23c" opacity=".55"/>${city}
+<path d="M${wx+ww/2} ${wy}V${wy+wh}M${wx} ${wy+wh*.5}H${wx+ww}" stroke="#2a1b4a" stroke-width="5"/>
+<g class="neon" filter="url(#glow)"><rect x="${W/2-sw/2}" y="4" width="${sw}" height="26" rx="6" fill="#0d0720" stroke="#ff2bd6" stroke-width="2"/>
+<text x="${W/2}" y="24" text-anchor="middle" font-family="Inter" font-weight="900" font-size="18" letter-spacing="4" fill="#ff8ff0">AI SECOND SIGNAL</text></g>
+<text x="${W*.155}" y="${wallH*.45}" text-anchor="middle" transform="rotate(-8 ${W*.155} ${wallH*.45})" font-family="Permanent Marker" font-size="${W*.03}" fill="#b6ff3c" opacity=".85">NO SOURCE</text>
+<text x="${W*.155}" y="${wallH*.45+W*.034}" text-anchor="middle" transform="rotate(-8 ${W*.155} ${wallH*.45})" font-family="Permanent Marker" font-size="${W*.03}" fill="#ff2bd6" opacity=".85">= NO STORY</text>
+<g class="neon" style="animation-delay:-3s" filter="url(#glow)"><rect x="${W*.75}" y="${wallH*.28}" width="${W*.19}" height="${wallH*.36}" rx="8" fill="none" stroke="#3ce6ff" stroke-width="2"/>
+<text x="${W*.845}" y="${wallH*.28+wallH*.15}" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="${W*.022}" fill="#3ce6ff">VERIFY</text>
+<text x="${W*.845}" y="${wallH*.28+wallH*.29}" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="${W*.022}" fill="#3ce6ff">x3</text></g>
+<rect x="14" y="${wallH*.18}" width="52" height="${wallH*.8}" rx="4" fill="#160d2e" stroke="#2a1b4a"/>${leds}
+<rect y="${wallH}" width="${W}" height="${H-wallH}" fill="url(#fl)"/>${grid}
+<g opacity=".9"><rect y="${wallH-7}" width="${W}" height="10" fill="#ffd23c"/>${Array.from({length:Math.ceil(W/28)},(_,k)=>`<path d="M${k*28} ${wallH+3} l10 -10 h10 l-10 10z" fill="#111"/>`).join('')}</g>`}
+
+const L={W:1100,H:840,wallH:285,fs:19,pos:[[550,378,.66],
+ [250,510,.72],[450,510,.72],[650,510,.72],[850,510,.72],
+ [170,658,.82],[410,658,.82],[690,658,.82],[930,658,.82],
+ [130,824,.92],[405,824,.92],[695,824,.92],[970,824,.92]]};
+const P={W:900,H:1010,wallH:245,fs:23,pos:[[450,330,.70],
+ [190,470,.78],[450,470,.78],[710,470,.78],
+ [165,627,.88],[450,627,.88],[735,627,.88],
+ [150,801,.98],[450,801,.98],[750,801,.98],
+ [140,993,1.08],[450,993,1.08],[760,993,1.08]]};
+function scene(m){
+ const g=document.getElementById('sc');
+ const ag=D.agents.map((a,i)=>({a,i,p:m.pos[i]||[0,0,0]})).sort((u,v)=>u.p[1]-v.p[1]).map(o=>agent(o.a,o.i,o.p[0],o.p[1],o.p[2],m.fs)).join('');
+ g.innerHTML=`<svg viewBox="0 0 ${m.W} ${m.H}" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Office floor with ${D.agents.length} AI agents">${room(m.W,m.H,m.wallH)}${ag}</svg><div class="scan"></div>`}
+
+// side panels
 const st=D.agents.reduce((m,a)=>(m[a.status]=(m[a.status]||0)+1,m),{});
-document.getElementById('headline').textContent=`${st.COMPLETED||0} agents finished today's work · ${st.BLOCKED||0} waiting on account access`;
-const dlg=document.getElementById('dlg');
-pods.addEventListener('click',e=>{const b=e.target.closest('.pod');if(!b)return;const a=D.agents[+b.dataset.i];
-document.getElementById('dbody').innerHTML=`<h4>${esc(a.name)}</h4><span class="pill s-${esc(a.status)}">${esc(a.status)}</span>
-<div class="kv" style="margin-top:14px"><span>Current task</span><span>${esc(a.task)}</span><span>Assigned content</span><span class="mono">${esc(a.content_id)}</span>
-<span>Logged actions</span><span>${esc(a.count)}</span><span>Last activity</span><span>${esc(bkk(a.last))}</span><span>Runs on</span><span>${esc(a.runs_on)}</span>
-<span>Role</span><span>${esc(a.does)}</span><span>Next action</span><span>${esc(a.next)}</span>${a.error?`<span>Error</span><span style="color:var(--red)">${esc(a.error)}</span>`:''}</div>`;
-dlg.showModal()});
-document.getElementById('dclose').addEventListener('click',()=>dlg.close());
+document.getElementById('counts').innerHTML=['COMPLETED','BLOCKED','ERROR','IDLE'].map(k=>`<div class="cnt s-${k}"><b>${st[k]||0}</b>${k==='COMPLETED'?'DONE':k==='BLOCKED'?'WAITING':k}</div>`).join('');
 const bar=(k,v,max,r)=>`<div class="bar"><span>${esc(k)}</span><span class="trk${r?' r':''}"><i style="width:${Math.min(100,v/max*100)}%"></i></span><b class="mono">${v}/${max}</b></div>`;
 document.getElementById('prod').innerHTML=Object.entries(D.prod).map(([k,v])=>bar(k,v,3)).join('');
 const tot=Object.values(D.pub).reduce((a,b)=>a+b,0);
-document.getElementById('pub').innerHTML=`<div class="big mono">${tot}/6</div><div class="t" style="color:var(--dim);font-size:14px">posts published today</div>`+Object.entries(D.pub).map(([k,v])=>bar(k,v,3,1)).join('')+`<div class="kv" style="margin-top:12px"><span>YouTube monetization</span><span>${esc(D.monet.youtube)}</span><span>Facebook monetization</span><span>${esc(D.monet.facebook)}</span></div>`;
+document.getElementById('pub').innerHTML=`<div class="big mono">${tot}/6</div><div class="mini">posts live today</div>`+Object.entries(D.pub).map(([k,v])=>bar(k.replace(' Shorts','').replace(' Reels',''),v,3,1)).join('')+`<div class="mini">Monetization: YT ${esc(D.monet.youtube)} · FB ${esc(D.monet.facebook)}</div>`;
+const fc={VERIFIED:'s-COMPLETED',ON_HOLD:'s-BLOCKED',REJECTED:'s-ERROR'};
+const tq=D.queue.filter(q=>q.id.includes(D.today)).sort((a,b)=>(b.score||0)-(a.score||0));
+const QN=innerHeight>innerWidth*1.1?6:8;document.getElementById('queue').innerHTML=tq.slice(0,QN).map(q=>`<div class="q"><b class="mono">${esc(q.id.slice(-3))}</b><span class="mono" style="color:var(--dim)">${esc(q.score)}</span><span title="${esc(q.topic)}">${esc(q.topic)}</span><span class="tg ${fc[q.fact]||'s-IDLE'}">${esc(q.fact==='VERIFIED'?q.status+' · '+q.design:q.fact)}</span></div>`).join('')+(tq.length>QN?`<div class="mini">+${tq.length-QN} more held or unverified</div>`:'')||'<div class="mini">No items for today yet.</div>';
+document.getElementById('log').innerHTML=D.acts.slice(0,30).map(e=>`<div><time>${esc(hm(e.ts))}</time><span><em>${esc(e.what)}</em> ${esc(e.id.slice(-3))} · ${esc(e.agent)}${e.detail?' · '+esc(e.detail):''}</span></div>`).join('');
 const S=D.system;
-document.getElementById('sys').innerHTML=[['Cloud runs (recorded)',`${S.runs_success}/${S.runs_total} succeeded`],['Last successful run',bkk(S.last_success)],['Last run result',S.last_run||'-'],
-['GitHub Actions this month (this repo)',`${S.actions_minutes_month} of ${S.actions_free_minutes} free min`],['YouTube API quota','Not connected'],['Meta API limit','Not connected (30 reels / 24 h)'],
-['Additional cost','฿'+S.cost_thb],['System version',S.version]].map(([k,v])=>`<span>${esc(k)}</span><span>${esc(v)}</span>`).join('');
-document.getElementById('queue').innerHTML='<thead><tr><th>ID</th><th>Topic</th><th>Score</th><th>Fact-check</th><th>Stage</th><th>Design</th></tr></thead><tbody>'+
-D.queue.map(q=>`<tr><td class="mono">${esc(q.id.slice(-3))}</td><td>${esc(q.topic)}</td><td class="mono">${esc(q.score)}</td><td class="mono">${esc(q.fact)}</td><td class="mono">${esc(q.status)}</td><td class="mono">${esc(q.design)}</td></tr>`).join('')+'</tbody>';
-document.getElementById('log').innerHTML=D.acts.map(e=>`<div><time>${esc(bkk(e.ts))}</time><span><em>${esc(e.what)}</em> ${esc(e.id)} · ${esc(e.agent)}${e.detail?' · '+esc(e.detail):''}</span></div>`).join('');
+document.getElementById('sy').innerHTML=[['Cloud runs',`${S.runs_success}/${S.runs_total} ok`],['Last run',S.last_run||'-'],['Actions',`${S.actions_minutes_month}/${S.actions_free_minutes} min`],['YouTube API','not connected'],['Meta API','not connected'],['Cost','฿'+S.cost_thb]].map(([k,v])=>`<span class="chip">${esc(k)} <b>${esc(v)}</b></span>`).join('');
+
+// fit the whole board to the screen: no scrolling either way
+const stage=document.getElementById('stage');let mode='';
+function fit(){
+ const iw=innerWidth,ih=innerHeight,p=ih>iw*1.1;let W,H;
+ if(p){W=900;H=Math.max(1500,Math.min(2200,W*ih/iw))}else{H=900;W=Math.max(1400,Math.min(1900,H*iw/ih))}
+ stage.className=p?'P':'L';stage.style.width=W+'px';stage.style.height=H+'px';
+ stage.style.transform=`translate(-50%,-50%) scale(${Math.min(iw/W,ih/H)})`;
+ if(mode!==(p?'P':'L')){mode=p?'P':'L';scene(p?P:L)}}
+addEventListener('resize',fit);fit();
+
+const dlg=document.getElementById('dlg');
+function open(i){const a=D.agents[i];
+ document.getElementById('dbody').innerHTML=`<h4>${esc(a.id)} · ${esc(a.name)}</h4><span class="tg s-${esc(a.status)}">${esc(a.status)}</span>
+<div class="kv"><span>Current task</span><span>${esc(a.task)}</span><span>Assigned content</span><span class="mono">${esc(a.content_id)}</span>
+<span>Logged actions</span><span>${esc(a.count)}</span><span>Last activity</span><span>${esc(bkk(a.last))}</span><span>Runs on</span><span>${esc(a.runs_on)}</span>
+<span>Role</span><span>${esc(a.does)}</span><span>Next action</span><span>${esc(a.next)}</span>${a.error?`<span>Error</span><span style="color:var(--red)">${esc(a.error)}</span>`:''}</div>`;
+ dlg.showModal()}
+document.getElementById('sc').addEventListener('click',e=>{const g=e.target.closest('.ag');if(g)open(+g.dataset.i)});
+document.getElementById('sc').addEventListener('keydown',e=>{const g=e.target.closest('.ag');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();open(+g.dataset.i)}});
+document.getElementById('dclose').addEventListener('click',()=>dlg.close());
 }
 </script>
 </body>
