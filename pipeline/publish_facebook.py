@@ -114,6 +114,26 @@ def main(spec_path, video, draft=False, schedule=None):
     print(json.dumps({"post_id": vid, "url": url, "draft": draft, "scheduled": schedule, "status": st}))
 
 
+def check():
+    """Diagnostics only: which identity the secret is, its granted permissions, and whether a Page token is derived. Prints no token."""
+    page, tok = os.environ["FB_PAGE_ID"], os.environ["FB_PAGE_TOKEN"]
+    def get(path, t):
+        try:
+            return json.load(urllib.request.urlopen(f"{G}/{path}{'&' if '?' in path else '?'}access_token={urllib.parse.quote(t)}", timeout=30))
+        except urllib.error.HTTPError as e:
+            return {"http": e.code, "error": json.loads(e.read().decode()).get("error", {}).get("message", "")[:160]}
+    out = {"me": get("me?fields=id,name", tok)}
+    out["permissions"] = [p["permission"] for p in get("me/permissions", tok).get("data", []) if p.get("status") == "granted"]
+    out["page_lookup"] = {k: v for k, v in get(f"{page}?fields=id,name,access_token,tasks", tok).items() if k != "access_token"}
+    pt = page_token(page, tok)
+    out["page_token_derived"] = pt != tok
+    out["accounts"] = [{"id": a.get("id"), "name": a.get("name"), "tasks": a.get("tasks")} for a in get("me/accounts", tok).get("data", [])]
+    out["configured_page_id"] = page
+    print(json.dumps(out, ensure_ascii=False))
+
+
 if __name__ == "__main__":
+    if sys.argv[1:] == ["--check"]:
+        check(); sys.exit(0)
     sch = sys.argv[sys.argv.index("--schedule") + 1] if "--schedule" in sys.argv else None
     pc.run(lambda: main(sys.argv[1], sys.argv[2], "--draft" in sys.argv, sch))

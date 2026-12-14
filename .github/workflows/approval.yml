@@ -9,7 +9,7 @@ on:
     - cron: "20 11 * * *"   # 18:20 result
   workflow_dispatch:
     inputs:
-      step: { description: "send | check | confirm | test", required: true, default: "check" }
+      step: { description: "send | check | confirm | test | ytcheck | gmailcheck | fbcheck", required: true, default: "check" }
 concurrency: { group: approval, cancel-in-progress: false }
 permissions: { contents: write, actions: write }
 jobs:
@@ -34,8 +34,11 @@ jobs:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: |
           [ -n "$GMAIL_APP_PASSWORD$GMAIL_REFRESH_TOKEN" ] || { echo "Gmail secret missing: nothing sent, nothing scheduled"; exit 1; }
+          if [ "$STEP" = fbcheck ]; then python pipeline/publish_facebook.py --check; exit 0; fi
           python pipeline/approval.py $STEP | tee out.txt
       - name: Commit approval record
         if: always()
