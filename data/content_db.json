@@ -15,7 +15,7 @@
         "storytelling": 9,
         "actionable": 6
       },
-      "workflow_status": "QC",
+      "workflow_status": "PUBLISHED",
       "research_status": "DONE",
       "fact_check_status": "VERIFIED",
       "script_status": "DONE",
@@ -28,20 +28,20 @@
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure in description)",
       "approval_status": "APPROVED owner in chat 2026-12-14 18:40 Bangkok",
-      "youtube_status": "SCHEDULED",
+      "youtube_status": "PUBLISHED",
       "facebook_status": "PUBLISHED",
       "scheduled_at": "2026-12-14T19:10:00+07:00",
       "youtube_video_id": "RzwDsMp0HOY",
       "facebook_post_id": "1721292706355426",
       "published_urls": [
         {
-          "platform": "youtube",
-          "url": "https://youtube.com/shorts/RzwDsMp0HOY",
-          "status": "SCHEDULED"
-        },
-        {
           "platform": "facebook",
           "url": "https://www.facebook.com/reel/1721292706355426",
+          "status": "PUBLISHED"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://youtube.com/shorts/RzwDsMp0HOY",
           "status": "PUBLISHED"
         }
       ],
@@ -51,8 +51,8 @@
       "evidence_file": "data/evidence/AS2-20261214-001.json",
       "event_date": "2026-12-04/2026-12-10",
       "discovered_at": "2026-12-14T07:52:59+00:00",
-      "last_updated": "2026-12-14T13:49:07+00:00",
-      "rev": 17
+      "last_updated": "2026-12-14T13:51:11+00:00",
+      "rev": 19
     },
     {
       "content_id": "AS2-20261214-002",
@@ -384,7 +384,7 @@
         "storytelling": 8,
         "actionable": 9
       },
-      "workflow_status": "QC",
+      "workflow_status": "PUBLISHED",
       "research_status": "DONE",
       "fact_check_status": "VERIFIED",
       "script_status": "DONE",
@@ -397,20 +397,20 @@
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED",
       "approval_status": "APPROVED owner in chat 2026-12-14 18:40 Bangkok",
-      "youtube_status": "SCHEDULED",
+      "youtube_status": "PUBLISHED",
       "facebook_status": "PUBLISHED",
       "scheduled_at": "2026-12-14T19:25:00+07:00",
       "youtube_video_id": "HSCsZbE1Htk",
       "facebook_post_id": "1148757574425059",
       "published_urls": [
         {
-          "platform": "youtube",
-          "url": "https://youtube.com/shorts/HSCsZbE1Htk",
-          "status": "SCHEDULED"
-        },
-        {
           "platform": "facebook",
           "url": "https://www.facebook.com/reel/1148757574425059",
+          "status": "PUBLISHED"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://youtube.com/shorts/HSCsZbE1Htk",
           "status": "PUBLISHED"
         }
       ],
@@ -420,8 +420,8 @@
       "evidence_file": "data/evergreen_bank.json#EG-007",
       "event_date": "evergreen",
       "discovered_at": "2026-12-14T09:07:59+00:00",
-      "last_updated": "2026-12-14T13:50:34+00:00",
-      "rev": 17
+      "last_updated": "2026-12-14T13:51:11+00:00",
+      "rev": 19
     },
     {
       "content_id": "AS2-EG-002",
