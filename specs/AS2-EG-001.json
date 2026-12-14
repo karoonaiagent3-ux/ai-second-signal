@@ -1,0 +1,42 @@
+{
+ "content_id": "AS2-EG-001",
+ "design": "D",
+ "line1": "Never share this code",
+ "line2": "Not even with 'your bank'",
+ "keywords": [
+  "code",
+  "scammer",
+  "bank",
+  "password",
+  "hang",
+  "number"
+ ],
+ "source_label": "SOURCES: FTC CONSUMER ALERTS 2021 & 2024 · KASPERSKY",
+ "lines": [
+  "Someone texts or calls and asks you to read back a verification code. Stop right there.",
+  "The FTC says that code is only for you, to log in to your own account.",
+  "Scammers pretend to be your bank, or a buyer online. With your code, they can reset your password and take over the account.",
+  "Anyone who asks you for that code is a scammer. Hang up, and call your bank on the number from your card or app."
+ ],
+ "yt_title": "Never share this code - not even with 'your bank' #Shorts",
+ "fb_title": "Never share this code - not even with 'your bank'",
+ "hashtags": [
+  "#ScamAlert",
+  "#OnlineSafety",
+  "#CyberSecurity",
+  "#Passcode",
+  "#AI"
+ ],
+ "sources": [
+  "FTC, Mar 7 2024: https://consumer.ftc.gov/node/84809",
+  "FTC, Oct 2021: https://consumer.ftc.gov/consumer-alerts/2021/10/google-voice-scam-how-verification-code-scam-works-and-how-avoid-it",
+  "Kaspersky: https://www.kaspersky.com/blog/dont-send-codes/22448/"
+ ],
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "cover_hook": "Who is asking for your code?",
+ "evergreen": "EG-007",
+ "yt_description": "Someone texts or calls and asks you to read back a verification code. Stop right there. The FTC says that code is only for you, to log in to your own account.\n\nSources:\n• FTC, Mar 7 2024: https://consumer.ftc.gov/node/84809\n• FTC, Oct 2021: https://consumer.ftc.gov/consumer-alerts/2021/10/google-voice-scam-how-verification-code-scam-works-and-how-avoid-it\n• Kaspersky: https://www.kaspersky.com/blog/dont-send-codes/22448/\n\nPresenter and narration are AI-generated. Analysis by AI SECOND SIGNAL.\nAlso on Facebook: https://www.facebook.com/AISecondSignal\n\n#ScamAlert #OnlineSafety #CyberSecurity #Passcode #AI",
+ "fb_caption": "Never share this code - not even with 'your bank'\n\nAnyone who asks you for that code is a scammer. Hang up, and call your bank on the number from your card or app.\n\nSources:\n• FTC, Mar 7 2024: https://consumer.ftc.gov/node/84809\n• FTC, Oct 2021: https://consumer.ftc.gov/consumer-alerts/2021/10/google-voice-scam-how-verification-code-scam-works-and-how-avoid-it\n• Kaspersky: https://www.kaspersky.com/blog/dont-send-codes/22448/\n\nAI-generated presenter and narration.\nWatch more on YouTube: https://www.youtube.com/@AISecondSignal\n\n#ScamAlert #OnlineSafety #CyberSecurity #Passcode #AI"
+}

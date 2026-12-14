@@ -67,18 +67,19 @@ def idem_key(topic, primary_url):
     return hashlib.sha256(f"{slug}|{primary_url}".encode()).hexdigest()[:16]
 
 
-def add(item, agent="scout"):
+def add(item, agent="scout", prefix=None):
+    """prefix: ID series, default AS2-YYYYMMDD (daily news); AS2-EG for evergreen backups."""
     db = load()
     key = idem_key(item["topic"], item.get("primary_url", ""))
     for it in db["items"]:
         if it["idempotency_key"] == key:
             log("duplicate_skipped", it["content_id"], agent)
             return it
-    date = dt.date.today().strftime("%Y%m%d")
-    n = 1 + sum(1 for it in db["items"] if it["content_id"].startswith(f"AS2-{date}"))
+    pre = prefix or f"AS2-{dt.date.today().strftime('%Y%m%d')}"
+    n = 1 + sum(1 for it in db["items"] if it["content_id"].startswith(pre + "-"))
     rec = {k: (v.copy() if isinstance(v, (list, dict)) else v) for k, v in FIELDS.items()}
     rec.update({k: v for k, v in item.items() if k in FIELDS})
-    rec.update(content_id=f"AS2-{date}-{n:03d}", idempotency_key=key, discovered_at=now(), last_updated=now())
+    rec.update(content_id=f"{pre}-{n:03d}", idempotency_key=key, discovered_at=now(), last_updated=now())
     db["items"].append(rec)
     save(db)
     log("news_discovered", rec["content_id"], agent, rec["topic"])

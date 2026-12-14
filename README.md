@@ -32,3 +32,8 @@ Zero-cost pipeline: research and verification (Claude scheduled task), then rend
 - Fonts: Inter, JetBrains Mono, DejaVu (open licences in `assets/fonts/`)
 - Music: generated in code
 - Presenters and graphics: original, drawn in code
+
+## Evergreen backups (slow news days)
+- `data/evergreen_bank.json`: 30 evergreen topics, each VERIFIED on 2026-12-14 with 1 primary + 2 independent sources (all opened). Any figure in a script must carry its year.
+- Ready backup clips (ID series `AS2-EG-NNN`, not counted as daily news): AS2-EG-001 (EG-007, never share a one-time code, Design D), AS2-EG-002 (EG-010, family code word, Design A).
+- Rule: the daily run uses a backup only when fewer than 3 fresh stories pass verification. Keep at most 2-3 backups ready; produce new ones from the bank as they are used.

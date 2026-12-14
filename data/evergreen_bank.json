@@ -1,212 +1,989 @@
 [
-  {
-    "id": "EG-001",
-    "category": "AI scam awareness",
-    "topic": "How voice-cloning 'family emergency' calls work and the safe-word defense",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-002",
-    "category": "AI scam awareness",
-    "topic": "Fake AI investment platforms: the 5 red flags",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-003",
-    "category": "AI scam awareness",
-    "topic": "Deepfake celebrity ads: why 'endorsed by' means nothing",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-004",
-    "category": "AI scam awareness",
-    "topic": "AI-written phishing: why spelling mistakes are no longer a clue",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-005",
-    "category": "AI scam awareness",
-    "topic": "Fake AI apps and browser extensions that steal accounts",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-006",
-    "category": "Personal digital safety",
-    "topic": "Passkeys explained in 30 seconds",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-007",
-    "category": "Personal digital safety",
-    "topic": "Why you should never share a one-time passcode",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-008",
-    "category": "Personal digital safety",
-    "topic": "How to verify a suspicious call: hang up and call back",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-009",
-    "category": "Personal digital safety",
-    "topic": "QR code scams: check before you scan",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-010",
-    "category": "Personal digital safety",
-    "topic": "Setting up a family code word against impersonation",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-011",
-    "category": "AI privacy tips",
-    "topic": "What not to paste into an AI chatbot",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-012",
-    "category": "AI privacy tips",
-    "topic": "How chatbot memory and history settings work",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-013",
-    "category": "AI privacy tips",
-    "topic": "Photos and voice clips: how little a cloner needs",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-014",
-    "category": "AI privacy tips",
-    "topic": "Turning off AI training on your data (where offered)",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-015",
-    "category": "AI privacy tips",
-    "topic": "Workplace AI: confidential data rules",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-016",
-    "category": "AI explainers",
-    "topic": "What is a deepfake, in plain words",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-017",
-    "category": "AI explainers",
-    "topic": "What is an AI agent and why it changes security",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-018",
-    "category": "AI explainers",
-    "topic": "What is prompt injection (defender's view)",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-019",
-    "category": "AI explainers",
-    "topic": "How AI image watermarks and content credentials work",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-020",
-    "category": "AI explainers",
-    "topic": "Why AI chatbots 'hallucinate'",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-021",
-    "category": "Historical cases (dated)",
-    "topic": "2024 Hong Kong deepfake video-call fraud (Arup, ~US$25M) - state the year",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-022",
-    "category": "Historical cases (dated)",
-    "topic": "2019 UK energy firm CEO voice-clone fraud - state the year",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-023",
-    "category": "Historical cases (dated)",
-    "topic": "2024 Biden robocall deepfake in New Hampshire primary - state the year",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-024",
-    "category": "Historical cases (dated)",
-    "topic": "2023 Martin Lewis deepfake ad - state the year",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-025",
-    "category": "Historical cases (dated)",
-    "topic": "2024 deepfake school-staff audio case in Maryland - state the year",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-026",
-    "category": "Practical protection guides",
-    "topic": "What to do in the first hour after you're scammed",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-027",
-    "category": "Practical protection guides",
-    "topic": "How to report fraud in your country (US/UK/EU/TH)",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-028",
-    "category": "Practical protection guides",
-    "topic": "Checking a website is real before you pay",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-029",
-    "category": "Practical protection guides",
-    "topic": "Protecting elderly parents from AI scams",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  },
-  {
-    "id": "EG-030",
-    "category": "Practical protection guides",
-    "topic": "Spotting AI-generated fake news images",
-    "status": "NOT_YET_VERIFIED",
-    "note": "Must pass the 3-source verification gate before scripting"
-  }
+ {
+  "id": "EG-001",
+  "category": "AI scam awareness",
+  "topic": "Voice-clone 'family emergency' calls and the family safe-word defense",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Hang up, call back on a known number, use a family safe word.",
+  "primary": "https://www.ic3.gov/PSA/2024/PSA241203",
+  "sources": [
+   {
+    "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+    "date": "2024-12-03",
+    "org": "FBI IC3",
+    "facts": "AI text removes spelling/grammar errors; fake profiles; AI chatbots on fraud sites; fake IDs/credentials; fake celebrity endorsements; voice cloning of relatives for crisis/ransom and bank access; deepfake live video calls as execs/authorities; tips: family secret word, look for distorted hands/teeth/lag, listen for odd tone, limit image/voice online & private accounts, hang up and call organisation on number you find yourself, never send money/gift cards/crypto to people met only online/phone; report at ic3.gov",
+    "key": "FBI_PSA"
+   },
+   {
+    "url": "https://consumer.ftc.gov/node/80688",
+    "date": "2023-03-20",
+    "org": "FTC",
+    "facts": "scammers clone voice from short audio clip posted online; hang up and call person on known number; try other family; wire/crypto/gift cards are scam signs; report ReportFraud.ftc.gov",
+    "key": "FTC_voice"
+   },
+   {
+    "url": "https://www.mcafee.com/blogs/privacy-identity-protection/artificial-imposters-cybercriminals-turn-to-ai-voice-cloning-for-a-new-breed-of-scam/",
+    "date": "2025-09-02",
+    "facts": "a few seconds of audio from voicemail, social video, podcast often enough",
+    "key": "McAfee_voice"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-002",
+  "category": "AI scam awareness",
+  "topic": "Fake AI trading and investment platforms: the red flags",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Guaranteed returns + 'AI can't lose' + pressure = walk away; check registration.",
+  "primary": "https://www.cftc.gov/LearnandProtect/AdvisoriesAndArticles/AITradingBots.html",
+  "sources": [
+   {
+    "url": "https://www.cftc.gov/LearnandProtect/AdvisoriesAndArticles/AITradingBots.html",
+    "org": "CFTC",
+    "facts": "red flags: guaranteed/high returns, 100% win rates, AI can't predict markets, no experience needed, referral bonuses, influencers/strangers online, fake demo balances; check domain age; MTI $1.7B bitcoin Ponzi",
+    "key": "CFTC_bots"
+   },
+   {
+    "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/artificial-intelligence-ai-and-investment-fraud-investor-alert",
+    "date": "2024-01-25",
+    "org": "SEC/NASAA/FINRA",
+    "facts": "unregistered AI trading platforms, guaranteed returns, pressure, pump-and-dump, celebrity endorsements, deepfakes",
+    "key": "SEC_AI"
+   },
+   {
+    "url": "https://www.finra.org/investors/insights/artificial-intelligence-and-investment-fraud",
+    "date": "2024-01-25",
+    "org": "FINRA",
+    "facts": "unregistered AI trading platforms, guaranteed returns, pressure, quick profit AI hype, pump-and-dump, celebrity/finfluencer endorsements, deepfakes",
+    "key": "FINRA_AI"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-003",
+  "category": "AI scam awareness",
+  "topic": "Deepfake celebrity ads: why 'endorsed by' means nothing",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Use the 2023 Martin Lewis case as an example and say the year.",
+  "primary": "https://www.ic3.gov/PSA/2024/PSA241203",
+  "sources": [
+   {
+    "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+    "date": "2024-12-03",
+    "org": "FBI IC3",
+    "facts": "AI text removes spelling/grammar errors; fake profiles; AI chatbots on fraud sites; fake IDs/credentials; fake celebrity endorsements; voice cloning of relatives for crisis/ransom and bank access; deepfake live video calls as execs/authorities; tips: family secret word, look for distorted hands/teeth/lag, listen for odd tone, limit image/voice online & private accounts, hang up and call organisation on number you find yourself, never send money/gift cards/crypto to people met only online/phone; report at ic3.gov",
+    "key": "FBI_PSA"
+   },
+   {
+    "url": "https://www.moneysavingexpert.com/news/2023/07/beware-terrifying-new--deepfake--martin-lewis-video-scam-promoti/",
+    "date": "2023-07-07",
+    "facts": "deepfake Martin Lewis promoting 'Quantum AI' 'Elon Musk's new project' on Facebook; Martin NEVER does adverts; report ad",
+    "key": "Lewis_MSE"
+   },
+   {
+    "url": "https://techcrunch.com/2023/07/07/martin-lewis-deepfake-scam-ad-facebook/",
+    "date": "2023-07-07",
+    "facts": "first deepfake scam ad of him; Meta removed",
+    "key": "Lewis_TC"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-004",
+  "category": "AI scam awareness",
+  "topic": "AI-written phishing: why perfect spelling is no longer a safe sign",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Judge urgency and requests, verify via a known contact.",
+  "primary": "https://www.ncsc.gov.uk/report/impact-of-ai-on-cyber-threat",
+  "sources": [
+   {
+    "url": "https://www.ncsc.gov.uk/report/impact-of-ai-on-cyber-threat",
+    "date": "2024-01-24",
+    "org": "UK NCSC",
+    "facts": "GenAI enables convincing lures without spelling and grammar errors that often reveal phishing; harder for everyone to identify phishing",
+    "key": "NCSC_AI"
+   },
+   {
+    "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+    "date": "2024-12-03",
+    "org": "FBI IC3",
+    "facts": "AI text removes spelling/grammar errors; fake profiles; AI chatbots on fraud sites; fake IDs/credentials; fake celebrity endorsements; voice cloning of relatives for crisis/ransom and bank access; deepfake live video calls as execs/authorities; tips: family secret word, look for distorted hands/teeth/lag, listen for odd tone, limit image/voice online & private accounts, hang up and call organisation on number you find yourself, never send money/gift cards/crypto to people met only online/phone; report at ic3.gov",
+    "key": "FBI_PSA"
+   },
+   {
+    "url": "https://www.techradar.com/pro/security/ai-is-making-phishing-emails-far-more-convincing-with-fewer-typos-and-better-formatting-heres-how-to-stay-safe",
+    "date": "2025-05-10",
+    "facts": "AI phishing drops typos; check context/urgency, verify via known contact, hover links (Cofense report)",
+    "key": "TechRadar_phish"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-005",
+  "category": "AI scam awareness",
+  "topic": "Fake 'AI' apps and browser extensions that steal accounts",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "2023 examples: say the year; advice: install only from known developers, review permissions.",
+  "primary": "https://techcrunch.com/2023/05/03/malware-chatgpt-lures-facebook/",
+  "sources": [
+   {
+    "url": "https://techcrunch.com/2023/05/03/malware-chatgpt-lures-facebook/",
+    "date": "2023-05-03",
+    "facts": "Meta found 10 malware families using ChatGPT lures since March 2023; fake browser extensions in official stores; steal cookies/sessions, hijack Facebook business accounts",
+    "key": "TC_meta"
+   },
+   {
+    "url": "https://www.axios.com/2023/05/03/meta-security-chatgpt-malware-extensions",
+    "date": "2023-05-03",
+    "facts": ">1,000 domains; fake extensions steal Facebook logins; some include working ChatGPT features",
+    "key": "Axios_meta"
+   },
+   {
+    "url": "https://darkreading.com/application-security/chatgpt-browser-extension-hijacks-facebook-business-accounts",
+    "date": "2023-03-10",
+    "facts": "fake 'Quick access to Chat GPT' Chrome extension ~2,000 installs/day; stole cookies, hijacked Facebook business accounts",
+    "key": "DR_ext"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-006",
+  "category": "Account security",
+  "topic": "Passkeys explained in 30 seconds",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "No password to steal; don't create on a shared device.",
+  "primary": "https://fidoalliance.org/passkeys/",
+  "sources": [
+   {
+    "url": "https://fidoalliance.org/passkeys/",
+    "org": "FIDO Alliance",
+    "facts": "key pair; private key stays on device; unlock with biometrics/PIN; biometrics stay on device; no passwords to steal; phishing resistance core goal",
+    "key": "FIDO_passkeys"
+   },
+   {
+    "url": "https://support.google.com/accounts/answer/13548313",
+    "org": "Google",
+    "facts": "sign in with fingerprint, face or screen lock; more secure against phishing; can't be shared, copied, written down or given away; biometrics stay on device; don't create on shared device",
+    "key": "Google_passkey"
+   },
+   {
+    "url": "https://www.ncsc.gov.uk/information/passkeys-what-you-need-to-know",
+    "org": "UK NCSC",
+    "facts": "resist phishing; can't be intercepted, reused or stolen like passwords; stored in device credential manager; if not offered use strong passwords + 2SV",
+    "key": "NCSC_passkey"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-007",
+  "category": "Account security",
+  "topic": "Why you should never share a one-time passcode",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Anyone asking for your code is a scammer.",
+  "primary": "https://consumer.ftc.gov/node/84809",
+  "sources": [
+   {
+    "url": "https://consumer.ftc.gov/node/84809",
+    "date": "2024-03-07",
+    "org": "FTC",
+    "facts": "Never give your verification code to someone else. It's only for you; anyone asking is a scammer; call bank on number you trust",
+    "key": "FTC_code"
+   },
+   {
+    "url": "https://consumer.ftc.gov/consumer-alerts/2021/10/google-voice-scam-how-verification-code-scam-works-and-how-avoid-it",
+    "date": "2021-10-29",
+    "org": "FTC",
+    "facts": "never share verification code; 'a scam, every time'; marketplace buyer pretext",
+    "key": "FTC_googlevoice"
+   },
+   {
+    "url": "https://www.kaspersky.com/blog/dont-send-codes/22448/",
+    "date": "2018-05-22",
+    "facts": "never share verification codes; scammer resets your email password and needs the code",
+    "key": "Kaspersky_code"
+   }
+  ],
+  "used_in": "AS2-EG-001"
+ },
+ {
+  "id": "EG-008",
+  "category": "AI scam awareness",
+  "topic": "How to verify a suspicious call: hang up and call back",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Use a number you find yourself, never the one the caller gives.",
+  "primary": "https://www.ic3.gov/PSA/2024/PSA241203",
+  "sources": [
+   {
+    "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+    "date": "2024-12-03",
+    "org": "FBI IC3",
+    "facts": "AI text removes spelling/grammar errors; fake profiles; AI chatbots on fraud sites; fake IDs/credentials; fake celebrity endorsements; voice cloning of relatives for crisis/ransom and bank access; deepfake live video calls as execs/authorities; tips: family secret word, look for distorted hands/teeth/lag, listen for odd tone, limit image/voice online & private accounts, hang up and call organisation on number you find yourself, never send money/gift cards/crypto to people met only online/phone; report at ic3.gov",
+    "key": "FBI_PSA"
+   },
+   {
+    "url": "https://consumer.ftc.gov/node/80688",
+    "date": "2023-03-20",
+    "org": "FTC",
+    "facts": "scammers clone voice from short audio clip posted online; hang up and call person on known number; try other family; wire/crypto/gift cards are scam signs; report ReportFraud.ftc.gov",
+    "key": "FTC_voice"
+   },
+   {
+    "url": "https://www.techradar.com/pro/security/ai-is-making-phishing-emails-far-more-convincing-with-fewer-typos-and-better-formatting-heres-how-to-stay-safe",
+    "date": "2025-05-10",
+    "facts": "AI phishing drops typos; check context/urgency, verify via known contact, hover links (Cofense report)",
+    "key": "TechRadar_phish"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-009",
+  "category": "Everyday safety",
+  "topic": "QR code scams: check before you scan",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Stickers over parking-meter codes; check the URL preview.",
+  "primary": "https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information",
+  "sources": [
+   {
+    "url": "https://consumer.ftc.gov/consumer-alerts/2023/12/scammers-hide-harmful-links-qr-codes-steal-your-information",
+    "date": "2023-12-06",
+    "org": "FTC",
+    "facts": "check URL for misspellings; don't scan QR in unexpected emails/texts; covered parking meter codes; update phone, MFA",
+    "key": "FTC_QR"
+   },
+   {
+    "url": "https://www.cnbc.com/2023/12/07/qr-codes-may-be-a-gateway-to-identity-theft-ftc-warns.html",
+    "date": "2023-12-07",
+    "facts": "codes placed over parking meter codes; urgent texts; spoofed site or malware",
+    "key": "QR_CNBC"
+   },
+   {
+    "url": "https://www.kiplinger.com/personal-finance/qr-code-scams-what-to-know-before-you-scan-that-little-box",
+    "date": "2023-12-14",
+    "facts": "inspect URL; parking meters; contact company directly",
+    "key": "QR_Kiplinger"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-010",
+  "category": "AI scam awareness",
+  "topic": "Set up a family code word against impersonation",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "FBI recommendation (Dec 2024 PSA).",
+  "primary": "https://www.ic3.gov/PSA/2024/PSA241203",
+  "sources": [
+   {
+    "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+    "date": "2024-12-03",
+    "org": "FBI IC3",
+    "facts": "AI text removes spelling/grammar errors; fake profiles; AI chatbots on fraud sites; fake IDs/credentials; fake celebrity endorsements; voice cloning of relatives for crisis/ransom and bank access; deepfake live video calls as execs/authorities; tips: family secret word, look for distorted hands/teeth/lag, listen for odd tone, limit image/voice online & private accounts, hang up and call organisation on number you find yourself, never send money/gift cards/crypto to people met only online/phone; report at ic3.gov",
+    "key": "FBI_PSA"
+   },
+   {
+    "url": "https://www.techtarget.com/cybersecurity/news/366616605/FBI-Criminals-using-AI-to-commit-fraud-on-a-larger-scale",
+    "date": "2024-12-04",
+    "facts": "reports FBI PSA: AI text in phishing, voice cloning, deepfake video calls, fake IDs; secret word; limit image/voice online",
+    "key": "FBI_TechTarget"
+   },
+   {
+    "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/fbi-alarm-ai-scams",
+    "date": "2024-12-10",
+    "facts": "FBI advises family secret word/phrase; listen to tone; hang up and call back on known number",
+    "key": "Bitdefender_FBI"
+   }
+  ],
+  "used_in": "AS2-EG-002"
+ },
+ {
+  "id": "EG-011",
+  "category": "AI privacy",
+  "topic": "What not to paste into an AI chatbot, at home or at work",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "2023 Samsung example: say the year; no app-specific setting steps (they change).",
+  "primary": "https://fortune.com/2023/05/02/samsung-bans-employee-use-chatgpt-data-leak/",
+  "sources": [
+   {
+    "url": "https://fortune.com/2023/05/02/samsung-bans-employee-use-chatgpt-data-leak/",
+    "date": "2023-05-02",
+    "facts": "employee uploaded confidential source code to ChatGPT; another shared meeting for minutes; Samsung banned generative AI at work (temporary)",
+    "key": "Samsung_Fortune"
+   },
+   {
+    "url": "https://www.csoonline.com/article/3695170/samsung-bans-staff-ai-use-over-data-leak-concerns.html",
+    "date": "2023-05-02",
+    "facts": "engineers accidentally leaked internal source code by uploading to ChatGPT; concern data sent to external servers; 65% saw security risk",
+    "key": "Samsung_CSO"
+   },
+   {
+    "url": "https://www.japantimes.co.jp/news/2023/05/02/business/tech/samsung-bans-chatgpt-workplace-use",
+    "date": "2023-05-02",
+    "facts": "data sent to AI platforms stored on external servers, hard to delete, could be disclosed; engineers leaked source code April 2023",
+    "key": "JT_samsung"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-012",
+  "category": "Everyday safety",
+  "topic": "Tech support pop-up scams: never call the number on the screen",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "FBI 2024: 60+ lost $982M to tech support scams.",
+  "primary": "https://consumer.ftc.gov/consumer-alerts/2020/09/how-can-you-spot-tech-support-scam",
+  "sources": [
+   {
+    "url": "https://consumer.ftc.gov/consumer-alerts/2020/09/how-can-you-spot-tech-support-scam",
+    "org": "FTC",
+    "facts": "pop-up or call says virus; pretend Microsoft/Apple; urgency; asks remote access/money; gift card, transfer, Bitcoin; don't call pop-up number",
+    "key": "FTC_techsupport"
+   },
+   {
+    "url": "https://www.consumerfinance.gov/about-us/blog/what-you-should-know-about-tech-support-scams",
+    "date": "2021-01-12",
+    "org": "CFPB",
+    "facts": "real security pop-ups won't ask you to call a number; never give control of computer; caller ID spoofed",
+    "key": "CFPB_techsupport"
+   },
+   {
+    "url": "https://www.aarp.org/money/scams-fraud/fbi-report-fraud-2024/",
+    "facts": "60+ lost ~$4.9B in 2024 (+43%), avg ~$83k, 147k complaints; investment $1.8B, tech support $982M, romance $389M; tips: pause & second opinion, report to IC3",
+    "key": "AARP_FBI2024"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-013",
+  "category": "AI scam awareness",
+  "topic": "Your voice online: how little audio a cloner needs",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Say 'a few seconds'; VALL-E 3 s is a research demo, not a consumer tool.",
+  "primary": "https://www.microsoft.com/research/project/vall-e-x/vall-e/",
+  "sources": [
+   {
+    "url": "https://www.microsoft.com/research/project/vall-e-x/vall-e/",
+    "org": "Microsoft Research",
+    "facts": "synthesizes speech with only a 3-second enrolled recording; research demo only",
+    "key": "MS_VALLE"
+   },
+   {
+    "url": "https://consumer.ftc.gov/node/80688",
+    "date": "2023-03-20",
+    "org": "FTC",
+    "facts": "scammers clone voice from short audio clip posted online; hang up and call person on known number; try other family; wire/crypto/gift cards are scam signs; report ReportFraud.ftc.gov",
+    "key": "FTC_voice"
+   },
+   {
+    "url": "https://www.mcafee.com/blogs/privacy-identity-protection/artificial-imposters-cybercriminals-turn-to-ai-voice-cloning-for-a-new-breed-of-scam/",
+    "date": "2025-09-02",
+    "facts": "a few seconds of audio from voicemail, social video, podcast often enough",
+    "key": "McAfee_voice"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-014",
+  "category": "AI scam awareness",
+  "topic": "Romance scams with AI-made photos and deepfake video",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Never send money to someone you haven't met in person.",
+  "primary": "https://consumer.ftc.gov/articles/romance-scams",
+  "sources": [
+   {
+    "url": "https://consumer.ftc.gov/articles/romance-scams",
+    "org": "FTC",
+    "facts": "never send money or gifts to a sweetheart you haven't met in person; move off platform; reverse image search; crypto investing offers",
+    "key": "FTC_romance"
+   },
+   {
+    "url": "https://staysafeonline.org/resources/romance-scams",
+    "org": "National Cybersecurity Alliance",
+    "facts": "AI-generated photos, deepfake video, voice cloning; avoid video chat; reverse search not proof since AI makes new photos",
+    "key": "NCA_romance"
+   },
+   {
+    "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+    "date": "2024-12-03",
+    "org": "FBI IC3",
+    "facts": "AI text removes spelling/grammar errors; fake profiles; AI chatbots on fraud sites; fake IDs/credentials; fake celebrity endorsements; voice cloning of relatives for crisis/ransom and bank access; deepfake live video calls as execs/authorities; tips: family secret word, look for distorted hands/teeth/lag, listen for odd tone, limit image/voice online & private accounts, hang up and call organisation on number you find yourself, never send money/gift cards/crypto to people met only online/phone; report at ic3.gov",
+    "key": "FBI_PSA"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-015",
+  "category": "Everyday safety",
+  "topic": "Bitcoin ATM scams: no real agency asks you to deposit cash",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "FTC Sept 2024 data: say the year for figures.",
+  "primary": "https://ftc.gov/news-events/news/press-releases/2024/09/new-ftc-data-shows-massive-increase-losses-bitcoin-atm-scams",
+  "sources": [
+   {
+    "url": "https://ftc.gov/news-events/news/press-releases/2024/09/new-ftc-data-shows-massive-increase-losses-bitcoin-atm-scams",
+    "date": "2024-09-03",
+    "org": "FTC",
+    "facts": "losses >$110M in 2023, ~10x since 2020; $65M H1 2024; median $10,000; 60+ over 3x likelier; govt/business/tech support impersonation; QR code at ATM; real businesses/agencies never tell you to use Bitcoin ATM",
+    "key": "FTC_btm"
+   },
+   {
+    "url": "https://techcrunch.com/2024/09/03/bitcoin-atms-are-a-hotbed-for-scams-ftc-says",
+    "date": "2024-09-03",
+    "facts": "tenfold since 2020; deposit cash to 'protect' it; QR code to scammer wallet",
+    "key": "TC_btm"
+   },
+   {
+    "url": "https://www.cbsnews.com/news/bitcoin-atm-scams-ftc-cryptcurrency-fraud",
+    "date": "2024-09-03",
+    "facts": "$114M 2023; median $10,000; 60+ 3x",
+    "key": "CBS_btm"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-016",
+  "category": "AI explained",
+  "topic": "What is a deepfake, in plain words",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Definition + how to stay skeptical.",
+  "primary": "https://www.gao.gov/products/GAO-20-379SP",
+  "sources": [
+   {
+    "url": "https://www.gao.gov/products/GAO-20-379SP",
+    "date": "2020-02-20",
+    "org": "GAO",
+    "facts": "autoencoders and GANs; openly available apps",
+    "key": "GAO_spotlight"
+   },
+   {
+    "url": "https://www.merriam-webster.com/dictionary/Deepfake",
+    "facts": "image, video or voice recording convincingly generated or altered to make someone appear to do or say something they never did; first use 2018",
+    "key": "MW_deepfake"
+   },
+   {
+    "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+    "date": "2024-12-03",
+    "org": "FBI IC3",
+    "facts": "AI text removes spelling/grammar errors; fake profiles; AI chatbots on fraud sites; fake IDs/credentials; fake celebrity endorsements; voice cloning of relatives for crisis/ransom and bank access; deepfake live video calls as execs/authorities; tips: family secret word, look for distorted hands/teeth/lag, listen for odd tone, limit image/voice online & private accounts, hang up and call organisation on number you find yourself, never send money/gift cards/crypto to people met only online/phone; report at ic3.gov",
+    "key": "FBI_PSA"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-017",
+  "category": "AI scam awareness",
+  "topic": "Deepfake video calls: how to check who you're really talking to",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Call back on a separate channel; ask something only they know.",
+  "primary": "https://www.ic3.gov/PSA/2024/PSA241203",
+  "sources": [
+   {
+    "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+    "date": "2024-12-03",
+    "org": "FBI IC3",
+    "facts": "AI text removes spelling/grammar errors; fake profiles; AI chatbots on fraud sites; fake IDs/credentials; fake celebrity endorsements; voice cloning of relatives for crisis/ransom and bank access; deepfake live video calls as execs/authorities; tips: family secret word, look for distorted hands/teeth/lag, listen for odd tone, limit image/voice online & private accounts, hang up and call organisation on number you find yourself, never send money/gift cards/crypto to people met only online/phone; report at ic3.gov",
+    "key": "FBI_PSA"
+   },
+   {
+    "url": "https://fortune.com/europe/2024/05/17/arup-deepfake-fraud-scam-victim-hong-kong-25-million-cfo/",
+    "date": "2024-05-17",
+    "facts": "US$25.6M / HK$200M, 15 transactions, video call with deepfaked CFO and staff, Arup: fake voices and images were used",
+    "key": "Arup_Fortune"
+   },
+   {
+    "url": "https://staysafeonline.org/resources/romance-scams",
+    "org": "National Cybersecurity Alliance",
+    "facts": "AI-generated photos, deepfake video, voice cloning; avoid video chat; reverse search not proof since AI makes new photos",
+    "key": "NCA_romance"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-018",
+  "category": "AI explained",
+  "topic": "What is prompt injection? (defender's view)",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "No attack recipes; explain hidden instructions + why agents need limits.",
+  "primary": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+  "sources": [
+   {
+    "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+    "org": "OWASP",
+    "facts": "direct vs indirect injection; hidden instructions in web pages/docs; mitigations least privilege, human approval for high-risk actions; no fool-proof prevention",
+    "key": "OWASP_LLM01"
+   },
+   {
+    "url": "https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection",
+    "date": "2025-12-08",
+    "org": "UK NCSC",
+    "facts": "LLMs don't separate data and instructions; may never be fully mitigated; limit what LLM can do; log; reduce impact",
+    "key": "NCSC_PI"
+   },
+   {
+    "url": "https://www.techradar.com/pro/security/prompt-injection-attacks-might-never-be-properly-mitigated-uk-ncsc-warns",
+    "date": "2025-12-09",
+    "facts": "reports NCSC; OWASP ranks prompt injection #1",
+    "key": "TechRadar_PI"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-019",
+  "category": "AI explained",
+  "topic": "Content Credentials and AI labels: what they prove and what they don't",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Missing label is not proof of real.",
+  "primary": "https://spec.c2pa.org/specifications/specifications/2.2/explainer/Explainer.html",
+  "sources": [
+   {
+    "url": "https://spec.c2pa.org/specifications/specifications/2.2/explainer/Explainer.html",
+    "org": "C2PA",
+    "facts": "signed tamper-evident manifest of origin/edits/AI use; can be stripped; not a truth detector; missing credentials don't prove fake",
+    "key": "C2PA_explainer"
+   },
+   {
+    "url": "https://blog.google/security/pixel-android-trusted-images-c2pa-content-credentials/",
+    "date": "2025-09-10",
+    "org": "Google",
+    "facts": "credentials show how media was made; not sole solution; unlabeled isn't proof of 'not AI'",
+    "key": "Google_c2pa"
+   },
+   {
+    "url": "https://www.androidcentral.com/phones/tech-talk-what-are-content-credentials",
+    "date": "2025-08-21",
+    "facts": "industry standard in cameras; record of how photo created; not foolproof",
+    "key": "AC_c2pa"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-020",
+  "category": "AI explained",
+  "topic": "Why AI chatbots 'hallucinate' and how to check them",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Open the source; treat AI output as a draft.",
+  "primary": "https://openai.com/index/why-language-models-hallucinate/",
+  "sources": [
+   {
+    "url": "https://openai.com/index/why-language-models-hallucinate/",
+    "date": "2025-09-05",
+    "org": "OpenAI",
+    "facts": "hallucination = confidently generates an answer that isn't true; evaluations reward guessing over 'I don't know'; next-word prediction can't learn arbitrary rare facts",
+    "key": "OpenAI_halluc"
+   },
+   {
+    "url": "https://www.ibm.com/think/topics/ai-hallucinations",
+    "org": "IBM",
+    "facts": "plausible but wrong/fabricated output incl. fake citations; can be reduced not eliminated; check claims and citations; treat output as draft",
+    "key": "IBM_halluc"
+   },
+   {
+    "url": "https://hsph.harvard.edu/advanced-learning-academy/news/ai-hallucination/",
+    "date": "2026-11-03",
+    "facts": "follow the source and check what it actually says; asking 'are you sure' isn't verification",
+    "key": "Harvard_halluc"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-021",
+  "category": "Case file (state the year)",
+  "topic": "2024: the Arup deepfake video-call fraud (about US$25M)",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Say 2024 in line 1. HK$200M, 15 transfers.",
+  "primary": "https://fortune.com/europe/2024/05/17/arup-deepfake-fraud-scam-victim-hong-kong-25-million-cfo/",
+  "sources": [
+   {
+    "url": "https://fortune.com/europe/2024/05/17/arup-deepfake-fraud-scam-victim-hong-kong-25-million-cfo/",
+    "date": "2024-05-17",
+    "facts": "US$25.6M / HK$200M, 15 transactions, video call with deepfaked CFO and staff, Arup: fake voices and images were used",
+    "key": "Arup_Fortune"
+   },
+   {
+    "url": "https://www.cfodive.com/news/scammers-siphon-25m-engineering-firm-arup-deepfake-cfo-ai/716501/",
+    "date": "2024-05-17",
+    "facts": "HK$200M, five HK bank accounts, message claiming UK CFO 'confidential transaction', reported to police in January",
+    "key": "Arup_CFODive"
+   },
+   {
+    "url": "https://dpo.hku.hk/news/engineering-giant-arup-falls-victim-to-deepfake-scam",
+    "date": "2024-05-17",
+    "facts": "HK$200M ~US$25.6M per RTHK/police, 15 transfers, suspected phishing first then video call",
+    "key": "Arup_HKU"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-022",
+  "category": "Case file (state the year)",
+  "topic": "2019: the UK energy-firm CEO voice-clone fraud (EUR 220,000)",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Say 2019 in line 1.",
+  "primary": "https://www.darkreading.com/risk/cybercriminals-impersonate-chief-execs-voice-with-ai-software/d/d-id/1335722",
+  "sources": [
+   {
+    "url": "https://www.darkreading.com/risk/cybercriminals-impersonate-chief-execs-voice-with-ai-software/d/d-id/1335722",
+    "date": "2019-09-04",
+    "facts": "$243,000; urgent within an hour; WSJ + Euler Hermes",
+    "key": "CEO2019_DarkReading"
+   },
+   {
+    "url": "https://threatpost.com/deep-fake-of-ceos-voice-swindles-company-out-of-243k/147982",
+    "date": "2019-09-04",
+    "facts": "March 2019; €220,000; insurer Euler Hermes reimbursed",
+    "key": "CEO2019_Threatpost"
+   },
+   {
+    "url": "https://www.sophos.com/en-us/blog/scammers-deepfake-ceos-voice-to-talk-underling-into-243000-transfer",
+    "facts": "€220,000 (~$243k); UK energy firm CEO; fake voice of German parent CEO; Hungarian supplier; WSJ / Euler Hermes",
+    "key": "CEO2019_Sophos"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-023",
+  "category": "Case file (state the year)",
+  "topic": "2024: the fake Biden robocall before the New Hampshire primary",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Say Jan 2024; FCC $6M fine Sept 2024. Neutral, non-partisan framing.",
+  "primary": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+  "sources": [
+   {
+    "url": "https://docs.fcc.gov/public/attachments/FCC-24-104A1_Rcd.pdf",
+    "date": "2024-09-26",
+    "org": "FCC",
+    "facts": "Forfeiture order $6,000,000; calls Jan 21 2024, ~9,581 calls; spoofed caller ID; Truth in Caller ID Act",
+    "key": "Biden_FCC"
+   },
+   {
+    "url": "https://www.npr.org/2024/05/23/nx-s1-4977582/fcc-ai-robocall-biden-new-hampshire-primary-kramer",
+    "date": "2024-05-23",
+    "facts": "AI cloned Biden voice robocall eve of Jan 2024 NH primary told Democrats not to vote; Steve Kramer admitted; FCC proposed $6M; indicted 13 felony voter suppression + 13 misdemeanor counts",
+    "key": "Biden_NPR"
+   },
+   {
+    "url": "https://www.nhpr.org/nh-news/2024-09-26/alleged-coordinator-of-biden-robocall-slapped-with-6m-fine",
+    "date": "2024-09-26",
+    "facts": "FCC $6M fine; Lingo Telecom $1M settlement Aug 2024",
+    "key": "Biden_NHPR"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-024",
+  "category": "Case file (state the year)",
+  "topic": "2023: the Martin Lewis deepfake investment ad",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Say 2023; don't confuse with newer Lewis fakes.",
+  "primary": "https://www.moneysavingexpert.com/news/2023/07/beware-terrifying-new--deepfake--martin-lewis-video-scam-promoti/",
+  "sources": [
+   {
+    "url": "https://www.moneysavingexpert.com/news/2023/07/beware-terrifying-new--deepfake--martin-lewis-video-scam-promoti/",
+    "date": "2023-07-07",
+    "facts": "deepfake Martin Lewis promoting 'Quantum AI' 'Elon Musk's new project' on Facebook; Martin NEVER does adverts; report ad",
+    "key": "Lewis_MSE"
+   },
+   {
+    "url": "https://techcrunch.com/2023/07/07/martin-lewis-deepfake-scam-ad-facebook/",
+    "date": "2023-07-07",
+    "facts": "first deepfake scam ad of him; Meta removed",
+    "key": "Lewis_TC"
+   },
+   {
+    "url": "https://itv.com/news/2023-07-07/martin-lewis-issues-warning-not-to-fall-victim-to-deepfake-scam-video",
+    "date": "2023-07-07",
+    "facts": "Lewis warns, calls for regulation",
+    "key": "Lewis_ITV"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-025",
+  "category": "Case file (state the year)",
+  "topic": "2024: the AI-faked audio of a Maryland school principal",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Say 2024; sentence April 2025. Don't repeat the fake audio's content.",
+  "primary": "https://www.cbsnews.com/baltimore/news/maryland-pikesville-principal-ai-voice-impersonation-trial",
+  "sources": [
+   {
+    "url": "https://www.cbsnews.com/baltimore/news/maryland-pikesville-principal-ai-voice-impersonation-trial",
+    "date": "2025-04-28",
+    "facts": "Dazhon Darien ex athletic director; AI fake racist/antisemitic audio of principal Eric Eiswert; Alford plea disturbing school operations; 4 months",
+    "key": "Pikesville_CBS"
+   },
+   {
+    "url": "https://www.wmar2news.com/local/disgraced-ex-pikesville-high-athletic-director-sentenced-for-using-ai-to-frame-principal/",
+    "date": "2025-04-28",
+    "facts": "voice-cloning app; emailed to 3 coworkers; 4 months",
+    "key": "Pikesville_WMAR"
+   },
+   {
+    "url": "https://fortune.com/2024/04/25/athletic-director-ai-deepfake-high-school-principals-racist-tirade",
+    "date": "2024-04-25",
+    "facts": "arrested Apr 2024 at BWI; motive: performance/contract talks",
+    "key": "Pikesville_Fortune"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-026",
+  "category": "Victim help",
+  "topic": "What to do in the first hour after you're scammed",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Bank first, cut contact, change passwords, report.",
+  "primary": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+  "sources": [
+   {
+    "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+    "org": "FTC",
+    "facts": "contact bank/card/app/gift card issuer/crypto exchange right away & ask to reverse; change passwords + 2FA; report ReportFraud.ftc.gov",
+    "key": "FTC_scammed"
+   },
+   {
+    "url": "https://www.aarp.org/money/scams-fraud/what-to-do-after-scam/",
+    "facts": "cut contact; call bank/card first; report police + IC3; change passwords",
+    "key": "AARP_after"
+   },
+   {
+    "url": "https://www.capitalone.com/learn-grow/privacy-security/how-to-recover-from-being-scammed/",
+    "date": "2026-09-03",
+    "facts": "contact bank right away, new card; report FTC; document; credit freeze",
+    "key": "CapOne_after"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-027",
+  "category": "Victim help",
+  "topic": "Where to report online fraud: US and Thailand",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "US: ReportFraud.ftc.gov + ic3.gov. Thailand: AOC hotline 1441.",
+  "primary": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+  "sources": [
+   {
+    "url": "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+    "org": "FTC",
+    "facts": "contact bank/card/app/gift card issuer/crypto exchange right away & ask to reverse; change passwords + 2FA; report ReportFraud.ftc.gov",
+    "key": "FTC_scammed"
+   },
+   {
+    "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+    "date": "2024-12-03",
+    "org": "FBI IC3",
+    "facts": "AI text removes spelling/grammar errors; fake profiles; AI chatbots on fraud sites; fake IDs/credentials; fake celebrity endorsements; voice cloning of relatives for crisis/ransom and bank access; deepfake live video calls as execs/authorities; tips: family secret word, look for distorted hands/teeth/lag, listen for odd tone, limit image/voice online & private accounts, hang up and call organisation on number you find yourself, never send money/gift cards/crypto to people met only online/phone; report at ic3.gov",
+    "key": "FBI_PSA"
+   },
+   {
+    "url": "https://www.mdes.go.th/AOC1441/En",
+    "org": "Thailand MDES",
+    "facts": "AOC 1441 hotline since Nov 1 2023; suspend suspicious accounts; police case via Thaipoliceonline; only hotline 1441",
+    "key": "AOC1441"
+   },
+   {
+    "url": "https://www.bangkokpost.com/thailand/general/2924862/govt-hails-use-of-1441-hotline",
+    "facts": "1441 hotline since Nov 1 2023; can halt transfers/freeze accounts up to 7 days; victims must still file police complaint",
+    "key": "BP_1441"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-028",
+  "category": "Everyday safety",
+  "topic": "Is this shop real? Checks before you pay",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Pay by credit card; gift card/wire/crypto only = scam.",
+  "primary": "https://www.militaryconsumer.gov/node/86801",
+  "sources": [
+   {
+    "url": "https://www.militaryconsumer.gov/node/86801",
+    "date": "2024-11-25",
+    "org": "FTC",
+    "facts": "unusually low prices; search seller + review/complaint/scam; check refund terms; pay by credit card; only scammers ask gift cards/wire/crypto",
+    "key": "FTC_shop"
+   },
+   {
+    "url": "https://www.chase.com/personal/credit-cards/education/basics/spotting-fraudulent-online-stores",
+    "facts": "https+lock, real contact info, reviews on several platforms, too-low prices, return policy",
+    "key": "Chase_shop"
+   },
+   {
+    "url": "https://www.mcafee.com/learn/8-ways-to-know-if-online-stores-are-safe-and-legit/",
+    "date": "2025-11-05",
+    "facts": "lookalike domains, contact info, independent reviews + 'scam' search, payment only by wire/gift card/crypto is red flag",
+    "key": "McAfee_shop"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-029",
+  "category": "Family safety",
+  "topic": "Protecting older parents from AI-powered scams",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "FBI 2024: 60+ lost ~$4.9B; pause and get a second opinion.",
+  "primary": "https://www.aarp.org/money/scams-fraud/fbi-report-fraud-2024/",
+  "sources": [
+   {
+    "url": "https://www.aarp.org/money/scams-fraud/fbi-report-fraud-2024/",
+    "facts": "60+ lost ~$4.9B in 2024 (+43%), avg ~$83k, 147k complaints; investment $1.8B, tech support $982M, romance $389M; tips: pause & second opinion, report to IC3",
+    "key": "AARP_FBI2024"
+   },
+   {
+    "url": "https://www.washingtontimes.com/news/2025/apr/24/scammers-cheated-americans-ages-60-plus-49-billion-last-year-fbi-says/",
+    "date": "2025-04-24",
+    "facts": "60+: $4.9B, 147,127 complaints, avg $83k, tech support $982M",
+    "key": "WashTimes_FBI2024"
+   },
+   {
+    "url": "https://www.ic3.gov/PSA/2024/PSA241203",
+    "date": "2024-12-03",
+    "org": "FBI IC3",
+    "facts": "AI text removes spelling/grammar errors; fake profiles; AI chatbots on fraud sites; fake IDs/credentials; fake celebrity endorsements; voice cloning of relatives for crisis/ransom and bank access; deepfake live video calls as execs/authorities; tips: family secret word, look for distorted hands/teeth/lag, listen for odd tone, limit image/voice online & private accounts, hang up and call organisation on number you find yourself, never send money/gift cards/crypto to people met only online/phone; report at ic3.gov",
+    "key": "FBI_PSA"
+   }
+  ],
+  "used_in": null
+ },
+ {
+  "id": "EG-030",
+  "category": "Media literacy",
+  "topic": "Spotting AI-generated fake news images",
+  "status": "VERIFIED",
+  "verified_at": "2026-12-14",
+  "verified_by": "04-fact-checker",
+  "rule": "evergreen: 1 primary + 2 independent sources opened 2026-12-14; any figure must carry its year",
+  "script_note": "Reverse image search; visual flaws are getting rarer; detectors unreliable.",
+  "primary": "https://fullfact.org/blog/2025/apr/spotting-AI-content-guide/",
+  "sources": [
+   {
+    "url": "https://fullfact.org/blog/2025/apr/spotting-AI-content-guide/",
+    "date": "2025-04-11",
+    "org": "Full Fact",
+    "facts": "reverse image search for earliest appearance; check context/plausibility; visual flaws (fingers, teeth) with caution; watermarks can be cropped; detection tools unreliable",
+    "key": "FullFact_AIimg"
+   },
+   {
+    "url": "https://www.aap.com.au/factcheck-resources/how-to-spot-ai-based-visual-disinformation/",
+    "date": "2024-01-28",
+    "facts": "check plausibility, source, flaws, context, reverse image search, detectors not always accurate, labels miss things",
+    "key": "AAP_AIimg"
+   },
+   {
+    "url": "https://www.pbs.org/newshour/science/tripped-up-by-misinformation-heres-a-refresher-on-identifying-ai",
+    "date": "2026-04-02",
+    "facts": "visual clues rarer now; reverse image search; check experts; watermark absence doesn't prove real; slow down before sharing",
+    "key": "PBS_AIimg"
+   }
+  ],
+  "used_in": null
+ }
 ]

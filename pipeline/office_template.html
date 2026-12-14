@@ -16,7 +16,7 @@ body{background:radial-gradient(ellipse at 20% 0%,rgba(255,43,214,.18),transpare
 .top{height:100dvh;display:grid;grid-template-rows:auto minmax(0,1fr);gap:10px;padding:10px}
 .below{max-width:1500px;margin:0 auto;padding:4px 10px 28px;font-size:15px}
 .hd{font-size:15px}
-@media(max-width:640px){.hd{flex-wrap:wrap}.hd h1{margin-right:auto}.fresh{order:9;flex-basis:100%;text-align:left;max-width:none!important;margin:0}.fresh b{display:inline!important;margin-right:6px}.hd .tag{display:none}.hd h1{font-size:1.05em!important;letter-spacing:.02em}.hd h1::before,.hd h1::after{display:none}.hd{padding:6px 8px!important;gap:8px!important}.hd img{height:36px!important}.fresh{font-size:10px;white-space:normal;max-width:9.5em}.fresh b{font-size:10.5px;white-space:normal}.rf{padding:6px 10px;margin-left:4px}.rf span{display:none}.posted{padding:3px 7px}.posted b{font-size:18px}.posted small{font-size:8px}}
+@media(max-width:640px){.hd{flex-wrap:wrap}.hd h1{margin-right:auto}.fresh{order:9;flex-basis:100%;text-align:left;max-width:none!important;margin:0}.fresh b{display:inline!important;margin-right:6px}.hd .tag{display:none}.hd h1{font-size:.9em!important;letter-spacing:0}.hd h1::before,.hd h1::after{display:none}.hd{padding:6px 8px!important;gap:8px!important}.hd img{height:36px!important}.fresh{font-size:10px;white-space:normal;max-width:9.5em}.fresh b{font-size:10.5px;white-space:normal}.rf{padding:6px 10px;margin-left:4px}.rf span{display:none}.posted{padding:3px 6px}.posted b{font-size:17px}.posted small{font-size:7px;letter-spacing:0}.hd img{height:30px!important}}
 .hd{display:flex;align-items:center;gap:14px;border:1px solid var(--line);border-radius:12px;padding:8px 16px;background:linear-gradient(90deg,rgba(255,43,214,.16),rgba(14,9,28,.9) 45%,rgba(60,230,255,.14));position:relative;overflow:hidden}
 .hd img{height:46px;aspect-ratio:1}
 .hd h1{margin:0;font:900 1.9em/1 Inter;letter-spacing:.04em;text-transform:uppercase;position:relative;white-space:nowrap}
@@ -88,7 +88,7 @@ dialog button{margin-top:14px;background:var(--mg);color:#14001a;border:0;border
 </head>
 <body>
 <div class="top">
- <div class="hd"><img src="__LOGO__" alt="AI SECOND SIGNAL logo"><h1 data-t="Agent Office">Agent Office</h1><span class="tag">see beyond the headlines</span><div class="posted" id="posted" title="Clips posted on both YouTube and Facebook today"></div><div class="fresh" id="fresh"><b>Loading…</b></div><button class="rf" id="rf" type="button" aria-label="Refresh to the latest snapshot">⟳<span> Refresh</span></button></div>
+ <div class="hd"><img src="__LOGO__" alt="AI SECOND SIGNAL logo"><h1 data-t="AI Second Signal">AI Second Signal</h1><span class="tag">see beyond the headlines</span><div class="posted" id="posted" title="Clips posted on both YouTube and Facebook today"></div><div class="fresh" id="fresh"><b>Loading…</b></div><button class="rf" id="rf" type="button" aria-label="Refresh to the latest snapshot">⟳<span> Refresh</span></button></div>
  <div class="sc" id="sc"></div>
 </div>
 <div class="below">
@@ -193,7 +193,7 @@ const st=D.agents.reduce((m,a)=>(m[a.status]=(m[a.status]||0)+1,m),{});
 document.getElementById('counts').innerHTML=['COMPLETED','BLOCKED','ERROR','IDLE'].map(k=>`<div class="cnt s-${k}"><b>${st[k]||0}</b>${k==='COMPLETED'?'DONE':k==='BLOCKED'?'WAITING':k}</div>`).join('');
 const bar=(k,v,max,r)=>`<div class="bar"><span>${esc(k)}</span><span class="trk${r?' r':''}"><i style="width:${Math.min(100,v/max*100)}%"></i></span><b class="mono">${v}/${max}</b></div>`;
 document.getElementById('prod').innerHTML=Object.entries(D.prod).map(([k,v])=>bar(k,v,3)).join('');
-const pe=document.getElementById('posted');pe.innerHTML=`<b>${D.posted}/${D.target}</b><small>POSTED TODAY</small>`;if(D.posted>=D.target)pe.classList.add('full');
+const pe=document.getElementById('posted');pe.innerHTML=`<b>${D.posted}/${D.target}</b><small>POSTED</small>`;if(D.posted>=D.target)pe.classList.add('full');
 const tot=Object.values(D.pub).reduce((a,b)=>a+b,0);
 document.getElementById('pub').innerHTML=`<div class="big mono">${tot}/6</div><div class="mini">posts live today</div>`+Object.entries(D.pub).map(([k,v])=>bar(k.replace(' Shorts','').replace(' Reels',''),v,3,1)).join('')+`<div class="mini">Monetization: YT ${esc(D.monet.youtube)} · FB ${esc(D.monet.facebook)}</div>`;
 const fc={VERIFIED:'s-COMPLETED',ON_HOLD:'s-BLOCKED',REJECTED:'s-ERROR'};
