@@ -252,9 +252,31 @@ def cmd_confirm():
     print(json.dumps({"confirmed": True}))
 
 
+def cmd_test():
+    """Sends a TEST email (no approval record, nothing can be scheduled from it), checks inbox read access
+    and that the YouTube refresh token still works (read-only call)."""
+    out = {}
+    mid = send_mail(OWNER, "[AI Second Signal] TEST: ระบบอีเมลทำงานแล้ว (ไม่ต้องตอบ)",
+                    "นี่คืออีเมลทดสอบจากระบบอัตโนมัติ ส่งผ่าน Gmail API\nอีเมลนี้ไม่ใช่คำขออนุมัติ ตอบกลับก็จะไม่มีอะไรถูกโพสต์\n"
+                    "ตั้งแต่พรุ่งนี้ คำขออนุมัติจริงจะมาประมาณ 14:30 น.\n\nค่าใช้จ่ายเพิ่มเติม: 0 บาท")
+    out["email_sent"] = True
+    n = sum(1 for _ in candidates({"sent_at": (dt.datetime.now(TZ) - dt.timedelta(days=3)).isoformat()}))
+    out["inbox_read_ok"] = True; out["owner_mails_last_3_days"] = n
+    try:
+        data = urllib.parse.urlencode({"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+                                       "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+        tok = json.load(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data), timeout=60))["access_token"]
+        ch = json.load(urllib.request.urlopen(urllib.request.Request(
+            "https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", headers={"Authorization": f"Bearer {tok}"}), timeout=60))
+        out["youtube_token_ok"] = True; out["youtube_channel"] = ch["items"][0]["snippet"]["title"]
+    except Exception as e:
+        out["youtube_token_ok"] = False; out["youtube_error"] = f"{type(e).__name__}: {str(e)[:120]}"
+    print(json.dumps(out, ensure_ascii=False))
+
+
 if __name__ == "__main__":
     c = sys.argv[1]
     if c == "parse":
         print(parse(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 3))
     else:
-        {"send": cmd_send, "check": cmd_check, "confirm": cmd_confirm}[c]()
+        {"send": cmd_send, "check": cmd_check, "confirm": cmd_confirm, "test": cmd_test}[c]()
