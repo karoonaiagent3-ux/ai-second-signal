@@ -3,6 +3,12 @@
 ## Daily run: owner rules that override the scheduled prompt (read first)
 1. **Captions (14 Dec 2026):** `yt_description` and `fb_caption` contain NO URLs, NO source list, NO reference credits and NO channel links. Only: short text + "Presenter and narration are AI-generated." (YT) / "AI-generated presenter and narration." (FB) + hashtags. Copy the format of `specs/AS2-20261214-003.json`. Sources stay in the `sources` field, evidence files and the DB.
 2. **Evergreen backups:** if fewer than 3 fresh stories verify, use a ready `AS2-EG-NNN` clip first (see below). Keep at most 2-3 ready.
+3a. **Clip structure (owner request 2026-12-14, renderer v4):** every spec must have
+   - a hook as line 0 (a surprising claim or question, under 12 words) plus a `sticker` insert on line 0;
+   - an open loop as line 1 ("Stay to the end for ...") whose payoff is the last full line, with a small teaser sticker (`scale` 0.6, `pos` [540,1320], `until_line` = payoff line);
+   - `"loop": true` and a last short line that runs into line 0 (e.g. "Because next time," -> "That video call might not be...");
+   - a `clip` insert: newspaper-style card we draw ourselves quoting the verified primary source (outlet name, date, real headline, quote under 15 words, `highlight`, `stamp`: "VERIFIED"). Never paste screenshots, logos or photos from news sites. Photos only from assets/public_domain/ listed in LICENSES.json (`image` insert);
+   - 1-2 more `sticker`s and a `checklist` for the payoff. See pipeline/inserts.py and docs/examples/AS2-20261214-003_v4.spec.json.
 3. **YouTube token:** the OAuth app is in Testing mode, so `YT_REFRESH_TOKEN` expires 7 days after the owner created it. On `invalid_grant`/401, tell the owner in the report to redo the OAuth Playground step. Never retry an item left in `UPLOADING`.
 4. Add `cover_hook` (short question or hook, 5-7 words) to every spec; the workflow makes `out/<id>.cover.png`.
 

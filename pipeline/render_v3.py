@@ -7,6 +7,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import templates as T
 T.STATIC = True
 import motion as M
+import inserts as I
 from render import tts, envelope, music, SR, FPS
 from render_v2 import _Shift
 
@@ -32,7 +33,9 @@ def caption_groups(lines, segs, per=8):
 
 def main(spec_path, out):
     sp = json.load(open(spec_path)); k = sp["design"]; t0 = time.time()
-    audio, segs = tts(sp["lines"], sp.get("voice", "am_michael"), os.environ.get("MODEL_DIR", sp.get("model_dir", "models")))
+    loop = bool(sp.get("loop"))  # seamless replay: last line runs into the first, last frame == first frame
+    audio, segs = tts(sp["lines"], sp.get("voice", "am_michael"), os.environ.get("MODEL_DIR", sp.get("model_dir", "models")),
+                      **({"lead": 0.05, "tail": 0.2, "gap": 0.18} if loop else {}))
     groups = caption_groups(sp["lines"], segs)
     dur = len(audio) / SR; n = int(math.ceil(dur * FPS)); env = envelope(audio, n)
     mix = audio + music(len(audio)); mix = mix / max(1.0, np.abs(mix).max() / 0.89)
@@ -40,6 +43,7 @@ def main(spec_path, out):
     base = T.BG[k](0.0).astype(np.uint8)
     logo = Image.open(os.path.join(ROOT, "assets/brand/logo_badge.png")).convert("RGBA").resize((120, 120), Image.LANCZOS)
     head = M.Header(k, sp["line1"], sp["line2"])
+    news = I.Inserts(sp, segs)
     caps = M.Captions(k, groups, sp["source_label"], sp.get("keywords", []))
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{T.W}x{T.H}",
         "-r", str(FPS), "-i", "-", "-i", wav, "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
@@ -61,13 +65,14 @@ def main(spec_path, out):
         img = Image.fromarray(fr.astype(np.uint8)).convert("RGBA")
         if k == "C" and sp.get("terminal"): M.terminal_C(img, sp["terminal"], tt)
         if k == "B" and sp.get("hud"): M.hud_B(img, sp["hud"], tt)
-        head.draw(img, tt)
+        head.draw(img, tt + 5 if loop else tt)  # loop: title already in place on frame 0
+        news.draw(img, tt)
         caps.draw(img, tt)
-        la = M.ease(tt / 0.5)
+        la = 1.0 if loop else M.ease(tt / 0.5)
         if la > 0:
             lg = logo.copy(); lg.putalpha(lg.split()[3].point(lambda v: int(v * la)))
             img.alpha_composite(lg, (T.W // 2 - 60, 40))
-        img = M.camera(img.convert("RGB"), tt, dur)
+        img = M.camera(img.convert("RGB"), tt, dur, loop)
         enc.stdin.write(img.tobytes())
     enc.stdin.close(); enc.wait(); os.remove(wav)
     print(json.dumps({"design": k, "duration_s": round(dur, 2), "frames": n, "wall_s": round(time.time() - t0, 1)}))

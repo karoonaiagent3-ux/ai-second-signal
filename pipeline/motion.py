@@ -239,9 +239,10 @@ class Captions:
                 x += d.textlength(w_ + " ", font=self.f)
 
 
-def camera(img, t, dur):
-    """Slow push-in (1.00 -> 1.04) so the whole frame is never static."""
-    z = 1.0 + 0.04 * (t / max(dur, 1))
+def camera(img, t, dur, loop=False):
+    """Slow push-in (1.00 -> 1.04) so the whole frame is never static.
+    loop=True: push in and back out (sin) so the last frame matches the first."""
+    z = 1.0 + (0.04 * math.sin(math.pi * t / max(dur, 1)) if loop else 0.04 * (t / max(dur, 1)))
     if z <= 1.0005:
         return img
     cw, ch = int(W / z), int(H / z)

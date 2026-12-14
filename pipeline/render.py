@@ -16,11 +16,11 @@ FONT_M = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))
 CYAN, RED, WHITE = (60, 230, 255), (255, 70, 90), (235, 245, 255)
 
 
-def tts(lines, voice, model_dir):
+def tts(lines, voice, model_dir, lead=0.35, tail=0.6, gap=0.25):
     from kokoro_onnx import Kokoro
     k = Kokoro(f"{model_dir}/kokoro-v1.0.onnx", f"{model_dir}/voices-v1.0.bin")
-    chunks, segs, t = [], [], 0.35
-    chunks.append(np.zeros(int(SR * 0.35), np.float32))
+    chunks, segs, t = [], [], lead
+    chunks.append(np.zeros(int(SR * lead), np.float32))
     for line in lines:
         s, sr = k.create(line, voice=voice, speed=1.0, lang="en-us")
         assert sr == SR
@@ -35,10 +35,10 @@ def tts(lines, voice, model_dir):
             segs.append((gt, gt + gd, g))
             gt += gd
         chunks.append(s.astype(np.float32))
-        pause = np.zeros(int(SR * 0.25), np.float32)
+        pause = np.zeros(int(SR * gap), np.float32)
         chunks.append(pause)
-        t += d + 0.25
-    audio = np.concatenate(chunks + [np.zeros(int(SR * 0.6), np.float32)])
+        t += d + gap
+    audio = np.concatenate(chunks + [np.zeros(int(SR * tail), np.float32)])
     return audio, segs
 
 

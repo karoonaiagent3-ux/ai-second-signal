@@ -1,0 +1,125 @@
+{
+ "content_id": "AS2-20261214-003",
+ "design": "A",
+ "line1": "Scammers fake live video calls",
+ "line2": "Google's new warning",
+ "keywords": [
+  "face",
+  "swaps",
+  "voice",
+  "cloning",
+  "proof",
+  "money",
+  "passcode",
+  "end",
+  "rules",
+  "rule"
+ ],
+ "source_label": "SOURCE: GOOGLE FRAUD & SCAMS ADVISORY \u00b7 DEC 10, 2026",
+ "lines": [
+  "That video call might not be the person you think.",
+  "Stay to the end for two rules that beat this scam.",
+  "In its December scam advisory, Google says romance scammers now use real-time face swaps and voice cloning to pass video-call checks.",
+  "So a short live video call is no longer proof of identity.",
+  "Watch for pressure to move to another app, share your screen, or send money.",
+  "Rule one: end the call. Rule two: never share a one-time passcode.",
+  "Because next time,"
+ ],
+ "yt_title": "That video call might be a deepfake \u2013 Google's new scam warning #Shorts",
+ "fb_title": "That video call might be a deepfake",
+ "hashtags": [
+  "#Deepfake",
+  "#ScamAlert",
+  "#AI",
+  "#CyberSecurity",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "Google, Dec 10 2026: https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/"
+ ],
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "yt_description": "That video call might not be the person you think. In its December scam advisory, Google says romance scammers now use real-time face swaps and voice cloning to pass video-call checks.\n\nPresenter and narration are AI-generated.\n\n#Deepfake #ScamAlert #AI #CyberSecurity #OnlineSafety",
+ "fb_caption": "That video call might be a deepfake\n\nIf that happens, end the call. And never share a one-time passcode with anyone.\n\nAI-generated presenter and narration.\n\n#Deepfake #ScamAlert #AI #CyberSecurity #OnlineSafety",
+ "cover_hook": "Is that video call a deepfake?",
+ "inserts": [
+  {
+   "line": 0,
+   "type": "sticker",
+   "text": "REAL OR FAKE?",
+   "pos": [
+    540,
+    760
+   ],
+   "color": [
+    255,
+    214,
+    0
+   ]
+  },
+  {
+   "line": 1,
+   "type": "sticker",
+   "text": "2 RULES AT THE END",
+   "pos": [
+    540,
+    1320
+   ],
+   "color": [
+    90,
+    230,
+    255
+   ],
+   "until_line": 5,
+   "scale": 0.6
+  },
+  {
+   "line": 2,
+   "type": "clip",
+   "outlet": "GOOGLE \u00b7 SAFETY & SECURITY BLOG",
+   "date": "DECEMBER 10, 2026",
+   "headline": "Our latest fraud and scams advisory",
+   "quote": "scammers now use real-time face-swapping and voice-cloning software",
+   "highlight": "face-swapping and voice-cloning",
+   "stamp": "VERIFIED"
+  },
+  {
+   "line": 3,
+   "type": "sticker",
+   "text": "NOT PROOF!",
+   "pos": [
+    760,
+    760
+   ],
+   "color": [
+    255,
+    90,
+    90
+   ]
+  },
+  {
+   "line": 4,
+   "type": "sticker",
+   "text": "RED FLAG",
+   "pos": [
+    320,
+    760
+   ],
+   "color": [
+    255,
+    150,
+    0
+   ]
+  },
+  {
+   "line": 5,
+   "type": "checklist",
+   "items": [
+    "End the call",
+    "Never share a passcode"
+   ]
+  }
+ ],
+ "loop": true
+}
