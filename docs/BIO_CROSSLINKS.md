@@ -15,5 +15,4 @@ Follow us on Facebook: https://www.facebook.com/AISecondSignal
 ```
 
 ## Every video (automatic, already in specs)
-- YouTube description ends with: `Also on Facebook: https://www.facebook.com/AISecondSignal`
-- Facebook caption ends with: `Watch more on YouTube: https://www.youtube.com/@AISecondSignal`
+- Owner rule (14 Dec 2026): no URLs, sources or credits in YouTube descriptions or Facebook captions. Cross-linking happens through the bios/About sections only.

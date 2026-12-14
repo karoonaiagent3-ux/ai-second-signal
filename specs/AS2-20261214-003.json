@@ -36,7 +36,7 @@
  "model_dir": "/home/claude/poc",
  "voice": "am_michael",
  "ai_disclosure": true,
- "yt_description": "That video call might not be the person you think. In its December scam advisory, Google says romance scammers now use real-time face swaps and voice cloning to pass video-call checks.\n\nSources:\n• Google, Dec 10 2026: https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/\n\nPresenter and narration are AI-generated. Analysis by AI SECOND SIGNAL.\nAlso on Facebook: https://www.facebook.com/AISecondSignal\n\n#Deepfake #ScamAlert #AI #CyberSecurity #OnlineSafety",
- "fb_caption": "That video call might be a deepfake\n\nIf that happens, end the call. And never share a one-time passcode with anyone.\n\nSources:\n• Google, Dec 10 2026: https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/\n\nAI-generated presenter and narration.\nWatch more on YouTube: https://www.youtube.com/@AISecondSignal\n\n#Deepfake #ScamAlert #AI #CyberSecurity #OnlineSafety",
+ "yt_description": "That video call might not be the person you think. In its December scam advisory, Google says romance scammers now use real-time face swaps and voice cloning to pass video-call checks.\n\nPresenter and narration are AI-generated.\n\n#Deepfake #ScamAlert #AI #CyberSecurity #OnlineSafety",
+ "fb_caption": "That video call might be a deepfake\n\nIf that happens, end the call. And never share a one-time passcode with anyone.\n\nAI-generated presenter and narration.\n\n#Deepfake #ScamAlert #AI #CyberSecurity #OnlineSafety",
  "cover_hook": "Is that video call a deepfake?"
 }
