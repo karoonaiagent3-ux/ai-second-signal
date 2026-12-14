@@ -1,0 +1,187 @@
+{
+ "content_id": "AS2-20261214-003",
+ "design": "A",
+ "line1": "Scammers fake live video calls",
+ "line2": "Google's new warning",
+ "keywords": [
+  "face",
+  "swaps",
+  "voice",
+  "cloning",
+  "proof",
+  "money",
+  "passcode",
+  "end",
+  "rules",
+  "rule"
+ ],
+ "source_label": "SOURCE: GOOGLE FRAUD & SCAMS ADVISORY · DEC 10, 2026",
+ "lines": [
+  "That video call might not be the person you think.",
+  "Stay to the end for two rules that beat this scam.",
+  "In its December scam advisory, Google says romance scammers now use real-time face swaps and voice cloning to pass video-call checks.",
+  "So a short live video call is no longer proof of identity.",
+  "Watch for pressure to move to another app, share your screen, or send money.",
+  "Rule one: end the call. Rule two: never share a one-time passcode.",
+  "Because next time,"
+ ],
+ "yt_title": "That video call might be a deepfake – Google's new scam warning #Shorts",
+ "fb_title": "That video call might be a deepfake",
+ "hashtags": [
+  "#Deepfake",
+  "#ScamAlert",
+  "#AI",
+  "#CyberSecurity",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "Google, Dec 10 2026: https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/"
+ ],
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "yt_description": "That video call might not be the person you think. In its December scam advisory, Google says romance scammers now use real-time face swaps and voice cloning to pass video-call checks.\n\nPresenter and narration are AI-generated.\n\n#Deepfake #ScamAlert #AI #CyberSecurity #OnlineSafety",
+ "fb_caption": "That video call might be a deepfake\n\nIf that happens, end the call. And never share a one-time passcode with anyone.\n\nAI-generated presenter and narration.\n\n#Deepfake #ScamAlert #AI #CyberSecurity #OnlineSafety",
+ "cover_hook": "Is that video call a deepfake?",
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "not": "bad",
+    "person": "acc"
+   },
+   "glitch_at": "might",
+   "scan_at": "person",
+   "tag": "FACE MATCH 12%"
+  },
+  "teaser": {
+   "value": "2",
+   "label": "RULES ↓ END",
+   "from_line": 1,
+   "from_key": "scam",
+   "until_line": 5
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   [
+    5,
+    "rule",
+    1
+   ],
+   6
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "2",
+    "label": "RULES",
+    "key": "two",
+    "label_key": "rules",
+    "sub": "THAT BEAT THIS SCAM",
+    "sub_key": "that"
+   },
+   {
+    "type": "clipping",
+    "line": 2,
+    "until": "romance",
+    "outlet": "GOOGLE · SAFETY &amp; SECURITY BLOG",
+    "date": "DECEMBER 10, 2026",
+    "headline": "Our latest fraud and scams advisory",
+    "quote": "scammers now use real-time face-swapping and voice-cloning software",
+    "highlight": "face-swapping and voice-cloning",
+    "key": "google"
+   },
+   {
+    "type": "iconpop",
+    "line": 2,
+    "at": "romance",
+    "until": "realtime",
+    "icon": "heart",
+    "effect": "break",
+    "label": "ROMANCE SCAMMERS",
+    "key": "scammers"
+   },
+   {
+    "type": "faceswap",
+    "line": 2,
+    "at": "realtime",
+    "until": "voice",
+    "label": "REAL-TIME FACE SWAP"
+   },
+   {
+    "type": "wave",
+    "line": 2,
+    "at": "voice",
+    "until": "pass",
+    "label": "VOICE CLONING"
+   },
+   {
+    "type": "check",
+    "line": 2,
+    "at": "pass",
+    "label": "VIDEO-CALL CHECK",
+    "key": "checks",
+    "fail_text": "BYPASSED"
+   },
+   {
+    "type": "idcard",
+    "line": 3,
+    "title": "PROOF OF IDENTITY",
+    "field": "Live video call",
+    "ok": "TRUSTED",
+    "bad": "UNVERIFIED",
+    "key": "longer",
+    "stamp": "NOT PROOF",
+    "stamp_key": "proof"
+   },
+   {
+    "type": "iconcards",
+    "line": 4,
+    "title": "WATCH FOR",
+    "items": [
+     {
+      "icon": "app",
+      "text": "MOVE TO ANOTHER APP",
+      "key": "another"
+     },
+     {
+      "icon": "screen",
+      "text": "SHARE YOUR SCREEN",
+      "key": "share"
+     },
+     {
+      "icon": "money",
+      "text": "SEND MONEY",
+      "key": "send"
+     }
+    ]
+   },
+   {
+    "type": "rule",
+    "line": 5,
+    "until": "rule",
+    "until_nth": 1,
+    "kicker": "RULE 1",
+    "title": "END THE CALL",
+    "visual": "hangup",
+    "key": "end"
+   },
+   {
+    "type": "rule",
+    "line": 5,
+    "at": "rule",
+    "at_nth": 1,
+    "kicker": "RULE 2",
+    "title": "NEVER SHARE A PASSCODE",
+    "visual": "otp",
+    "key": "passcode",
+    "from_right": true
+   }
+  ]
+ }
+}

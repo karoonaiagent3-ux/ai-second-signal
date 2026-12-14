@@ -1,0 +1,156 @@
+{
+ "content_id": "AS2-EG-001",
+ "design": "D",
+ "line1": "Never share this code",
+ "line2": "Not even with 'your bank'",
+ "keywords": [
+  "code",
+  "scammer",
+  "bank",
+  "password",
+  "hang",
+  "number"
+ ],
+ "source_label": "SOURCES: FTC CONSUMER ALERTS 2021 & 2024 · KASPERSKY",
+ "lines": [
+  "Someone asks you to read back a verification code. Stop right there.",
+  "Stay to the end for the one call you should make instead.",
+  "The FTC says that code is only for you, to log in to your own account.",
+  "Scammers pretend to be your bank, or a buyer online.",
+  "With your code, they can reset your password and take over the account.",
+  "Anyone who asks you for that code is a scammer.",
+  "Hang up, and call your bank on the number from your card or app.",
+  "Because next time,"
+ ],
+ "yt_title": "Never share this code - not even with 'your bank' #Shorts",
+ "fb_title": "Never share this code - not even with 'your bank'",
+ "hashtags": [
+  "#ScamAlert",
+  "#OnlineSafety",
+  "#CyberSecurity",
+  "#Passcode",
+  "#AI"
+ ],
+ "sources": [
+  "FTC, Mar 7 2024: https://consumer.ftc.gov/node/84809",
+  "FTC, Oct 2021: https://consumer.ftc.gov/consumer-alerts/2021/10/google-voice-scam-how-verification-code-scam-works-and-how-avoid-it",
+  "Kaspersky: https://www.kaspersky.com/blog/dont-send-codes/22448/"
+ ],
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "cover_hook": "Who is asking for your code?",
+ "evergreen": "EG-007",
+ "yt_description": "Someone texts or calls and asks you to read back a verification code. Stop right there. The FTC says that code is only for you, to log in to your own account.\n\nPresenter and narration are AI-generated.\n\n#ScamAlert #OnlineSafety #CyberSecurity #Passcode #AI",
+ "fb_caption": "Never share this code - not even with 'your bank'\n\nAnyone who asks you for that code is a scammer. Hang up, and call your bank on the number from your card or app.\n\nAI-generated presenter and narration.\n\n#ScamAlert #OnlineSafety #CyberSecurity #Passcode #AI",
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "stop": "bad",
+    "code": "acc"
+   },
+   "glitch_at": "verification",
+   "scan_at": "stop",
+   "tag": "SCAM CALL"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "CALL ↓ END",
+   "from_line": 1,
+   "from_key": "instead",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "call"
+   ],
+   7
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "CALL",
+    "key": "one",
+    "label_key": "call",
+    "sub": "YOU SHOULD MAKE INSTEAD",
+    "sub_key": "you"
+   },
+   {
+    "type": "rule",
+    "line": 2,
+    "kicker": "FTC",
+    "title": "THE CODE IS ONLY FOR YOU",
+    "visual": "otp",
+    "key": "account"
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "title": "THEY PRETEND TO BE",
+    "tag": "FAKE",
+    "items": [
+     {
+      "icon": "bank",
+      "text": "YOUR BANK",
+      "key": "bank"
+     },
+     {
+      "icon": "user",
+      "text": "AN ONLINE BUYER",
+      "key": "buyer"
+     }
+    ]
+   },
+   {
+    "type": "idcard",
+    "line": 4,
+    "title": "YOUR ACCOUNT",
+    "field_label": "PASSWORD",
+    "field": "••••••••",
+    "ok": "SECURE",
+    "bad": "TAKEN OVER",
+    "key": "reset",
+    "stamp": "HIJACKED",
+    "stamp_key": "take"
+   },
+   {
+    "type": "iconpop",
+    "line": 5,
+    "icon": "warn",
+    "effect": "shake",
+    "label": "ASKS FOR CODE = SCAMMER",
+    "key": "scammer",
+    "color": "bad"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "until": "call",
+    "kicker": "STEP 1",
+    "title": "HANG UP",
+    "visual": "hangup",
+    "key": "hang"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "at": "call",
+    "kicker": "STEP 2",
+    "title": "CALL YOUR BANK",
+    "visual": "call",
+    "key": "call",
+    "from_right": true
+   }
+  ]
+ }
+}

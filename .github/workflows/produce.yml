@@ -24,6 +24,10 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q -r requirements.txt
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - name: Chromium for the motion engine (Apache-2.0, free)
+        run: npm i -g playwright@1.49.1 && npx -y playwright@1.49.1 install --with-deps chromium
       - name: Safety tests (duplicate posts, recovery, Go-Live gate)
         run: python tests/test_safety.py
       - name: Cache TTS model
@@ -43,7 +47,8 @@ jobs:
           echo "render: $IDS"
           BAD=0
           for id in $IDS; do
-            if ! python pipeline/render_v3.py specs/$id.json out/$id.mp4; then
+            R=pipeline/render_v3.py; python -c "import json,sys;sys.exit(0 if 'reel' in json.load(open('specs/$id.json')) else 1)" && R=pipeline/reel.py
+            if ! python $R specs/$id.json out/$id.mp4; then
               python pipeline/contentq.py fail $id render; BAD=1; continue
             fi
             if python pipeline/qc_technical.py out/$id.mp4 > out/$id.qc.json; then

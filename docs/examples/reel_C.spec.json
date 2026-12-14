@@ -1,0 +1,179 @@
+{
+ "content_id": "AS2-20261214-001",
+ "design": "C",
+ "line1": "Jobless systems attacked",
+ "line2": "in at least 17 US states",
+ "terminal": [
+  "> states_targeted: 17+",
+  "[!] PORTALS OFFLINE: 7+"
+ ],
+ "keywords": [
+  "seventeen",
+  "seven",
+  "AI-assisted",
+  "twenty-four",
+  "don't",
+  "official"
+ ],
+ "source_label": "SOURCES: AP · US DOL OIG · SC DEW · DEC 2026",
+ "lines": [
+  "Hackers targeted unemployment websites in at least seventeen US states.",
+  "Stay to the end for the one move that keeps you safe.",
+  "An official told the Associated Press. At least seven states pulled their portals offline.",
+  "The Labor Department's inspector general says it is investigating an AI-assisted cyberattack.",
+  "South Carolina says names, wages and partial Social Security numbers of about twenty-four hundred workers were accessed.",
+  "So if you get a message about your benefits, don't click the link. Go to your state's official website yourself.",
+  "Because right now,"
+ ],
+ "yt_title": "AI-assisted attack hits unemployment sites in 17+ US states #Shorts",
+ "fb_title": "Unemployment sites in 17+ US states hit by an AI-assisted attack",
+ "hashtags": [
+  "#CyberAttack",
+  "#AI",
+  "#CyberSecurity",
+  "#ScamAlert",
+  "#USNews"
+ ],
+ "sources": [
+  "AP via ABC7, Dec 10 2026: https://abc7.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/",
+  "AP via SecurityWeek, Dec 10 2026: https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+  "Forbes, Dec 10 2026: https://www.forbes.com/sites/siladityaray/2026/12/10/cyberattacks-target-unemployment-systems-in-at-least-17-states-forcing-several-offline/",
+  "WYFF4 / SC DEW, Dec 11 2026: https://www.wyff4.com/article/cyberattack-south-carolina-dew-website/74675273"
+ ],
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "yt_description": "Hackers targeted unemployment websites in at least seventeen US states, an official told the Associated Press. At least seven states pulled their portals offline.\n\nPresenter and narration are AI-generated.\n\n#CyberAttack #AI #CyberSecurity #ScamAlert #USNews",
+ "fb_caption": "Unemployment sites in 17+ US states hit by an AI-assisted attack\n\nIf you get a message about your benefits, don't click the link. Go to your state's official website yourself.\n\nAI-generated presenter and narration.\n\n#CyberAttack #AI #CyberSecurity #ScamAlert #USNews",
+ "cover_hook": "Jobless-aid sites hit in 17+ states",
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "seventeen": "bad",
+    "hackers": "acc"
+   },
+   "glitch_at": "unemployment",
+   "scan_at": "seventeen",
+   "tag": "PORTAL DOWN"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "MOVE ↓ END",
+   "from_line": 1,
+   "from_key": "safe",
+   "until_line": 5
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   [
+    5,
+    "go"
+   ],
+   6
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "MOVE",
+    "key": "one",
+    "label_key": "move",
+    "sub": "THAT KEEPS YOU SAFE",
+    "sub_key": "that"
+   },
+   {
+    "type": "dots",
+    "line": 2,
+    "until": "at",
+    "total": 50,
+    "lit": 17,
+    "plus": true,
+    "label": "STATES TARGETED · AP",
+    "key": "official"
+   },
+   {
+    "type": "terminal",
+    "line": 2,
+    "at": "at",
+    "cmds": [
+     "> scan --target unemployment_portals",
+     "> states_targeted: 17+",
+     "[!] PORTALS OFFLINE: 7+"
+    ],
+    "keys": [
+     "at",
+     "seven",
+     "offline"
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "icon": "robot",
+    "effect": "shake",
+    "label": "AI-ASSISTED ATTACK",
+    "sub": "UNDER INVESTIGATION · DOL OIG",
+    "key": "aiassisted",
+    "color": "bad"
+   },
+   {
+    "type": "iconcards",
+    "line": 4,
+    "until": "about",
+    "title": "ACCESSED",
+    "tag": "EXPOSED",
+    "items": [
+     {
+      "icon": "user",
+      "text": "NAMES",
+      "key": "names"
+     },
+     {
+      "icon": "money",
+      "text": "WAGES",
+      "key": "wages"
+     },
+     {
+      "icon": "key",
+      "text": "PARTIAL SSNs",
+      "key": "partial"
+     }
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 4,
+    "to": 2400,
+    "prefix": "~",
+    "label": "WORKERS' DATA ACCESSED IN SOUTH CAROLINA",
+    "key": "twentyfour",
+    "at": "about"
+   },
+   {
+    "type": "rule",
+    "line": 5,
+    "until": "go",
+    "kicker": "THE MOVE",
+    "title": "DON'T CLICK THE LINK",
+    "visual": "link",
+    "key": "click"
+   },
+   {
+    "type": "rule",
+    "line": 5,
+    "at": "go",
+    "kicker": "INSTEAD",
+    "title": "GO TO THE OFFICIAL SITE",
+    "visual": "shield",
+    "key": "official",
+    "from_right": true
+   }
+  ]
+ }
+}

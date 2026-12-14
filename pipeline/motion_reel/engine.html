@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<!-- AI SECOND SIGNAL motion engine: skins A-D + scene library. Frame-exact: everything is a pure function of t (window.seek). -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000;font-family:'Inter',sans-serif;color:#fff}
+.abs{position:absolute}
+#stage{position:absolute;inset:0}
+canvas{position:absolute;inset:0}
+.word{font-weight:800;letter-spacing:-.02em;line-height:1;white-space:nowrap;text-shadow:0 4px 0 rgba(0,0,0,.45),0 0 30px rgba(0,0,0,.55)}
+.mono{font-family:'JetBrains Mono',monospace;font-weight:700}
+.serif{font-family:'Liberation Serif',serif}
+.card{background:#fff;border-radius:34px;color:#111}
+.pill{border-radius:999px;padding:14px 34px;font-weight:800;font-size:44px;color:#111;white-space:nowrap}
+.center{left:0;width:1080px;text-align:center}
+#cap{left:60px;right:60px;top:1318px;height:170px;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:0 22px;text-align:center}
+#cap span{font-weight:800;font-size:66px;display:inline-block;paint-order:stroke fill;-webkit-text-stroke:14px var(--ink)}
+.skC #cap span{font-family:'JetBrains Mono',monospace;font-size:58px}
+.skD .hookw{text-shadow:5px 5px 0 #ff50dc,10px 10px 0 #7a2cff !important}
+.skC .hookw{font-family:'JetBrains Mono',monospace;letter-spacing:-.04em}
+</style></head><body>
+<div id="stage"><canvas id="bg" width="1080" height="1920"></canvas><div id="layers" class="abs" style="inset:0"></div></div>
+<div id="fx" class="abs" style="inset:0;pointer-events:none"></div>
+<div id="cap" class="abs"></div>
+<div id="kick" class="abs mono center" style="top:178px;font-size:28px;letter-spacing:.08em"></div>
+<img id="logo" class="abs" src="logo.png" style="left:480px;top:44px;width:120px;height:120px">
+<script>
+/* ================================================================== helpers */
+const D = window.DATA, TM = D.timing, L = TM.lines, DUR = TM.dur, ENV = TM.env, FPS = TM.fps, K = D.design;
+const $ = h => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstChild; };
+const lay = document.getElementById('layers'), fx = document.getElementById('fx');
+const add = (h, p = lay) => { const e = $(h); p.appendChild(e); return e; };
+const cl = x => Math.max(0, Math.min(1, x)), eo = x => 1 - Math.pow(1 - cl(x), 3);
+const eio = x => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const back = x => { x = cl(x); const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k, P = (t, a, d) => cl((t - a) / d);
+const norm = s => String(s).toLowerCase().replace(/[^a-z0-9]/g, '');
+const W = (i, w, nth = 0) => { if (w === undefined || w === null) return L[i].start; const xs = L[i].words.filter(q => norm(q[2]).startsWith(norm(w))); return xs.length ? xs[Math.min(nth, xs.length - 1)][0] : L[i].start; };
+const env = t => ENV[Math.min(ENV.length - 1, Math.max(0, Math.round(t * FPS)))] || 0;
+const win = (t, a, b, fi = .3, fo = .3) => Math.min(eo((t - a) / fi), 1 - eio((t - (b - fo)) / fo));
+function S(el, o) {
+  const tr = [];
+  if (o.persp) tr.push(`perspective(${o.persp}px)`);
+  if (o.x !== undefined || o.y !== undefined) tr.push(`translate(${o.x || 0}px,${o.y || 0}px)`);
+  if (o.rx !== undefined) tr.push(`rotateX(${o.rx}deg)`);
+  if (o.ry !== undefined) tr.push(`rotateY(${o.ry}deg)`);
+  if (o.r !== undefined) tr.push(`rotate(${o.r}deg)`);
+  if (o.s !== undefined) tr.push(`scale(${o.s})`);
+  el.style.transform = tr.join(' ');
+  if (o.o !== undefined) { el.style.opacity = o.o; el.style.visibility = o.o <= .001 ? 'hidden' : 'visible'; }
+  if (o.blur !== undefined) el.style.filter = o.blur > .05 ? `blur(${o.blur}px)` : 'none';
+  if (o.css) Object.assign(el.style, o.css);
+}
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+let SHAKE = 0, TINT = 0;
+const shakeAt = (t, at, amp = 12) => { const d = t - at; if (d > 0 && d < .14) SHAKE = Math.max(SHAKE, amp * (1 - d / .14)); };
+
+/* ================================================================== icons */
+const IC = {
+  app: '<rect x="2" y="4" width="8" height="16" rx="2"/><rect x="14" y="4" width="8" height="16" rx="2"/><path d="M8 12h8M13 9l3 3-3 3"/>',
+  screen: '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M12 13V7M9 10l3-3 3 3"/>',
+  money: '<circle cx="12" cy="12" r="10"/><path d="M15 8.5c-.6-1-1.7-1.5-3-1.5-1.8 0-3 1-3 2.3 0 3.2 6 1.8 6 5 0 1.3-1.3 2.3-3 2.3-1.4 0-2.5-.6-3-1.6M12 5v2M12 17v2"/>',
+  link: '<path d="M10 14a5 5 0 007 0l3-3a5 5 0 00-7-7l-1 1"/><path d="M14 10a5 5 0 00-7 0l-3 3a5 5 0 007 7l1-1"/>',
+  lock: '<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/>',
+  shield: '<path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
+  bank: '<path d="M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 21h18"/>',
+  phone: '<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/>',
+  call: '<path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/>',
+  warn: '<path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/>',
+  robot: '<rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/>',
+  mail: '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 7l10 7 10-7"/>',
+  key: '<circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3"/>',
+  user: '<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>',
+  update: '<path d="M20 12a8 8 0 11-2.3-5.7M20 4v5h-5"/>',
+  code: '<rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 12h.01M10 12h.01M13 12h.01M16 12h.01"/>',
+  globe: '<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 010 20M12 2a15 15 0 000 20"/>',
+  heart: '<path d="M12 21l-8.5-8.5A5 5 0 0112 5a5 5 0 018.5 7.5z"/>',
+  eye: '<path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+  hangup: '<path d="M3 15c5-5 13-5 18 0l-2 3-4-1v-3a10 10 0 00-6 0v3l-4 1z"/>',
+};
+const icon = (n, size = 120, col = '#fff', sw = 2.2) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round">${IC[n] || IC.warn}</svg>`;
+
+/* ================================================================== skins */
+const SK = {
+  A: {ink: '#07061a', c1: '#ff3cc8', c2: '#3ee0ff', acc: '#ffd60a', bad: '#ff3b4e', good: '#2ee66b', txt: '#fff', kick: 'AI THREAT // DAILY', kickc: '#3ee0ff', frame: 'phone', trans: 'bars'},
+  B: {ink: '#041218', c1: '#3ee6ff', c2: '#ff6978', acc: '#3ee6ff', bad: '#ff5468', good: '#3effb0', txt: '#eaffff', kick: '◢ AI SECURITY BRIEFING ◣', kickc: '#3ee6ff', frame: 'hud', trans: 'iris'},
+  C: {ink: '#020604', c1: '#3cff5a', c2: '#ff4646', acc: '#3cff5a', bad: '#ff4646', good: '#3cff5a', txt: '#eaffea', kick: '⚠ BREACH DETECTED ⚠', kickc: '#ffe9e9', frame: 'term', trans: 'glitch'},
+  D: {ink: '#14062a', c1: '#ff50dc', c2: '#8cf0ff', acc: '#ffd36e', bad: '#ff4f7b', good: '#7dffb5', txt: '#fff', kick: 'AI THREAT REPORT · 2026', kickc: '#8cf0ff', frame: 'crt', trans: 'blinds'},
+}[K];
+document.body.classList.add('sk' + K);
+document.documentElement.style.setProperty('--ink', SK.ink);
+const kick = document.getElementById('kick'); kick.textContent = SK.kick; kick.style.color = SK.kickc;
+if (K === 'C') Object.assign(kick.style, {background: 'repeating-linear-gradient(-45deg,#b3121c 0 26px,#d8222c 26px 52px)', padding: '14px 0', top: '172px'});
+
+/* ------------------------------------------------------------------ backgrounds */
+const bg = document.getElementById('bg'), g = bg.getContext('2d');
+const STARS = Array.from({length: 140}, () => [rnd() * 1080, rnd() * 1300 + 180, rnd() * 3 + 1.5, rnd() * 6.28, rnd() < .5]);
+const RAIN = Array.from({length: 24}, (_, i) => [i * 46 + 8, rnd() * 2300, 90 + rnd() * 140, 6 + Math.floor(rnd() * 10), Array.from({length: 16}, () => rnd() < .5 ? '1' : '0')]);
+function grid(t, hy, col, speed = .7) {
+  g.strokeStyle = col; g.lineWidth = 2;
+  for (let k = 0; k < 16; k++) { const z = (k + (t * speed) % 1) / 16; const y = hy + (1920 - hy) * Math.pow(z, 2.1); g.beginPath(); g.moveTo(0, y); g.lineTo(1080, y); g.stroke(); }
+  for (let k = -12; k <= 12; k++) { g.beginPath(); g.moveTo(540 + k * 18, hy); g.lineTo(540 + k * 160, 1920); g.stroke(); }
+}
+const BG = {
+  A(t) {
+    const gr = g.createLinearGradient(0, 0, 0, 1920); gr.addColorStop(0, `rgb(${10 + 50 * TINT},6,${30 - 10 * TINT})`); gr.addColorStop(.62, `rgb(${32 + 60 * TINT},8,${58 - 20 * TINT})`); gr.addColorStop(1, '#07061a');
+    g.fillStyle = gr; g.fillRect(0, 0, 1080, 1920);
+    const hg = g.createRadialGradient(540, 1240, 10, 540, 1240, 700); hg.addColorStop(0, TINT > .2 ? 'rgba(255,59,78,.45)' : 'rgba(255,60,200,.40)'); hg.addColorStop(1, 'rgba(0,0,0,0)'); g.fillStyle = hg; g.fillRect(0, 540, 1080, 1400);
+    grid(t, 1240, TINT > .2 ? 'rgba(255,90,100,.55)' : 'rgba(255,60,200,.55)');
+    for (const [x, y, s, ph, c] of STARS) { const a = .35 + .65 * (.5 + .5 * Math.sin(t * 2.2 + ph)); g.fillStyle = c ? `rgba(62,224,255,${a})` : `rgba(255,60,200,${a})`; let yy = (y - t * 14 * s) % 1300; if (yy < 0) yy += 1300; g.fillRect(x, yy + 180, s * 2, s * 2); }
+  },
+  B(t) {
+    g.fillStyle = `rgb(${4 + 40 * TINT},${18 - 6 * TINT},${24 - 8 * TINT})`; g.fillRect(0, 0, 1080, 1920);
+    g.strokeStyle = 'rgba(62,230,255,.09)'; g.lineWidth = 2; // hex grid
+    for (let y = 0; y < 1920; y += 52) for (let x = (y / 52) % 2 ? 30 : 0; x < 1080; x += 60) { g.beginPath(); for (let k = 0; k < 6; k++) { const a = Math.PI / 3 * k; g.lineTo(x + 26 * Math.cos(a), y + 26 * Math.sin(a)); } g.closePath(); g.stroke(); }
+    const cx = 540, cy = 900; g.lineWidth = 3;
+    for (let r = 0; r < 4; r++) { const R = 380 + r * 70, rot = t * (r % 2 ? -.25 : .35) + r; g.strokeStyle = `rgba(62,230,255,${.28 - r * .05})`; g.setLineDash([40 + r * 20, 26]); g.beginPath(); g.arc(cx, cy, R, rot, rot + Math.PI * 1.6); g.stroke(); }
+    g.setLineDash([]);
+    const sy = (t * 240) % 2100 - 100; g.fillStyle = 'rgba(62,230,255,.10)'; g.fillRect(0, sy, 1080, 5);
+    for (const [x, y, s, ph] of STARS.slice(0, 60)) { g.fillStyle = `rgba(62,230,255,${.2 + .3 * Math.sin(t * 3 + ph)})`; g.fillRect(x, y, 3, 3); }
+  },
+  C(t) {
+    g.fillStyle = `rgb(${2 + 40 * TINT},${6},${4})`; g.fillRect(0, 0, 1080, 1920);
+    g.font = "26px 'JetBrains Mono'";
+    for (const [x, y0, sp, n, ch] of RAIN) { let y = (y0 + t * sp) % 2300 - 200; for (let k = 0; k < n; k++) { g.fillStyle = `rgba(60,255,90,${Math.max(.08, .55 - k * .05)})`; g.fillText(ch[k], x, y - k * 34); } }
+    g.fillStyle = 'rgba(0,0,0,.25)'; for (let y = 0; y < 1920; y += 4) g.fillRect(0, y, 1080, 1);
+  },
+  D(t) {
+    const gr = g.createLinearGradient(0, 0, 0, 1240); gr.addColorStop(0, '#14062a'); gr.addColorStop(.55, '#3a0c5c'); gr.addColorStop(1, TINT > .2 ? '#c2184f' : '#ff4fb0'); g.fillStyle = gr; g.fillRect(0, 0, 1080, 1920);
+    const sun = g.createLinearGradient(0, 640, 0, 1240); sun.addColorStop(0, '#ffe46b'); sun.addColorStop(1, '#ff3fa0');
+    g.save(); g.beginPath(); g.arc(540, 1120, 330, Math.PI, 0); g.closePath(); g.clip(); g.fillStyle = sun; g.fillRect(200, 780, 680, 460);
+    g.fillStyle = '#3a0c5c'; for (let k = 0; k < 7; k++) { const y = 1000 + k * 34 + ((t * 20) % 34); g.fillRect(200, y, 680, 4 + k * 2); } g.restore();
+    g.fillStyle = '#1d0838'; g.beginPath(); g.moveTo(0, 1240); [[0, 1060], [170, 900], [330, 1080], [520, 920], [700, 1100], [880, 930], [1080, 1080], [1080, 1240]].forEach(p => g.lineTo(...p)); g.fill();
+    g.fillStyle = '#12052a'; g.fillRect(0, 1240, 1080, 680); grid(t, 1240, 'rgba(255,80,220,.7)', .55);
+    for (const [x, y, s, ph] of STARS.slice(0, 70)) { g.fillStyle = `rgba(255,255,255,${.3 + .4 * Math.sin(t * 2 + ph)})`; g.fillRect(x, y * .45, 3, 3); }
+  },
+};
+
+/* ------------------------------------------------------------------ presenter frame (full <-> PiP) */
+const FRAMES = {
+  phone: {full: {x: 190, y: 330, w: 700, h: 980, r: 64}, pip: {x: 70, y: 230, w: 230, h: 230, r: 115}},
+  hud: {full: {x: 140, y: 330, w: 800, h: 800, r: 400}, pip: {x: 70, y: 230, w: 230, h: 230, r: 115}},
+  term: {full: {x: 120, y: 360, w: 840, h: 900, r: 14}, pip: {x: 60, y: 230, w: 250, h: 230, r: 14}},
+  crt: {full: {x: 150, y: 340, w: 780, h: 940, r: 90}, pip: {x: 70, y: 230, w: 240, h: 240, r: 60}},
+}[SK.frame];
+const call = add(`<div class="abs" style="overflow:hidden;border:6px solid ${SK.c1};background:${K === 'C' ? '#050b07' : K === 'D' ? 'radial-gradient(#3b1a63,#14062a)' : K === 'B' ? 'radial-gradient(#0a3340,#041218)' : 'linear-gradient(180deg,#151233,#0b0a22)'}"></div>`);
+const pimg = add(`<img class="abs" src="p${K}_closed.png">`, call), popen = add(`<img class="abs" src="p${K}_open.png" style="opacity:0">`, call), pbl = add(`<img class="abs" src="p${K}_blink.png" style="opacity:0">`, call);
+const gR = add(`<img class="abs" src="p${K}_closed.png" style="opacity:0;mix-blend-mode:screen;filter:sepia(1) saturate(9) hue-rotate(-50deg)">`, call);
+const gC = add(`<img class="abs" src="p${K}_closed.png" style="opacity:0;mix-blend-mode:screen;filter:sepia(1) saturate(9) hue-rotate(140deg)">`, call);
+const chrome = add(`<div class="abs" style="inset:0;pointer-events:none"></div>`, call);
+if (SK.frame === 'phone') chrome.innerHTML = `<div class="abs center mono" style="top:28px;width:100%;font-size:30px;color:#cfe">● VIDEO CALL</div><div class="abs" style="left:50%;bottom:44px;width:130px;height:130px;margin-left:-65px;border-radius:50%;background:${SK.bad};display:flex;align-items:center;justify-content:center">${icon('hangup', 80, '#fff', 2.4)}</div>`;
+if (SK.frame === 'hud') chrome.innerHTML = `<svg class="abs" style="inset:0" viewBox="0 0 100 100" width="100%" height="100%"><circle cx="50" cy="50" r="46" fill="none" stroke="${SK.c1}" stroke-width=".6" stroke-dasharray="2 3"/><circle cx="50" cy="50" r="40" fill="none" stroke="${SK.c1}" stroke-opacity=".4" stroke-width=".4"/></svg>`;
+if (SK.frame === 'term') chrome.innerHTML = `<div class="abs mono" style="left:0;right:0;top:0;height:56px;background:#0c1a10;border-bottom:3px solid ${SK.c1};font-size:24px;color:#9fd;padding:14px 22px">● ● ●&nbsp;&nbsp; root@ai-agent: ~</div>`;
+if (SK.frame === 'crt') chrome.innerHTML = `<div class="abs" style="inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 3px,transparent 3px 6px);border-radius:inherit"></div>`;
+const scanBar = add(`<div class="abs" style="left:0;right:0;height:8px;background:${SK.c2};box-shadow:0 0 30px ${SK.c2};opacity:0"></div>`, call);
+const mesh = add(`<div class="abs" style="inset:0;opacity:0;background-image:linear-gradient(${SK.c2}88 2px,transparent 2px),linear-gradient(90deg,${SK.c2}88 2px,transparent 2px);background-size:46px 46px"></div>`, call);
+const tagEl = add(`<div class="abs mono" style="left:50%;top:70%;font-size:40px;background:${SK.bad};padding:8px 22px;border-radius:10px;opacity:0;white-space:nowrap;color:#fff"></div>`, call);
+function presenter(t) {
+  const lastL = L.length - 1, loop = D.loop !== false;
+  const toPip = eio((t - (L[0].end - .1)) / .6), toFull = loop ? eio((t - (L[lastL].start - .05)) / (L[lastL].end - L[lastL].start + .2)) : 0;
+  const m = Math.max(0, toPip - toFull), F = FRAMES.full, Q = FRAMES.pip;
+  const gx = lerp(F.x, Q.x, m), gy = lerp(F.y, Q.y, m), gw = lerp(F.w, Q.w, m), gh = lerp(F.h, Q.h, m);
+  Object.assign(call.style, {left: gx + 'px', top: gy + 'px', width: gw + 'px', height: gh + 'px', borderRadius: lerp(F.r, Q.r, m) + 'px', borderColor: TINT > .2 ? SK.bad : SK.c1});
+  const e = env(t), nat = pimg.naturalWidth || 400, nh = pimg.naturalHeight || 600;
+  const fitW = Math.min(gw * .8, (gh * .86) * nat / nh) * (K === 'C' ? .85 : 1) * lerp(1, K === 'D' || K === 'A' ? 1.35 : 1.1, m);
+  const top = K === 'C' ? (gh - fitW * nh / nat) / 2 + 20 * (1 - m) : lerp(gh - fitW * nh / nat - (K === 'B' ? 30 : -10), K === 'B' ? 6 : 8, m);
+  for (const im of [pimg, popen, pbl, gR, gC]) Object.assign(im.style, {width: fitW + 'px', left: (gw - fitW) / 2 + 'px', top: top + 'px'});
+  const talk = e > .35 && Math.floor(t * 12) % 2 === 0, blink = Math.floor(t * FPS) % 97 < 4;
+  popen.style.opacity = talk && !blink ? 1 : 0; pbl.style.opacity = blink ? 1 : 0;
+  call.style.boxShadow = `0 0 ${40 + 60 * e}px ${SK.c1}${Math.round((.25 + .4 * e) * 255).toString(16).padStart(2, '0')}`;
+  chrome.style.opacity = 1 - m;
+  // hook glitch / scan on line 0
+  const h = D.hook || {};
+  const gl = t > W(0, h.glitch_at || L[0].words[Math.floor(L[0].words.length / 3)][2]) && t < L[0].end ? (Math.floor(t * 30) % 5 < 2 ? 1 : 0) : 0;
+  S(gR, {o: gl * .8, x: 14 * gl}); S(gC, {o: gl * .8, x: -14 * gl});
+  const sa = W(0, h.scan_at || L[0].words[Math.floor(L[0].words.length * .6)][2]), sc = P(t, sa, .9);
+  S(scanBar, {o: sc > 0 && sc < 1 ? 1 : 0, css: {top: sc * 100 + '%'}}); S(mesh, {o: .6 * win(t, sa, L[0].end, .3, .25)});
+  tagEl.textContent = h.tag || ''; const ta = W(0, L[0].words[L[0].words.length - 1][2]);
+  S(tagEl, {o: h.tag ? win(t, ta, L[0].end + .05, .1, .2) : 0, x: -tagEl.offsetWidth / 2, s: back(P(t, ta, .25))});
+  call.style.filter = `brightness(${1 - .45 * win(t, L[0].start, L[0].end, .3, .3)})`;
+}
+
+/* ------------------------------------------------------------------ hook: line 0 words slam in */
+const H = D.hook || {}, ACC = H.accent || {};
+const HB = L[0].words.length > 8 ? (K === 'C' ? 76 : 88) : 104;
+const hookW = L[0].words.map(([s0, s1, w]) => { const c = ACC[norm(w)]; return add(`<div class="abs word hookw" style="font-size:${c ? HB + 20 : HB}px;color:${c ? (c === 'bad' ? SK.bad : c === 'acc' ? SK.acc : c) : '#fff'};text-shadow:0 6px 0 ${SK.ink},0 0 40px rgba(0,0,0,.9)">${w.replace(/[.,!?]$/, '').toUpperCase()}</div>`); });
+function layHook() {
+  const rows = [[]]; let wsum = 0;
+  hookW.forEach((el, i) => { const w = el.offsetWidth; if (wsum + w > 900 && rows[rows.length - 1].length) { rows.push([]); wsum = 0; } rows[rows.length - 1].push(i); wsum += w + 30; });
+  const top0 = 330 + Math.max(0, (4 - rows.length)) * 40;
+  const lh = HB * 1.3;
+  rows.forEach((r, ri) => { const tot = r.reduce((a, i) => a + hookW[i].offsetWidth, 0) + 30 * (r.length - 1); let x = 540 - tot / 2;
+    r.forEach(i => { hookW[i].style.left = x + 'px'; hookW[i].style.top = (top0 + ri * lh) + 'px'; x += hookW[i].offsetWidth + 30; }); });
+}
+function hook(t) {
+  const out = eio((t - (L[0].end - .25)) / .35);
+  L[0].words.forEach(([s0, , w], i) => { const p = P(t, s0, .22); const big = !!ACC[norm(w)];
+    S(hookW[i], {o: p > 0 ? 1 - out : 0, s: lerp(K === 'C' ? 1 : 2.4, 1, eo(p)) * (1 - .4 * out), blur: K === 'C' ? 0 : 18 * (1 - eo(p)), y: -120 * out, r: big ? -4 * eo(p) : 0,
+      css: K === 'C' ? {clipPath: `inset(0 ${100 - 100 * eo(p * 1.4)}% 0 0)`} : {}});
+    if (big) shakeAt(t, s0, 12); });
+}
+
+
+/* ================================================================== scene library
+   each: (p) => update(t, o) where o = visibility 0..1 for its window; p.line, p.at/p.key word keys from the spec */
+const SCN = {};
+const kt = (p, key, nth = 0) => W(p.line, key, nth);
+
+SCN.bignum = p => {
+  const el = add(`<div class="abs" style="inset:0"></div>`);
+  const out = add(`<div class="abs word center" style="top:380px;font-size:${p.size || 620}px;color:transparent;-webkit-text-stroke:10px ${SK.acc}">${p.value}</div>`, el);
+  const fill = add(`<div class="abs word center" style="top:380px;font-size:${p.size || 620}px;color:${SK.acc}">${p.value}</div>`, el);
+  const lab = add(`<div class="abs word center" style="top:1000px;font-size:130px">${p.label || ''}</div>`, el);
+  const sub = add(`<div class="abs mono center" style="top:1170px;font-size:44px;color:${SK.c2}"></div>`, el);
+  return (t, o) => { S(el, {o}); const a = kt(p, p.key), pt = P(t, L[p.line].start, .5);
+    S(out, {persp: 1400, ry: lerp(-90, 0, eo(pt)), s: lerp(.6, 1, eo(pt))});
+    S(fill, {o: eo(P(t, a, .25)), persp: 1400, ry: lerp(-90, 0, eo(pt)), s: lerp(.6, 1, eo(pt)) * (1 + .05 * Math.sin(t * 6))});
+    const lt = kt(p, p.label_key || p.key) + .15; S(lab, {o: eo(P(t, lt, .25)), s: back(P(t, lt, .35))});
+    const st = p.sub || '', n = Math.floor(cl((t - kt(p, p.sub_key || p.label_key || p.key) - .3) / .7) * st.length); sub.textContent = st.slice(0, n) + (n > 0 && n < st.length ? '_' : ''); };
+};
+SCN.counter = p => {
+  const el = add(`<div class="abs" style="inset:0"></div>`);
+  const num = add(`<div class="abs word center" style="top:540px;font-size:${p.size || 260}px;color:${SK.acc};text-shadow:0 0 60px ${SK.acc}66"></div>`, el);
+  const lab = add(`<div class="abs word center" style="top:860px;font-size:84px;line-height:1.1;white-space:normal;padding:0 60px">${p.label}</div>`, el);
+  const barBg = add(`<div class="abs" style="left:140px;top:1150px;width:800px;height:26px;border-radius:13px;background:#ffffff22"></div>`, el);
+  const bar = add(`<div class="abs" style="left:140px;top:1150px;height:26px;border-radius:13px;background:linear-gradient(90deg,${SK.c1},${SK.acc})"></div>`, el);
+  return (t, o) => { S(el, {o}); const a = kt(p, p.key), k = eo(P(t, a, p.dur || 1.2));
+    const v = Math.round(lerp(p.from || 0, p.to, k)); num.textContent = (p.prefix || '') + v.toLocaleString('en-US') + (p.suffix || '');
+    const a0 = Math.max(L[p.line].start, W(p.line, p.at)); S(num, {s: back(P(t, a0, .35))}); S(lab, {o: eo(P(t, a0 + .2, .3)), y: 40 * (1 - eo(P(t, a0 + .2, .3)))}); bar.style.width = 800 * k + 'px'; };
+};
+SCN.clipping = p => {
+  const el = add(`<div class="abs card serif" style="left:110px;top:470px;width:860px;padding:46px 54px 60px;background:#f4efe2;border-radius:6px;box-shadow:0 30px 80px rgba(0,0,0,.55);transform-origin:50% 0">
+    <div class="mono" style="font-size:28px;letter-spacing:.06em">${p.outlet}</div><div style="border-top:5px solid #111;border-bottom:1.5px solid #111;height:10px;margin:14px 0 12px"></div>
+    <div class="mono" style="font-size:24px;color:#666">${p.date}</div><div style="font-weight:700;font-size:${p.headline.length > 48 ? 62 : 74}px;line-height:1.05;margin:22px 0 26px">${p.headline}</div>
+    <div style="font-style:italic;font-size:46px;line-height:1.25;color:#333">“${p.quote.replace(p.highlight, `<span class=hl style="background:linear-gradient(90deg,rgba(255,214,10,.85),rgba(255,214,10,.85)) no-repeat;background-size:0% 100%">${p.highlight}</span>`)}”</div>
+    <div class="abs word stamp" style="right:30px;bottom:-40px;font-size:76px;color:${SK.bad};border:9px solid ${SK.bad};border-radius:18px;padding:8px 26px;font-family:Inter">${p.stamp || 'VERIFIED'}</div></div>`);
+  const hl = el.querySelector('.hl'), st = el.querySelector('.stamp');
+  return (t, o) => { const a = Math.max(L[p.line].start, kt(p, p.at)); S(el, {o, persp: 1600, rx: lerp(75, 0, eo(P(t, a, .55))), y: -40 * P(t, a, 3), r: -2 + 1.5 * Math.sin(t)});
+    const h = kt(p, p.key); if (hl) hl.style.backgroundSize = 100 * eo(P(t, h, .7)) + '% 100%';
+    const sp = P(t, h + .6, .18); S(st, {o: sp > 0 ? 1 : 0, s: lerp(2.2, 1, eo(sp)), r: -12}); shakeAt(t, h + .78, 10); };
+};
+SCN.iconpop = p => {
+  const el = add(`<div class="abs" style="inset:0"></div>`);
+  const col = p.color === 'bad' ? SK.bad : p.color === 'good' ? SK.good : p.color || SK.c1;
+  const L_ = add(`<div class="abs" style="left:340px;top:470px;width:400px;height:400px;clip-path:inset(0 50% 0 0)">${icon(p.icon, 400, col, 1.8)}</div>`, el);
+  const R_ = add(`<div class="abs" style="left:340px;top:470px;width:400px;height:400px;clip-path:inset(0 0 0 50%)">${icon(p.icon, 400, col, 1.8)}</div>`, el);
+  const lab = add(`<div class="abs word center" style="top:920px;font-size:${p.label && p.label.length > 16 ? 80 : 100}px;color:${col}">${p.label || ''}</div>`, el);
+  const sub = add(`<div class="abs mono center" style="top:1060px;font-size:46px;color:#fff">${p.sub || ''}</div>`, el);
+  return (t, o) => { S(el, {o}); const a = kt(p, p.at), b = kt(p, p.key);
+    const s = back(P(t, a - .05, .35)); const br = p.effect === 'break' ? eo(P(t, b, .35)) : 0;
+    const pulse = p.effect === 'pulse' ? 1 + .06 * Math.sin(t * 9) : 1, sh = p.effect === 'shake' && t > b ? 10 * Math.sin(t * 70) * Math.max(0, 1 - (t - b) / .8) : 0;
+    S(L_, {s: s * pulse, x: -40 * br + sh, r: -14 * br}); S(R_, {s: s * pulse, x: 40 * br + sh, r: 14 * br});
+    S(lab, {y: 40 * (1 - eo(P(t, a, .3)))}); S(sub, {o: eo(P(t, b + .1, .3))}); };
+};
+SCN.faceswap = p => {
+  const el = add(`<div class="abs" style="inset:0"></div>`);
+  const A_ = add(`<div class="abs" style="left:150px;top:500px;width:340px;height:420px;border-radius:30px;overflow:hidden;border:6px solid ${SK.c2};background:#121032"><img src="p${K}_closed.png" style="width:300px;margin:30px 0 0 14px"></div>`, el);
+  const B_ = add(`<div class="abs" style="left:590px;top:500px;width:340px;height:420px;border-radius:30px;overflow:hidden;border:6px solid ${SK.c1};background:#121032"><img src="p${K}_closed.png" style="width:300px;margin:30px 0 0 14px;filter:hue-rotate(160deg) saturate(1.6)"></div>`, el);
+  const lab = add(`<div class="abs pill" style="top:980px;background:${SK.c2}">${p.label || 'REAL-TIME FACE SWAP'}</div>`, el);
+  return (t, o) => { S(el, {o}); const a = kt(p, p.at), sw = eio(P(t, a + .45, .6));
+    S(A_, {x: 440 * sw, y: -60 * Math.sin(Math.PI * sw), s: back(P(t, a - .05, .35))}); S(B_, {x: -440 * sw, y: 60 * Math.sin(Math.PI * sw), s: back(P(t, a, .35))});
+    lab.style.left = (540 - lab.offsetWidth / 2) + 'px'; S(lab, {s: back(P(t, a + .2, .3))}); };
+};
+SCN.wave = p => {
+  const el = add(`<div class="abs" style="inset:0"></div>`);
+  const wv = add(`<div class="abs" style="left:140px;top:600px;width:800px;height:300px;display:flex;align-items:center;gap:8px"></div>`, el);
+  const bars = Array.from({length: 40}, (_, i) => add(`<div style="flex:1;border-radius:6px;background:${i % 2 ? SK.c1 : SK.c2}"></div>`, wv));
+  const lab = add(`<div class="abs pill" style="top:980px;background:${SK.c1};color:#fff">${p.label || 'VOICE CLONING'}</div>`, el);
+  return (t, o) => { S(el, {o}); const a = kt(p, p.at);
+    bars.forEach((b, i) => { const v = env(t - i * .012) * (.5 + .5 * Math.abs(Math.sin(i * 1.7 + t * 9))); b.style.height = (14 + 280 * v * eo(P(t, a, .3))) + 'px'; });
+    lab.style.left = (540 - lab.offsetWidth / 2) + 'px'; S(lab, {s: back(P(t, a, .3))}); };
+};
+SCN.check = p => {
+  const el = add(`<div class="abs" style="inset:0"></div>`);
+  const ck = add(`<svg class="abs" width="420" height="420" viewBox="0 0 100 100" style="left:330px;top:500px"><circle cx="50" cy="50" r="44" fill="none" stroke-width="7" stroke-dasharray="277"/><path d="M28 52 L44 67 L73 36" fill="none" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="70"/></svg>`, el);
+  const c = ck.querySelector('circle'), pa = ck.querySelector('path');
+  const lab = add(`<div class="abs word center" style="top:960px;font-size:88px">${p.label}</div>`, el);
+  const bad = add(`<div class="abs mono center" style="top:1080px;font-size:56px;color:${SK.bad}">${p.fail_text || 'BYPASSED'}</div>`, el);
+  return (t, o) => { S(el, {o}); const a = kt(p, p.at), f = kt(p, p.key) + .1, isBad = t > f;
+    c.setAttribute('stroke-dashoffset', 277 * (1 - eo(P(t, a, .4)))); pa.setAttribute('stroke-dashoffset', 70 * (1 - eo(P(t, a + .25, .3))));
+    const col = isBad ? (Math.floor(t * 20) % 2 ? SK.bad : '#ff9aa6') : SK.good; c.setAttribute('stroke', col); pa.setAttribute('stroke', col);
+    S(ck, {x: isBad ? 8 * Math.sin(t * 90) : 0}); S(lab, {y: 40 * (1 - eo(P(t, a, .3)))}); S(bad, {o: isBad ? 1 : 0, s: back(P(t, f, .3))}); };
+};
+SCN.idcard = p => {
+  const el = add(`<div class="abs" style="inset:0"></div>`);
+  const card = add(`<div class="abs card" style="left:130px;top:520px;width:820px;height:520px;overflow:hidden">
+    <div class="mono" style="height:110px;background:linear-gradient(90deg,${SK.c2},${SK.c1});display:flex;align-items:center;padding-left:40px"><span style="font-size:40px;color:#111">${p.title}</span></div>
+    <div class="abs" style="left:40px;top:150px;width:250px;height:320px;border-radius:20px;overflow:hidden;background:#1b1838;display:flex;align-items:center;justify-content:center"><img src="p${K}_closed.png" style="width:220px"></div>
+    <div class="abs mono" style="left:330px;top:170px;font-size:30px;color:#777">${p.field_label || 'CHECK'}</div><div class="abs word" style="left:330px;top:210px;font-size:${p.field.length > 16 ? 48 : 60}px">${p.field}</div>
+    <div class="abs mono" style="left:330px;top:320px;font-size:30px;color:#777">STATUS</div><div class="abs word st" style="left:330px;top:360px;font-size:60px"></div></div>`, el);
+  const st = card.querySelector('.st');
+  const sl = add(`<svg class="abs" width="1080" height="700" style="left:0;top:430px"><line x1="120" y1="640" x2="960" y2="60" stroke="${SK.bad}" stroke-width="34" stroke-linecap="round" stroke-dasharray="1030"/></svg>`, el).querySelector('line');
+  const stamp = add(`<div class="abs word" style="left:0;top:1090px;font-size:104px;color:#fff;background:${SK.bad};padding:14px 40px;border-radius:20px">${p.stamp}</div>`, el);
+  return (t, o) => { S(el, {o}); const a = L[p.line].start, f = kt(p, p.key) - .2, bad = t > f + .25;
+    S(card, {persp: 1500, ry: lerp(-60, 0, eo(P(t, a, .5))), r: t > f ? lerp(0, -4, eo(P(t, f, .3))) : 0});
+    st.textContent = bad ? '✕ ' + p.bad : '✓ ' + p.ok; st.style.color = bad ? '#e0213a' : '#1aa34a';
+    sl.setAttribute('stroke-dashoffset', 1030 * (1 - eo(P(t, f, .3))));
+    const sp = P(t, kt(p, p.stamp_key || p.key), .2); stamp.style.left = (540 - stamp.offsetWidth / 2) + 'px'; S(stamp, {o: sp > 0 ? 1 : 0, s: lerp(2, 1, eo(sp)), r: -6}); shakeAt(t, kt(p, p.stamp_key || p.key) + .2, 12); };
+};
+SCN.iconcards = p => {
+  const el = add(`<div class="abs" style="inset:0"></div>`);
+  const col = p.color === 'good' ? SK.good : SK.bad;
+  const ttl = add(`<div class="abs word center" style="top:470px;font-size:84px;color:${col}">${p.title || ''}</div>`, el);
+  const n = p.items.length, h = n > 3 ? 160 : 190, gap = n > 3 ? 180 : 215;
+  const cards = p.items.map((it, i) => add(`<div class="abs" style="left:110px;top:${600 + i * gap}px;width:860px;height:${h}px;border-radius:30px;background:rgba(10,8,20,.85);border:6px solid ${col};display:flex;align-items:center;gap:36px;padding-left:32px">
+    <div style="width:${h - 50}px;height:${h - 50}px;border-radius:24px;background:${col};display:flex;align-items:center;justify-content:center">${icon(it.icon, h - 80, '#fff')}</div>
+    <div><div class="mono" style="font-size:26px;color:${col}">${(p.tag || 'RED FLAG') + ' ' + (i + 1)}</div><div class="word" style="font-size:${it.text.length > 22 ? 40 : it.text.length > 16 ? 46 : 54}px;margin-top:8px">${it.text}</div></div></div>`, el));
+  return (t, o) => { S(el, {o}); S(ttl, {s: back(P(t, L[p.line].start, .35))});
+    p.items.forEach((it, i) => { const tk = kt(p, it.key) - .1, pp = P(t, tk, .4), fl = t > tk && t < tk + .6 ? Math.floor((t - tk) * 12) % 2 : 0;
+      S(cards[i], {o: pp > 0 ? 1 : 0, x: 900 * (1 - eo(pp)), r: 3 * (1 - eo(pp)), css: {background: fl ? col + 'e6' : 'rgba(10,8,20,.85)'}}); });
+    if (p.alarm !== false && col === SK.bad) TINT = Math.max(TINT, (.55 + .25 * Math.sin(t * 8)) * o); };
+};
+SCN.rule = p => { // one rule card with a visual: hangup | otp | lock | link | update | mfa | call
+  const el = add(`<div class="abs" style="inset:0"></div>`);
+  const head = add(`<div class="abs center" style="top:470px"><div class="mono" style="font-size:46px;color:${SK.acc}">${p.kicker || ''}</div><div class="word" style="font-size:${p.title.length > 14 ? 100 : 128}px;margin-top:10px;line-height:1.05;white-space:normal;padding:0 50px">${p.title}</div></div>`, el);
+  const vis = add(`<div class="abs" style="inset:0"></div>`, el); let upd = () => {};
+  if (p.visual === 'otp' || p.visual === 'mfa') {
+    const row = add(`<div class="abs" style="left:120px;top:850px;width:840px;display:flex;gap:20px"></div>`, vis);
+    const bx = Array.from({length: 6}, () => add(`<div class="mono" style="flex:1;height:180px;border-radius:24px;background:#fff;color:#111;font-size:100px;display:flex;align-items:center;justify-content:center"></div>`, row));
+    const lk = add(`<div class="abs" style="left:440px;top:1060px">${icon(p.visual === 'mfa' ? 'shield' : 'lock', 200, SK.acc, 2.4)}</div>`, vis);
+    upd = (t, a, b) => { const done = t > b + .2; bx.forEach((x, i) => { const pp = P(t, a + .25 + i * .06, .3); S(x, {o: pp > 0 ? 1 : 0, y: 80 * (1 - eo(pp))}); x.textContent = done ? (p.visual === 'mfa' ? '✓' : '•') : String(Math.floor((t * 23 + i * 7) % 10)); x.style.background = done ? SK.acc : '#fff'; });
+      S(lk, {o: done ? 1 : 0, s: back(P(t, b + .2, .35))}); };
+  } else {
+    const nm = {hangup: 'hangup', lock: 'lock', link: 'link', update: 'update', call: 'call', bank: 'bank', shield: 'shield'}[p.visual] || p.visual;
+    const col = p.visual === 'hangup' ? SK.bad : SK.c1;
+    const btn = add(`<div class="abs" style="left:390px;top:830px;width:300px;height:300px;border-radius:50%;background:${col};display:flex;align-items:center;justify-content:center">${icon(nm, 170, '#fff', 2.2)}</div>`, vis);
+    const rings = [0, 1, 2].map(() => add(`<div class="abs" style="left:390px;top:830px;width:300px;height:300px;border-radius:50%;border:8px solid ${col}"></div>`, vis));
+    upd = (t, a, b) => { S(btn, {s: back(P(t, b, .35)) * (1 + .05 * Math.sin(t * 10)), r: p.visual === 'hangup' ? -135 * eo(P(t, b + .3, .4)) : 0});
+      rings.forEach((rg, i) => { const ph = ((t - b) * 1.3 + i / 3) % 1; S(rg, {o: t > b ? 1 - ph : 0, s: 1 + ph * .9}); }); };
+  }
+  return (t, o) => { S(el, {o}); const a = Math.max(L[p.line].start, kt(p, p.at, p.at_nth || 0)), b = kt(p, p.key, p.key_nth || 0);
+    S(head, {x: (p.from_right ? 400 : 0) * (1 - eo(P(t, a, .35))), s: p.from_right ? 1 : back(P(t, a, .35))}); upd(t, a, b); };
+};
+SCN.terminal = p => {
+  const el = add(`<div class="abs" style="left:90px;top:470px;width:900px;height:${120 + p.cmds.length * 64}px;border:4px solid ${SK.c1};border-radius:14px;background:rgba(3,10,5,.92);overflow:hidden">
+    <div class="mono" style="height:52px;background:#0c1a10;border-bottom:3px solid ${SK.c1};font-size:22px;color:#9fd;padding:12px 20px">● ● ●&nbsp;&nbsp; root@ai-agent: ~</div></div>`);
+  const rows = p.cmds.map((c, i) => add(`<div class="abs mono" style="left:30px;top:${80 + i * 64}px;font-size:38px;white-space:pre;color:${c.startsWith('[!]') ? SK.bad : c.startsWith('>') ? SK.good : '#eaffea'}"></div>`, el));
+  return (t, o) => { S(el, {o, y: 30 * (1 - eo(P(t, L[p.line].start, .35)))});
+    p.cmds.forEach((c, i) => { const a = p.keys && p.keys[i] ? kt(p, p.keys[i]) : L[p.line].start + .3 + i * .7; const n = Math.floor(cl((t - a) / (c.length / 38)) * c.length);
+      rows[i].textContent = c.slice(0, n) + ((n > 0 && n < c.length) || (n === c.length && i === p.cmds.length - 1 && Math.floor(t * 2) % 2) ? '█' : ''); if (n === c.length && c.startsWith('[!]')) rows[i].style.opacity = Math.floor(t * 4) % 2 ? 1 : .55; }); };
+};
+SCN.gauge = p => {
+  const el = add(`<div class="abs" style="inset:0"></div>`);
+  const lv = p.levels || ['LOW', 'MEDIUM', 'HIGH', 'CRITICAL'], cols = ['#3effb0', '#ffd60a', '#ff9a3c', SK.bad];
+  const arcs = lv.map((l, i) => { const a0 = Math.PI * (1 + i / lv.length), a1 = Math.PI * (1 + (i + 1) / lv.length) - .03, R = 330, cx = 540, cy = 980;
+    return `<path d="M${cx + R * Math.cos(a0)} ${cy + R * Math.sin(a0)} A${R} ${R} 0 0 1 ${cx + R * Math.cos(a1)} ${cy + R * Math.sin(a1)}" stroke="${cols[i]}" stroke-width="64" fill="none"/>`; }).join('');
+  const svg = add(`<svg class="abs" width="1080" height="1200" style="left:0;top:0">${arcs}<line class="nd" x1="540" y1="980" x2="540" y2="690" stroke="#fff" stroke-width="16" stroke-linecap="round"/><circle cx="540" cy="980" r="34" fill="#fff"/></svg>`, el);
+  const nd = svg.querySelector('.nd');
+  const lab = add(`<div class="abs mono center" style="top:520px;font-size:44px;color:${SK.c1}">${p.label}</div>`, el);
+  const val = add(`<div class="abs word center" style="top:1060px;font-size:130px;color:${SK.bad}">${p.value}</div>`, el);
+  return (t, o) => { S(el, {o}); const a = kt(p, p.at), b = kt(p, p.key), idx = lv.indexOf(p.value);
+    const target = -90 + 180 * ((idx + .5) / lv.length), ang = lerp(-90, target, eo(P(t, b - .5, .7))) + (t > b ? 2 * Math.sin(t * 40) * Math.max(0, 1 - (t - b)) : 0);
+    nd.setAttribute('transform', `rotate(${ang} 540 980)`); S(svg, {s: back(P(t, a, .4)), css: {transformOrigin: '540px 980px'}}); S(val, {o: t > b ? 1 : 0, s: back(P(t, b, .3))}); shakeAt(t, b, 10); };
+};
+SCN.dots = p => { // e.g. 17 of 50 states light up
+  const el = add(`<div class="abs" style="inset:0"></div>`);
+  const tot = p.total || 50, cols = 10, sz = 64, gp = 20, x0 = 540 - (cols * sz + (cols - 1) * gp) / 2;
+  const ds = Array.from({length: tot}, (_, i) => add(`<div class="abs" style="left:${x0 + (i % cols) * (sz + gp)}px;top:${560 + Math.floor(i / cols) * (sz + gp)}px;width:${sz}px;height:${sz}px;border-radius:14px;background:#ffffff1f"></div>`, el));
+  const order = Array.from({length: tot}, (_, i) => i).sort((a, b) => ((a * 37) % 53) - ((b * 37) % 53));
+  const num = add(`<div class="abs word center" style="top:1010px;font-size:150px;color:${SK.bad}"></div>`, el);
+  const lab = add(`<div class="abs mono center" style="top:1170px;font-size:44px">${p.label}</div>`, el);
+  return (t, o) => { S(el, {o}); const a = kt(p, p.key), k = eo(P(t, a, 1.1)), n = Math.round(p.lit * k);
+    ds.forEach((d, i) => { const on = order.indexOf(i) < n; d.style.background = on ? SK.bad : '#ffffff1f'; d.style.boxShadow = on ? `0 0 24px ${SK.bad}` : 'none'; S(d, {s: on && order.indexOf(i) === n - 1 ? 1.25 : 1}); });
+    num.textContent = n + (p.plus && k >= 1 ? '+' : ''); S(lab, {o: eo(P(t, a + .3, .3))}); };
+};
+SCN.quote = p => {
+  const el = add(`<div class="abs" style="left:100px;top:500px;width:880px"><div class="word" style="font-size:240px;color:${SK.c1};line-height:.6;height:120px">“</div>
+    <div class="word q" style="font-size:${p.text.length > 70 ? 58 : 70}px;line-height:1.15;white-space:normal"></div><div class="mono" style="margin-top:34px;font-size:36px;color:${SK.c2}">— ${p.who}</div></div>`);
+  const q = el.querySelector('.q'), ws = p.text.split(' ');
+  return (t, o) => { S(el, {o}); const a = kt(p, p.at); const n = Math.floor(cl((t - a) / (p.dur || 1.6)) * ws.length);
+    q.innerHTML = ws.map((w, i) => `<span style="opacity:${i < n ? 1 : .15};color:${p.highlight && p.highlight.split(' ').includes(w.replace(/[^\w']/g, '')) ? SK.acc : '#fff'}">${w}</span>`).join(' '); };
+};
+
+/* ================================================================== build scenes from spec */
+const scenes = (D.scenes || []).map(p => ({p, f: SCN[p.type](p)}));
+function sceneWin(p) {
+  const a = p.at ? W(p.line, p.at, p.at_nth || 0) - .15 : L[p.line].start;
+  const ul = p.until_line ?? p.line, b = p.until ? W(ul, p.until, p.until_nth || 0) - .05 : (p.until_line !== undefined ? L[ul].start - .05 : L[ul].end + .1);
+  return [a, b];
+}
+/* teaser badge */
+const TZ = D.teaser, tz = TZ ? add(`<div class="abs" style="left:770px;top:250px;width:180px;height:180px;border-radius:50%;background:${SK.acc};color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 0 8px ${SK.acc}44">
+  <div class="word" style="font-size:96px">${TZ.value}</div><div class="mono" style="font-size:22px;margin-top:-4px">${TZ.label}</div></div>`) : null;
+
+/* ================================================================== transitions per skin */
+const CUTS = (D.cuts || []).map(c => typeof c === 'number' ? L[c].start : W(c[0], c[1], c[2] || 0));
+const TR = {
+  bars: (() => { const bs = [SK.c1, SK.c2, SK.acc, SK.ink].map(c => add(`<div class="abs" style="top:-400px;height:2800px;width:520px;background:${c}"></div>`, fx));
+    return t => bs.forEach((b, i) => { let x = 2000; for (const c of CUTS) { const p = (t - (c - .32) - i * .035) / .55; if (p > 0 && p < 1) x = lerp(-900, 1500, eio(p)); } b.style.left = x + 'px'; b.style.transform = 'skewX(-18deg)'; }); }),
+  iris: (() => { const c = add(`<div class="abs" style="left:540px;top:900px;width:10px;height:10px;border-radius:50%;border:0 solid ${SK.ink};box-shadow:0 0 0 0 ${SK.c1}"></div>`, fx);
+    return t => { let k = -1; for (const cu of CUTS) { const p = (t - (cu - .3)) / .6; if (p > 0 && p < 1) k = p; }
+      if (k < 0) { c.style.display = 'none'; return; } c.style.display = 'block'; const r = k < .5 ? lerp(1300, 0, eio(k * 2)) : lerp(0, 1300, eio((k - .5) * 2)); // black ring closes then opens
+      const R = 1400; Object.assign(c.style, {left: 540 - R + 'px', top: 900 - R + 'px', width: 2 * R + 'px', height: 2 * R + 'px', borderWidth: (R - r) + 'px', boxShadow: `inset 0 0 0 10px ${SK.c1}, inset 0 0 60px ${SK.c1}`}); }; }),
+  glitch: (() => { const sl = Array.from({length: 9}, (_, i) => add(`<div class="abs" style="left:0;width:1080px;top:${i * 214}px;height:${100 + (i * 37) % 120}px;background:${i % 3 ? SK.c1 : SK.c2};mix-blend-mode:difference;display:none"></div>`, fx));
+    return t => { let k = -1; for (const cu of CUTS) { const p = (t - (cu - .18)) / .36; if (p > 0 && p < 1) k = p; }
+      sl.forEach((s, i) => { if (k < 0) { s.style.display = 'none'; return; } s.style.display = 'block'; s.style.transform = `translateX(${Math.sin(i * 7 + Math.floor(k * 8)) * 600}px)`; s.style.opacity = .85; });
+      document.getElementById('stage').style.filter = k >= 0 ? `hue-rotate(${Math.floor(k * 8) * 40}deg) contrast(1.4)` : 'none'; }; }),
+  blinds: (() => { const bl = Array.from({length: 12}, (_, i) => add(`<div class="abs" style="left:0;width:1080px;top:${i * 160}px;height:160px;background:linear-gradient(90deg,${SK.c1},#7a2cff);transform-origin:50% 0"></div>`, fx));
+    return t => { let k = -1; for (const cu of CUTS) { const p = (t - (cu - .22)) / .44; if (p > 0 && p < 1) k = p; }
+      bl.forEach((b, i) => { const q = k < 0 ? 0 : (k < .5 ? eio(k * 2 - i * .02) : 1 - eio((k - .5) * 2 - i * .02)); b.style.transform = `scaleY(${cl(q)})`; }); }; }),
+};
+const trans = TR[SK.trans]();
+
+/* ================================================================== captions */
+const cap = document.getElementById('cap'), CH = [];
+L.forEach(l => { for (let i = 0; i < l.words.length; i += 3) CH.push(l.words.slice(i, i + 3)); });
+const capAct = K === 'C' ? SK.c1 : K === 'D' ? SK.acc : K === 'B' ? SK.c1 : SK.acc;
+
+/* ================================================================== frame */
+window.seek = t => {
+  SHAKE = 0; TINT = 0;
+  for (const {p, f} of scenes) { const [a, b] = sceneWin(p); const o = Math.max(0, win(t, a, b, .28, .3)); f(o > 0 ? t : Math.max(a, Math.min(t, b)), o); }
+  presenter(t); hook(t);
+  if (tz) { const o = win(t, W(TZ.from_line, TZ.from_key) , L[TZ.until_line].start + .2, .4, .3); S(tz, {o, s: back(P(t, W(TZ.from_line, TZ.from_key), .4)) * (1 + .05 * Math.sin(t * 5)), r: 6 * Math.sin(t * 2)}); }
+  trans(t);
+  const ci = CH.findIndex(c => t >= c[0][0] - .02 && t < c[c.length - 1][1] + .08); cap.innerHTML = '';
+  if (ci >= 0) CH[ci].forEach(([s0, s1, w]) => { const on = t >= s0, act = on && t < s1; const sp = document.createElement('span'); sp.textContent = w;
+    sp.style.color = act ? capAct : '#fff'; sp.style.opacity = on ? 1 : .35; sp.style.transform = `scale(${on ? lerp(.7, 1, back(P(t, s0, .15))) * (act ? 1.08 : 1) : .9})`; cap.appendChild(sp); });
+  BG[K](t);
+  document.getElementById('stage').style.transform = SHAKE ? `translate(${SHAKE * Math.sin(t * 157)}px,${SHAKE * Math.cos(t * 131)}px)` : 'none';
+};
+function fitAll() {
+  const r = document.createRange();
+  document.querySelectorAll('.word.center, .mono.center, .pill').forEach(e => { if (e.closest('#cap')) return; let fs = parseFloat(getComputedStyle(e).fontSize);
+    const w = () => { r.selectNodeContents(e); return r.getBoundingClientRect().width; };
+    const was = e.style.visibility; e.style.visibility = 'visible'; let n = 0; while (w() > 960 && fs > 28 && n++ < 60) { fs -= 3; e.style.fontSize = fs + 'px'; } e.style.visibility = was; });
+}
+window.layoutHook = () => { fitAll(); layHook(); };
+</script></body></html>
