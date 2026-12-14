@@ -1,0 +1,212 @@
+[
+  {
+    "id": "EG-001",
+    "category": "AI scam awareness",
+    "topic": "How voice-cloning 'family emergency' calls work and the safe-word defense",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-002",
+    "category": "AI scam awareness",
+    "topic": "Fake AI investment platforms: the 5 red flags",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-003",
+    "category": "AI scam awareness",
+    "topic": "Deepfake celebrity ads: why 'endorsed by' means nothing",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-004",
+    "category": "AI scam awareness",
+    "topic": "AI-written phishing: why spelling mistakes are no longer a clue",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-005",
+    "category": "AI scam awareness",
+    "topic": "Fake AI apps and browser extensions that steal accounts",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-006",
+    "category": "Personal digital safety",
+    "topic": "Passkeys explained in 30 seconds",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-007",
+    "category": "Personal digital safety",
+    "topic": "Why you should never share a one-time passcode",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-008",
+    "category": "Personal digital safety",
+    "topic": "How to verify a suspicious call: hang up and call back",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-009",
+    "category": "Personal digital safety",
+    "topic": "QR code scams: check before you scan",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-010",
+    "category": "Personal digital safety",
+    "topic": "Setting up a family code word against impersonation",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-011",
+    "category": "AI privacy tips",
+    "topic": "What not to paste into an AI chatbot",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-012",
+    "category": "AI privacy tips",
+    "topic": "How chatbot memory and history settings work",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-013",
+    "category": "AI privacy tips",
+    "topic": "Photos and voice clips: how little a cloner needs",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-014",
+    "category": "AI privacy tips",
+    "topic": "Turning off AI training on your data (where offered)",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-015",
+    "category": "AI privacy tips",
+    "topic": "Workplace AI: confidential data rules",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-016",
+    "category": "AI explainers",
+    "topic": "What is a deepfake, in plain words",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-017",
+    "category": "AI explainers",
+    "topic": "What is an AI agent and why it changes security",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-018",
+    "category": "AI explainers",
+    "topic": "What is prompt injection (defender's view)",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-019",
+    "category": "AI explainers",
+    "topic": "How AI image watermarks and content credentials work",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-020",
+    "category": "AI explainers",
+    "topic": "Why AI chatbots 'hallucinate'",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-021",
+    "category": "Historical cases (dated)",
+    "topic": "2024 Hong Kong deepfake video-call fraud (Arup, ~US$25M) - state the year",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-022",
+    "category": "Historical cases (dated)",
+    "topic": "2019 UK energy firm CEO voice-clone fraud - state the year",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-023",
+    "category": "Historical cases (dated)",
+    "topic": "2024 Biden robocall deepfake in New Hampshire primary - state the year",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-024",
+    "category": "Historical cases (dated)",
+    "topic": "2023 Martin Lewis deepfake ad - state the year",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-025",
+    "category": "Historical cases (dated)",
+    "topic": "2024 deepfake school-staff audio case in Maryland - state the year",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-026",
+    "category": "Practical protection guides",
+    "topic": "What to do in the first hour after you're scammed",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-027",
+    "category": "Practical protection guides",
+    "topic": "How to report fraud in your country (US/UK/EU/TH)",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-028",
+    "category": "Practical protection guides",
+    "topic": "Checking a website is real before you pay",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-029",
+    "category": "Practical protection guides",
+    "topic": "Protecting elderly parents from AI scams",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  },
+  {
+    "id": "EG-030",
+    "category": "Practical protection guides",
+    "topic": "Spotting AI-generated fake news images",
+    "status": "NOT_YET_VERIFIED",
+    "note": "Must pass the 3-source verification gate before scripting"
+  }
+]

@@ -1,0 +1,54 @@
+{
+ "content_id": "AS2-20261214-002",
+ "design": "B",
+ "line1": "OpenAI's new model:",
+ "line2": "'Critical' cyber rating",
+ "hud": [
+  [
+   "MODEL",
+   "GPT-6.3"
+  ],
+  [
+   "CYBER RATING",
+   "CRITICAL"
+  ]
+ ],
+ "keywords": [
+  "Critical",
+  "hours",
+  "audio",
+  "video",
+  "safeguards",
+  "warnings",
+  "updated",
+  "multi-factor"
+ ],
+ "source_label": "SOURCES: OPENAI · VENTUREBEAT · THE NEW STACK · DEC 11, 2026",
+ "lines": [
+  "OpenAI's newest model comes with a risk label most people will never read.",
+  "On December eleventh, OpenAI released GPT-6.3 Astra. It understands audio and video directly, and can work on one task for hours.",
+  "Under OpenAI's own safety framework, its cybersecurity capability is rated Critical.",
+  "OpenAI says it tightened its safeguards, and admits they may sometimes block legitimate work.",
+  "It also says that in some tests the model was more likely to keep going past warnings, mostly in low-severity cases.",
+  "The takeaway: as AI gets stronger, so do attackers' tools. Keep your software updated and turn on multi-factor sign-in."
+ ],
+ "yt_title": "OpenAI rates its new model 'Critical' for cyber risk – what that means #Shorts",
+ "fb_title": "OpenAI's new model gets a 'Critical' cyber rating",
+ "hashtags": [
+  "#OpenAI",
+  "#AI",
+  "#CyberSecurity",
+  "#AINews",
+  "#TechNews"
+ ],
+ "sources": [
+  "OpenAI: https://openai.com/index/introducing-gpt-6-3-astra/",
+  "VentureBeat, Dec 11 2026: https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode",
+  "The New Stack, Dec 11 2026: https://thenewstack.io/openai-gpt-6-3-astra"
+ ],
+ "model_dir": "/home/claude/poc",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "yt_description": "OpenAI's newest model comes with a risk label most people will never read. On December eleventh, OpenAI released GPT-6.3 Astra. It understands audio and video directly, and can work on one task for hours.\n\nSources:\n• OpenAI: https://openai.com/index/introducing-gpt-6-3-astra/\n• VentureBeat, Dec 11 2026: https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode\n• The New Stack, Dec 11 2026: https://thenewstack.io/openai-gpt-6-3-astra\n\nPresenter and narration are AI-generated. Analysis by AI SECOND SIGNAL.\nAlso on Facebook: <FACEBOOK_PAGE_URL>\n\n#OpenAI #AI #CyberSecurity #AINews #TechNews",
+ "fb_caption": "OpenAI's new model gets a 'Critical' cyber rating\n\nThe takeaway: as AI gets stronger, so do attackers' tools. Keep your software updated and turn on multi-factor sign-in.\n\nSources:\n• OpenAI: https://openai.com/index/introducing-gpt-6-3-astra/\n• VentureBeat, Dec 11 2026: https://venturebeat.com/technology/openai-launches-gpt-6-3-astra-with-native-audio-video-perception-and-24-hour-persistent-mode\n• The New Stack, Dec 11 2026: https://thenewstack.io/openai-gpt-6-3-astra\n\nAI-generated presenter and narration.\nWatch more on YouTube: <YOUTUBE_CHANNEL_URL>\n\n#OpenAI #AI #CyberSecurity #AINews #TechNews"
+}

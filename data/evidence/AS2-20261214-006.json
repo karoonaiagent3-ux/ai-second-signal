@@ -1,0 +1,20 @@
+{
+  "content_id": "AS2-20261214-006",
+  "topic": "Deepfake video of Martin Lewis claims £150-per-person TV licence",
+  "main_claim": "Fake GMB clip of Martin Lewis about TV licence fee; Lewis confirmed it is a deepfake.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "PRIMARY (fact-check)",
+      "label": "Full Fact, 9-10 Dec 2026",
+      "url": "https://fullfact.org/economy/deepfake-martin-lewis-bbc-tv-licence-fee/"
+    }
+  ],
+  "event_date": "2026-12-09",
+  "verification_date": "2026-12-14",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "ON HOLD: only 1 source opened. Many older (2023) Martin Lewis deepfake stories exist -> recycled-news risk; dates must be checked.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

@@ -1,0 +1,34 @@
+{"ts": "2026-12-14T07:52:59+00:00", "event": "news_discovered", "content_id": "AS2-20261214-001", "agent": "02-news-scout", "detail": "Cyberattacks hit unemployment systems in at least 17 US states; an official told AP AI tools were used"}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_researching", "content_id": "AS2-20261214-001", "agent": "04-fact-checker", "detail": null}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_verified", "content_id": "AS2-20261214-001", "agent": "04-fact-checker", "detail": null}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "news_discovered", "content_id": "AS2-20261214-002", "agent": "02-news-scout", "detail": "OpenAI launches GPT-6.3 Astra and rates its cybersecurity capability 'Critical'"}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_researching", "content_id": "AS2-20261214-002", "agent": "04-fact-checker", "detail": null}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_verified", "content_id": "AS2-20261214-002", "agent": "04-fact-checker", "detail": null}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "news_discovered", "content_id": "AS2-20261214-003", "agent": "02-news-scout", "detail": "Google warns romance scammers now fake live video calls with real-time deepfakes"}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_researching", "content_id": "AS2-20261214-003", "agent": "04-fact-checker", "detail": null}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_verified", "content_id": "AS2-20261214-003", "agent": "04-fact-checker", "detail": null}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "news_discovered", "content_id": "AS2-20261214-004", "agent": "02-news-scout", "detail": "CISA alert on 'agentic offensive frameworks' used against US agencies; FBI launches 'Countershift'"}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_researching", "content_id": "AS2-20261214-004", "agent": "04-fact-checker", "detail": null}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_on_hold", "content_id": "AS2-20261214-004", "agent": "04-fact-checker", "detail": "ON HOLD: primary not opened first-hand (cisa.gov and ic3.gov blocked from this cloud). 2 weeks old."}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "news_discovered", "content_id": "AS2-20261214-005", "agent": "02-news-scout", "detail": "UK: AI-related fraud reports up 87%, fake celebrity ads blamed (Credit Karma FOI to City of London Police)"}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_researching", "content_id": "AS2-20261214-005", "agent": "04-fact-checker", "detail": null}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_on_hold", "content_id": "AS2-20261214-005", "agent": "04-fact-checker", "detail": "ON HOLD: all from one press release; primary FOI/press release not found; data period may be 2025 -> risk of presenting old data as new."}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "news_discovered", "content_id": "AS2-20261214-006", "agent": "02-news-scout", "detail": "Deepfake video of Martin Lewis claims £150-per-person TV licence"}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_researching", "content_id": "AS2-20261214-006", "agent": "04-fact-checker", "detail": null}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_on_hold", "content_id": "AS2-20261214-006", "agent": "04-fact-checker", "detail": "ON HOLD: only 1 source opened. Many older (2023) Martin Lewis deepfake stories exist -> recycled-news risk; dates must be checked."}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "news_discovered", "content_id": "AS2-20261214-007", "agent": "02-news-scout", "detail": "AI-generated fake ICC arrest warrant for Philippine Senator Bong Go"}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_researching", "content_id": "AS2-20261214-007", "agent": "04-fact-checker", "detail": null}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_on_hold", "content_id": "AS2-20261214-007", "agent": "04-fact-checker", "detail": "Lead only; AFP/Tribune not yet opened."}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "news_discovered", "content_id": "AS2-20261214-008", "agent": "02-news-scout", "detail": "Anthropic bars Claude models from attempts to break cryptography"}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_researching", "content_id": "AS2-20261214-008", "agent": "04-fact-checker", "detail": null}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "status_on_hold", "content_id": "AS2-20261214-008", "agent": "04-fact-checker", "detail": "Lead only; low audience value."}
+{"ts": "2026-12-14T07:52:59+00:00", "event": "duplicate_skipped", "content_id": "AS2-20261214-001", "agent": "test", "detail": null}
+{"ts": "2026-12-14T08:21:02+00:00", "event": "status_scripting", "content_id": "AS2-20261214-003", "agent": "05-scriptwriter", "detail": null}
+{"ts": "2026-12-14T08:21:02+00:00", "event": "status_production", "content_id": "AS2-20261214-003", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-14T08:21:02+00:00", "event": "status_scripting", "content_id": "AS2-20261214-002", "agent": "05-scriptwriter", "detail": null}
+{"ts": "2026-12-14T08:21:02+00:00", "event": "status_production", "content_id": "AS2-20261214-002", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-14T08:21:02+00:00", "event": "status_scripting", "content_id": "AS2-20261214-001", "agent": "05-scriptwriter", "detail": null}
+{"ts": "2026-12-14T08:21:02+00:00", "event": "status_production", "content_id": "AS2-20261214-001", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-14T08:28:02+00:00", "event": "status_qc", "content_id": "AS2-20261214-003", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-14T08:28:06+00:00", "event": "status_qc", "content_id": "AS2-20261214-002", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-14T08:28:09+00:00", "event": "status_qc", "content_id": "AS2-20261214-001", "agent": "09-technical-qc", "detail": null}

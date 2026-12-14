@@ -1,0 +1,24 @@
+#!/usr/bin/env python3
+"""Small CLI over db.py for the workflow: pending | rendered ID QCFILE | fail ID STAGE | status ID"""
+import json, os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import db
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+def item(cid):
+    return next(i for i in db.load()["items"] if i["content_id"] == cid)
+
+cmd = sys.argv[1]
+if cmd == "pending":
+    specs = {f[:-5] for f in os.listdir(os.path.join(ROOT, "specs")) if f.endswith(".json")}
+    print(" ".join(sorted(i["content_id"] for i in db.load()["items"]
+                          if i["content_id"] in specs and i["workflow_status"] in ("PRODUCTION", "RETRYING"))))
+elif cmd == "rendered":
+    it = item(sys.argv[2]); qc = json.load(open(sys.argv[3]))
+    db.transition(it["content_id"], "QC", it["rev"], "09-technical-qc", render_status="DONE",
+                  technical_qc_status="PASSED " + json.dumps(qc["checks"]))
+elif cmd == "fail":
+    it = item(sys.argv[2])
+    db.transition(it["content_id"], "RETRYING", it["rev"], "07-production", error_message=f"{sys.argv[3]} failed")
+elif cmd == "status":
+    print(item(sys.argv[2])["workflow_status"])

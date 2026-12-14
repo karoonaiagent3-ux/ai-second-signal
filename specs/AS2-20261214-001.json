@@ -1,0 +1,46 @@
+{
+ "content_id": "AS2-20261214-001",
+ "design": "C",
+ "line1": "Jobless systems attacked",
+ "line2": "in at least 17 US states",
+ "terminal": [
+  "> states_targeted: 17+",
+  "[!] PORTALS OFFLINE: 7+"
+ ],
+ "keywords": [
+  "seventeen",
+  "seven",
+  "AI-assisted",
+  "twenty-four",
+  "don't",
+  "official"
+ ],
+ "source_label": "SOURCES: AP · US DOL OIG · SC DEW · DEC 2026",
+ "lines": [
+  "Hackers targeted unemployment websites in at least seventeen US states, an official told the Associated Press.",
+  "At least seven states pulled their portals offline.",
+  "The Labor Department's inspector general says it is investigating an AI-assisted cyberattack.",
+  "South Carolina says names, wages and partial Social Security numbers of about twenty-four hundred workers were accessed.",
+  "If you get a message about your benefits, don't click the link. Go to your state's official website yourself."
+ ],
+ "yt_title": "AI-assisted attack hits unemployment sites in 17+ US states #Shorts",
+ "fb_title": "Unemployment sites in 17+ US states hit by an AI-assisted attack",
+ "hashtags": [
+  "#CyberAttack",
+  "#AI",
+  "#CyberSecurity",
+  "#ScamAlert",
+  "#USNews"
+ ],
+ "sources": [
+  "AP via ABC7, Dec 10 2026: https://abc7.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/",
+  "AP via SecurityWeek, Dec 10 2026: https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+  "Forbes, Dec 10 2026: https://www.forbes.com/sites/siladityaray/2026/12/10/cyberattacks-target-unemployment-systems-in-at-least-17-states-forcing-several-offline/",
+  "WYFF4 / SC DEW, Dec 11 2026: https://www.wyff4.com/article/cyberattack-south-carolina-dew-website/74675273"
+ ],
+ "model_dir": "/home/claude/poc",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "yt_description": "Hackers targeted unemployment websites in at least seventeen US states, an official told the Associated Press. At least seven states pulled their portals offline.\n\nSources:\n• AP via ABC7, Dec 10 2026: https://abc7.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/\n• AP via SecurityWeek, Dec 10 2026: https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/\n• Forbes, Dec 10 2026: https://www.forbes.com/sites/siladityaray/2026/12/10/cyberattacks-target-unemployment-systems-in-at-least-17-states-forcing-several-offline/\n• WYFF4 / SC DEW, Dec 11 2026: https://www.wyff4.com/article/cyberattack-south-carolina-dew-website/74675273\n\nPresenter and narration are AI-generated. Analysis by AI SECOND SIGNAL.\nAlso on Facebook: <FACEBOOK_PAGE_URL>\n\n#CyberAttack #AI #CyberSecurity #ScamAlert #USNews",
+ "fb_caption": "Unemployment sites in 17+ US states hit by an AI-assisted attack\n\nIf you get a message about your benefits, don't click the link. Go to your state's official website yourself.\n\nSources:\n• AP via ABC7, Dec 10 2026: https://abc7.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/\n• AP via SecurityWeek, Dec 10 2026: https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/\n• Forbes, Dec 10 2026: https://www.forbes.com/sites/siladityaray/2026/12/10/cyberattacks-target-unemployment-systems-in-at-least-17-states-forcing-several-offline/\n• WYFF4 / SC DEW, Dec 11 2026: https://www.wyff4.com/article/cyberattack-south-carolina-dew-website/74675273\n\nAI-generated presenter and narration.\nWatch more on YouTube: <YOUTUBE_CHANNEL_URL>\n\n#CyberAttack #AI #CyberSecurity #ScamAlert #USNews"
+}

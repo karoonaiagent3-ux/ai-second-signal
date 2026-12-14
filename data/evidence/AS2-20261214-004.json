@@ -1,0 +1,30 @@
+{
+  "content_id": "AS2-20261214-004",
+  "topic": "CISA alert on 'agentic offensive frameworks' used against US agencies; FBI launches 'Countershift'",
+  "main_claim": "CISA says it responded to numerous incidents using AI agent hacking frameworks (ARTEX, CyberStrikeAI, HexStrike...).",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "SECONDARY",
+      "label": "Federal News Network",
+      "url": "https://federalnewsnetwork.com/technology-main/2026/12/cisa-responding-to-numerous-ai-driven-cyber-incidents/"
+    },
+    {
+      "role": "SECONDARY",
+      "label": "Security Boulevard, 3 Dec 2026",
+      "url": "https://securityboulevard.com/2026/12/cisa-warns-of-ai-attacks-on-government-agencies-as-fbi-lines-up-countershifts/"
+    },
+    {
+      "role": "PRIMARY - NOT OPENED",
+      "label": "CISA alert (our network blocks cisa.gov)",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
+    }
+  ],
+  "event_date": "2026-11-30/2026-12-03",
+  "verification_date": "2026-12-14",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "ON HOLD: primary not opened first-hand (cisa.gov and ic3.gov blocked from this cloud). 2 weeks old.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

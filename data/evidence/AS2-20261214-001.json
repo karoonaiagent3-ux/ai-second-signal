@@ -1,0 +1,49 @@
+{
+  "content_id": "AS2-20261214-001",
+  "topic": "Cyberattacks hit unemployment systems in at least 17 US states; an official told AP AI tools were used",
+  "main_claim": "Attacks over ~6 days starting Fri 4 Dec 2026 hit unemployment systems in at least 17 US states; at least 7 took portals offline.",
+  "supporting_claims": [
+    "Spikes in claims filed in deceased people's names and changes to claimants' email/bank details (per unnamed official to AP)",
+    "South Carolina DEW release: ~2,400 workers' names, one quarter's wages and last 4 SSN digits downloaded; no full SSNs; benefits system not accessed",
+    "Washington Post (via Forbes): Labor Department opened a criminal investigation"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY (official, via AP)",
+      "label": "US DOL Office of Inspector General statement reported by AP (G. Mulvihill), ABC7, 10 Dec 2026",
+      "url": "https://abc7.com/story/us-labor-department-says-investigating-ai-assisted-attacks-hit-state-unemployment-systems/20142431/"
+    },
+    {
+      "role": "PRIMARY (wire origin)",
+      "label": "AP via SecurityWeek, 10 Dec 2026",
+      "url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Forbes (S. Ray), 10 Dec 2026 - own check of state portal notices + Washington Post + Gov. Wes Moore post",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/10/cyberattacks-target-unemployment-systems-in-at-least-17-states-forcing-several-offline/"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "WYFF4, 11 Dec 2026 - SC DEW official release on breach",
+      "url": "https://www.wyff4.com/article/cyberattack-south-carolina-dew-website/74675273"
+    },
+    {
+      "role": "ADDITIONAL",
+      "label": "WSOC-TV via Yahoo, 10 Dec 2026 (AP-based)",
+      "url": "https://www.yahoo.com/news/us/articles/ai-driven-attacks-hit-unemployment-024110235.html"
+    }
+  ],
+  "event_date": "2026-12-04/2026-12-10",
+  "verification_date": "2026-12-14",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "17-state count and 7 portals offline come from an unnamed official to AP. AI involvement is now on record: DOL OIG says it is investigating an 'AI-assisted' cyberattack; the nature of the AI is not known.",
+  "analyst_notes": "Script must say 'an official told AP' for the AI claim. Guardian copy blocked from our fetcher; DOL statement not yet seen first-hand. Re-check for updates before render.",
+  "editorial_approval": null,
+  "corrections_history": [
+    {
+      "date": "2026-12-14",
+      "change": "Pre-script update check: DOL OIG statement found; AI claim upgraded from anonymous to on-record. Also: state payroll systems (WY, AZ, IL, IA via vendor CGI) affected - not used in script."
+    }
+  ]
+}

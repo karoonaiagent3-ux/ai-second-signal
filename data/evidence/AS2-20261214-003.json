@@ -1,0 +1,33 @@
+{
+  "content_id": "AS2-20261214-003",
+  "topic": "Google warns romance scammers now fake live video calls with real-time deepfakes",
+  "main_claim": "Google's December 2026 fraud & scams advisory (10 Dec 2026, Laurie Richardson, VP Trust & Safety) says scam networks use real-time face-swapping and voice cloning to pass video-call checks.",
+  "supporting_claims": [
+    "Five trends: business sender spoofing, AI romance grooming + live deepfakes, fake support numbers on hijacked sites, contactless payment relays ('ghost tapping'), seasonal holiday/charity/tax scams",
+    "Tips: end chats that push you to move apps, share screen or send money; never share one-time passcodes; use passkeys"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Google blog, 10 Dec 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "PPC Land (L. Rijo), 12 Dec 2026 - adds FBI/FTC context and flags gaps",
+      "url": "https://ppc.land/the-helpline-was-fake-the-edu-page-was-real-googles-scams-advisory/"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Let's Data Science, 11 Dec 2026 (summary)",
+      "url": "https://letsdatascience.com/news/google-details-five-scam-trends-including-ai-romance-deepfak-19ec0714"
+    }
+  ],
+  "event_date": "2026-12-10",
+  "verification_date": "2026-12-14",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "All trend claims are Google's own observations; the two secondary outlets summarise Google's post rather than independently confirm the trend. Script must attribute: 'Google says'.",
+  "analyst_notes": "Verified as 'Google warns...' (attributed). Weakest independence of the three; editor accepted with attribution rule.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

@@ -1,0 +1,20 @@
+{
+  "content_id": "AS2-20261214-008",
+  "topic": "Anthropic bars Claude models from attempts to break cryptography",
+  "main_claim": "",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "LEAD",
+      "label": "GenAI Brief weekly W50 (aggregator)",
+      "url": "https://www.genaibrief.com/ai-news/weekly/2026-w50/"
+    }
+  ],
+  "event_date": "2026-12-08",
+  "verification_date": "2026-12-14",
+  "fact_check_status": "UNVERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Lead only; low audience value.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

@@ -1,0 +1,15 @@
+[
+ {"id":"01","name":"Executive Director","runs_on":"Claude scheduled task","does":"daily plan, pick 3, approve after QC, stop on risk, report"},
+ {"id":"02","name":"Global AI News Scout","runs_on":"Claude scheduled task (web search)","does":"10-20 candidates/day, event dates, real URLs"},
+ {"id":"03","name":"AI Threat & Cybersecurity Analyst","runs_on":"Claude scheduled task","does":"impact + defensive advice, no attack how-to"},
+ {"id":"04","name":"Fact-Checking & Verification","runs_on":"Claude scheduled task","does":"open 3+ sources, dates, status; independent of writer"},
+ {"id":"05","name":"Content Strategist & Scriptwriter","runs_on":"Claude scheduled task","does":"20-60s English script, title, captions, hashtags"},
+ {"id":"06","name":"Sci-fi Art Director","runs_on":"rules in pipeline/render.py","does":"approved Design A-D rotation, presenter centered"},
+ {"id":"07","name":"Video & Audio Production","runs_on":"GitHub Actions: Kokoro TTS + ffmpeg","does":"voice, presenter animation, subtitles, render"},
+ {"id":"08","name":"Editorial QC","runs_on":"Claude scheduled task","does":"script vs evidence, no hype, no misleading title"},
+ {"id":"09","name":"Technical & Visual QC","runs_on":"GitHub Actions: ffprobe/blackdetect/freezedetect/volumedetect","does":"spec, black/frozen frames, audio clipping, duration"},
+ {"id":"10","name":"Copyright, Safety & Compliance","runs_on":"rules + Claude review","does":"only own/generated assets, AI disclosure flag, policy"},
+ {"id":"11","name":"Publishing & Distribution","runs_on":"GitHub Actions: YouTube Data API + Meta Graph API","does":"upload, verify live, store IDs, no duplicates"},
+ {"id":"12","name":"Growth & Monetization","runs_on":"GitHub Actions: YouTube Analytics + Page insights","does":"metrics, weekly report, eligibility tracking"},
+ {"id":"13","name":"Continuous Learning","runs_on":"Claude weekly task","does":"proposals tested on staging branch before merge"}
+]

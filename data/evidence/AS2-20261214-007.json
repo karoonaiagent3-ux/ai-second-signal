@@ -1,0 +1,20 @@
+{
+  "content_id": "AS2-20261214-007",
+  "topic": "AI-generated fake ICC arrest warrant for Philippine Senator Bong Go",
+  "main_claim": "",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "LEAD",
+      "label": "Resemble AI watchlist (aggregator)",
+      "url": "https://www.resemble.ai/resources/the-deepfake-watchlist-week-of-december-4-to-10-2026"
+    }
+  ],
+  "event_date": "2026-12-03",
+  "verification_date": "2026-12-14",
+  "fact_check_status": "UNVERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Lead only; AFP/Tribune not yet opened.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

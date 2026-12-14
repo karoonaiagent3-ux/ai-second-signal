@@ -1,0 +1,30 @@
+{
+  "content_id": "AS2-20261214-005",
+  "topic": "UK: AI-related fraud reports up 87%, fake celebrity ads blamed (Credit Karma FOI to City of London Police)",
+  "main_claim": "AI-related fraud reports rose 87% Apr-Dec 'last year', ~£5.9m lost.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "SECONDARY",
+      "label": "PA via Ireland Live, 14 Dec 2026",
+      "url": "https://www.ireland-live.ie/uk-news/ai-scam-reports-nearly-double-in-nine-months-driven-by-fake-celebrity-ads-9503385"
+    },
+    {
+      "role": "SECONDARY",
+      "label": "Mirror via AOL, 14 Dec 2026",
+      "url": "https://www.aol.co.uk/articles/fake-celebrity-ads-driving-sharp-000017000.html"
+    },
+    {
+      "role": "SECONDARY",
+      "label": "London Crime News, 14 Dec 2026",
+      "url": "https://londoncrimenews.co.uk/fraud-cybercrime/ai-scams-cost-59-million-as-martin-lewis-impersonations-soar"
+    }
+  ],
+  "event_date": "data: Apr-Dec (year unclear, likely 2025); published 2026-12-14",
+  "verification_date": "2026-12-14",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "ON HOLD: all from one press release; primary FOI/press release not found; data period may be 2025 -> risk of presenting old data as new.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

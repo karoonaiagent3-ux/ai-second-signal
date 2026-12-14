@@ -1,0 +1,66 @@
+{
+  "scoring_weights": {
+    "audience_impact": 25,
+    "source_reliability": 25,
+    "timeliness": 15,
+    "global_relevance": 15,
+    "storytelling": 10,
+    "actionable": 10
+  },
+  "verification_rule": {
+    "min_sources": 3,
+    "min_primary": 1,
+    "min_independent": 2,
+    "must_open_source": true,
+    "only_status_allowed_into_production": "VERIFIED"
+  },
+  "freshness_rule": {
+    "news_max_event_age_days": 7,
+    "older_events": "allowed only as Pillar D with explicit date on screen",
+    "check_for_recycled_old_stories": true
+  },
+  "pillar_target_mix": {
+    "A_threats_cybercrime": 0.3,
+    "B_latest_ai_news": 0.25,
+    "C_protect_yourself": 0.25,
+    "D_real_cases": 0.15,
+    "E_future_risks": 0.05
+  },
+  "daily_slots": 3,
+  "design_rotation_start": {
+    "date": "2026-12-14",
+    "sequence": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "note": "slot i on day n uses sequence[(3*n + i) % 4]; Mon 14 Dec = A/B/C"
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "vcodec": "h264",
+    "acodec": "aac",
+    "audio_rate": 48000,
+    "duration_s": [
+      20,
+      60
+    ],
+    "facebook_reel_max_s": 90
+  },
+  "retry": {
+    "max_retries": 3,
+    "backoff_seconds": [
+      60,
+      300,
+      1800
+    ]
+  },
+  "reporting": {
+    "daily_report_to": "slowpaceloudmouth@gmail.com",
+    "language": "th",
+    "set_by_owner": "2026-12-14"
+  }
+}

@@ -1,0 +1,41 @@
+{
+ "content_id": "AS2-20261214-003",
+ "design": "A",
+ "line1": "Scammers fake live video calls",
+ "line2": "Google's new warning",
+ "keywords": [
+  "face",
+  "swaps",
+  "voice",
+  "cloning",
+  "proof",
+  "money",
+  "passcode",
+  "end"
+ ],
+ "source_label": "SOURCE: GOOGLE FRAUD & SCAMS ADVISORY · DEC 10, 2026",
+ "lines": [
+  "That video call might not be the person you think.",
+  "In its December scam advisory, Google says romance scammers now use real-time face swaps and voice cloning to pass video-call checks.",
+  "Google's message is simple. A short live video call is no longer proof of identity.",
+  "Watch for pressure to move to another app, share your screen, or send money.",
+  "If that happens, end the call. And never share a one-time passcode with anyone."
+ ],
+ "yt_title": "That video call might be a deepfake – Google's new scam warning #Shorts",
+ "fb_title": "That video call might be a deepfake",
+ "hashtags": [
+  "#Deepfake",
+  "#ScamAlert",
+  "#AI",
+  "#CyberSecurity",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "Google, Dec 10 2026: https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/"
+ ],
+ "model_dir": "/home/claude/poc",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "yt_description": "That video call might not be the person you think. In its December scam advisory, Google says romance scammers now use real-time face swaps and voice cloning to pass video-call checks.\n\nSources:\n• Google, Dec 10 2026: https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/\n\nPresenter and narration are AI-generated. Analysis by AI SECOND SIGNAL.\nAlso on Facebook: <FACEBOOK_PAGE_URL>\n\n#Deepfake #ScamAlert #AI #CyberSecurity #OnlineSafety",
+ "fb_caption": "That video call might be a deepfake\n\nIf that happens, end the call. And never share a one-time passcode with anyone.\n\nSources:\n• Google, Dec 10 2026: https://blog.google/innovation-and-ai/technology/safety-security/fraud-scams-advisory-december-2026/\n\nAI-generated presenter and narration.\nWatch more on YouTube: <YOUTUBE_CHANNEL_URL>\n\n#Deepfake #ScamAlert #AI #CyberSecurity #OnlineSafety"
+}
