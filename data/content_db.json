@@ -362,7 +362,7 @@
         "storytelling": 8,
         "actionable": 9
       },
-      "workflow_status": "PRODUCTION",
+      "workflow_status": "QC",
       "research_status": "DONE",
       "fact_check_status": "VERIFIED",
       "script_status": "DONE",
@@ -370,9 +370,9 @@
       "presenter_version": "D-center-v3",
       "voice_version": "kokoro-v1.0/am_michael",
       "asset_license_status": "OWN_ASSETS",
-      "render_status": "NOT_STARTED",
+      "render_status": "DONE",
       "editorial_qc_status": "PASSED",
-      "technical_qc_status": "NOT_STARTED",
+      "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED",
       "approval_status": "NOT_STARTED",
       "youtube_status": "NOT_STARTED",
@@ -387,8 +387,8 @@
       "evidence_file": "data/evergreen_bank.json#EG-007",
       "event_date": "evergreen",
       "discovered_at": "2026-12-14T09:07:59+00:00",
-      "last_updated": "2026-12-14T09:07:59+00:00",
-      "rev": 4
+      "last_updated": "2026-12-14T11:03:50+00:00",
+      "rev": 5
     },
     {
       "content_id": "AS2-EG-002",
@@ -404,7 +404,7 @@
         "storytelling": 9,
         "actionable": 10
       },
-      "workflow_status": "PRODUCTION",
+      "workflow_status": "QC",
       "research_status": "DONE",
       "fact_check_status": "VERIFIED",
       "script_status": "DONE",
@@ -412,9 +412,9 @@
       "presenter_version": "A-center-v3",
       "voice_version": "kokoro-v1.0/am_michael",
       "asset_license_status": "OWN_ASSETS",
-      "render_status": "NOT_STARTED",
+      "render_status": "DONE",
       "editorial_qc_status": "PASSED",
-      "technical_qc_status": "NOT_STARTED",
+      "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED",
       "approval_status": "NOT_STARTED",
       "youtube_status": "NOT_STARTED",
@@ -429,8 +429,8 @@
       "evidence_file": "data/evergreen_bank.json#EG-010",
       "event_date": "evergreen",
       "discovered_at": "2026-12-14T09:07:59+00:00",
-      "last_updated": "2026-12-14T09:07:59+00:00",
-      "rev": 4
+      "last_updated": "2026-12-14T11:05:21+00:00",
+      "rev": 5
     }
   ]
 }
