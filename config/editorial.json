@@ -66,5 +66,7 @@
   "channels": {
     "youtube": "https://www.youtube.com/@AISecondSignal",
     "facebook": "https://www.facebook.com/AISecondSignal"
-  }
+  },
+  "go_live": false,
+  "go_live_note": "Set true only after the owner approves Go-Live once (Phase 07)."
 }
