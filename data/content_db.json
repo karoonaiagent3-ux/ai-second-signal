@@ -112,20 +112,26 @@
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure in description)",
       "approval_status": "NOT_STARTED",
-      "youtube_status": "NOT_STARTED",
+      "youtube_status": "PRIVATE",
       "facebook_status": "NOT_STARTED",
       "scheduled_at": null,
-      "youtube_video_id": null,
+      "youtube_video_id": "az0ehLvlTd0",
       "facebook_post_id": null,
-      "published_urls": [],
+      "published_urls": [
+        {
+          "platform": "youtube",
+          "url": "https://youtube.com/shorts/az0ehLvlTd0",
+          "status": "PRIVATE"
+        }
+      ],
       "performance_metrics": {},
-      "error_message": "render failed",
+      "error_message": null,
       "retry_count": 1,
       "evidence_file": "data/evidence/AS2-20261214-003.json",
       "event_date": "2026-12-10",
       "discovered_at": "2026-12-14T07:52:59+00:00",
-      "last_updated": "2026-12-14T08:34:19+00:00",
-      "rev": 8
+      "last_updated": "2026-12-14T09:30:34+00:00",
+      "rev": 11
     },
     {
       "content_id": "AS2-20261214-004",
