@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI SECOND SIGNAL Agent Office</title>
+<meta name="claude:search" content="A live command center for an automated AI news studio, drawn as a dark sci-fi newsroom floor with thirteen AI agent workstations. Each desk shows the agent's real status from the system log; click a desk for its current task, last activity and next action. Below are daily production and publishing progress, the content queue, the activity log and free-tier usage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#060b12;--panel:#0b1520;--line:#15303d;--ink:#e8f6ff;--dim:#86a3b3;--cy:#3ce6ff;--red:#ff3b4a;--ok:#4dffa0;--amb:#ffc247}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.mono{font-family:"JetBrains Mono",ui-monospace,monospace}
+header{display:flex;align-items:center;gap:14px;padding:14px clamp(16px,3vw,32px);border-bottom:1px solid var(--line);background:linear-gradient(90deg,rgba(60,230,255,.08),transparent 40%,rgba(255,59,74,.08))}
+header img{width:52px;height:52px}
+header h1{font-size:clamp(20px,3vw,28px);line-height:1.05;margin:0;font-weight:800}
+header p{margin:2px 0 0;color:var(--dim);font-size:14px}
+.fresh{margin-left:auto;text-align:right;font-size:13px;color:var(--dim)}
+.fresh b{display:block;color:var(--ink);font-size:14px}
+.stale b{color:var(--amb)}
+main{max-width:1240px;margin:0 auto;padding:20px clamp(16px,3vw,32px) 48px}
+.floor{position:relative;border:1px solid var(--line);border-radius:14px;padding:22px 16px 18px;background:
+ radial-gradient(ellipse at 50% 0%,rgba(60,230,255,.13),transparent 60%),
+ repeating-linear-gradient(0deg,transparent 0 47px,rgba(60,230,255,.05) 47px 48px),
+ repeating-linear-gradient(90deg,transparent 0 47px,rgba(60,230,255,.05) 47px 48px),#08111b;overflow:hidden}
+.floor h2{margin:0 0 4px;font-size:clamp(22px,3vw,32px);line-height:1.1}
+.floor .sub{color:var(--dim);font-size:14px;margin:0 0 16px}
+.ambient{position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 30%,rgba(60,230,255,.06) 50%,transparent 70%);animation:sweep 9s linear infinite}
+@keyframes sweep{from{transform:translateX(-60%)}to{transform:translateX(60%)}}
+@media (prefers-reduced-motion:reduce){.ambient{animation:none}}
+.pods{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px;position:relative}
+.pod{position:relative;background:rgba(9,22,33,.92);border:1px solid var(--line);border-radius:12px;padding:10px 12px 12px;cursor:pointer;text-align:left;color:inherit;font:inherit;min-height:44px}
+.pod:hover,.pod:focus-visible{border-color:var(--cy);outline:none;box-shadow:0 0 0 1px var(--cy),0 0 22px rgba(60,230,255,.25)}
+.pod.lead{grid-column:1/-1;display:flex;gap:16px;align-items:center}
+.pod svg{width:100%;height:auto;display:block}
+.pod.lead svg{width:180px;flex:none}
+.pod .n{font-weight:600;font-size:15px;line-height:1.25;margin-top:6px}
+.pod .t{color:var(--dim);font-size:13px;margin-top:2px}
+.pill{display:inline-block;margin-top:6px;font:700 12px/1 "JetBrains Mono",monospace;padding:5px 8px;border-radius:99px;border:1px solid currentColor}
+.s-COMPLETED{color:var(--ok)}.s-IDLE{color:var(--dim)}.s-BLOCKED{color:var(--amb)}.s-ERROR{color:var(--red)}.s-WORKING,.s-RENDERING,.s-RESEARCHING,.s-VERIFYING,.s-REVIEWING,.s-PUBLISHING{color:var(--cy)}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px;margin-top:18px}
+section.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+section.card h3{margin:0 0 12px;font-size:20px;line-height:1.2}
+.bar{display:grid;grid-template-columns:110px minmax(0,1fr) 44px;gap:10px;align-items:center;margin:9px 0;font-size:14px}
+.trk{height:12px;background:#10202b;border-radius:99px;overflow:hidden}
+.trk i{display:block;height:100%;background:linear-gradient(90deg,var(--cy),#9af3ff);border-radius:99px}
+.trk.r i{background:linear-gradient(90deg,var(--red),#ff8a93)}
+.big{font:800 40px/1 Inter;margin:4px 0}
+.kv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 12px;font-size:14px}
+.kv span:nth-child(odd){color:var(--dim)}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--dim);font-weight:600}
+.scroll{overflow-x:auto}
+.log{max-height:420px;overflow:auto;font-size:13px}
+.log div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px;padding:6px 0;border-bottom:1px solid var(--line)}
+.log time{color:var(--dim)}
+.log em{font-style:normal;color:var(--cy)}
+dialog{background:#0b1724;color:var(--ink);border:1px solid var(--cy);border-radius:14px;max-width:min(560px,92vw);padding:20px}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+dialog h4{margin:0 0 6px;font-size:22px}
+dialog button{margin-top:14px;background:var(--cy);color:#00131a;border:0;border-radius:10px;padding:12px 18px;font:700 15px Inter;cursor:pointer;min-height:44px}
+.note{color:var(--dim);font-size:13px;margin-top:10px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--dim)}.stack td:empty{display:none}.pod.lead{display:block}.pod.lead svg{width:100%}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+ <img src="__LOGO__" alt="AI SECOND SIGNAL logo">
+ <div><h1>Agent Office</h1><p>AI SECOND SIGNAL · live command center</p></div>
+ <div class="fresh" id="fresh"><b>Loading…</b></div>
+</header>
+<main>
+ <div class="floor">
+  <div class="ambient"></div>
+  <h2 id="headline">Newsroom floor</h2>
+  <p class="sub">Thirteen agent desks. Each status comes from the system activity log; click a desk for details.</p>
+  <div class="pods" id="pods"></div>
+ </div>
+ <div class="grid2">
+  <section class="card"><h3>Daily production</h3><div id="prod"></div></section>
+  <section class="card"><h3>Daily publishing</h3><div id="pub"></div></section>
+  <section class="card"><h3>System health and free tier</h3><div class="kv" id="sys"></div></section>
+ </div>
+ <div class="grid2">
+  <section class="card"><h3>Content queue</h3><div class="scroll"><table class="stack" id="queue"></table></div></section>
+  <section class="card"><h3>Activity log</h3><div class="log mono" id="log"></div></section>
+ </div>
+ <p class="note">This page is a snapshot written by the pipeline after each run. It contains no keys, tokens or account details.</p>
+</main>
+<dialog id="dlg"><div id="dbody"></div><button id="dclose">Close</button></dialog>
+<script>
+{
+const D=__DATA__;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bkk=iso=>iso?new Date(iso).toLocaleString('en-GB',{timeZone:'Asia/Bangkok',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit'}):'-';
+const ago=iso=>{if(!iso)return'never';const m=Math.round((Date.now()-new Date(iso))/60000);return m<60?m+' min ago':m<1440?Math.round(m/60)+' h ago':Math.round(m/1440)+' d ago'};
+const age=(Date.now()-new Date(D.generated))/3600000;
+const fr=document.getElementById('fresh');
+fr.innerHTML='<b>Data as of '+esc(bkk(D.generated))+' (Bangkok)</b>'+esc(ago(D.generated))+(age>26?' · older than one daily cycle':'');
+if(age>26)fr.classList.add('stale');
+const col={COMPLETED:'#4dffa0',IDLE:'#86a3b3',BLOCKED:'#ffc247',ERROR:'#ff3b4a'};
+const desk=(a)=>{const c=col[a.status]||'#3ce6ff';return `<svg viewBox="0 0 200 120" aria-hidden="true">
+<ellipse cx="100" cy="112" rx="88" ry="7" fill="#04080d"/>
+<rect x="18" y="78" width="164" height="12" rx="3" fill="#13283a" stroke="#1d4256"/>
+<rect x="30" y="90" width="6" height="20" fill="#0f1f2c"/><rect x="164" y="90" width="6" height="20" fill="#0f1f2c"/>
+<rect x="58" y="22" width="84" height="50" rx="5" fill="#04121b" stroke="${c}" stroke-width="2"/>
+<rect x="66" y="31" width="44" height="4" fill="${c}" opacity=".7"/><rect x="66" y="40" width="64" height="4" fill="${c}" opacity=".45"/><rect x="66" y="49" width="36" height="4" fill="${c}" opacity=".45"/>
+<rect x="96" y="72" width="8" height="6" fill="#1d4256"/>
+<circle cx="160" cy="44" r="13" fill="none" stroke="#3ce6ff" stroke-width="2" opacity=".8"/>
+<path d="M141 78 q19 -26 38 0" fill="none" stroke="#3ce6ff" stroke-width="2" opacity=".8"/>
+<circle cx="155" cy="43" r="2" fill="#e8f6ff"/><circle cx="165" cy="43" r="2" fill="#e8f6ff"/>
+<circle cx="184" cy="14" r="5" fill="${c}"/></svg>`};
+const pods=document.getElementById('pods');
+pods.innerHTML=D.agents.map((a,i)=>`<button class="pod${a.id==='01'?' lead':''}" data-i="${i}" aria-label="${esc(a.name)}, ${esc(a.status)}">${desk(a)}<div><div class="n">${esc(a.id)} · ${esc(a.name)}</div><div class="t">${esc(a.task)}${a.last?' · '+esc(ago(a.last)):''}</div><span class="pill s-${esc(a.status)}">${esc(a.status)}</span></div></button>`).join('');
+const st=D.agents.reduce((m,a)=>(m[a.status]=(m[a.status]||0)+1,m),{});
+document.getElementById('headline').textContent=`${st.COMPLETED||0} agents finished today's work · ${st.BLOCKED||0} waiting on account access`;
+const dlg=document.getElementById('dlg');
+pods.addEventListener('click',e=>{const b=e.target.closest('.pod');if(!b)return;const a=D.agents[+b.dataset.i];
+document.getElementById('dbody').innerHTML=`<h4>${esc(a.name)}</h4><span class="pill s-${esc(a.status)}">${esc(a.status)}</span>
+<div class="kv" style="margin-top:14px"><span>Current task</span><span>${esc(a.task)}</span><span>Assigned content</span><span class="mono">${esc(a.content_id)}</span>
+<span>Logged actions</span><span>${esc(a.count)}</span><span>Last activity</span><span>${esc(bkk(a.last))}</span><span>Runs on</span><span>${esc(a.runs_on)}</span>
+<span>Role</span><span>${esc(a.does)}</span><span>Next action</span><span>${esc(a.next)}</span>${a.error?`<span>Error</span><span style="color:var(--red)">${esc(a.error)}</span>`:''}</div>`;
+dlg.showModal()});
+document.getElementById('dclose').addEventListener('click',()=>dlg.close());
+const bar=(k,v,max,r)=>`<div class="bar"><span>${esc(k)}</span><span class="trk${r?' r':''}"><i style="width:${Math.min(100,v/max*100)}%"></i></span><b class="mono">${v}/${max}</b></div>`;
+document.getElementById('prod').innerHTML=Object.entries(D.prod).map(([k,v])=>bar(k,v,3)).join('');
+const tot=Object.values(D.pub).reduce((a,b)=>a+b,0);
+document.getElementById('pub').innerHTML=`<div class="big mono">${tot}/6</div><div class="t" style="color:var(--dim);font-size:14px">posts published today</div>`+Object.entries(D.pub).map(([k,v])=>bar(k,v,3,1)).join('')+`<div class="kv" style="margin-top:12px"><span>YouTube monetization</span><span>${esc(D.monet.youtube)}</span><span>Facebook monetization</span><span>${esc(D.monet.facebook)}</span></div>`;
+const S=D.system;
+document.getElementById('sys').innerHTML=[['Cloud runs (recorded)',`${S.runs_success}/${S.runs_total} succeeded`],['Last successful run',bkk(S.last_success)],['Last run result',S.last_run||'-'],
+['GitHub Actions this month (this repo)',`${S.actions_minutes_month} of ${S.actions_free_minutes} free min`],['YouTube API quota','Not connected'],['Meta API limit','Not connected (30 reels / 24 h)'],
+['Additional cost','฿'+S.cost_thb],['System version',S.version]].map(([k,v])=>`<span>${esc(k)}</span><span>${esc(v)}</span>`).join('');
+document.getElementById('queue').innerHTML='<thead><tr><th>ID</th><th>Topic</th><th>Score</th><th>Fact-check</th><th>Stage</th><th>Design</th></tr></thead><tbody>'+
+D.queue.map(q=>`<tr><td class="mono">${esc(q.id.slice(-3))}</td><td>${esc(q.topic)}</td><td class="mono">${esc(q.score)}</td><td class="mono">${esc(q.fact)}</td><td class="mono">${esc(q.status)}</td><td class="mono">${esc(q.design)}</td></tr>`).join('')+'</tbody>';
+document.getElementById('log').innerHTML=D.acts.map(e=>`<div><time>${esc(bkk(e.ts))}</time><span><em>${esc(e.what)}</em> ${esc(e.id)} · ${esc(e.agent)}${e.detail?' · '+esc(e.detail):''}</span></div>`).join('');
+}
+</script>
+</body>
+</html>
