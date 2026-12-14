@@ -41,13 +41,13 @@
         }
       ],
       "performance_metrics": {},
-      "error_message": "facebook start step HTTP 400 (page token likely expired), recorded manually from run log",
+      "error_message": "HTTPError: HTTP Error 403: Forbidden: code 200/None (#200) Subject does not have permission to post videos on this target",
       "retry_count": 0,
       "evidence_file": "data/evidence/AS2-20261214-001.json",
       "event_date": "2026-12-04/2026-12-10",
       "discovered_at": "2026-12-14T07:52:59+00:00",
-      "last_updated": "2026-12-14T11:52:41+00:00",
-      "rev": 9
+      "last_updated": "2026-12-14T13:06:37+00:00",
+      "rev": 11
     },
     {
       "content_id": "AS2-20261214-002",
@@ -89,13 +89,13 @@
         }
       ],
       "performance_metrics": {},
-      "error_message": "facebook start step HTTP 400 (page token likely expired), recorded manually from run log",
+      "error_message": "HTTPError: HTTP Error 403: Forbidden: code 200/None (#200) Subject does not have permission to post videos on this target",
       "retry_count": 0,
       "evidence_file": "data/evidence/AS2-20261214-002.json",
       "event_date": "2026-12-11",
       "discovered_at": "2026-12-14T07:52:59+00:00",
-      "last_updated": "2026-12-14T11:52:41+00:00",
-      "rev": 8
+      "last_updated": "2026-12-14T13:06:38+00:00",
+      "rev": 10
     },
     {
       "content_id": "AS2-20261214-003",
@@ -400,13 +400,13 @@
         }
       ],
       "performance_metrics": {},
-      "error_message": "facebook start step HTTP 400 (page token likely expired), recorded manually from run log",
+      "error_message": "HTTPError: HTTP Error 403: Forbidden: code 200/None (#200) Subject does not have permission to post videos on this target",
       "retry_count": 0,
       "evidence_file": "data/evergreen_bank.json#EG-007",
       "event_date": "evergreen",
       "discovered_at": "2026-12-14T09:07:59+00:00",
-      "last_updated": "2026-12-14T11:52:41+00:00",
-      "rev": 9
+      "last_updated": "2026-12-14T13:06:38+00:00",
+      "rev": 11
     },
     {
       "content_id": "AS2-EG-002",
