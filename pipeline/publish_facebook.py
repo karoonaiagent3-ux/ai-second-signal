@@ -29,6 +29,11 @@ def retry(fn, what, tries=4):
             return fn()
         except urllib.error.HTTPError as e:
             if e.code in (400, 401, 403, 404):
+                try:  # Graph error JSON (message/code only; it never contains the token)
+                    er = json.loads(e.read().decode()).get("error", {})
+                    e.msg = f"{e.msg}: code {er.get('code')}/{er.get('error_subcode')} {str(er.get('message'))[:160]}"
+                except Exception:
+                    pass
                 raise
             err = e
         except Exception as e:
