@@ -80,6 +80,8 @@ at_least = lambda s: sum(1 for i in sel if i["workflow_status"] in order and ord
 prod = {"Research": at_least("RESEARCHING"), "Verified": at_least("VERIFIED"), "Scripted": at_least("PRODUCTION"),
         "Rendered": sum(1 for i in sel if i["render_status"] == "DONE"),
         "QC passed": sum(1 for i in sel if str(i["technical_qc_status"]).startswith("PASSED"))}
+posted = sum(1 for i in sel if i["workflow_status"] in ("PUBLISHED", "ANALYZED")
+             or (i["youtube_status"] == "PUBLISHED" and i["facebook_status"] == "PUBLISHED"))
 pub = {"YouTube Shorts": sum(1 for i in sel if i["youtube_video_id"]),
        "Facebook Reels": sum(1 for i in sel if i["facebook_post_id"])}
 
@@ -109,7 +111,7 @@ buf = io.BytesIO(); im.save(buf, "PNG", optimize=True)
 logo = "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
 
 data = {"generated": now.isoformat(), "today": today, "agents": [agent_state(a) for a in agents], "prod": prod,
-        "pub": pub, "system": system, "queue": queue, "acts": acts,
+        "pub": pub, "posted": posted, "target": 3, "system": system, "queue": queue, "acts": acts,
         "monet": {"youtube": "Not connected", "facebook": "Not connected"}}
 payload = json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
 tpl = open(os.path.join(ROOT, "pipeline/office_template.html")).read()
