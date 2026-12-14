@@ -17,11 +17,13 @@
  ],
  "source_label": "SOURCES: AP · US DOL OIG · SC DEW · DEC 2026",
  "lines": [
-  "Hackers targeted unemployment websites in at least seventeen US states, an official told the Associated Press.",
-  "At least seven states pulled their portals offline.",
+  "Hackers targeted unemployment websites in at least seventeen US states.",
+  "Stay to the end for the one move that keeps you safe.",
+  "An official told the Associated Press. At least seven states pulled their portals offline.",
   "The Labor Department's inspector general says it is investigating an AI-assisted cyberattack.",
   "South Carolina says names, wages and partial Social Security numbers of about twenty-four hundred workers were accessed.",
-  "If you get a message about your benefits, don't click the link. Go to your state's official website yourself."
+  "So if you get a message about your benefits, don't click the link. Go to your state's official website yourself.",
+  "Because right now,"
  ],
  "yt_title": "AI-assisted attack hits unemployment sites in 17+ US states #Shorts",
  "fb_title": "Unemployment sites in 17+ US states hit by an AI-assisted attack",
@@ -43,5 +45,157 @@
  "ai_disclosure": true,
  "yt_description": "Hackers targeted unemployment websites in at least seventeen US states, an official told the Associated Press. At least seven states pulled their portals offline.\n\nPresenter and narration are AI-generated.\n\n#CyberAttack #AI #CyberSecurity #ScamAlert #USNews",
  "fb_caption": "Unemployment sites in 17+ US states hit by an AI-assisted attack\n\nIf you get a message about your benefits, don't click the link. Go to your state's official website yourself.\n\nAI-generated presenter and narration.\n\n#CyberAttack #AI #CyberSecurity #ScamAlert #USNews",
- "cover_hook": "Jobless-aid sites hit in 17+ states"
+ "cover_hook": "Jobless-aid sites hit in 17+ states",
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "seventeen": "bad",
+    "hackers": "acc"
+   },
+   "glitch_at": "unemployment",
+   "scan_at": "seventeen",
+   "tag": "PORTAL DOWN"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "MOVE ↓ END",
+   "from_line": 1,
+   "from_key": "safe",
+   "until_line": 5
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   [
+    5,
+    "go"
+   ],
+   6
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "MOVE",
+    "key": "one",
+    "label_key": "move",
+    "sub": "THAT KEEPS YOU SAFE",
+    "sub_key": "that"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "until": "at",
+    "items": [
+     {
+      "outlet": "SECURITYWEEK · AP",
+      "date": "DECEMBER 10, 2026",
+      "headline": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+      "hl": "17 States’ Unemployment Systems",
+      "key": "official"
+     },
+     {
+      "outlet": "FORBES",
+      "date": "DECEMBER 10, 2026",
+      "headline": "Cyberattacks Target Unemployment Systems Across At Least 17 States, Forcing Several Offline",
+      "hl": "Forcing Several Offline",
+      "key": "associated"
+     }
+    ]
+   },
+   {
+    "type": "terminal",
+    "line": 2,
+    "at": "at",
+    "cmds": [
+     "> scan --target unemployment_portals",
+     "> states_targeted: 17+",
+     "[!] PORTALS OFFLINE: 7+"
+    ],
+    "keys": [
+     "at",
+     "seven",
+     "offline"
+    ]
+   },
+   {
+    "type": "headlines",
+    "line": 3,
+    "until": "investigating",
+    "items": [
+     {
+      "outlet": "ABC7 · AP",
+      "date": "DECEMBER 10, 2026",
+      "headline": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+      "hl": "unemployment claims",
+      "key": "labor"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "icon": "robot",
+    "effect": "shake",
+    "label": "AI-ASSISTED ATTACK",
+    "sub": "UNDER INVESTIGATION · DOL OIG",
+    "key": "aiassisted",
+    "color": "bad",
+    "at": "investigating"
+   },
+   {
+    "type": "headlines",
+    "line": 4,
+    "until": "about",
+    "items": [
+     {
+      "outlet": "WYFF4",
+      "date": "DECEMBER 11, 2026",
+      "headline": "Cyberattack exposed data on about 2,400 South Carolina workers, agency says",
+      "hl": "about 2,400 South Carolina workers",
+      "key": "south"
+     }
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 4,
+    "to": 2400,
+    "prefix": "~",
+    "label": "WORKERS' DATA ACCESSED IN SOUTH CAROLINA",
+    "key": "twentyfour",
+    "at": "about"
+   },
+   {
+    "type": "rule",
+    "line": 5,
+    "until": "go",
+    "kicker": "THE MOVE",
+    "title": "DON'T CLICK THE LINK",
+    "visual": "link",
+    "key": "click"
+   },
+   {
+    "type": "rule",
+    "line": 5,
+    "at": "go",
+    "kicker": "INSTEAD",
+    "title": "GO TO THE OFFICIAL SITE",
+    "visual": "shield",
+    "key": "official",
+    "from_right": true
+   },
+   {
+    "type": "ticker",
+    "line": 3,
+    "label": "DOL OIG",
+    "text": "INVESTIGATING AN AI-ASSISTED CYBERATTACK ON STATE UNEMPLOYMENT SYSTEMS"
+   }
+  ]
+ }
 }

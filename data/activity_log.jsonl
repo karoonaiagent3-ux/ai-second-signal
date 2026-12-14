@@ -65,3 +65,6 @@
 {"ts": "2026-12-14T10:09:44+00:00", "event": "status_published", "content_id": "AS2-20261214-003", "agent": "11-publishing", "detail": null}
 {"ts": "2026-12-14T11:03:50+00:00", "event": "status_qc", "content_id": "AS2-EG-001", "agent": "09-technical-qc", "detail": null}
 {"ts": "2026-12-14T11:05:21+00:00", "event": "status_qc", "content_id": "AS2-EG-002", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-14T11:41:13+00:00", "event": "fields_updated", "content_id": "AS2-20261214-001", "agent": "owner-email", "detail": "approval_status"}
+{"ts": "2026-12-14T11:41:13+00:00", "event": "fields_updated", "content_id": "AS2-20261214-002", "agent": "owner-email", "detail": "approval_status"}
+{"ts": "2026-12-14T11:41:13+00:00", "event": "fields_updated", "content_id": "AS2-EG-001", "agent": "owner-email", "detail": "approval_status"}

@@ -27,7 +27,7 @@
       "editorial_qc_status": "PASSED (claims matched to evidence; attributions kept)",
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure in description)",
-      "approval_status": "NOT_STARTED",
+      "approval_status": "APPROVED owner in chat 2026-12-14 18:40 Bangkok",
       "youtube_status": "NOT_STARTED",
       "facebook_status": "NOT_STARTED",
       "scheduled_at": null,
@@ -40,8 +40,8 @@
       "evidence_file": "data/evidence/AS2-20261214-001.json",
       "event_date": "2026-12-04/2026-12-10",
       "discovered_at": "2026-12-14T07:52:59+00:00",
-      "last_updated": "2026-12-14T08:28:09+00:00",
-      "rev": 5
+      "last_updated": "2026-12-14T11:41:13+00:00",
+      "rev": 6
     },
     {
       "content_id": "AS2-20261214-002",
@@ -69,7 +69,7 @@
       "editorial_qc_status": "PASSED (claims matched to evidence; attributions kept)",
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure in description)",
-      "approval_status": "NOT_STARTED",
+      "approval_status": "APPROVED owner in chat 2026-12-14 18:40 Bangkok",
       "youtube_status": "NOT_STARTED",
       "facebook_status": "NOT_STARTED",
       "scheduled_at": null,
@@ -82,8 +82,8 @@
       "evidence_file": "data/evidence/AS2-20261214-002.json",
       "event_date": "2026-12-11",
       "discovered_at": "2026-12-14T07:52:59+00:00",
-      "last_updated": "2026-12-14T08:28:06+00:00",
-      "rev": 5
+      "last_updated": "2026-12-14T11:41:13+00:00",
+      "rev": 6
     },
     {
       "content_id": "AS2-20261214-003",
@@ -374,7 +374,7 @@
       "editorial_qc_status": "PASSED",
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED",
-      "approval_status": "NOT_STARTED",
+      "approval_status": "APPROVED owner in chat 2026-12-14 18:40 Bangkok",
       "youtube_status": "NOT_STARTED",
       "facebook_status": "NOT_STARTED",
       "scheduled_at": null,
@@ -387,8 +387,8 @@
       "evidence_file": "data/evergreen_bank.json#EG-007",
       "event_date": "evergreen",
       "discovered_at": "2026-12-14T09:07:59+00:00",
-      "last_updated": "2026-12-14T11:03:50+00:00",
-      "rev": 5
+      "last_updated": "2026-12-14T11:41:13+00:00",
+      "rev": 6
     },
     {
       "content_id": "AS2-EG-002",

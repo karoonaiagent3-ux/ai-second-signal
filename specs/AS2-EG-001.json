@@ -36,13 +36,14 @@
   "FTC, Oct 2021: https://consumer.ftc.gov/consumer-alerts/2021/10/google-voice-scam-how-verification-code-scam-works-and-how-avoid-it",
   "Kaspersky: https://www.kaspersky.com/blog/dont-send-codes/22448/"
  ],
- "model_dir": "models",
+ "model_dir": "/home/claude/poc",
  "voice": "am_michael",
  "ai_disclosure": true,
  "cover_hook": "Who is asking for your code?",
  "evergreen": "EG-007",
  "yt_description": "Someone texts or calls and asks you to read back a verification code. Stop right there. The FTC says that code is only for you, to log in to your own account.\n\nPresenter and narration are AI-generated.\n\n#ScamAlert #OnlineSafety #CyberSecurity #Passcode #AI",
  "fb_caption": "Never share this code - not even with 'your bank'\n\nAnyone who asks you for that code is a scammer. Hang up, and call your bank on the number from your card or app.\n\nAI-generated presenter and narration.\n\n#ScamAlert #OnlineSafety #CyberSecurity #Passcode #AI",
+ "loop": true,
  "reel": {
   "hook": {
    "accent": {
@@ -162,6 +163,5 @@
     "text": "SCAMMERS POSE AS YOUR BANK OR AS A BUYER ONLINE TO GET YOUR CODE"
    }
   ]
- },
- "loop": true
+ }
 }

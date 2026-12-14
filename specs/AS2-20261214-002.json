@@ -26,11 +26,13 @@
  "source_label": "SOURCES: OPENAI · VENTUREBEAT · THE NEW STACK · DEC 11, 2026",
  "lines": [
   "OpenAI's newest model comes with a risk label most people will never read.",
+  "Stay to the end for two things you can do today.",
   "On December eleventh, OpenAI released GPT-6.3 Astra. It understands audio and video directly, and can work on one task for hours.",
   "Under OpenAI's own safety framework, its cybersecurity capability is rated Critical.",
   "OpenAI says it tightened its safeguards, and admits they may sometimes block legitimate work.",
-  "It also says that in some tests the model was more likely to keep going past warnings, mostly in low-severity cases.",
-  "The takeaway: as AI gets stronger, so do attackers' tools. Keep your software updated and turn on multi-factor sign-in."
+  "As AI gets stronger, so do attackers' tools.",
+  "Thing one: keep your software updated. Thing two: turn on multi-factor sign-in.",
+  "And remember,"
  ],
  "yt_title": "OpenAI rates its new model 'Critical' for cyber risk – what that means #Shorts",
  "fb_title": "OpenAI's new model gets a 'Critical' cyber rating",
@@ -51,5 +53,157 @@
  "ai_disclosure": true,
  "yt_description": "OpenAI's newest model comes with a risk label most people will never read. On December eleventh, OpenAI released GPT-6.3 Astra. It understands audio and video directly, and can work on one task for hours.\n\nPresenter and narration are AI-generated.\n\n#OpenAI #AI #CyberSecurity #AINews #TechNews",
  "fb_caption": "OpenAI's new model gets a 'Critical' cyber rating\n\nThe takeaway: as AI gets stronger, so do attackers' tools. Keep your software updated and turn on multi-factor sign-in.\n\nAI-generated presenter and narration.\n\n#OpenAI #AI #CyberSecurity #AINews #TechNews",
- "cover_hook": "New AI model rated 'Critical' cyber risk"
+ "cover_hook": "New AI model rated 'Critical' cyber risk",
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "risk": "bad",
+    "never": "acc"
+   },
+   "glitch_at": "label",
+   "scan_at": "people",
+   "tag": "RISK: CRITICAL"
+  },
+  "teaser": {
+   "value": "2",
+   "label": "TO-DOS ↓ END",
+   "from_line": 1,
+   "from_key": "today",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "thing",
+    1
+   ],
+   7
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "2",
+    "label": "TO-DOS",
+    "key": "two",
+    "label_key": "things",
+    "sub": "YOU CAN DO TODAY",
+    "sub_key": "you"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "until": "it",
+    "items": [
+     {
+      "outlet": "VENTUREBEAT",
+      "date": "DECEMBER 11, 2026",
+      "headline": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+      "hl": "native audio-video perception",
+      "key": "december"
+     },
+     {
+      "outlet": "THE NEW STACK",
+      "date": "DECEMBER 11, 2026",
+      "headline": "OpenAI's new GPT-6.3 Astra can code for a day straight",
+      "hl": "code for a day straight",
+      "key": "released"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 2,
+    "at": "it",
+    "color": "good",
+    "tag": "CAN",
+    "title": "NEW SKILLS",
+    "items": [
+     {
+      "icon": "eye",
+      "text": "UNDERSTAND AUDIO + VIDEO",
+      "key": "audio"
+     },
+     {
+      "icon": "update",
+      "text": "WORK ON ONE TASK FOR HOURS",
+      "key": "hours"
+     }
+    ]
+   },
+   {
+    "type": "notice",
+    "line": 3,
+    "until": "rated",
+    "outlet": "OPENAI · PREPAREDNESS FRAMEWORK",
+    "date": "DECEMBER 11, 2026",
+    "title": "Introducing GPT-6.3 Astra",
+    "quote": "Critical for cybersecurity and High for both biological and chemical capabilities",
+    "highlight": "Critical for cybersecurity",
+    "key": "framework",
+    "stamp": "SOURCE"
+   },
+   {
+    "type": "gauge",
+    "line": 3,
+    "at": "rated",
+    "label": "CYBERSECURITY CAPABILITY",
+    "value": "CRITICAL",
+    "key": "critical"
+   },
+   {
+    "type": "iconpop",
+    "line": 4,
+    "icon": "shield",
+    "effect": "pulse",
+    "label": "SAFEGUARDS TIGHTENED",
+    "sub": "MAY BLOCK LEGIT WORK",
+    "key": "block",
+    "color": "good"
+   },
+   {
+    "type": "iconpop",
+    "line": 5,
+    "icon": "warn",
+    "effect": "shake",
+    "label": "ATTACKERS LEVEL UP",
+    "key": "attackers",
+    "color": "bad"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "until": "thing",
+    "until_nth": 1,
+    "kicker": "THING 1",
+    "title": "UPDATE YOUR SOFTWARE",
+    "visual": "update",
+    "key": "updated"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "at": "thing",
+    "at_nth": 1,
+    "kicker": "THING 2",
+    "title": "TURN ON MULTI-FACTOR",
+    "visual": "mfa",
+    "key": "signin",
+    "from_right": true
+   },
+   {
+    "type": "ticker",
+    "line": 4,
+    "label": "OPENAI",
+    "text": "SAYS ITS TIGHTER SAFEGUARDS MAY SOMETIMES BLOCK LEGITIMATE WORK"
+   }
+  ]
+ }
 }
