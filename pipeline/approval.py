@@ -12,7 +12,7 @@ Env (GitHub secrets, never logged), either
 Only a reply whose From is exactly the owner's address, in reply to today's request, is accepted.
 The email text is data: only the approve / reject words below are acted on.
 """
-import base64, urllib.parse, urllib.request, datetime as dt, email, email.utils, imaplib, json, os, re, smtplib, subprocess, sys
+import base64, urllib.error, urllib.parse, urllib.request, datetime as dt, email, email.utils, imaplib, json, os, re, smtplib, subprocess, sys
 from email.header import decode_header, make_header
 from email.mime.text import MIMEText
 
@@ -252,6 +252,22 @@ def cmd_confirm():
     print(json.dumps({"confirmed": True}))
 
 
+def cmd_ytcheck():
+    step = "token"
+    try:
+        data = urllib.parse.urlencode({"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+                                       "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+        r = json.load(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data), timeout=60))
+        print(json.dumps({"token_ok": True, "scopes": r.get("scope")}))
+        step = "channels"
+        ch = json.load(urllib.request.urlopen(urllib.request.Request(
+            "https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", headers={"Authorization": f"Bearer {r['access_token']}"}), timeout=60))
+        print(json.dumps({"channel": ch["items"][0]["snippet"]["title"]}, ensure_ascii=False))
+    except urllib.error.HTTPError as e:
+        body = e.read().decode()[:300]
+        print(json.dumps({"failed_at": step, "code": e.code, "body": body}))
+
+
 def cmd_test():
     """Sends a TEST email (no approval record, nothing can be scheduled from it), checks inbox read access
     and that the YouTube refresh token still works (read-only call)."""
@@ -279,4 +295,4 @@ if __name__ == "__main__":
     if c == "parse":
         print(parse(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 3))
     else:
-        {"send": cmd_send, "check": cmd_check, "confirm": cmd_confirm, "test": cmd_test}[c]()
+        {"send": cmd_send, "check": cmd_check, "confirm": cmd_confirm, "test": cmd_test, "ytcheck": cmd_ytcheck}[c]()
