@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+:root{--mag:#ff3cc8;--cyan:#3ee0ff;--yel:#ffd60a;--red:#ff3b4e;--grn:#2ee66b;--ink:#07061a;}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink);font-family:'Inter',sans-serif;color:#fff}
+#stage{position:absolute;inset:0;transform-origin:540px 900px}
+.abs{position:absolute}
+canvas{position:absolute;inset:0}
+.word{font-weight:800;letter-spacing:-.02em;line-height:1;white-space:nowrap}
+.mono{font-family:'JetBrains Mono',monospace;font-weight:700}
+.serif{font-family:'Liberation Serif',serif}
+#call{overflow:hidden;background:linear-gradient(180deg,#151233,#0b0a22);border:6px solid var(--cyan);box-shadow:0 0 60px rgba(62,224,255,.35)}
+#call img{position:absolute;left:50%;top:0;transform-origin:50% 0}
+.pill{border-radius:999px;padding:14px 34px;font-weight:800;font-size:44px;color:#111}
+.card{background:#fff;border-radius:34px;color:#111}
+.bar{position:absolute;top:-400px;height:2800px;width:520px}
+#cap{left:60px;right:60px;top:1318px;height:170px;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:0 22px;text-align:center}
+#cap span{font-weight:800;font-size:66px;display:inline-block;paint-order:stroke fill;-webkit-text-stroke:14px #07061a}
+</style></head><body>
+<div id="stage">
+  <canvas id="bg" width="1080" height="1920"></canvas>
+  <!-- scene layers are built in JS -->
+  <div id="layers" class="abs" style="inset:0"></div>
+</div>
+<div id="wipes" class="abs" style="inset:0;pointer-events:none"></div>
+<div id="cap" class="abs"></div>
+<img id="logo" class="abs" src="logo.png" style="left:480px;top:44px;width:120px;height:120px">
+<script>
+const D = window.DATA || {};
+const TM = D.timing, L = TM.lines, DUR = TM.dur, ENV = TM.env, FPS = TM.fps;
+const $ = (h) => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstChild; };
+const lay = document.getElementById('layers');
+const add = (h, parent = lay) => { const e = $(h); parent.appendChild(e); return e; };
+const cl = x => Math.max(0, Math.min(1, x));
+const eo = x => 1 - Math.pow(1 - cl(x), 3);
+const eio = x => { x = cl(x); return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; };
+const back = x => { x = cl(x); const c = 1.9; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const lerp = (a, b, k) => a + (b - a) * k;
+const P = (t, a, d) => cl((t - a) / d);
+// time of the first word in line i that starts with w (case-insensitive)
+const W = (i, w) => { const x = L[i].words.find(q => q[2].toLowerCase().replace(/[^a-z0-9]/g, '').startsWith(w)); return x ? x[0] : L[i].start; };
+const env = t => ENV[Math.min(ENV.length - 1, Math.max(0, Math.round(t * FPS)))] || 0;
+function S(el, o) { // set styles: o.o opacity, x,y translate, s scale, r rotate, rx/ry 3D, blur, plus raw css
+  const tr = [];
+  if (o.x !== undefined || o.y !== undefined) tr.push(`translate(${o.x || 0}px,${o.y || 0}px)`);
+  if (o.persp) tr.unshift(`perspective(${o.persp}px)`);
+  if (o.rx !== undefined) tr.push(`rotateX(${o.rx}deg)`);
+  if (o.ry !== undefined) tr.push(`rotateY(${o.ry}deg)`);
+  if (o.r !== undefined) tr.push(`rotate(${o.r}deg)`);
+  if (o.s !== undefined) tr.push(`scale(${o.s})`);
+  if (o.sx !== undefined) tr.push(`scaleX(${o.sx})`);
+  el.style.transform = tr.join(' ');
+  if (o.o !== undefined) { el.style.opacity = o.o; el.style.visibility = o.o <= 0.001 ? 'hidden' : 'visible'; }
+  if (o.blur !== undefined) el.style.filter = o.blur > 0.05 ? `blur(${o.blur}px)` : 'none';
+  if (o.css) Object.assign(el.style, o.css);
+}
+// window over [a,b] with fade in/out durations
+const win = (t, a, b, fi = .3, fo = .3) => Math.min(eo((t - a) / fi), 1 - eio((t - (b - fo)) / fo));
+
+/* ---------------------------------------------------------------- background canvas */
+const bg = document.getElementById('bg'), g = bg.getContext('2d');
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+const STARS = Array.from({length: 140}, () => [rnd() * 1080, rnd() * 1300 + 180, rnd() * 3 + 1.5, rnd() * 6.28, rnd() < .5]);
+let tint = 0; // 0..1 red alarm tint
+function drawBG(t) {
+  const gr = g.createLinearGradient(0, 0, 0, 1920);
+  gr.addColorStop(0, `rgb(${10 + 50 * tint},6,${30 - 10 * tint})`); gr.addColorStop(.62, `rgb(${32 + 60 * tint},8,${58 - 20 * tint})`); gr.addColorStop(1, '#07061a');
+  g.fillStyle = gr; g.fillRect(0, 0, 1080, 1920);
+  // horizon glow
+  const hy = 1240; const hg = g.createRadialGradient(540, hy, 10, 540, hy, 700);
+  hg.addColorStop(0, tint > .2 ? 'rgba(255,59,78,.45)' : 'rgba(255,60,200,.40)'); hg.addColorStop(1, 'rgba(0,0,0,0)');
+  g.fillStyle = hg; g.fillRect(0, hy - 700, 1080, 1400);
+  // perspective grid
+  g.strokeStyle = tint > .2 ? 'rgba(255,90,100,.55)' : 'rgba(255,60,200,.55)'; g.lineWidth = 2;
+  for (let k = 0; k < 16; k++) { const z = (k + (t * .7) % 1) / 16; const y = hy + (1920 - hy) * Math.pow(z, 2.1); g.beginPath(); g.moveTo(0, y); g.lineTo(1080, y); g.stroke(); }
+  for (let k = -12; k <= 12; k++) { g.beginPath(); g.moveTo(540 + k * 18, hy); g.lineTo(540 + k * 160, 1920); g.stroke(); }
+  // stars
+  for (const [x, y, s, ph, c] of STARS) {
+    const a = .35 + .65 * (.5 + .5 * Math.sin(t * 2.2 + ph));
+    g.fillStyle = c ? `rgba(62,224,255,${a})` : `rgba(255,60,200,${a})`;
+    g.fillRect(x, (y - t * 14 * s) % 1300 + 180 + (y - t * 14 * s < 0 ? 1300 : 0), s * 2, s * 2);
+  }
+}
+
+/* ---------------------------------------------------------------- persistent: call window / PiP presenter */
+const call = add(`<div id="call" class="abs"><img id="pimg" src="p_closed_c.png"><img id="pblink" src="p_blink_c.png" style="opacity:0">
+  <div id="visor" class="abs" style="left:0;top:0;width:100%;height:100%;pointer-events:none"></div>
+  <div id="callui" class="abs" style="left:0;right:0;top:28px;text-align:center">
+    <div class="mono" style="font-size:30px;color:#cfe">● VIDEO CALL</div><div class="mono" id="clock" style="font-size:26px;color:#9ab;margin-top:8px">00:12</div></div>
+  <div id="hang" class="abs" style="left:50%;bottom:44px;width:130px;height:130px;margin-left:-65px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center">
+    <svg width="70" height="70" viewBox="0 0 24 24"><path fill="#fff" d="M12 9c-1.6 0-3.15.25-4.6.72v3.1c0 .39-.23.74-.56.9-.98.49-1.87 1.12-2.66 1.85-.18.18-.43.28-.7.28-.28 0-.53-.11-.71-.29L.29 13.08a.996.996 0 010-1.41C3.34 8.78 7.46 7 12 7s8.66 1.78 11.71 4.67c.18.18.29.43.29.71 0 .28-.11.53-.29.71l-2.48 2.48c-.18.18-.43.29-.71.29-.27 0-.52-.11-.7-.28-.79-.74-1.69-1.36-2.67-1.85a.996.996 0 01-.56-.9v-3.1C15.15 9.25 13.6 9 12 9z"/></svg></div>
+  <div id="scan" class="abs" style="left:0;right:0;height:8px;background:var(--cyan);box-shadow:0 0 30px var(--cyan);opacity:0"></div>
+  <div id="mesh" class="abs" style="left:0;top:0;width:100%;height:100%;opacity:0;background-image:linear-gradient(rgba(62,224,255,.5) 2px,transparent 2px),linear-gradient(90deg,rgba(62,224,255,.5) 2px,transparent 2px);background-size:46px 46px"></div>
+  <div id="match" class="abs mono" style="left:50%;top:66%;transform:translateX(-50%);font-size:40px;background:var(--red);padding:8px 22px;border-radius:10px;opacity:0;white-space:nowrap">FACE MATCH 12%</div>
+</div>`);
+const pimg = call.querySelector('#pimg'), pblink = call.querySelector('#pblink'), visor = call.querySelector('#visor');
+const FULL = {x: 190, y: 330, w: 700, h: 980, r: 64}, PIP = {x: 70, y: 230, w: 230, h: 230, r: 115};
+// glitch copies for the hook
+const gR = add(`<img class="abs" src="p_closed_c.png" style="opacity:0;mix-blend-mode:screen;filter:drop-shadow(0 0 0 red)">`, call);
+const gC = add(`<img class="abs" src="p_closed_c.png" style="opacity:0;mix-blend-mode:screen">`, call);
+
+/* ---------------------------------------------------------------- scene 0: hook words */
+const HOOK = [['THAT', 'that'], ['VIDEO', 'video'], ['CALL', 'call'], ['MIGHT', 'might'], ['NOT', 'not'], ['BE', 'be'], ['THE', 'the'], ['PERSON', 'person'], ['YOU', 'you'], ['THINK', 'think']];
+const hookRows = [[0, 1, 2], [3, 4, 5], [6, 7], [8, 9]];
+const hookEls = HOOK.map(([w], i) => add(`<div class="abs word" style="font-size:${i == 4 ? 128 : 108}px;color:${i == 4 ? 'var(--red)' : (i == 7 ? 'var(--yel)' : '#fff')};text-shadow:0 6px 0 #07061a,0 0 40px rgba(0,0,0,.9)">${w}</div>`));
+function layoutHook() {
+  hookRows.forEach((row, ri) => {
+    const ws = row.map(i => hookEls[i].offsetWidth); const tot = ws.reduce((a, b) => a + b, 0) + 30 * (row.length - 1);
+    let x = 540 - tot / 2; row.forEach((i, k) => { hookEls[i].style.left = x + 'px'; hookEls[i].style.top = (360 + ri * 150) + 'px'; x += ws[k] + 30; });
+  });
+}
+
+/* ---------------------------------------------------------------- scene 1: the big 2 */
+const two = add(`<div class="abs word" style="left:0;width:1080px;top:380px;text-align:center;font-size:720px;color:transparent;-webkit-text-stroke:10px var(--yel)">2</div>`);
+const twoFill = add(`<div class="abs word" style="left:0;width:1080px;top:380px;text-align:center;font-size:720px;color:var(--yel)">2</div>`);
+const rulesW = add(`<div class="abs word" style="left:0;width:1080px;top:1020px;text-align:center;font-size:150px">RULES</div>`);
+const beat = add(`<div class="abs mono" style="left:0;width:1080px;top:1200px;text-align:center;font-size:44px;color:var(--cyan)"></div>`);
+const teaser = add(`<div class="abs" style="left:770px;top:250px;width:180px;height:180px;border-radius:50%;background:var(--yel);color:#111;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 0 8px rgba(255,214,10,.25)">
+  <div class="word" style="font-size:96px">2</div><div class="mono" style="font-size:24px;margin-top:-4px">RULES ↓ END</div></div>`);
+
+/* ---------------------------------------------------------------- scene 2: Google advisory */
+const clip = add(`<div class="abs card serif" style="left:110px;top:470px;width:860px;padding:46px 54px 54px;background:#f4efe2;border-radius:6px;box-shadow:0 30px 80px rgba(0,0,0,.55);transform-origin:50% 0">
+  <div class="mono" style="font-size:28px;letter-spacing:.06em">GOOGLE · SAFETY &amp; SECURITY BLOG</div>
+  <div style="border-top:5px solid #111;border-bottom:1.5px solid #111;height:10px;margin:14px 0 12px"></div>
+  <div class="mono" id="cdate" style="font-size:24px;color:#666">DECEMBER 10, 2026</div>
+  <div style="font-weight:700;font-size:76px;line-height:1.05;margin:22px 0 26px">Our latest fraud and scams advisory</div>
+  <div style="font-style:italic;font-size:48px;line-height:1.25;color:#333">“scammers now use real-time <span id="hl" style="background:linear-gradient(90deg,rgba(255,214,10,.85) 0,rgba(255,214,10,.85) 0) no-repeat;background-size:0% 100%">face-swapping and voice-cloning</span> software”</div>
+  <div id="stamp" class="abs word" style="right:30px;bottom:-40px;font-size:76px;color:var(--red);border:9px solid var(--red);border-radius:18px;padding:8px 26px;transform:rotate(-12deg);font-family:Inter">VERIFIED</div>
+</div>`);
+const hl = clip.querySelector('#hl'), stamp = clip.querySelector('#stamp');
+const heart = add(`<svg class="abs" width="360" height="330" viewBox="0 0 100 92" style="left:360px;top:500px;overflow:visible">
+  <g id="hL"><path d="M50 90 L8 48 C-6 32 2 6 26 6 C38 6 46 14 50 22 L44 38 L54 50 L46 62 Z" fill="#ff3cc8"/></g>
+  <g id="hR"><path d="M50 90 L92 48 C106 32 98 6 74 6 C62 6 54 14 50 22 L44 38 L54 50 L46 62 Z" fill="#ff3cc8"/></g></svg>`);
+const heartL = heart.querySelector('#hL'), heartR = heart.querySelector('#hR');
+const romance = add(`<div class="abs word" style="left:0;width:1080px;top:880px;text-align:center;font-size:96px;color:var(--mag)">ROMANCE SCAMMERS</div>`);
+// face swap: two presenter heads that trade places behind a wipe
+const faceA = add(`<div class="abs" style="left:150px;top:520px;width:340px;height:420px;border-radius:30px;overflow:hidden;border:6px solid var(--cyan);background:#121032"><img src="p_closed_c.png" style="width:340px;margin-top:-10px"></div>`);
+const faceB = add(`<div class="abs" style="left:590px;top:520px;width:340px;height:420px;border-radius:30px;overflow:hidden;border:6px solid var(--mag);background:#121032"><img src="p_closed_c.png" style="width:340px;margin-top:-10px;filter:hue-rotate(160deg) saturate(1.6)"></div>`);
+const swapLbl = add(`<div class="abs pill" style="left:0;top:980px;background:var(--cyan)">REAL-TIME FACE SWAP</div>`);
+const wave = add(`<div class="abs" style="left:140px;top:1050px;width:800px;height:220px;display:flex;align-items:center;gap:8px"></div>`);
+const bars = Array.from({length: 40}, (_, i) => add(`<div style="flex:1;border-radius:6px;background:${i % 2 ? 'var(--mag)' : 'var(--cyan)'}"></div>`, wave));
+const cloneLbl = add(`<div class="abs pill" style="left:0;top:1060px;background:var(--mag);color:#fff">VOICE CLONING</div>`);
+const check = add(`<svg class="abs" width="420" height="420" viewBox="0 0 100 100" style="left:330px;top:560px">
+  <circle id="ckc" cx="50" cy="50" r="44" fill="none" stroke="#2ee66b" stroke-width="7" stroke-dasharray="277" stroke-dashoffset="277"/>
+  <path id="ckp" d="M28 52 L44 67 L73 36" fill="none" stroke="#2ee66b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="70" stroke-dashoffset="70"/></svg>`);
+const passLbl = add(`<div class="abs word" style="left:0;width:1080px;top:1010px;text-align:center;font-size:92px">VIDEO-CALL CHECK</div>`);
+const passSub = add(`<div class="abs mono" style="left:0;width:1080px;top:1120px;text-align:center;font-size:54px;color:var(--red)">BYPASSED</div>`);
+
+/* ---------------------------------------------------------------- scene 3: ID card, not proof */
+const idc = add(`<div class="abs card" style="left:130px;top:560px;width:820px;height:520px;overflow:hidden">
+  <div style="height:110px;background:linear-gradient(90deg,var(--cyan),var(--mag));display:flex;align-items:center;padding-left:40px" class="mono"><span style="font-size:40px;color:#111">PROOF OF IDENTITY</span></div>
+  <div class="abs" style="left:40px;top:150px;width:250px;height:320px;border-radius:20px;overflow:hidden;background:#1b1838"><img src="p_closed_c.png" style="width:250px"></div>
+  <div class="abs mono" style="left:330px;top:170px;font-size:30px;color:#777">CHECK</div>
+  <div class="abs word" style="left:330px;top:210px;font-size:60px">Live video call</div>
+  <div class="abs mono" style="left:330px;top:320px;font-size:30px;color:#777">STATUS</div>
+  <div class="abs word" id="idst" style="left:330px;top:360px;font-size:60px;color:#1aa34a">✓ TRUSTED</div>
+</div>`);
+const idst = idc.querySelector('#idst');
+const slash = add(`<svg class="abs" width="1080" height="700" style="left:0;top:470px"><line id="sl" x1="120" y1="640" x2="960" y2="60" stroke="#ff3b4e" stroke-width="34" stroke-linecap="round" stroke-dasharray="1030" stroke-dashoffset="1030"/></svg>`);
+const sl = slash.querySelector('#sl');
+const np = add(`<div class="abs word" style="left:250px;top:1120px;font-size:110px;color:#fff;background:var(--red);padding:14px 40px;border-radius:20px">NOT PROOF</div>`);
+
+/* ---------------------------------------------------------------- scene 4: red flags */
+const ICONS = {
+  app: '<svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="4" width="8" height="16" rx="2"/><rect x="14" y="4" width="8" height="16" rx="2"/><path d="M8 12h8M13 9l3 3-3 3"/></svg>',
+  screen: '<svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4M12 13V7M9 10l3-3 3 3"/></svg>',
+  money: '<svg width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><path d="M15 8.5c-.6-1-1.7-1.5-3-1.5-1.8 0-3 1-3 2.3 0 3.2 6 1.8 6 5 0 1.3-1.3 2.3-3 2.3-1.4 0-2.5-.6-3-1.6M12 5v2M12 17v2"/></svg>'};
+const FLAGS = [['app', 'MOVE TO ANOTHER APP', 'another'], ['screen', 'SHARE YOUR SCREEN', 'share'], ['money', 'SEND MONEY', 'send']];
+const flagEls = FLAGS.map(([ic, txt], i) => add(`<div class="abs" style="left:110px;top:${590 + i * 215}px;width:860px;height:190px;border-radius:30px;background:rgba(20,10,30,.85);border:6px solid var(--red);display:flex;align-items:center;gap:36px;padding-left:40px">
+  <div style="width:150px;height:150px;border-radius:24px;background:var(--red);display:flex;align-items:center;justify-content:center">${ICONS[ic]}</div>
+  <div><div class="mono" style="font-size:28px;color:var(--red)">RED FLAG ${i + 1}</div><div class="word" style="font-size:56px;margin-top:10px">${txt}</div></div></div>`));
+const watch = add(`<div class="abs word" style="left:0;width:1080px;top:450px;text-align:center;font-size:96px;color:var(--red)">WATCH FOR</div>`);
+
+/* ---------------------------------------------------------------- scene 5: the two rules */
+const r1 = add(`<div class="abs" style="left:0;width:1080px;top:300px;text-align:center"><div class="mono" style="font-size:50px;color:var(--yel)">RULE 1</div><div class="word" style="font-size:150px;margin-top:10px">END THE CALL</div></div>`);
+const bigHang = add(`<div class="abs" style="left:390px;top:720px;width:300px;height:300px;border-radius:50%;background:var(--red);display:flex;align-items:center;justify-content:center">
+  <svg width="170" height="170" viewBox="0 0 24 24"><path fill="#fff" d="M12 9c-1.6 0-3.15.25-4.6.72v3.1c0 .39-.23.74-.56.9-.98.49-1.870 1.12-2.66 1.85-.18.18-.43.28-.7.28-.28 0-.53-.11-.71-.29L.29 13.08a.996.996 0 010-1.41C3.34 8.78 7.46 7 12 7s8.66 1.78 11.71 4.67c.18.18.29.43.29.71 0 .28-.11.53-.29.71l-2.48 2.48c-.18.18-.43.29-.71.29-.27 0-.52-.11-.7-.28-.79-.74-1.69-1.36-2.67-1.85a.996.996 0 01-.56-.9v-3.1C15.15 9.25 13.6 9 12 9z"/></svg></div>`);
+const rings = [0, 1, 2].map(() => add(`<div class="abs" style="left:390px;top:720px;width:300px;height:300px;border-radius:50%;border:8px solid var(--red)"></div>`));
+const r2 = add(`<div class="abs" style="left:0;width:1080px;top:300px;text-align:center"><div class="mono" style="font-size:50px;color:var(--yel)">RULE 2</div><div class="word" style="font-size:118px;margin-top:10px;line-height:1.05">NEVER SHARE<br>A PASSCODE</div></div>`);
+const otp = add(`<div class="abs" style="left:120px;top:800px;width:840px;display:flex;gap:20px"></div>`);
+const otpBoxes = Array.from({length: 6}, () => add(`<div class="mono" style="flex:1;height:180px;border-radius:24px;background:#fff;color:#111;font-size:100px;display:flex;align-items:center;justify-content:center"></div>`, otp));
+const lock = add(`<svg class="abs" width="200" height="220" viewBox="0 0 24 26" style="left:440px;top:1020px"><path d="M7 11V7a5 5 0 0110 0v4" fill="none" stroke="#ffd60a" stroke-width="2.6" id="shackle"/><rect x="4" y="11" width="16" height="13" rx="3" fill="#ffd60a"/></svg>`);
+const shackle = lock.querySelector('#shackle');
+
+/* ---------------------------------------------------------------- wipes + captions */
+const wipes = document.getElementById('wipes');
+const WCOL = ['var(--mag)', 'var(--cyan)', 'var(--yel)', '#07061a'];
+const wipeBars = WCOL.map(c => add(`<div class="bar" style="background:${c}"></div>`, wipes));
+const RW = L[5].words.filter(q => q[2].toLowerCase().startsWith('rule'));
+const CUTS = [L[1].start, L[2].start, L[3].start, L[4].start, L[5].start, (RW[1] || RW[0])[0]];
+const cap = document.getElementById('cap');
+// caption chunks of <= 3 words that do not cross lines
+const CH = []; L.forEach(l => { for (let i = 0; i < l.words.length; i += 3) CH.push(l.words.slice(i, i + 3)); });
+let lastChunk = -1;
+
+/* ---------------------------------------------------------------- per-frame */
+window.seek = (t) => {
+  tint = 0;
+  // ---- call window: full at start & end, PiP in between
+  const toPip = eio((t - (L[0].end - 0.1)) / 0.6), toFull = eio((t - (L[6].start - 0.05)) / (L[6].end - L[6].start + 0.2));
+  const m = Math.max(0, toPip - toFull);
+  const g0 = {x: lerp(FULL.x, PIP.x, m), y: lerp(FULL.y, PIP.y, m), w: lerp(FULL.w, PIP.w, m), h: lerp(FULL.h, PIP.h, m), r: lerp(FULL.r, PIP.r, m)};
+  Object.assign(call.style, {left: g0.x + 'px', top: g0.y + 'px', width: g0.w + 'px', height: g0.h + 'px', borderRadius: g0.r + 'px', borderColor: t > L[4].start - .2 && t < L[5].end ? 'var(--red)' : 'var(--cyan)'});
+  const pw = lerp(560, 300, m); // presenter image width inside window
+  for (const im of [pimg, pblink, gR, gC]) { im.style.width = pw + 'px'; im.style.left = '50%'; im.style.marginLeft = (-pw / 2) + 'px'; im.style.top = lerp(110, -18, m) + 'px'; }
+  const e = env(t); const blink = (Math.floor(t * FPS) % 97) < 4;
+  pblink.style.opacity = blink ? 1 : 0;
+  visor.style.background = `radial-gradient(ellipse ${pw * .38}px ${pw * .06}px at 50% ${lerp(110, -18, m) + pw * .42}px, rgba(62,224,255,${.15 + .75 * e}), transparent)`;
+  call.style.boxShadow = `0 0 ${40 + 60 * e}px rgba(62,224,255,${.25 + .4 * e})`;
+  call.querySelector('#callui').style.opacity = 1 - m; call.querySelector('#hang').style.opacity = 1 - m;
+  call.querySelector('#clock').textContent = Math.floor(t * 2) % 2 ? 'LIVE' : '● LIVE';
+  // hook glitch + scan (scene 0 only)
+  const gl = t > W(0, 'might') && t < L[0].end ? (Math.floor(t * 30) % 5 < 2 ? 1 : 0) : 0;
+  S(gR, {o: gl * .8, x: 14 * gl, css: {filter: 'sepia(1) saturate(9) hue-rotate(-50deg)'}}); S(gC, {o: gl * .8, x: -14 * gl, css: {filter: 'sepia(1) saturate(9) hue-rotate(140deg)'}});
+  const sc = P(t, W(0, 'person'), 0.9);
+  S(call.querySelector('#scan'), {o: sc > 0 && sc < 1 ? 1 : 0, css: {top: (sc * 100) + '%'}});
+  S(call.querySelector('#mesh'), {o: 0.6 * win(t, W(0, 'person'), L[0].end, .3, .25)});
+  S(call.querySelector('#match'), {o: win(t, W(0, 'think'), L[0].end + .05, .1, .2), s: back(P(t, W(0, 'think'), .25))});
+
+  call.style.filter = `brightness(${1 - .45 * win(t, W(0, 'that'), L[0].end, .3, .3)})`;
+  // ---- scene 0 hook words: punch in on their word time, all exit together
+  const out0 = eio((t - (L[0].end - 0.25)) / 0.35);
+  HOOK.forEach(([w, k], i) => { const a = W(0, k), p = P(t, a, .22);
+    S(hookEls[i], {o: p > 0 ? 1 - out0 : 0, s: lerp(2.4, 1, eo(p)) * (1 - .4 * out0), blur: 18 * (1 - eo(p)), y: -260 * out0 * (i % 2 ? 1 : -1) * 0 - 120 * out0, r: i == 4 ? -4 * eo(p) : 0}); });
+  // scene shake on hook slams
+  let shake = 0; HOOK.forEach(([w, k], i) => { const d = t - W(0, k); if (d > 0 && d < .12 && (i == 4 || i == 7)) shake = 12 * (1 - d / .12); });
+
+  // ---- scene 1: giant 2
+  const a1 = L[1].start, b1 = L[1].end;
+  const pt = P(t, W(1, 'two'), .5), o1 = win(t, a1, b1 + .1, .2, .3);
+  S(two, {o: o1, persp: 1400, ry: lerp(-90, 0, eo(pt)), s: lerp(.6, 1, eo(pt))});
+  S(twoFill, {o: o1 * eo(P(t, W(1, 'two') + .35, .25)), persp: 1400, ry: lerp(-90, 0, eo(pt)), s: lerp(.6, 1, eo(pt)) * (1 + .06 * Math.sin(t * 6))});
+  S(rulesW, {o: o1 * eo(P(t, W(1, 'rules'), .25)), y: 60 * (1 - eo(P(t, W(1, 'rules'), .3))), s: back(P(t, W(1, 'rules'), .35))});
+  const bt = 'THAT BEAT THIS SCAM'; const n1 = Math.floor(cl((t - W(1, 'that')) / .7) * bt.length);
+  beat.textContent = bt.slice(0, n1) + (n1 < bt.length && n1 > 0 ? '_' : ''); S(beat, {o: o1});
+  // teaser badge: from end of line 1 until rule 1
+  const tz = win(t, b1 - .1, L[5].start + .2, .4, .3);
+  S(teaser, {o: tz, s: back(P(t, b1 - .1, .4)) * (1 + .05 * Math.sin(t * 5)), r: 6 * Math.sin(t * 2)});
+
+  // ---- scene 2: advisory (sub-beats)
+  const a2 = L[2].start, tRom = W(2, 'romance'), tFace = W(2, 'realtime') || W(2, 'real'), tVoice = W(2, 'voice'), tPass = W(2, 'pass'), b2 = L[2].end;
+  const oc = win(t, a2, tRom + .2, .3, .3);
+  S(clip, {o: oc, persp: 1600, rx: lerp(75, 0, eo(P(t, a2, .55))), y: -40 * P(t, a2, 3), r: -2 + 1.5 * Math.sin(t)});
+  hl.style.backgroundSize = (100 * eo(P(t, W(2, 'google'), .7))) + '% 100%';
+  const stp = P(t, W(2, 'google') + .6, .18);
+  S(stamp, {o: stp > 0 ? 1 : 0, s: lerp(2.2, 1, eo(stp)), r: -12});
+  if (t - (W(2, 'google') + .78) > 0 && t - (W(2, 'google') + .78) < .12) shake = 10;
+  // heart breaks on "romance scammers"
+  const oh = win(t, tRom - .05, tFace, .2, .2), br = eo(P(t, W(2, 'scammers'), .35));
+  S(heart, {o: oh, s: back(P(t, tRom - .05, .3))});
+  heartL.setAttribute('transform', `translate(${-10 * br} ${6 * br}) rotate(${-14 * br} 50 90)`); heartR.setAttribute('transform', `translate(${10 * br} ${6 * br}) rotate(${14 * br} 50 90)`);
+  S(romance, {o: oh, y: 40 * (1 - eo(P(t, tRom, .3)))});
+  // face swap
+  const of = win(t, tFace - .05, tVoice + .1, .25, .25), sw = eio(P(t, tFace + .45, .6));
+  S(faceA, {o: of, x: 440 * sw, y: -60 * Math.sin(Math.PI * sw), s: back(P(t, tFace - .05, .35))});
+  S(faceB, {o: of, x: -440 * sw, y: 60 * Math.sin(Math.PI * sw), s: back(P(t, tFace, .35))});
+  swapLbl.style.left = (540 - swapLbl.offsetWidth / 2) + 'px'; S(swapLbl, {o: of, s: back(P(t, tFace + .2, .3))});
+  // voice clone waveform
+  const ov = win(t, tVoice - .05, tPass, .2, .2);
+  S(wave, {o: ov, y: -380}); bars.forEach((b, i) => { const v = env(t - i * 0.012) * (.5 + .5 * Math.abs(Math.sin(i * 1.7 + t * 9))); b.style.height = (14 + 200 * v) + 'px'; });
+  cloneLbl.style.left = (540 - cloneLbl.offsetWidth / 2) + 'px'; S(cloneLbl, {o: ov, s: back(P(t, tVoice, .3))});
+  // pass check -> glitches red
+  const op = win(t, tPass - .05, b2 + .1, .2, .25);
+  S(check, {o: op}); check.querySelector('#ckc').setAttribute('stroke-dashoffset', 277 * (1 - eo(P(t, tPass, .4)))); check.querySelector('#ckp').setAttribute('stroke-dashoffset', 70 * (1 - eo(P(t, tPass + .25, .3))));
+  const bad = t > W(2, 'checks') + .1;
+  for (const id of ['#ckc', '#ckp']) check.querySelector(id).setAttribute('stroke', bad ? (Math.floor(t * 20) % 2 ? '#ff3b4e' : '#ff8a96') : '#2ee66b');
+  S(check, {o: op, x: bad ? 8 * Math.sin(t * 90) : 0});
+  S(passLbl, {o: op, y: 40 * (1 - eo(P(t, tPass, .3)))}); S(passSub, {o: op * (bad ? 1 : 0), s: back(P(t, W(2, 'checks') + .1, .3))});
+
+  // ---- scene 3: ID card
+  const a3 = L[3].start, b3 = L[3].end, tNo = W(3, 'longer') - .25;
+  const oi = win(t, a3, b3 + .1, .3, .3);
+  S(idc, {o: oi, persp: 1500, ry: lerp(-60, 0, eo(P(t, a3, .5))), r: t > tNo ? lerp(0, -4, eo(P(t, tNo, .3))) : 0});
+  idst.textContent = t > tNo + .25 ? '✕ UNVERIFIED' : '✓ TRUSTED'; idst.style.color = t > tNo + .25 ? '#e0213a' : '#1aa34a';
+  S(slash, {o: oi}); sl.setAttribute('stroke-dashoffset', 1030 * (1 - eo(P(t, tNo, .3))));
+  const npp = P(t, W(3, 'proof'), .2); S(np, {o: oi * (npp > 0 ? 1 : 0), s: lerp(2, 1, eo(npp)), r: -6});
+  if (t - (W(3, 'proof') + .2) > 0 && t - (W(3, 'proof') + .2) < .12) shake = 12;
+
+  // ---- scene 4: red flags
+  const a4 = L[4].start, b4 = L[4].end; const o4 = win(t, a4, b4 + .1, .25, .3);
+  S(watch, {o: o4, s: back(P(t, a4, .35))});
+  FLAGS.forEach(([ic, tx, k], i) => { const tk = W(4, k) - .1, p = P(t, tk, .4);
+    const flash = t > tk && t < tk + .6 ? (Math.floor((t - tk) * 12) % 2) : 0;
+    S(flagEls[i], {o: o4 * (p > 0 ? 1 : 0), x: 900 * (1 - eo(p)), r: 3 * (1 - eo(p)), css: {background: flash ? 'rgba(255,59,78,.9)' : 'rgba(20,10,30,.85)'}}); });
+  if (t > a4 && t < b4) tint = .55 + .25 * Math.sin(t * 8);
+
+  // ---- scene 5: rules
+  const a5 = L[5].start, r2t = CUTS[5], b5 = L[5].end;
+  const o5a = win(t, a5, r2t + .05, .25, .2);
+  S(r1, {o: o5a, s: back(P(t, a5, .35))});
+  S(bigHang, {o: o5a, s: back(P(t, W(5, 'end'), .35)) * (1 + .05 * Math.sin(t * 10)), r: -135 * eo(P(t, W(5, 'call'), .4))});
+  rings.forEach((rg, i) => { const ph = ((t - W(5, 'end')) * 1.3 + i / 3) % 1; S(rg, {o: o5a * (t > W(5, 'end') ? (1 - ph) : 0), s: 1 + ph * .9}); });
+  const o5b = win(t, r2t, b5 + .15, .25, .3);
+  S(r2, {o: o5b, x: 400 * (1 - eo(P(t, r2t, .35)))});
+  const masked = t > W(5, 'passcode') + .2;
+  otpBoxes.forEach((bx, i) => { const p = P(t, r2t + .25 + i * .06, .3); S(bx, {o: o5b * (p > 0 ? 1 : 0), y: 80 * (1 - eo(p))});
+    bx.textContent = masked ? '•' : String(Math.floor((t * 23 + i * 7) % 10)); bx.style.background = masked ? 'var(--yel)' : '#fff'; });
+  S(lock, {o: o5b * (masked ? 1 : 0), s: back(P(t, W(5, 'passcode') + .2, .35))});
+  shackle.setAttribute('transform', `translate(0 ${masked ? 3 * eo(P(t, W(5, 'passcode') + .45, .2)) : 0})`);
+
+  // ---- wipes at each cut
+  let wipeOn = false;
+  wipeBars.forEach((b, i) => {
+    let x = 2000; for (const c of CUTS) { const p = (t - (c - .32) - i * .035) / .55; if (p > 0 && p < 1) { x = lerp(-900, 1500, eio(p)); wipeOn = true; } }
+    b.style.left = x + 'px'; b.style.transform = 'skewX(-18deg)';
+  });
+
+  // ---- captions: chunk pops, active word yellow
+  const ci = CH.findIndex(c => t >= c[0][0] - .02 && t < c[c.length - 1][1] + .08);
+  cap.innerHTML = '';
+  if (ci >= 0) CH[ci].forEach(([s0, s1, w]) => {
+    const on = t >= s0, act = t >= s0 && t < s1;
+    const sp = document.createElement('span'); sp.textContent = w;
+    sp.style.color = act ? 'var(--yel)' : '#fff'; sp.style.opacity = on ? 1 : .35;
+    sp.style.transform = `scale(${on ? lerp(.7, 1, back(P(t, s0, .15))) * (act ? 1.08 : 1) : .9})`;
+    cap.appendChild(sp); });
+
+  drawBG(t);
+  document.getElementById('stage').style.transform = shake ? `translate(${shake * Math.sin(t * 157)}px,${shake * Math.cos(t * 131)}px)` : 'none';
+};
+layoutHook();
+window.seek(0);
+</script></body></html>
