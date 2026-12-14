@@ -113,15 +113,20 @@
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure in description)",
       "approval_status": "NOT_STARTED",
       "youtube_status": "PRIVATE",
-      "facebook_status": "NOT_STARTED",
+      "facebook_status": "DRAFT",
       "scheduled_at": null,
       "youtube_video_id": "az0ehLvlTd0",
-      "facebook_post_id": null,
+      "facebook_post_id": "1707890597609777",
       "published_urls": [
         {
           "platform": "youtube",
           "url": "https://youtube.com/shorts/az0ehLvlTd0",
           "status": "PRIVATE"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1707890597609777",
+          "status": "DRAFT"
         }
       ],
       "performance_metrics": {},
@@ -130,8 +135,8 @@
       "evidence_file": "data/evidence/AS2-20261214-003.json",
       "event_date": "2026-12-10",
       "discovered_at": "2026-12-14T07:52:59+00:00",
-      "last_updated": "2026-12-14T09:30:34+00:00",
-      "rev": 11
+      "last_updated": "2026-12-14T10:04:20+00:00",
+      "rev": 14
     },
     {
       "content_id": "AS2-20261214-004",
