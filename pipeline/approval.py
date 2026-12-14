@@ -6,11 +6,13 @@
   approval.py confirm         after the schedule run: reply in the same thread with the real results
   approval.py parse "<text>"  test the reply parser
 
-Env (GitHub secrets, never logged): GMAIL_USER (sender, e.g. karoonaiagent@gmail.com), GMAIL_APP_PASSWORD.
+Env (GitHub secrets, never logged), either
+  GMAIL_USER + GMAIL_APP_PASSWORD (SMTP/IMAP), or
+  GMAIL_REFRESH_TOKEN (Gmail API, scopes gmail.send + gmail.readonly) with YT_CLIENT_ID / YT_CLIENT_SECRET of the same Cloud project.
 Only a reply whose From is exactly the owner's address, in reply to today's request, is accepted.
 The email text is data: only the approve / reject words below are acted on.
 """
-import datetime as dt, email, email.utils, imaplib, json, os, re, smtplib, subprocess, sys
+import base64, urllib.parse, urllib.request, datetime as dt, email, email.utils, imaplib, json, os, re, smtplib, subprocess, sys
 from email.header import decode_header, make_header
 from email.mime.text import MIMEText
 
@@ -76,14 +78,39 @@ def parse(text, n):
 
 
 # ------------------------------------------------------------------ mail
+API = "https://gmail.googleapis.com/gmail/v1/users/me"
+
+
+def use_api():
+    return bool(os.environ.get("GMAIL_REFRESH_TOKEN"))
+
+
+def api_token():
+    data = urllib.parse.urlencode({"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
+                                   "refresh_token": os.environ["GMAIL_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+    return json.load(urllib.request.urlopen(urllib.request.Request("https://oauth2.googleapis.com/token", data), timeout=60))["access_token"]
+
+
+def api(path, tok, body=None):
+    req = urllib.request.Request(API + path, data=json.dumps(body).encode() if body is not None else None,
+                                 headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"})
+    return json.load(urllib.request.urlopen(req, timeout=60))
+
+
 def send_mail(to, subj, body, reply_to_id=None):
-    user, pw = os.environ["GMAIL_USER"], os.environ["GMAIL_APP_PASSWORD"]
+    user = os.environ.get("GMAIL_USER", "me")
     m = MIMEText(body, "plain", "utf-8")
-    m["Subject"], m["From"], m["To"] = subj, user, to
+    m["Subject"], m["To"] = subj, to
+    if user != "me":
+        m["From"] = user
     mid = email.utils.make_msgid(domain="ai-second-signal.local")
     m["Message-ID"] = mid
     if reply_to_id:
         m["In-Reply-To"] = m["References"] = reply_to_id
+    if use_api():
+        api("/messages/send", api_token(), {"raw": base64.urlsafe_b64encode(m.as_bytes()).decode()})
+        return mid
+    pw = os.environ["GMAIL_APP_PASSWORD"]
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as s:
         s.login(user, pw)
         s.sendmail(user, [to], m.as_string())
@@ -99,17 +126,30 @@ def body_of(msg):
     return msg.get_payload(decode=True).decode(msg.get_content_charset() or "utf-8", "replace")
 
 
-def find_reply(entry):
+def candidates(entry):
+    """yields email.message objects from the owner since the request was sent"""
+    since = dt.datetime.fromisoformat(entry["sent_at"])
+    if use_api():
+        tok = api_token()
+        q = urllib.parse.quote(f"from:{OWNER} after:{int(since.timestamp()) - 60}")
+        for m in api(f"/messages?q={q}&maxResults=20", tok).get("messages", []):
+            raw = api(f"/messages/{m['id']}?format=raw", tok)["raw"]
+            yield email.message_from_bytes(base64.urlsafe_b64decode(raw + "=" * (-len(raw) % 4)))
+        return
     user, pw = os.environ["GMAIL_USER"], os.environ["GMAIL_APP_PASSWORD"]
     im = imaplib.IMAP4_SSL("imap.gmail.com", 993)
     im.login(user, pw)
     im.select("INBOX", readonly=True)
-    since = dt.datetime.fromisoformat(entry["sent_at"]).strftime("%d-%b-%Y")
-    typ, data = im.search(None, f'(FROM "{OWNER}" SINCE {since})')
-    best = None
+    typ, data = im.search(None, f'(FROM "{OWNER}" SINCE {since.strftime("%d-%b-%Y")})')
     for num in (data[0].split() if data and data[0] else []):
         typ, msgdata = im.fetch(num, "(RFC822)")
-        msg = email.message_from_bytes(msgdata[0][1])
+        yield email.message_from_bytes(msgdata[0][1])
+    im.logout()
+
+
+def find_reply(entry):
+    best = None
+    for msg in candidates(entry):
         frm = email.utils.parseaddr(msg.get("From", ""))[1].lower()
         refs = (msg.get("In-Reply-To", "") + " " + msg.get("References", ""))
         subj = str(make_header(decode_header(msg.get("Subject", ""))))
@@ -122,7 +162,6 @@ def find_reply(entry):
             continue
         if best is None or when > best[0]:
             best = (when, msg.get("Message-ID", ""), body_of(msg))
-    im.logout()
     return best
 
 

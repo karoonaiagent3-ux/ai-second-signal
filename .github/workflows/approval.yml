@@ -30,8 +30,11 @@ jobs:
         env:
           GMAIL_USER: ${{ secrets.GMAIL_USER }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          GMAIL_REFRESH_TOKEN: ${{ secrets.GMAIL_REFRESH_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
         run: |
-          [ -n "$GMAIL_APP_PASSWORD" ] || { echo "GMAIL_APP_PASSWORD secret missing: nothing sent, nothing scheduled"; exit 1; }
+          [ -n "$GMAIL_APP_PASSWORD$GMAIL_REFRESH_TOKEN" ] || { echo "Gmail secret missing: nothing sent, nothing scheduled"; exit 1; }
           python pipeline/approval.py $STEP | tee out.txt
       - name: Commit approval record
         if: always()
