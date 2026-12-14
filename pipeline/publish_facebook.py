@@ -47,15 +47,15 @@ def retry(fn, what, tries=4):
 def page_token(page, tok):
     """If the secret holds a user token with a role on the Page, swap it for the Page's own token
     (a Page token made from a long-lived user token does not expire). Never printed."""
+    if os.environ.get("FB_TEST_MODE"):
+        return tok
+    url = f"{G}/me/accounts?" + urllib.parse.urlencode({"fields": "id,access_token", "limit": "100", "access_token": tok})
     try:
-        if os.environ.get("FB_TEST_MODE"):
-            return tok
-        r = json.load(urllib.request.urlopen(urllib.request.Request(f"{G}/{page}?" + urllib.parse.urlencode(
-            {"fields": "access_token", "access_token": tok})), 30))
-        if isinstance(r, dict) and isinstance(r.get("access_token"), str) and len(r["access_token"]) > 20:
-            return r["access_token"]
-    except Exception:
-        pass
+        for a in json.load(urllib.request.urlopen(url, timeout=30)).get("data", []):
+            if str(a.get("id")) == str(page) and a.get("access_token"):
+                return a["access_token"]
+    except Exception as e:
+        print(f"page token lookup skipped: {type(e).__name__}", file=sys.stderr)
     return tok
 
 
@@ -124,7 +124,7 @@ def check():
             return {"http": e.code, "error": json.loads(e.read().decode()).get("error", {}).get("message", "")[:160]}
     out = {"me": get("me?fields=id,name", tok)}
     out["permissions"] = [p["permission"] for p in get("me/permissions", tok).get("data", []) if p.get("status") == "granted"]
-    out["page_lookup"] = {k: v for k, v in get(f"{page}?fields=id,name,access_token,tasks", tok).items() if k != "access_token"}
+    out["page_lookup"] = {k: v for k, v in get(f"{page}?fields=id,name", tok).items() if k != "access_token"}
     pt = page_token(page, tok)
     out["page_token_derived"] = pt != tok
     out["accounts"] = [{"id": a.get("id"), "name": a.get("name"), "tasks": a.get("tasks")} for a in get("me/accounts", tok).get("data", [])]
