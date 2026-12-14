@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Small CLI over db.py for the workflow: pending | rendered ID QCFILE | fail ID STAGE | status ID"""
+"""Small CLI over db.py for the workflow: pending | rendered ID QCFILE | fail ID STAGE | status ID | clear-upload ID PLATFORM"""
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import db
@@ -27,3 +27,8 @@ elif cmd == "fail":
     db.transition(it["content_id"], "RETRYING", it["rev"], "07-production", error_message=f"{sys.argv[3]} failed")
 elif cmd == "status":
     print(item(sys.argv[2])["workflow_status"])
+elif cmd == "clear-upload":  # human-only: after checking the channel has no copy of this clip
+    it = item(sys.argv[2]); plat = sys.argv[3]
+    assert plat in ("youtube", "facebook") and it[f"{plat}_status"] == "UPLOADING", "no interrupted upload to clear"
+    db.transition_fields(it["content_id"], it["rev"], "owner", **{f"{plat}_status": "NOT_STARTED"})
+    db.log(f"{plat}_marker_cleared", it["content_id"], "owner", "checked channel by hand")

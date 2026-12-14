@@ -24,6 +24,8 @@ jobs:
         with: { python-version: "3.12", cache: pip }
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -q -r requirements.txt
+      - name: Safety tests (duplicate posts, recovery, Go-Live gate)
+        run: python tests/test_safety.py
       - name: Cache TTS model
         uses: actions/cache@v4
         with: { path: models, key: kokoro-v1.0 }
@@ -66,11 +68,14 @@ jobs:
         run: |
           for f in out/*.mp4; do id=$(basename $f .mp4)
             [ "$(python pipeline/contentq.py status $id)" = "QC" ] || continue
+            rc=0
             case "$MODE" in
-              youtube-private) python pipeline/publish_youtube.py specs/$id.json $f --privacy private ;;
-              facebook-draft)  python pipeline/publish_facebook.py specs/$id.json $f --draft ;;
-              live) python pipeline/publish_youtube.py specs/$id.json $f --privacy public && python pipeline/publish_facebook.py specs/$id.json $f ;;
-            esac | tee out/$id.publish.json
+              youtube-private) python pipeline/publish_youtube.py specs/$id.json $f --privacy private || rc=$? ;;
+              facebook-draft)  python pipeline/publish_facebook.py specs/$id.json $f --draft || rc=$? ;;
+              live) python pipeline/publish_youtube.py specs/$id.json $f --privacy public || rc=$?
+                    python pipeline/publish_facebook.py specs/$id.json $f || rc=$? ;;
+            esac
+            [ $rc = 0 ] || { echo "publish $id exit $rc"; echo "BAD=1" >> $GITHUB_ENV; }
           done
       - name: Commit DB + activity log
         if: always()

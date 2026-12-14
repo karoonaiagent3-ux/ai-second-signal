@@ -1,46 +1,118 @@
 #!/usr/bin/env python3
-"""Upload one rendered clip to YouTube (Data API v3, resumable upload).
+"""Agent 11: upload one rendered clip to YouTube (Data API v3, resumable upload).
 Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (GitHub Actions secrets - never logged).
 Usage: publish_youtube.py spec.json video.mp4 [--privacy private|unlisted|public]
-Prints JSON {video_id, url}. Idempotent: skips if the DB already has a youtube_video_id."""
-import json, os, sys, time, urllib.parse, urllib.request
+Safety: public needs go_live=true; no second upload if the DB has an ID or an interrupted
+upload marker; an interrupted transfer is resumed on the same upload session, never restarted
+as a new video. A clip uploaded privately for the test is switched to public on Go-Live
+(videos.update) instead of being uploaded twice. Prints JSON."""
+import json, os, sys, time, urllib.error, urllib.parse, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import db
+import publish_common as pc
+
+API = "https://www.googleapis.com"
+SLEEP = time.sleep
+
+
+def http(req, timeout=60):  # single network entry point (tests replace it)
+    return urllib.request.urlopen(req, timeout=timeout)
+
 
 def token():
     data = urllib.parse.urlencode({"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
                                    "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
-    return json.load(urllib.request.urlopen("https://oauth2.googleapis.com/token", data, timeout=30))["access_token"]
+    return json.load(http(urllib.request.Request("https://oauth2.googleapis.com/token", data)))["access_token"]
+
+
+def status_body(privacy, sp):
+    return {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
+            "containsSyntheticMedia": bool(sp.get("ai_disclosure", True))}
+
+
+def retry(fn, what, tries=4):
+    for a in range(tries):
+        try:
+            return fn()
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 401, 403, 404):  # not transient: bad request, auth, quota, permission
+                raise
+            err = e
+        except Exception as e:
+            err = e
+        print(f"{what} attempt {a+1} failed: {type(err).__name__}: {str(err)[:200]}", file=sys.stderr)
+        if a < tries - 1:
+            SLEEP(2 ** a * 15)
+    raise err
+
+
+def upload(loc, path, size, tok):
+    """Send the file on one resumable session; after a failure ask the session how much
+    arrived and continue from there. Never opens a second session (= never a second video)."""
+    sent = 0
+    for a in range(5):
+        try:
+            with open(path, "rb") as f:
+                f.seek(sent)
+                body = f.read()
+            h = {"Authorization": f"Bearer {tok}", "Content-Type": "video/mp4"}
+            if sent:
+                h["Content-Range"] = f"bytes {sent}-{size-1}/{size}"
+            return json.load(http(urllib.request.Request(loc, data=body, method="PUT", headers=h), timeout=900))
+        except Exception as e:
+            print(f"transfer attempt {a+1} failed: {type(e).__name__}: {str(e)[:200]}", file=sys.stderr)
+            SLEEP(2 ** a * 10)
+            try:  # where did the session stop?
+                q = urllib.request.Request(loc, data=b"", method="PUT", headers={
+                    "Authorization": f"Bearer {tok}", "Content-Range": f"bytes */{size}"})
+                return json.load(http(q))  # 200/201: upload had actually completed
+            except urllib.error.HTTPError as h:
+                if h.code != 308:
+                    raise
+                rng = h.headers.get("Range")
+                sent = int(rng.split("-")[1]) + 1 if rng else 0
+    raise RuntimeError("transfer did not complete on the resumable session")
+
 
 def main(spec_path, video, privacy="private"):
     sp = json.load(open(spec_path)); cid = sp["content_id"]
-    it = next(i for i in db.load()["items"] if i["content_id"] == cid)
+    pc.require_go_live(privacy == "public")
+    it = pc.item(cid)
     if it.get("youtube_video_id"):
-        print(json.dumps({"skipped": "already uploaded", "video_id": it["youtube_video_id"]})); return
+        vid = it["youtube_video_id"]
+        if privacy == "public" and it.get("youtube_status") != "PUBLISHED":
+            tok = retry(token, "token")
+            body = json.dumps({"id": vid, "status": status_body("public", sp)}).encode()
+            retry(lambda: http(urllib.request.Request(f"{API}/youtube/v3/videos?part=status", data=body, method="PUT",
+                  headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"})), "videos.update")
+            pc.record(cid, "youtube", vid, f"https://youtube.com/shorts/{vid}", "PUBLISHED")
+            print(json.dumps({"video_id": vid, "switched_to": "public"})); return
+        print(json.dumps({"skipped": "already uploaded", "video_id": vid})); return
+    pc.check_marker(cid, "youtube")
     meta = {"snippet": {"title": sp["yt_title"], "description": sp["yt_description"], "categoryId": "25",
                         "tags": [h.lstrip("#") for h in sp["hashtags"]], "defaultLanguage": "en"},
-            "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
-                       "containsSyntheticMedia": bool(sp.get("ai_disclosure", True))}}
+            "status": status_body(privacy, sp)}
     size = os.path.getsize(video)
-    for attempt in range(4):
-        try:
-            tok = token()
-            req = urllib.request.Request("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
-                data=json.dumps(meta).encode(), method="POST", headers={"Authorization": f"Bearer {tok}",
-                "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4",
-                "X-Upload-Content-Length": str(size)})
-            loc = urllib.request.urlopen(req, timeout=60).headers["Location"]
-            up = urllib.request.Request(loc, data=open(video, "rb").read(), method="PUT",
-                headers={"Authorization": f"Bearer {tok}", "Content-Type": "video/mp4"})
-            res = json.load(urllib.request.urlopen(up, timeout=600))
-            vid = res["id"]
-            print(json.dumps({"video_id": vid, "url": f"https://youtube.com/shorts/{vid}", "privacy": privacy}))
-            return
-        except Exception as e:  # transient errors: exponential backoff
-            print(f"attempt {attempt+1} failed: {type(e).__name__}: {str(e)[:200]}", file=sys.stderr)
-            time.sleep(2 ** attempt * 15)
-    sys.exit(1)
+    try:
+        tok = retry(token, "token")
+        init = urllib.request.Request(f"{API}/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+            data=json.dumps(meta).encode(), method="POST", headers={"Authorization": f"Bearer {tok}",
+            "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4",
+            "X-Upload-Content-Length": str(size)})
+        loc = retry(lambda: http(init).headers["Location"], "start session")  # no video exists yet
+    except Exception as e:
+        pc.fail(cid, "youtube", f"{type(e).__name__}: {e}"); print(json.dumps({"failed": str(e)[:200]})); sys.exit(1)
+    pc.set_fields(cid, youtube_status="UPLOADING")  # crash marker
+    try:
+        res = upload(loc, video, size, tok)
+    except Exception as e:
+        # leave UPLOADING: we cannot be sure YouTube has no copy, so a human checks before any retry
+        pc.set_fields(cid, error_message=f"youtube transfer: {type(e).__name__}: {str(e)[:200]}")
+        print(json.dumps({"failed": str(e)[:200], "marker": "UPLOADING"})); sys.exit(1)
+    vid = res["id"]
+    pc.record(cid, "youtube", vid, f"https://youtube.com/shorts/{vid}", "PUBLISHED" if privacy == "public" else privacy.upper())
+    print(json.dumps({"video_id": vid, "url": f"https://youtube.com/shorts/{vid}", "privacy": privacy}))
+
 
 if __name__ == "__main__":
     pv = sys.argv[sys.argv.index("--privacy") + 1] if "--privacy" in sys.argv else "private"
-    main(sys.argv[1], sys.argv[2], pv)
+    pc.run(lambda: main(sys.argv[1], sys.argv[2], pv))

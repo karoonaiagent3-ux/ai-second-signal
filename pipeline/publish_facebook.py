@@ -1,46 +1,85 @@
 #!/usr/bin/env python3
-"""Publish one rendered clip as a Facebook Page Reel (Graph API v25.0, 3-step flow).
+"""Agent 11: publish one rendered clip as a Facebook Page Reel (Graph API v25.0, 3-step flow).
 Env: FB_PAGE_ID, FB_PAGE_TOKEN (GitHub Actions secrets - never logged).
 Usage: publish_facebook.py spec.json video.mp4 [--draft]
---draft uploads without publishing (video_state=DRAFT) for permission tests."""
-import json, os, sys, time, urllib.parse, urllib.request
+--draft uploads without publishing (video_state=DRAFT) for the permission test.
+Safety: publishing needs go_live=true; each step is retried on its own, and once the
+finish step has succeeded the ID is saved and nothing is uploaded again. Prints JSON."""
+import json, os, sys, time, urllib.error, urllib.parse, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-import db
-G = "https://graph.facebook.com/v25.0"
+import publish_common as pc
 
-def post(url, params=None, data=None, headers=None):
+G = "https://graph.facebook.com/v25.0"
+SLEEP = time.sleep
+
+
+def http(req, timeout=60):  # single network entry point (tests replace it)
+    return urllib.request.urlopen(req, timeout=timeout)
+
+
+def post(url, params=None, data=None, headers=None, timeout=600):
     q = ("?" + urllib.parse.urlencode(params)) if params else ""
-    req = urllib.request.Request(url + q, data=data if data is not None else b"", method="POST", headers=headers or {})
-    return json.load(urllib.request.urlopen(req, timeout=600))
+    return json.load(http(urllib.request.Request(url + q, data=data if data is not None else b"", method="POST",
+                                                 headers=headers or {}), timeout))
+
+
+def retry(fn, what, tries=4):
+    for a in range(tries):
+        try:
+            return fn()
+        except urllib.error.HTTPError as e:
+            if e.code in (400, 401, 403, 404):
+                raise
+            err = e
+        except Exception as e:
+            err = e
+        print(f"{what} attempt {a+1} failed: {type(err).__name__}: {str(err)[:200]}", file=sys.stderr)
+        if a < tries - 1:
+            SLEEP(2 ** a * 15)
+    raise err
+
 
 def main(spec_path, video, draft=False):
     sp = json.load(open(spec_path)); cid = sp["content_id"]
-    it = next(i for i in db.load()["items"] if i["content_id"] == cid)
-    if it.get("facebook_post_id"):
+    pc.require_go_live(not draft)
+    it = pc.item(cid)
+    if it.get("facebook_post_id") and not (it.get("facebook_status") == "DRAFT" and not draft):
         print(json.dumps({"skipped": "already posted", "post_id": it["facebook_post_id"]})); return
+    pc.check_marker(cid, "facebook")
     page, tok = os.environ["FB_PAGE_ID"], os.environ["FB_PAGE_TOKEN"]
-    for attempt in range(4):
+    size = os.path.getsize(video)
+    try:
+        vid = retry(lambda: post(f"{G}/{page}/video_reels", {"upload_phase": "start", "access_token": tok})["video_id"], "start")
+        retry(lambda: post(f"https://rupload.facebook.com/video-upload/v25.0/{vid}", data=open(video, "rb").read(),
+              headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(size),
+                       "Content-Type": "application/octet-stream"}), "transfer")
+    except Exception as e:  # nothing is visible on the Page before the finish step
+        pc.fail(cid, "facebook", f"{type(e).__name__}: {e}"); print(json.dumps({"failed": str(e)[:200]})); sys.exit(1)
+    pc.set_fields(cid, facebook_status="UPLOADING")  # crash marker before the step that creates the post
+    try:
+        retry(lambda: post(f"{G}/{page}/video_reels", {"access_token": tok, "video_id": vid, "upload_phase": "finish",
+              "video_state": "DRAFT" if draft else "PUBLISHED", "description": sp["fb_caption"], "title": sp["fb_title"]}),
+              "finish")
+    except Exception as e:
+        pc.set_fields(cid, error_message=f"facebook finish: {type(e).__name__}: {str(e)[:200]}")
+        print(json.dumps({"failed": str(e)[:200], "marker": "UPLOADING"})); sys.exit(1)
+    url = f"https://www.facebook.com/reel/{vid}"
+    pc.record(cid, "facebook", vid, url, "DRAFT" if draft else "PUBLISHING")
+    st = {}
+    for _ in range(40):  # wait for processing; a failure here never re-uploads
         try:
-            vid = post(f"{G}/{page}/video_reels", {"upload_phase": "start", "access_token": tok})["video_id"]
-            size = os.path.getsize(video)
-            post(f"https://rupload.facebook.com/video-upload/v25.0/{vid}", data=open(video, "rb").read(),
-                 headers={"Authorization": f"OAuth {tok}", "offset": "0", "file_size": str(size),
-                          "Content-Type": "application/octet-stream"})
-            post(f"{G}/{page}/video_reels", {"access_token": tok, "video_id": vid, "upload_phase": "finish",
-                 "video_state": "DRAFT" if draft else "PUBLISHED", "description": sp["fb_caption"], "title": sp["fb_title"]})
-            for _ in range(40):  # wait for processing/publishing
-                st = json.load(urllib.request.urlopen(f"{G}/{vid}?fields=status&access_token={tok}", timeout=60))["status"]
-                if st.get("video_status") in ("ready", "published") or st.get("publishing_phase", {}).get("status") == "complete":
-                    break
-                if st.get("video_status") == "error":
-                    raise RuntimeError(json.dumps(st)[:300])
-                time.sleep(15)
-            print(json.dumps({"video_id": vid, "url": f"https://www.facebook.com/reel/{vid}", "draft": draft, "status": st}))
-            return
+            st = json.load(http(urllib.request.Request(f"{G}/{vid}?fields=status&access_token={tok}")))["status"]
         except Exception as e:
-            print(f"attempt {attempt+1} failed: {type(e).__name__}: {str(e)[:200]}", file=sys.stderr)
-            time.sleep(2 ** attempt * 15)
-    sys.exit(1)
+            print(f"status check failed: {type(e).__name__}", file=sys.stderr); SLEEP(15); continue
+        if st.get("video_status") == "error":
+            pc.fail(cid, "facebook", json.dumps(st)[:300]); print(json.dumps({"post_id": vid, "error": st})); sys.exit(1)
+        if st.get("video_status") in ("ready", "published") or st.get("publishing_phase", {}).get("status") == "complete":
+            break
+        SLEEP(15)
+    if not draft:
+        pc.record(cid, "facebook", vid, url, "PUBLISHED")
+    print(json.dumps({"post_id": vid, "url": url, "draft": draft, "status": st}))
+
 
 if __name__ == "__main__":
-    main(sys.argv[1], sys.argv[2], "--draft" in sys.argv)
+    pc.run(lambda: main(sys.argv[1], sys.argv[2], "--draft" in sys.argv))
