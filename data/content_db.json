@@ -479,7 +479,7 @@
         "storytelling": 8,
         "actionable": 7
       },
-      "workflow_status": "PRODUCTION",
+      "workflow_status": "QC",
       "research_status": "DONE",
       "fact_check_status": "VERIFIED",
       "script_status": "DONE",
@@ -487,9 +487,9 @@
       "presenter_version": "D-center-v3",
       "voice_version": "kokoro-v1.0/am_michael",
       "asset_license_status": "CLEARED",
-      "render_status": "NOT_STARTED",
+      "render_status": "DONE",
       "editorial_qc_status": "PASSED (every claim matched to evidence; attributed; headlines/quotes verbatim; no URLs in captions)",
-      "technical_qc_status": "NOT_STARTED",
+      "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
       "approval_status": "NOT_STARTED",
       "youtube_status": "NOT_STARTED",
@@ -504,8 +504,8 @@
       "evidence_file": "data/evidence/AS2-20261215-001.json",
       "event_date": "2026-12-08",
       "discovered_at": "2026-12-14T22:44:31+00:00",
-      "last_updated": "2026-12-14T22:46:35+00:00",
-      "rev": 4
+      "last_updated": "2026-12-14T22:50:47+00:00",
+      "rev": 5
     },
     {
       "content_id": "AS2-20261215-002",
@@ -521,7 +521,7 @@
         "storytelling": 9,
         "actionable": 9
       },
-      "workflow_status": "PRODUCTION",
+      "workflow_status": "QC",
       "research_status": "DONE",
       "fact_check_status": "VERIFIED",
       "script_status": "DONE",
@@ -529,9 +529,9 @@
       "presenter_version": "A-center-v3",
       "voice_version": "kokoro-v1.0/am_michael",
       "asset_license_status": "CLEARED",
-      "render_status": "NOT_STARTED",
+      "render_status": "DONE",
       "editorial_qc_status": "PASSED (every claim matched to evidence; attributed; headlines/quotes verbatim; no URLs in captions)",
-      "technical_qc_status": "NOT_STARTED",
+      "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
       "approval_status": "NOT_STARTED",
       "youtube_status": "NOT_STARTED",
@@ -546,8 +546,8 @@
       "evidence_file": "data/evidence/AS2-20261215-002.json",
       "event_date": "2026-12-07/2026-12-09",
       "discovered_at": "2026-12-14T22:44:31+00:00",
-      "last_updated": "2026-12-14T22:46:35+00:00",
-      "rev": 4
+      "last_updated": "2026-12-14T22:53:51+00:00",
+      "rev": 5
     },
     {
       "content_id": "AS2-20261215-003",
@@ -563,7 +563,7 @@
         "storytelling": 9,
         "actionable": 4
       },
-      "workflow_status": "PRODUCTION",
+      "workflow_status": "QC",
       "research_status": "DONE",
       "fact_check_status": "VERIFIED",
       "script_status": "DONE",
@@ -571,9 +571,9 @@
       "presenter_version": "B-center-v3",
       "voice_version": "kokoro-v1.0/am_michael",
       "asset_license_status": "CLEARED",
-      "render_status": "NOT_STARTED",
+      "render_status": "DONE",
       "editorial_qc_status": "PASSED (every claim matched to evidence; attributed; headlines/quotes verbatim; no URLs in captions)",
-      "technical_qc_status": "NOT_STARTED",
+      "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
       "approval_status": "NOT_STARTED",
       "youtube_status": "NOT_STARTED",
@@ -588,8 +588,8 @@
       "evidence_file": "data/evidence/AS2-20261215-003.json",
       "event_date": "2026-12-09",
       "discovered_at": "2026-12-14T22:44:31+00:00",
-      "last_updated": "2026-12-14T22:46:35+00:00",
-      "rev": 4
+      "last_updated": "2026-12-14T22:57:26+00:00",
+      "rev": 5
     },
     {
       "content_id": "AS2-20261215-004",

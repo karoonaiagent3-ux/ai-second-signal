@@ -138,3 +138,6 @@
 {"ts": "2026-12-14T22:46:35+00:00", "event": "status_scripting", "content_id": "AS2-20261215-003", "agent": "05-script", "detail": null}
 {"ts": "2026-12-14T22:46:35+00:00", "event": "status_production", "content_id": "AS2-20261215-003", "agent": "06-editorial", "detail": null}
 {"ts": "2026-12-14T22:46:35+00:00", "event": "fields_updated", "content_id": "AS2-20261214-006", "agent": "03-fact-check", "detail": "error_message"}
+{"ts": "2026-12-14T22:50:47+00:00", "event": "status_qc", "content_id": "AS2-20261215-001", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-14T22:53:51+00:00", "event": "status_qc", "content_id": "AS2-20261215-002", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-14T22:57:26+00:00", "event": "status_qc", "content_id": "AS2-20261215-003", "agent": "09-technical-qc", "detail": null}
