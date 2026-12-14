@@ -98,14 +98,25 @@
     "sub_key": "you"
    },
    {
-    "type": "iconpop",
+    "type": "headlines",
     "line": 2,
     "until": "it",
-    "icon": "robot",
-    "effect": "pulse",
-    "label": "GPT-6.3 ASTRA",
-    "sub": "RELEASED DEC 11, 2026",
-    "key": "openai"
+    "items": [
+     {
+      "outlet": "VENTUREBEAT",
+      "date": "DECEMBER 11, 2026",
+      "headline": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode",
+      "hl": "native audio-video perception",
+      "key": "december"
+     },
+     {
+      "outlet": "THE NEW STACK",
+      "date": "DECEMBER 11, 2026",
+      "headline": "OpenAI's new GPT-6.3 Astra can code for a day straight",
+      "hl": "code for a day straight",
+      "key": "released"
+     }
+    ]
    },
    {
     "type": "iconcards",
@@ -128,9 +139,21 @@
     ]
    },
    {
+    "type": "notice",
+    "line": 3,
+    "until": "rated",
+    "outlet": "OPENAI · PREPAREDNESS FRAMEWORK",
+    "date": "DECEMBER 11, 2026",
+    "title": "Introducing GPT-6.3 Astra",
+    "quote": "Critical for cybersecurity and High for both biological and chemical capabilities",
+    "highlight": "Critical for cybersecurity",
+    "key": "framework",
+    "stamp": "SOURCE"
+   },
+   {
     "type": "gauge",
     "line": 3,
-    "at": "under",
+    "at": "rated",
     "label": "CYBERSECURITY CAPABILITY",
     "value": "CRITICAL",
     "key": "critical"
@@ -174,6 +197,12 @@
     "visual": "mfa",
     "key": "signin",
     "from_right": true
+   },
+   {
+    "type": "ticker",
+    "line": 4,
+    "label": "OPENAI",
+    "text": "SAYS ITS TIGHTER SAFEGUARDS MAY SOMETIMES BLOCK LEGITIMATE WORK"
    }
   ]
  }

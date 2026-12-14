@@ -88,14 +88,25 @@
     "sub_key": "that"
    },
    {
-    "type": "dots",
+    "type": "headlines",
     "line": 2,
     "until": "at",
-    "total": 50,
-    "lit": 17,
-    "plus": true,
-    "label": "STATES TARGETED · AP",
-    "key": "official"
+    "items": [
+     {
+      "outlet": "SECURITYWEEK · AP",
+      "date": "DECEMBER 10, 2026",
+      "headline": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+      "hl": "17 States’ Unemployment Systems",
+      "key": "official"
+     },
+     {
+      "outlet": "FORBES",
+      "date": "DECEMBER 10, 2026",
+      "headline": "Cyberattacks Target Unemployment Systems Across At Least 17 States, Forcing Several Offline",
+      "hl": "Forcing Several Offline",
+      "key": "associated"
+     }
+    ]
    },
    {
     "type": "terminal",
@@ -113,6 +124,20 @@
     ]
    },
    {
+    "type": "headlines",
+    "line": 3,
+    "until": "investigating",
+    "items": [
+     {
+      "outlet": "ABC7 · AP",
+      "date": "DECEMBER 10, 2026",
+      "headline": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+      "hl": "unemployment claims",
+      "key": "labor"
+     }
+    ]
+   },
+   {
     "type": "iconpop",
     "line": 3,
     "icon": "robot",
@@ -120,29 +145,20 @@
     "label": "AI-ASSISTED ATTACK",
     "sub": "UNDER INVESTIGATION · DOL OIG",
     "key": "aiassisted",
-    "color": "bad"
+    "color": "bad",
+    "at": "investigating"
    },
    {
-    "type": "iconcards",
+    "type": "headlines",
     "line": 4,
     "until": "about",
-    "title": "ACCESSED",
-    "tag": "EXPOSED",
     "items": [
      {
-      "icon": "user",
-      "text": "NAMES",
-      "key": "names"
-     },
-     {
-      "icon": "money",
-      "text": "WAGES",
-      "key": "wages"
-     },
-     {
-      "icon": "key",
-      "text": "PARTIAL SSNs",
-      "key": "partial"
+      "outlet": "WYFF4",
+      "date": "DECEMBER 11, 2026",
+      "headline": "Cyberattack exposed data on about 2,400 South Carolina workers, agency says",
+      "hl": "about 2,400 South Carolina workers",
+      "key": "south"
      }
     ]
    },
@@ -173,6 +189,12 @@
     "visual": "shield",
     "key": "official",
     "from_right": true
+   },
+   {
+    "type": "ticker",
+    "line": 3,
+    "label": "DOL OIG",
+    "text": "INVESTIGATING AN AI-ASSISTED CYBERATTACK ON STATE UNEMPLOYMENT SYSTEMS"
    }
   ]
  }

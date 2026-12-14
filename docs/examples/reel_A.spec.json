@@ -86,15 +86,30 @@
     "sub_key": "that"
    },
    {
-    "type": "clipping",
+    "type": "headlines",
     "line": 2,
     "until": "romance",
-    "outlet": "GOOGLE · SAFETY &amp; SECURITY BLOG",
-    "date": "DECEMBER 10, 2026",
-    "headline": "Our latest fraud and scams advisory",
-    "quote": "scammers now use real-time face-swapping and voice-cloning software",
-    "highlight": "face-swapping and voice-cloning",
-    "key": "google"
+    "items": [
+     {
+      "outlet": "GOOGLE BLOG",
+      "date": "DECEMBER 10, 2026",
+      "headline": "Our latest fraud and scams advisory",
+      "key": "december"
+     },
+     {
+      "outlet": "LET'S DATA SCIENCE",
+      "date": "DECEMBER 11, 2026",
+      "headline": "Google details five scam trends, including AI romance deepfakes",
+      "hl": "AI romance deepfakes",
+      "key": "advisory"
+     },
+     {
+      "outlet": "PPC LAND",
+      "date": "DECEMBER 12, 2026",
+      "headline": "The helpline was fake, the .edu page was real: Google's scams advisory",
+      "key": "google"
+     }
+    ]
    },
    {
     "type": "iconpop",
@@ -181,6 +196,12 @@
     "visual": "otp",
     "key": "passcode",
     "from_right": true
+   },
+   {
+    "type": "ticker",
+    "line": 4,
+    "label": "GOOGLE ADVISORY",
+    "text": "SCAMMERS USE REAL-TIME FACE SWAPS AND VOICE CLONING TO PASS VIDEO-CALL CHECKS"
    }
   ]
  }

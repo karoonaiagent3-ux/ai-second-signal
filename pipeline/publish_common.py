@@ -27,9 +27,22 @@ def item(cid):
     return next(i for i in db.load()["items"] if i["content_id"] == cid)
 
 
-def require_go_live(public):
-    if public and not go_live():
+def cfg():
+    return json.load(open(os.path.join(ROOT, "config/editorial.json")))
+
+
+def require_go_live(public, cid=None):
+    """Public (or scheduled-public) posts need go_live AND, when approval_required, the owner's
+    per-clip approval recorded by contentq.py approve (from the owner's email reply)."""
+    if not public:
+        return
+    if not go_live():
         raise Refused("go_live is false in config/editorial.json: public publishing needs the owner's Go-Live approval")
+    if cid and cfg().get("approval_required", False):
+        st = str(item(cid).get("approval_status") or "")
+        if not st.startswith("APPROVED"):
+            raise Refused(f"{cid}: approval_status is '{st or 'NOT_STARTED'}'. The owner must approve this clip "
+                          "by email before it can be public or scheduled")
 
 
 def check_marker(cid, platform):

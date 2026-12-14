@@ -86,12 +86,15 @@
     "sub_key": "you"
    },
    {
-    "type": "rule",
+    "type": "notice",
     "line": 2,
-    "kicker": "FTC",
-    "title": "THE CODE IS ONLY FOR YOU",
-    "visual": "otp",
-    "key": "account"
+    "outlet": "FTC · CONSUMER ADVICE",
+    "date": "MARCH 7, 2024",
+    "title": "What's a verification code and why would someone ask me for it?",
+    "quote": "Never give your verification code to someone else.",
+    "highlight": "Never give your verification code",
+    "key": "only",
+    "stamp": "FTC"
    },
    {
     "type": "iconcards",
@@ -124,13 +127,15 @@
     "stamp_key": "take"
    },
    {
-    "type": "iconpop",
+    "type": "notice",
     "line": 5,
-    "icon": "warn",
-    "effect": "shake",
-    "label": "ASKS FOR CODE = SCAMMER",
+    "outlet": "FTC · CONSUMER ALERT",
+    "date": "OCTOBER 29, 2021",
+    "title": "The Google Voice scam: How this verification code scam works and how to avoid it",
+    "quote": "That's a scam, every time.",
+    "highlight": "a scam, every time",
     "key": "scammer",
-    "color": "bad"
+    "stamp": "FTC"
    },
    {
     "type": "rule",
@@ -150,6 +155,12 @@
     "visual": "call",
     "key": "call",
     "from_right": true
+   },
+   {
+    "type": "ticker",
+    "line": 3,
+    "label": "FTC",
+    "text": "SCAMMERS POSE AS YOUR BANK OR AS A BUYER ONLINE TO GET YOUR CODE"
    }
   ]
  }

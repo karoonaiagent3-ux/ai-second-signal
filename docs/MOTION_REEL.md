@@ -28,6 +28,9 @@ renders any spec that has a `"reel"` block. Specs without it still use `render_v
 | gauge | rating level | label, levels, value, key, at |
 | dots | N of total (e.g. US states) | total, lit, plus, label, key |
 | quote | verbatim quote only | who, text, highlight, at |
+| headlines | 1–3 real headlines (verbatim) dropping onto a pile, highlighter | items[{outlet,date,headline,hl,key}], stamp |
+| notice | official advisory page (gov/company), verbatim quote | outlet, date, title, quote, highlight, key, stamp |
+| ticker | breaking band above captions, our own words + source label | label, text |
 
 Icons: app screen money link lock shield bank phone call warn robot mail key user update code globe heart eye hangup.
 
@@ -35,6 +38,7 @@ Icons: app screen money link lock shield bank phone call warn robot mail key use
 - Rotate designs A–D across the day's 3 clips (never two of the same design on one day).
 - Each clip uses at least 5 scene types; never reuse the exact scene-type order of any of the previous 3 published clips.
 - Choose scenes that fit the facts; never invent numbers, quotes or headlines. Quotes and clippings must match the evidence word for word.
+- At least 2 news inserts per clip (headlines / notice / clipping / ticker).
 - Duration 20–60 s (aim 28–45 s).
 
 Examples: docs/examples/reel_A..D.spec.json.

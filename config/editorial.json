@@ -70,5 +70,17 @@
  "go_live": true,
  "go_live_note": "Owner approved Go-Live on 2026-12-14 17:07 Bangkok (decision card in project thread).",
  "caption_rule": "Owner rule 2026-12-14: no URLs, no source list, no reference credits in YouTube descriptions or Facebook captions. Keep the AI-generated disclosure line and hashtags. Sources stay in data/evidence and the content DB only.",
- "channels_note": "Channel URLs are for the bios/About sections only. Do NOT put them (or any URL) in yt_description or fb_caption: see caption_rule."
+ "channels_note": "Channel URLs are for the bios/About sections only. Do NOT put them (or any URL) in yt_description or fb_caption: see caption_rule.",
+ "approval_required": true,
+ "approval": {
+  "email_to": "slowpaceloudmouth@gmail.com",
+  "email_at": "14:30 Asia/Bangkok",
+  "slots": [
+   "18:30",
+   "19:15",
+   "20:00"
+  ],
+  "tz": "Asia/Bangkok",
+  "rule": "Owner rule 2026-12-14: every clip needs the owner's email reply before it can be public. Reply words: 'อนุมัติทั้งหมด' (all), 'อนุมัติ 1 3' (some), 'ไม่อนุมัติ 2' (reject). No reply = nothing is posted that day."
+ }
 }

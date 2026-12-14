@@ -18,11 +18,11 @@ def http_err(code, headers=None):
     return urllib.error.HTTPError("u", code, "x", headers or {}, io.BytesIO(b"{}"))
 
 
-def setup(go_live=False):
+def setup(go_live=False, approval=False):
     d = tempfile.mkdtemp()
     os.makedirs(f"{d}/data"); os.makedirs(f"{d}/config")
     db.DB, db.LOG = f"{d}/data/content_db.json", f"{d}/data/activity_log.jsonl"
-    json.dump({"go_live": go_live}, open(f"{d}/config/editorial.json", "w")); pc.ROOT = d
+    json.dump({"go_live": go_live, "approval_required": approval}, open(f"{d}/config/editorial.json", "w")); pc.ROOT = d
     it = db.add({"topic": "Test story", "primary_url": "https://example.org/a", "fact_check_status": "VERIFIED"}, "t")
     for s in ["RESEARCHING", "VERIFIED", "SCRIPTING", "PRODUCTION", "QC"]:
         it = db.transition(it["content_id"], s, it["rev"], "t")
@@ -138,6 +138,27 @@ def test_db_rules():
     for _ in range(4): it = db.transition(cid, "RETRYING", it["rev"], "t")
     assert it["workflow_status"] == "FAILED" and it["retry_count"] == 4           # retry limit 3
 
+
+
+def test_approval_required_blocks_public_and_schedule_until_owner_approves():
+    d, cid = setup(go_live=True, approval=True)
+    yt.http, seen = fake_yt([]); fb.http, seen2 = fake_yt([])
+    assert run(lambda: yt.main(f"{d}/spec.json", f"{d}/v.mp4", "public")) == 3
+    assert run(lambda: yt.main(f"{d}/spec.json", f"{d}/v.mp4", "private", "2099-01-01T18:30:00+07:00")) == 3
+    assert run(lambda: fb.main(f"{d}/spec.json", f"{d}/v.mp4", False, "2099-01-01T18:30:00+07:00")) == 3
+    assert seen == [] and seen2 == []
+    # private preview upload is still allowed before approval
+    yt.http, _ = fake_yt([Resp({"access_token": "t"}), Resp({}, {"Location": "https://up/s"}), Resp({"id": "V"})])
+    assert run(lambda: yt.main(f"{d}/spec.json", f"{d}/v.mp4", "private")) == 0
+    it = pc.item(cid); db.transition_fields(cid, it["rev"], "owner-email", approval_status="APPROVED test")
+    yt.http, seen = fake_yt([Resp({"access_token": "t"}), Resp({"id": "V"})])
+    assert run(lambda: yt.main(f"{d}/spec.json", f"{d}/v.mp4", "private", "2099-01-01T18:30:00+07:00")) == 0
+    assert seen[-1][0] == "PUT" and pc.item(cid)["youtube_status"] == "SCHEDULED"   # same video, no re-upload
+    fb.http, seen = fake_yt([Resp({"video_id": "R"}), Resp({}), Resp({}), Resp({"status": {"video_status": "ready"}})])
+    assert run(lambda: fb.main(f"{d}/spec.json", f"{d}/v.mp4", False, "2099-01-01T18:30:00+07:00")) == 0
+    it = pc.item(cid); assert it["facebook_status"] == "SCHEDULED" and it["scheduled_at"].startswith("2099")
+    fb.http, seen = fake_yt([])  # second run never re-posts
+    assert run(lambda: fb.main(f"{d}/spec.json", f"{d}/v.mp4", False, "2099-01-01T18:30:00+07:00")) == 0 and seen == []
 
 if __name__ == "__main__":
     fails = 0

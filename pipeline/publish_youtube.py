@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Agent 11: upload one rendered clip to YouTube (Data API v3, resumable upload).
 Env: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (GitHub Actions secrets - never logged).
-Usage: publish_youtube.py spec.json video.mp4 [--privacy private|unlisted|public]
+Usage: publish_youtube.py spec.json video.mp4 [--privacy private|unlisted|public] [--schedule 2026-12-15T18:30:00+07:00]
 Safety: public needs go_live=true; no second upload if the DB has an ID or an interrupted
 upload marker; an interrupted transfer is resumed on the same upload session, never restarted
 as a new video. A clip uploaded privately for the test is switched to public on Go-Live
@@ -24,9 +24,12 @@ def token():
     return json.load(http(urllib.request.Request("https://oauth2.googleapis.com/token", data)))["access_token"]
 
 
-def status_body(privacy, sp):
-    return {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
-            "containsSyntheticMedia": bool(sp.get("ai_disclosure", True))}
+def status_body(privacy, sp, publish_at=None):
+    b = {"privacyStatus": privacy, "selfDeclaredMadeForKids": False,
+         "containsSyntheticMedia": bool(sp.get("ai_disclosure", True))}
+    if publish_at:  # YouTube publishes it by itself at this time; the video must stay private until then
+        b["privacyStatus"] = "private"; b["publishAt"] = publish_at
+    return b
 
 
 def retry(fn, what, tries=4):
@@ -73,12 +76,20 @@ def upload(loc, path, size, tok):
     raise RuntimeError("transfer did not complete on the resumable session")
 
 
-def main(spec_path, video, privacy="private"):
+def main(spec_path, video, privacy="private", publish_at=None):
     sp = json.load(open(spec_path)); cid = sp["content_id"]
-    pc.require_go_live(privacy == "public")
+    pc.require_go_live(privacy == "public" or bool(publish_at), cid)
     it = pc.item(cid)
     if it.get("youtube_video_id"):
         vid = it["youtube_video_id"]
+        if publish_at and it.get("youtube_status") not in ("PUBLISHED", "SCHEDULED"):
+            tok = retry(token, "token")
+            body = json.dumps({"id": vid, "status": status_body("private", sp, publish_at)}).encode()
+            retry(lambda: http(urllib.request.Request(f"{API}/youtube/v3/videos?part=status", data=body, method="PUT",
+                  headers={"Authorization": f"Bearer {tok}", "Content-Type": "application/json"})), "videos.update")
+            pc.record(cid, "youtube", vid, f"https://youtube.com/shorts/{vid}", "SCHEDULED")
+            pc.set_fields(cid, scheduled_at=publish_at)
+            print(json.dumps({"video_id": vid, "scheduled": publish_at})); return
         if privacy == "public" and it.get("youtube_status") != "PUBLISHED":
             tok = retry(token, "token")
             body = json.dumps({"id": vid, "status": status_body("public", sp)}).encode()
@@ -90,7 +101,7 @@ def main(spec_path, video, privacy="private"):
     pc.check_marker(cid, "youtube")
     meta = {"snippet": {"title": sp["yt_title"], "description": sp["yt_description"], "categoryId": "25",
                         "tags": [h.lstrip("#") for h in sp["hashtags"]], "defaultLanguage": "en"},
-            "status": status_body(privacy, sp)}
+            "status": status_body(privacy, sp, publish_at)}
     size = os.path.getsize(video)
     try:
         tok = retry(token, "token")
@@ -109,10 +120,14 @@ def main(spec_path, video, privacy="private"):
         pc.set_fields(cid, error_message=f"youtube transfer: {type(e).__name__}: {str(e)[:200]}")
         print(json.dumps({"failed": str(e)[:200], "marker": "UPLOADING"})); sys.exit(1)
     vid = res["id"]
-    pc.record(cid, "youtube", vid, f"https://youtube.com/shorts/{vid}", "PUBLISHED" if privacy == "public" else privacy.upper())
-    print(json.dumps({"video_id": vid, "url": f"https://youtube.com/shorts/{vid}", "privacy": privacy}))
+    st = "SCHEDULED" if publish_at else ("PUBLISHED" if privacy == "public" else privacy.upper())
+    pc.record(cid, "youtube", vid, f"https://youtube.com/shorts/{vid}", st)
+    if publish_at:
+        pc.set_fields(cid, scheduled_at=publish_at)
+    print(json.dumps({"video_id": vid, "url": f"https://youtube.com/shorts/{vid}", "privacy": privacy, "scheduled": publish_at}))
 
 
 if __name__ == "__main__":
     pv = sys.argv[sys.argv.index("--privacy") + 1] if "--privacy" in sys.argv else "private"
-    pc.run(lambda: main(sys.argv[1], sys.argv[2], pv))
+    sch = sys.argv[sys.argv.index("--schedule") + 1] if "--schedule" in sys.argv else None
+    pc.run(lambda: main(sys.argv[1], sys.argv[2], pv, sch))

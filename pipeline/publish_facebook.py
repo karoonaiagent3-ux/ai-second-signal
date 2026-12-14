@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Agent 11: publish one rendered clip as a Facebook Page Reel (Graph API v25.0, 3-step flow).
 Env: FB_PAGE_ID, FB_PAGE_TOKEN (GitHub Actions secrets - never logged).
-Usage: publish_facebook.py spec.json video.mp4 [--draft]
+Usage: publish_facebook.py spec.json video.mp4 [--draft | --schedule 2026-12-15T18:30:00+07:00]
 --draft uploads without publishing (video_state=DRAFT) for the permission test.
 Safety: publishing needs go_live=true; each step is retried on its own, and once the
 finish step has succeeded the ID is saved and nothing is uploaded again. Prints JSON."""
@@ -39,10 +39,16 @@ def retry(fn, what, tries=4):
     raise err
 
 
-def main(spec_path, video, draft=False):
+def main(spec_path, video, draft=False, schedule=None):
     sp = json.load(open(spec_path)); cid = sp["content_id"]
-    pc.require_go_live(not draft)
+    pc.require_go_live(not draft, cid)
     it = pc.item(cid)
+    when = None
+    if schedule:
+        from datetime import datetime
+        when = int(datetime.fromisoformat(schedule).timestamp())
+        if when - time.time() < 12 * 60:
+            raise pc.Refused(f"{cid}: Facebook needs the scheduled time at least ~10 minutes ahead ({schedule})")
     if it.get("facebook_post_id") and not (it.get("facebook_status") == "DRAFT" and not draft):
         print(json.dumps({"skipped": "already posted", "post_id": it["facebook_post_id"]})); return
     pc.check_marker(cid, "facebook")
@@ -57,14 +63,19 @@ def main(spec_path, video, draft=False):
         pc.fail(cid, "facebook", f"{type(e).__name__}: {e}"); print(json.dumps({"failed": str(e)[:200]})); sys.exit(1)
     pc.set_fields(cid, facebook_status="UPLOADING")  # crash marker before the step that creates the post
     try:
-        retry(lambda: post(f"{G}/{page}/video_reels", {"access_token": tok, "video_id": vid, "upload_phase": "finish",
-              "video_state": "DRAFT" if draft else "PUBLISHED", "description": sp["fb_caption"], "title": sp["fb_title"]}),
-              "finish")
+        fin = {"access_token": tok, "video_id": vid, "upload_phase": "finish",
+               "video_state": "DRAFT" if draft else ("SCHEDULED" if when else "PUBLISHED"),
+               "description": sp["fb_caption"], "title": sp["fb_title"]}
+        if when:
+            fin["scheduled_publish_time"] = str(when)
+        retry(lambda: post(f"{G}/{page}/video_reels", fin), "finish")
     except Exception as e:
         pc.set_fields(cid, error_message=f"facebook finish: {type(e).__name__}: {str(e)[:200]}")
         print(json.dumps({"failed": str(e)[:200], "marker": "UPLOADING"})); sys.exit(1)
     url = f"https://www.facebook.com/reel/{vid}"
-    pc.record(cid, "facebook", vid, url, "DRAFT" if draft else "PUBLISHING")
+    pc.record(cid, "facebook", vid, url, "DRAFT" if draft else ("SCHEDULED" if when else "PUBLISHING"))
+    if when:
+        pc.set_fields(cid, scheduled_at=schedule)
     st = {}
     for _ in range(40):  # wait for processing; a failure here never re-uploads
         try:
@@ -73,13 +84,15 @@ def main(spec_path, video, draft=False):
             print(f"status check failed: {type(e).__name__}", file=sys.stderr); SLEEP(15); continue
         if st.get("video_status") == "error":
             pc.fail(cid, "facebook", json.dumps(st)[:300]); print(json.dumps({"post_id": vid, "error": st})); sys.exit(1)
-        if st.get("video_status") in ("ready", "published") or st.get("publishing_phase", {}).get("status") == "complete":
+        if st.get("video_status") in ("ready", "published") or st.get("publishing_phase", {}).get("status") == "complete" \
+                or (when and st.get("processing_phase", {}).get("status") == "complete"):
             break
         SLEEP(15)
-    if not draft:
+    if not draft and not when:
         pc.record(cid, "facebook", vid, url, "PUBLISHED")
-    print(json.dumps({"post_id": vid, "url": url, "draft": draft, "status": st}))
+    print(json.dumps({"post_id": vid, "url": url, "draft": draft, "scheduled": schedule, "status": st}))
 
 
 if __name__ == "__main__":
-    pc.run(lambda: main(sys.argv[1], sys.argv[2], "--draft" in sys.argv))
+    sch = sys.argv[sys.argv.index("--schedule") + 1] if "--schedule" in sys.argv else None
+    pc.run(lambda: main(sys.argv[1], sys.argv[2], "--draft" in sys.argv, sch))

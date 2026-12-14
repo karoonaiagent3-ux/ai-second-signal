@@ -27,6 +27,12 @@ elif cmd == "fail":
     db.transition(it["content_id"], "RETRYING", it["rev"], "07-production", error_message=f"{sys.argv[3]} failed")
 elif cmd == "status":
     print(item(sys.argv[2])["workflow_status"])
+elif cmd == "approve":  # owner approved this clip by email reply; note = message id / time
+    it = item(sys.argv[2]); note = " ".join(sys.argv[3:])[:120]
+    db.transition_fields(it["content_id"], it["rev"], "owner-email", approval_status=f"APPROVED {note}".strip())
+elif cmd == "reject":
+    it = item(sys.argv[2]); note = " ".join(sys.argv[3:])[:120]
+    db.transition_fields(it["content_id"], it["rev"], "owner-email", approval_status=f"REJECTED {note}".strip())
 elif cmd == "clear-upload":  # human-only: after checking the channel has no copy of this clip
     it = item(sys.argv[2]); plat = sys.argv[3]
     assert plat in ("youtube", "facebook") and it[f"{plat}_status"] == "UPLOADING", "no interrupted upload to clear"

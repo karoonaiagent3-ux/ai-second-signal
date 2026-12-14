@@ -371,6 +371,41 @@ SCN.quote = p => {
     q.innerHTML = ws.map((w, i) => `<span style="opacity:${i < n ? 1 : .15};color:${p.highlight && p.highlight.split(' ').includes(w.replace(/[^\w']/g, '')) ? SK.acc : '#fff'}">${w}</span>`).join(' '); };
 };
 
+
+const clipCard = (it, w = 820) => `<div class="card serif" style="width:${w}px;padding:40px 48px 46px;background:#f4efe2;border-radius:4px;box-shadow:0 24px 60px rgba(0,0,0,.5)">
+    <div class="mono" style="font-size:26px;letter-spacing:.06em;color:#111">${it.outlet}</div><div style="border-top:5px solid #111;border-bottom:1.5px solid #111;height:10px;margin:12px 0 10px"></div>
+    <div class="mono" style="font-size:22px;color:#666">${it.date}</div>
+    <div style="font-weight:700;font-size:${it.headline.length > 80 ? 50 : it.headline.length > 55 ? 56 : 64}px;line-height:1.08;margin-top:18px;color:#111">${it.hl ? it.headline.replace(it.hl, `<span class=hl style="background:linear-gradient(90deg,rgba(255,214,10,.9),rgba(255,214,10,.9)) no-repeat;background-size:0% 100%">${it.hl}</span>`) : it.headline}</div></div>`;
+SCN.headlines = p => { // 2-3 real headlines (verbatim) dropping onto a pile
+  const el = add(`<div class="abs" style="inset:0"></div>`);
+  const rot = [-5, 4, -2], offs = [[-30, 0], [40, 150], [0, 300]];
+  const cards = p.items.map((it, i) => { const c = add(`<div class="abs" style="left:${130 + offs[i][0]}px;top:${470 + offs[i][1]}px">${clipCard(it)}</div>`, el); return c; });
+  const ctr = add(`<div class="abs word" style="right:60px;top:${470 + 300 + 260}px;font-size:60px;color:#fff;background:${SK.bad};padding:10px 26px;border-radius:14px">${p.stamp || ''}</div>`, el);
+  return (t, o) => { S(el, {o});
+    p.items.forEach((it, i) => { const a = it.key ? kt(p, it.key) : L[p.line].start + i * .9, q = P(t, a, .45);
+      S(cards[i], {o: q > 0 ? 1 : 0, y: -900 * (1 - eo(q)) + (q >= 1 ? 0 : 0), r: rot[i] + 25 * (1 - eo(q)), s: 1 + .15 * (1 - eo(q))});
+      if (q > 0 && q < 1) shakeAt(t, a + .4, 6);
+      const h = cards[i].querySelector('.hl'); if (h) h.style.backgroundSize = 100 * eo(P(t, a + .5, .6)) + '% 100%'; });
+    const sk = p.stamp_key ? kt(p, p.stamp_key) : L[p.line].end - .6, sp = P(t, sk, .2); S(ctr, {o: p.stamp && sp > 0 ? 1 : 0, s: lerp(2, 1, eo(sp)), r: -8}); shakeAt(t, sk + .2, 10); };
+};
+SCN.notice = p => { // official advisory page (government / company), quote must be verbatim
+  const el = add(`<div class="abs" style="left:110px;top:470px;width:860px;background:#fff;color:#111;border-radius:10px;box-shadow:0 30px 80px rgba(0,0,0,.55);overflow:hidden">
+    <div style="background:#13294b;color:#fff;padding:22px 40px" class="mono"><span style="font-size:28px">${p.outlet}</span></div>
+    <div style="padding:34px 40px 50px"><div class="mono" style="font-size:22px;color:#666">${p.date}</div>
+    <div style="font-weight:800;font-size:${p.title.length > 50 ? 50 : 58}px;line-height:1.1;margin:16px 0 26px">${p.title}</div>
+    <div style="border-left:10px solid ${SK.c1};padding:10px 0 10px 26px;font-size:46px;line-height:1.25;font-weight:600">“${p.quote.replace(p.highlight || '§§', `<span class=hl style="background:linear-gradient(90deg,rgba(255,214,10,.9),rgba(255,214,10,.9)) no-repeat;background-size:0% 100%">${p.highlight}</span>`)}”</div></div>
+    <div class="abs word stamp" style="right:34px;top:20px;font-size:40px;color:#fff;border:5px solid #fff;border-radius:12px;padding:6px 18px;font-family:Inter">${p.stamp || 'OFFICIAL'}</div></div>`);
+  const hl = el.querySelector('.hl'), st = el.querySelector('.stamp');
+  return (t, o) => { const a = Math.max(L[p.line].start, kt(p, p.at)); S(el, {o, x: 0, y: 60 * (1 - eo(P(t, a, .5))), s: lerp(.85, 1, eo(P(t, a, .5))), r: 1.5 * Math.sin(t * .8)});
+    const h = kt(p, p.key); if (hl) hl.style.backgroundSize = 100 * eo(P(t, h, .7)) + '% 100%'; const sp = P(t, h + .5, .2); S(st, {s: sp > 0 ? lerp(1.8, 1, eo(sp)) : 1}); };
+};
+SCN.ticker = p => { // breaking band above the captions; our own words, labelled with the source
+  const el = add(`<div class="abs" style="left:0;top:1222px;width:1080px;height:84px;display:flex;overflow:hidden;background:#0b0b12ee;border-top:4px solid ${SK.bad};border-bottom:4px solid ${SK.bad}"></div>`);
+  const lab = add(`<div class="word" style="flex:none;background:${SK.bad};font-size:40px;padding:20px 26px;z-index:2">${p.label || 'BREAKING'}</div>`, el);
+  const run = add(`<div class="mono" style="white-space:nowrap;font-size:38px;padding:20px 0 0 30px;color:#fff">${(p.text + '   •   ').repeat(3)}</div>`, el);
+  return (t, o) => { S(el, {o, x: -1080 * (1 - eo(P(t, L[p.line].start, .4)))}); run.style.transform = `translateX(${-((t - L[p.line].start) * 160) % 2000}px)`; };
+};
+
 /* ================================================================== build scenes from spec */
 const scenes = (D.scenes || []).map(p => ({p, f: SCN[p.type](p)}));
 function sceneWin(p) {

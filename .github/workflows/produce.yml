@@ -8,8 +8,11 @@ on:
         description: "Content IDs to render (space separated). Empty = all specs not yet rendered"
         required: false
       publish:
-        description: "none | youtube-private | facebook-draft | live"
+        description: "none | stage (YouTube private preview) | schedule (needs slots + owner approval) | youtube-private | facebook-draft | live"
         default: "none"
+      slots:
+        description: "schedule mode: ID=ISO-time pairs, e.g. AS2-20261215-001=2026-12-15T18:30:00+07:00"
+        required: false
   push:
     paths: ["specs/**.json"]
 concurrency: { group: produce, cancel-in-progress: false }
@@ -71,11 +74,17 @@ jobs:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           MODE: ${{ github.event.inputs.publish }}
+          SLOTS: ${{ github.event.inputs.slots }}
         run: |
           for f in out/*.mp4; do id=$(basename $f .mp4)
             [ "$(python pipeline/contentq.py status $id)" = "QC" ] || continue
             rc=0
+            when=""; for pair in $SLOTS; do [ "${pair%%=*}" = "$id" ] && when="${pair#*=}"; done
             case "$MODE" in
+              stage) python pipeline/publish_youtube.py specs/$id.json $f --privacy private || rc=$? ;;
+              schedule) [ -n "$when" ] || continue
+                    python pipeline/publish_youtube.py specs/$id.json $f --schedule "$when" || rc=$?
+                    python pipeline/publish_facebook.py specs/$id.json $f --schedule "$when" || rc=$? ;;
               youtube-private) python pipeline/publish_youtube.py specs/$id.json $f --privacy private || rc=$? ;;
               facebook-draft)  python pipeline/publish_facebook.py specs/$id.json $f --draft || rc=$? ;;
               live) python pipeline/publish_youtube.py specs/$id.json $f --privacy public || rc=$?
