@@ -1,5 +1,12 @@
 # AI SECOND SIGNAL — automated AI news & digital-safety newsroom
 
+## Daily run: owner rules that override the scheduled prompt (read first)
+1. **Captions (14 Dec 2026):** `yt_description` and `fb_caption` contain NO URLs, NO source list, NO reference credits and NO channel links. Only: short text + "Presenter and narration are AI-generated." (YT) / "AI-generated presenter and narration." (FB) + hashtags. Copy the format of `specs/AS2-20261214-003.json`. Sources stay in the `sources` field, evidence files and the DB.
+2. **Evergreen backups:** if fewer than 3 fresh stories verify, use a ready `AS2-EG-NNN` clip first (see below). Keep at most 2-3 ready.
+3. **YouTube token:** the OAuth app is in Testing mode, so `YT_REFRESH_TOKEN` expires 7 days after the owner created it. On `invalid_grant`/401, tell the owner in the report to redo the OAuth Playground step. Never retry an item left in `UPLOADING`.
+4. Add `cover_hook` (short question or hook, 5-7 words) to every spec; the workflow makes `out/<id>.cover.png`.
+
+
 *Understand AI. Recognize the Risks. Stay Ahead.*
 
 Zero-cost pipeline: research and verification (Claude scheduled task), then render (GitHub Actions, open-source tools), then publish (official YouTube and Meta APIs).

@@ -69,5 +69,6 @@
  },
  "go_live": false,
  "go_live_note": "Set true only after the owner approves Go-Live once (Phase 07).",
- "caption_rule": "Owner rule 2026-12-14: no URLs, no source list, no reference credits in YouTube descriptions or Facebook captions. Keep the AI-generated disclosure line and hashtags. Sources stay in data/evidence and the content DB only."
+ "caption_rule": "Owner rule 2026-12-14: no URLs, no source list, no reference credits in YouTube descriptions or Facebook captions. Keep the AI-generated disclosure line and hashtags. Sources stay in data/evidence and the content DB only.",
+ "channels_note": "Channel URLs are for the bios/About sections only. Do NOT put them (or any URL) in yt_description or fb_caption: see caption_rule."
 }
