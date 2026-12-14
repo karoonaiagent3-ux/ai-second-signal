@@ -48,6 +48,7 @@ jobs:
             fi
             if python pipeline/qc_technical.py out/$id.mp4 > out/$id.qc.json; then
               python pipeline/contentq.py rendered $id out/$id.qc.json
+              python pipeline/cover.py specs/$id.json out/$id.cover.png || echo "cover failed for $id (clip still OK)"
             else
               python pipeline/contentq.py fail $id qc; cat out/$id.qc.json; BAD=1
             fi
