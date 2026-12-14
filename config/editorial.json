@@ -84,5 +84,16 @@
     "tz": "Asia/Bangkok",
     "rule": "Owner rule 2026-12-14: every clip needs the owner's email reply before it can be public. Reply words: 'อนุมัติทั้งหมด' (all), 'อนุมัติ 1 3' (some), 'ไม่อนุมัติ 2' (reject). No reply = nothing is posted that day."
   },
-  "tone_mix_rule": "Owner rule 14 Dec 2026: not only bad news. Every day at least 1 of 3 clips is positive (F/G/H: cool new AI tools or features, real use cases, real ways people earn with AI) and at most 2 are threat/safety. Never 2 days in a row of all-negative. H clips: only verified real examples (named person, company or official program, with the 1+2 source rule); no income promises, no 'get rich' claims, no investment, crypto or trading tips, no paid course or affiliate promotion; say results vary."
+  "tone_mix_rule": "Owner rule 14 Dec 2026: not only bad news. Alternate daily: days with an even number of days since 2026-12-15 (15, 17, 19 Dec...) = 2 positive (F/G/H: cool new AI tools or features, real use cases, real ways people earn with AI) + 1 caution (A/C threat/safety); odd days (16, 18, 20 Dec...) = 1 positive + 2 caution. H clips: only verified real examples (named person, company or official program, with the 1+2 source rule); no income promises, no 'get rich' claims, no investment, crypto or trading tips, no paid course or affiliate promotion; say results vary.",
+  "tone_mix_schedule": {
+    "start": "2026-12-15",
+    "even_days": {
+      "positive": 2,
+      "caution": 1
+    },
+    "odd_days": {
+      "positive": 1,
+      "caution": 2
+    }
+  }
 }
