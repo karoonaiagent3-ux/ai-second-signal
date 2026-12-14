@@ -99,7 +99,7 @@
         "storytelling": 9,
         "actionable": 10
       },
-      "workflow_status": "QC",
+      "workflow_status": "RETRYING",
       "research_status": "DONE",
       "fact_check_status": "VERIFIED",
       "script_status": "DONE",
@@ -119,13 +119,13 @@
       "facebook_post_id": null,
       "published_urls": [],
       "performance_metrics": {},
-      "error_message": null,
-      "retry_count": 0,
+      "error_message": "render failed",
+      "retry_count": 1,
       "evidence_file": "data/evidence/AS2-20261214-003.json",
       "event_date": "2026-12-10",
       "discovered_at": "2026-12-14T07:52:59+00:00",
-      "last_updated": "2026-12-14T08:28:02+00:00",
-      "rev": 5
+      "last_updated": "2026-12-14T08:30:00+00:00",
+      "rev": 6
     },
     {
       "content_id": "AS2-20261214-004",
