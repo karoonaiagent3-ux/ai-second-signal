@@ -262,7 +262,8 @@ def cmd_ytcheck():
         step = "channels"
         ch = json.load(urllib.request.urlopen(urllib.request.Request(
             "https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", headers={"Authorization": f"Bearer {r['access_token']}"}), timeout=60))
-        print(json.dumps({"channel": ch["items"][0]["snippet"]["title"]}, ensure_ascii=False))
+        title = ch["items"][0]["snippet"]["title"]
+        print(json.dumps({"channel": title, "is_brand_channel": title.lower() == "ai second signal"}, ensure_ascii=False))
     except urllib.error.HTTPError as e:
         body = e.read().decode()[:300]
         print(json.dumps({"failed_at": step, "code": e.code, "body": body}))

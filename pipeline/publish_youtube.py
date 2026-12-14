@@ -19,6 +19,27 @@ def http(req, timeout=60):  # single network entry point (tests replace it)
 
 
 def token():
+    tok = _token()
+    check_channel(tok)
+    return tok
+
+
+EXPECTED_CHANNEL = "AI SECOND SIGNAL"
+
+
+def check_channel(tok):
+    """Refuse to touch any channel but the brand channel (a token made with the wrong Google account would
+    otherwise upload to the owner's personal channel)."""
+    if os.environ.get("YT_TEST_MODE"):
+        return
+    r = json.load(urllib.request.urlopen(urllib.request.Request(
+        "https://www.googleapis.com/youtube/v3/channels?part=snippet&mine=true", headers={"Authorization": f"Bearer {tok}"}), timeout=30))
+    titles = [i["snippet"]["title"] for i in r.get("items", [])]
+    if EXPECTED_CHANNEL.lower() not in [t.lower() for t in titles]:
+        raise pc.Refused(f"YouTube token belongs to channel {titles}, not {EXPECTED_CHANNEL}: redo the token with the brand channel")
+
+
+def _token():
     data = urllib.parse.urlencode({"client_id": os.environ["YT_CLIENT_ID"], "client_secret": os.environ["YT_CLIENT_SECRET"],
                                    "refresh_token": os.environ["YT_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
     return json.load(http(urllib.request.Request("https://oauth2.googleapis.com/token", data)))["access_token"]
