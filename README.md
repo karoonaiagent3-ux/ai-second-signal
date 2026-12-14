@@ -12,7 +12,7 @@
    - Every clip needs at least 2 news inserts (`headlines`, `notice`, `clipping`, `ticker`) with headlines/quotes copied word for word from the evidence.
 1. **Captions (14 Dec 2026):** `yt_description` and `fb_caption` contain NO URLs, NO source list, NO reference credits and NO channel links. Only: short text + "Presenter and narration are AI-generated." (YT) / "AI-generated presenter and narration." (FB) + hashtags. Copy the format of `specs/AS2-20261214-003.json`. Sources stay in the `sources` field, evidence files and the DB.
 2. **Evergreen backups:** if fewer than 3 fresh stories verify, use a ready `AS2-EG-NNN` clip first (see below). Keep at most 2-3 ready.
-5. **Clip style (owner approved 14 Dec 2026): motion engine v5.** Every new spec must include a `"reel"` block and follow docs/MOTION_REEL.md
+5. **Clip style (owner approved 14 Dec 2026): motion engine v5 + news inserts (v6). Reference clips: docs/examples/reel_{A,B,C,D}.spec.json = owner-approved `motion_v6_news_{A..D}.mp4`.** Every new spec must include a `"reel"` block and follow docs/MOTION_REEL.md
    (hook line 0, open loop line 1, payoff, last line bridges back to line 0, `loop` true, 5+ scene types, rotate designs A-D,
    never repeat the scene order of the previous 3 clips). Clippings and quotes must match the evidence word for word; no news screenshots, logos or photos.
 3. **YouTube token:** the OAuth app is in Testing mode, so `YT_REFRESH_TOKEN` expires 7 days after the owner created it. On `invalid_grant`/401, tell the owner in the report to redo the OAuth Playground step. Never retry an item left in `UPLOADING`.
