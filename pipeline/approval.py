@@ -268,6 +268,13 @@ def cmd_ytcheck():
         print(json.dumps({"failed_at": step, "code": e.code, "body": body}))
 
 
+def cmd_gmailcheck():
+    try:
+        api_token(); print(json.dumps({"gmail_token_ok": True}))
+    except urllib.error.HTTPError as e:
+        print(json.dumps({"gmail_token_ok": False, "code": e.code, "body": e.read().decode()[:200]}))
+
+
 def cmd_test():
     """Sends a TEST email (no approval record, nothing can be scheduled from it), checks inbox read access
     and that the YouTube refresh token still works (read-only call)."""
@@ -295,4 +302,4 @@ if __name__ == "__main__":
     if c == "parse":
         print(parse(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 3))
     else:
-        {"send": cmd_send, "check": cmd_check, "confirm": cmd_confirm, "test": cmd_test, "ytcheck": cmd_ytcheck}[c]()
+        {"send": cmd_send, "check": cmd_check, "confirm": cmd_confirm, "test": cmd_test, "ytcheck": cmd_ytcheck, "gmailcheck": cmd_gmailcheck}[c]()
