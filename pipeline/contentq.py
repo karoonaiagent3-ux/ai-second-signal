@@ -15,8 +15,13 @@ if cmd == "pending":
                           if i["content_id"] in specs and i["workflow_status"] in ("PRODUCTION", "RETRYING"))))
 elif cmd == "rendered":
     it = item(sys.argv[2]); qc = json.load(open(sys.argv[3]))
-    db.transition(it["content_id"], "QC", it["rev"], "09-technical-qc", render_status="DONE",
-                  technical_qc_status="PASSED " + json.dumps(qc["checks"]))
+    fields = dict(render_status="DONE", technical_qc_status="PASSED " + json.dumps(qc["checks"]))
+    if it["workflow_status"] == "QC":  # re-render of an item already in QC: refresh fields only
+        db.transition_fields(it["content_id"], it["rev"], "09-technical-qc", **fields)
+    else:
+        if it["workflow_status"] == "RETRYING":
+            it = db.transition(it["content_id"], "PRODUCTION", it["rev"], "07-production", force=True)
+        db.transition(it["content_id"], "QC", it["rev"], "09-technical-qc", **fields)
 elif cmd == "fail":
     it = item(sys.argv[2])
     db.transition(it["content_id"], "RETRYING", it["rev"], "07-production", error_message=f"{sys.argv[3]} failed")

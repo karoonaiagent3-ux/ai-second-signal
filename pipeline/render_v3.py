@@ -14,14 +14,19 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def caption_groups(lines, segs, per=8):
-    out, i = [], 0
-    for ln in lines:
-        n = math.ceil(len(ln.split()) / 4)
-        ss = segs[i:i + n]; i += n
-        step = max(1, per // 4)
-        for j in range(0, len(ss), step):
-            g = ss[j:j + step]
-            out.append((g[0][0], g[-1][1], " ".join(x[2] for x in g)))
+    """Word-timed caption groups of <= per words that never cross a sentence end."""
+    words = []  # (start, end, word)
+    for s0, s1, txt in segs:
+        ws = txt.split(); tot = sum(len(w) + 1 for w in ws); t = s0
+        for w in ws:
+            d = (s1 - s0) * (len(w) + 1) / tot; words.append((t, t + d, w)); t += d
+    out, buf = [], []
+    for w in words:
+        buf.append(w)
+        if len(buf) >= per or w[2][-1] in ".?!":
+            out.append((buf[0][0], buf[-1][1], " ".join(x[2] for x in buf))); buf = []
+    if buf:
+        out.append((buf[0][0], buf[-1][1], " ".join(x[2] for x in buf)))
     return out
 
 

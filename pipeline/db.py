@@ -85,14 +85,14 @@ def add(item, agent="scout"):
     return rec
 
 
-def transition(content_id, new_status, rev, agent, **fields):
+def transition(content_id, new_status, rev, agent, force=False, **fields):
     db = load()
     it = next(i for i in db["items"] if i["content_id"] == content_id)
     if it["rev"] != rev:
         raise RuntimeError(f"conflict: {content_id} rev {it['rev']} != {rev}")
     cur = it["workflow_status"]
     if new_status in WORKFLOW:
-        if cur in WORKFLOW and WORKFLOW.index(new_status) != WORKFLOW.index(cur) + 1:
+        if not force and cur in WORKFLOW and WORKFLOW.index(new_status) != WORKFLOW.index(cur) + 1:
             raise ValueError(f"illegal transition {cur} -> {new_status}")
         if new_status == "SCRIPTING" and it["fact_check_status"] != "VERIFIED":
             raise ValueError("verification gate: only VERIFIED items may enter production")
@@ -106,6 +106,19 @@ def transition(content_id, new_status, rev, agent, **fields):
     it.update(workflow_status=new_status, last_updated=now(), rev=it["rev"] + 1)
     save(db)
     log(f"status_{new_status.lower()}", content_id, agent, fields.get("error_message"))
+    return it
+
+
+def transition_fields(content_id, rev, agent, **fields):
+    """Update fields without changing workflow status (same lock + log rules)."""
+    db = load()
+    it = next(i for i in db["items"] if i["content_id"] == content_id)
+    if it["rev"] != rev:
+        raise RuntimeError(f"conflict: {content_id} rev {it['rev']} != {rev}")
+    it.update({k: v for k, v in fields.items() if k in FIELDS})
+    it.update(last_updated=now(), rev=it["rev"] + 1)
+    save(db)
+    log("fields_updated", content_id, agent, ",".join(fields))
     return it
 
 

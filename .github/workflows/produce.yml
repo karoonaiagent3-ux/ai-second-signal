@@ -37,16 +37,21 @@ jobs:
         run: |
           mkdir -p out
           IDS="${{ github.event.inputs.ids }}"
-          [ -z "$IDS" ] && IDS=$(python pipeline/queue.py pending)
+          [ -z "$IDS" ] && IDS=$(python pipeline/contentq.py pending)
           echo "render: $IDS"
+          BAD=0
           for id in $IDS; do
-            python pipeline/render_v3.py specs/$id.json out/$id.mp4 || { python pipeline/queue.py fail $id render; continue; }
-            if python pipeline/qc_technical.py out/$id.mp4 > out/$id.qc.json; then
-              python pipeline/queue.py rendered $id out/$id.qc.json
-            else
-              python pipeline/queue.py fail $id qc; cat out/$id.qc.json
+            if ! python pipeline/render_v3.py specs/$id.json out/$id.mp4; then
+              python pipeline/contentq.py fail $id render; BAD=1; continue
             fi
+            if python pipeline/qc_technical.py out/$id.mp4 > out/$id.qc.json; then
+              python pipeline/contentq.py rendered $id out/$id.qc.json
+            else
+              python pipeline/contentq.py fail $id qc; cat out/$id.qc.json; BAD=1
+            fi
+            cat out/$id.qc.json
           done
+          echo "BAD=$BAD" >> $GITHUB_ENV
       - uses: actions/upload-artifact@v4
         with: { name: videos, path: out/, retention-days: 14 }
       - name: Publish (only when requested and secrets exist)
@@ -60,7 +65,7 @@ jobs:
           MODE: ${{ github.event.inputs.publish }}
         run: |
           for f in out/*.mp4; do id=$(basename $f .mp4)
-            [ "$(python pipeline/queue.py status $id)" = "QC" ] || continue
+            [ "$(python pipeline/contentq.py status $id)" = "QC" ] || continue
             case "$MODE" in
               youtube-private) python pipeline/publish_youtube.py specs/$id.json $f --privacy private ;;
               facebook-draft)  python pipeline/publish_facebook.py specs/$id.json $f --draft ;;
@@ -68,6 +73,10 @@ jobs:
             esac | tee out/$id.publish.json
           done
       - name: Commit DB + activity log
+        if: always()
         run: |
           git config user.name "ai-second-signal-bot"; git config user.email "actions@users.noreply.github.com"
           git add data/ && git commit -m "produce: update content DB [skip ci]" && git push || echo "no DB changes"
+      - name: Fail run if any clip failed
+        if: env.BAD == '1'
+        run: exit 1
