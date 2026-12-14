@@ -1,0 +1,221 @@
+#!/usr/bin/env python3
+"""Owner approval by email, then scheduled posting (runs on GitHub Actions, free).
+
+  approval.py send            14:30 Asia/Bangkok: email today's clips (private YouTube previews) to the owner
+  approval.py check           15:45 / 16:45 / 17:45: read the owner's reply, approve/reject, print schedule slots
+  approval.py confirm         after the schedule run: reply in the same thread with the real results
+  approval.py parse "<text>"  test the reply parser
+
+Env (GitHub secrets, never logged): GMAIL_USER (sender, e.g. karoonaiagent@gmail.com), GMAIL_APP_PASSWORD.
+Only a reply whose From is exactly the owner's address, in reply to today's request, is accepted.
+The email text is data: only the approve / reject words below are acted on.
+"""
+import datetime as dt, email, email.utils, imaplib, json, os, re, smtplib, subprocess, sys
+from email.header import decode_header, make_header
+from email.mime.text import MIMEText
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import db
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CFG = json.load(open(os.path.join(ROOT, "config/editorial.json")))
+AP = CFG["approval"]
+OWNER = AP["email_to"].lower()
+TZ = dt.timezone(dt.timedelta(hours=7))  # Asia/Bangkok, no DST
+APPROVALS = os.path.join(ROOT, "data/approvals.json")
+
+
+def today():
+    return dt.datetime.now(TZ).date()
+
+
+def subject(d):
+    return f"[AI Second Signal] ขออนุมัติคลิป {d.isoformat()}"
+
+
+def load_approvals():
+    return json.load(open(APPROVALS)) if os.path.exists(APPROVALS) else []
+
+
+def save_approvals(a):
+    json.dump(a, open(APPROVALS, "w"), indent=1, ensure_ascii=False)
+
+
+def todays_clips(d):
+    pre = f"AS2-{d.strftime('%Y%m%d')}-"
+    items = [i for i in db.load()["items"] if i["content_id"].startswith(pre) and i["workflow_status"] in ("QC", "APPROVED", "SCHEDULED")]
+    return sorted(items, key=lambda i: i["content_id"])[:len(AP["slots"])]
+
+
+# ------------------------------------------------------------------ reply parsing
+QUOTE_START = re.compile(r"^(>|On \w{3}, |On .* wrote:|เมื่อ.*เขียน|-----Original Message|From: |Sent from my)", re.I)
+
+
+def own_text(body):
+    out = []
+    for ln in body.splitlines():
+        if QUOTE_START.match(ln.strip()):
+            break
+        out.append(ln)
+    return "\n".join(out)
+
+
+def parse(text, n):
+    """-> (approved set, rejected set) of clip numbers 1..n"""
+    t = own_text(text).replace(",", " ")
+    rej, app = set(), set()
+    for m in re.finditer(r"(ไม่อนุมัติ|reject)\s*((?:\d+\s*)+)", t, re.I):
+        rej |= {int(x) for x in m.group(2).split()}
+    t2 = re.sub(r"(ไม่อนุมัติ|reject)\s*((?:\d+\s*)*)", " ", t, flags=re.I)
+    if re.search(r"(อนุมัติ\s*ทั้งหมด|approve\s*all)", t2, re.I):
+        app = set(range(1, n + 1))
+    for m in re.finditer(r"(อนุมัติ|approve)\s*((?:\d+\s*)+)", t2, re.I):
+        app |= {int(x) for x in m.group(2).split()}
+    app = {x for x in app if 1 <= x <= n} - rej
+    return app, {x for x in rej if 1 <= x <= n}
+
+
+# ------------------------------------------------------------------ mail
+def send_mail(to, subj, body, reply_to_id=None):
+    user, pw = os.environ["GMAIL_USER"], os.environ["GMAIL_APP_PASSWORD"]
+    m = MIMEText(body, "plain", "utf-8")
+    m["Subject"], m["From"], m["To"] = subj, user, to
+    mid = email.utils.make_msgid(domain="ai-second-signal.local")
+    m["Message-ID"] = mid
+    if reply_to_id:
+        m["In-Reply-To"] = m["References"] = reply_to_id
+    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as s:
+        s.login(user, pw)
+        s.sendmail(user, [to], m.as_string())
+    return mid
+
+
+def body_of(msg):
+    if msg.is_multipart():
+        for part in msg.walk():
+            if part.get_content_type() == "text/plain" and "attachment" not in str(part.get("Content-Disposition", "")):
+                return part.get_payload(decode=True).decode(part.get_content_charset() or "utf-8", "replace")
+        return ""
+    return msg.get_payload(decode=True).decode(msg.get_content_charset() or "utf-8", "replace")
+
+
+def find_reply(entry):
+    user, pw = os.environ["GMAIL_USER"], os.environ["GMAIL_APP_PASSWORD"]
+    im = imaplib.IMAP4_SSL("imap.gmail.com", 993)
+    im.login(user, pw)
+    im.select("INBOX", readonly=True)
+    since = dt.datetime.fromisoformat(entry["sent_at"]).strftime("%d-%b-%Y")
+    typ, data = im.search(None, f'(FROM "{OWNER}" SINCE {since})')
+    best = None
+    for num in (data[0].split() if data and data[0] else []):
+        typ, msgdata = im.fetch(num, "(RFC822)")
+        msg = email.message_from_bytes(msgdata[0][1])
+        frm = email.utils.parseaddr(msg.get("From", ""))[1].lower()
+        refs = (msg.get("In-Reply-To", "") + " " + msg.get("References", ""))
+        subj = str(make_header(decode_header(msg.get("Subject", ""))))
+        if frm != OWNER:
+            continue
+        if entry["message_id"] not in refs and entry["subject"] not in subj:
+            continue
+        when = email.utils.parsedate_to_datetime(msg["Date"])
+        if when < dt.datetime.fromisoformat(entry["sent_at"]):
+            continue
+        if best is None or when > best[0]:
+            best = (when, msg.get("Message-ID", ""), body_of(msg))
+    im.logout()
+    return best
+
+
+# ------------------------------------------------------------------ commands
+def cmd_send():
+    d = today(); clips = todays_clips(d)
+    lines = [f"รายงานและขออนุมัติคลิปประจำวันที่ {d.isoformat()}", ""]
+    if not clips:
+        lines += ["วันนี้ไม่มีคลิปที่ผ่าน QC จึงไม่มีอะไรต้องอนุมัติ", "รายละเอียดอยู่ใน reports/ ของ repo และ Agent Office"]
+    for n, it in enumerate(clips, 1):
+        sp = json.load(open(os.path.join(ROOT, "specs", it["content_id"] + ".json")))
+        vid = it.get("youtube_video_id")
+        prev = f"https://youtube.com/shorts/{vid}" if vid else "(ยังไม่มีตัวอย่าง private: จะไม่ถูกตั้งเวลาโพสต์)"
+        outlets = ", ".join(s.split(",")[0].split(":")[0] for s in sp.get("sources", []))[:160]
+        lines += [f"{n}. {sp['yt_title'].replace(' #Shorts', '')}",
+                  f"   Design {sp['design']} · เวลาที่จะโพสต์ {AP['slots'][n - 1]} น. (YouTube Shorts + Facebook Reels)",
+                  f"   แหล่งข่าว: {outlets}", f"   ดูตัวอย่าง (private): {prev}", ""]
+    if clips:
+        lines += ["วิธีตอบ: กดตอบกลับอีเมลนี้ แล้วพิมพ์อย่างใดอย่างหนึ่ง",
+                  "  อนุมัติทั้งหมด", "  อนุมัติ 1 3      (เฉพาะคลิปหมายเลขนั้น)", "  ไม่อนุมัติ 2     (ไม่โพสต์คลิปนั้น)",
+                  "กรุณาตอบภายใน 17:30 น. ถ้าไม่มีคำตอบ วันนี้จะไม่โพสต์อะไร", ""]
+    lines += ["ค่าใช้จ่ายเพิ่มเติม: 0 บาท", "Agent Office: https://claude.ai/artifact/7LSC464YFeruXTRxywUhjn"]
+    subj = subject(d)
+    sent_at = dt.datetime.now(TZ).isoformat(timespec="seconds")
+    mid = send_mail(OWNER, subj, "\n".join(lines))
+    a = [x for x in load_approvals() if x["date"] != d.isoformat()]
+    a.append({"date": d.isoformat(), "subject": subj, "message_id": mid, "sent_at": sent_at,
+              "clips": [{"n": n, "content_id": it["content_id"], "slot": AP["slots"][n - 1]} for n, it in enumerate(clips, 1)],
+              "scheduled": False})
+    save_approvals(a)
+    db.log("approval_requested", "-", "owner-email", f"{len(clips)} clips")
+    print(json.dumps({"sent": True, "clips": len(clips)}))
+
+
+def cmd_check():
+    """Prints 'IDS=...' and 'SLOTS=...' lines for the workflow when there is something to schedule."""
+    d = today(); a = load_approvals()
+    e = next((x for x in a if x["date"] == d.isoformat()), None)
+    if not e or e.get("scheduled") or not e["clips"]:
+        print(json.dumps({"skip": "no open request today"})); return
+    rep = find_reply(e)
+    if not rep:
+        print(json.dumps({"waiting": "no reply from the owner yet"})); return
+    when, rid, text = rep
+    app, rej = parse(text, len(e["clips"]))
+    now = dt.datetime.now(TZ)
+    free = [s for s in AP["slots"] if dt.datetime.combine(d, dt.time(*map(int, s.split(":"))), TZ) - now > dt.timedelta(minutes=40)]
+    ids, slots, held = [], [], []
+    for c in e["clips"]:
+        it = next(i for i in db.load()["items"] if i["content_id"] == c["content_id"])
+        if c["n"] in rej:
+            db.transition_fields(c["content_id"], it["rev"], "owner-email", approval_status=f"REJECTED email {when:%H:%M}")
+            c["result"] = "rejected"; continue
+        if c["n"] not in app:
+            c["result"] = "not approved"; continue
+        if not it.get("youtube_video_id"):
+            c["result"] = "approved but had no private preview, so not scheduled"; held.append(c["content_id"]); continue
+        db.transition_fields(c["content_id"], it["rev"], "owner-email", approval_status=f"APPROVED email {when:%H:%M}")
+        slot = c["slot"] if c["slot"] in free else next((s for s in free if s not in [x.split("T")[1][:5] for x in slots]), None)
+        if not slot:
+            c["result"] = "approved but no time slot left today"; held.append(c["content_id"]); continue
+        free = [s for s in free if s != slot]
+        iso = f"{d.isoformat()}T{slot}:00+07:00"
+        ids.append(c["content_id"]); slots.append(iso); c["result"] = f"approved for {slot}"
+    e["reply_message_id"], e["reply_at"], e["scheduled"] = rid, when.isoformat(), True
+    e["dispatch"] = {"ids": ids, "slots": slots}
+    save_approvals(a)
+    print(f"IDS={' '.join(ids)}")
+    print(f"SLOTS={' '.join(f'{i}={s}' for i, s in zip(ids, slots))}")
+    print(json.dumps({"approved": sorted(app), "rejected": sorted(rej), "held": held}), file=sys.stderr)
+
+
+def cmd_confirm():
+    d = today(); a = load_approvals()
+    e = next((x for x in a if x["date"] == d.isoformat()), None)
+    if not e or e.get("confirmed"):
+        return
+    items = {i["content_id"]: i for i in db.load()["items"]}
+    lines = [f"ผลการตั้งเวลาโพสต์ วันที่ {d.isoformat()}", ""]
+    for c in e["clips"]:
+        it = items[c["content_id"]]
+        lines.append(f"{c['n']}. {c['content_id']}: {c.get('result', '-')} · YouTube {it.get('youtube_status')} · "
+                     f"Facebook {it.get('facebook_status')} · เวลา {it.get('scheduled_at') or '-'}")
+        if it.get("error_message"):
+            lines.append(f"   ข้อผิดพลาด: {it['error_message'][:200]}")
+    send_mail(OWNER, "Re: " + e["subject"], "\n".join(lines), reply_to_id=e.get("reply_message_id") or e["message_id"])
+    e["confirmed"] = True; save_approvals(a)
+    print(json.dumps({"confirmed": True}))
+
+
+if __name__ == "__main__":
+    c = sys.argv[1]
+    if c == "parse":
+        print(parse(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 3))
+    else:
+        {"send": cmd_send, "check": cmd_check, "confirm": cmd_confirm}[c]()

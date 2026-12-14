@@ -4,9 +4,10 @@
 0. **Publishing = approval + schedule (owner rule 14 Dec 2026, overrides step 6 and step 8 email of the scheduled prompt):**
    - Morning run: after render + QC, dispatch produce with `publish=stage` (YouTube PRIVATE preview only). **Never dispatch `live`.**
      Code also refuses public/scheduled posts unless `approval_status` is APPROVED (`approval_required: true`).
-   - Do not email from the morning run. The 14:30 task emails the owner (report + approval request with private YouTube links).
-   - The approval task (15:45 / 16:45 / 17:45) reads the owner's reply, runs `contentq.py approve|reject`, and dispatches
-     `publish=schedule` with slots 18:30 / 19:15 / 20:00 Asia/Bangkok, in the order of the email (approved clips only).
+   - Do not email from the morning run, and never approve anything yourself. `.github/workflows/approval.yml` (pipeline/approval.py) does it:
+     14:30 emails the owner (approval request with private YouTube links), 15:45 / 16:45 / 17:45 reads the owner's reply
+     (only From slowpaceloudmouth@gmail.com), sets approval_status and dispatches `publish=schedule` with slots
+     18:30 / 19:15 / 20:00 Asia/Bangkok in the order of the email; 18:20 emails the result. The morning run must finish staging by 14:00.
    - No approval by 17:45 = nothing is posted that day; say so in the next report.
    - Every clip needs at least 2 news inserts (`headlines`, `notice`, `clipping`, `ticker`) with headlines/quotes copied word for word from the evidence.
 1. **Captions (14 Dec 2026):** `yt_description` and `fb_caption` contain NO URLs, NO source list, NO reference credits and NO channel links. Only: short text + "Presenter and narration are AI-generated." (YT) / "AI-generated presenter and narration." (FB) + hashtags. Copy the format of `specs/AS2-20261214-003.json`. Sources stay in the `sources` field, evidence files and the DB.
