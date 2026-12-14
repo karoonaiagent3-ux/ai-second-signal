@@ -46,8 +46,8 @@
       "evidence_file": "data/evidence/AS2-20261214-001.json",
       "event_date": "2026-12-04/2026-12-10",
       "discovered_at": "2026-12-14T07:52:59+00:00",
-      "last_updated": "2026-12-14T13:06:37+00:00",
-      "rev": 11
+      "last_updated": "2026-12-14T13:35:12+00:00",
+      "rev": 13
     },
     {
       "content_id": "AS2-20261214-002",
@@ -94,8 +94,8 @@
       "evidence_file": "data/evidence/AS2-20261214-002.json",
       "event_date": "2026-12-11",
       "discovered_at": "2026-12-14T07:52:59+00:00",
-      "last_updated": "2026-12-14T13:06:38+00:00",
-      "rev": 10
+      "last_updated": "2026-12-14T13:35:13+00:00",
+      "rev": 12
     },
     {
       "content_id": "AS2-20261214-003",
@@ -405,8 +405,8 @@
       "evidence_file": "data/evergreen_bank.json#EG-007",
       "event_date": "evergreen",
       "discovered_at": "2026-12-14T09:07:59+00:00",
-      "last_updated": "2026-12-14T13:06:38+00:00",
-      "rev": 11
+      "last_updated": "2026-12-14T13:35:13+00:00",
+      "rev": 13
     },
     {
       "content_id": "AS2-EG-002",

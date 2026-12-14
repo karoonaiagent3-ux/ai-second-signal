@@ -85,3 +85,9 @@
 {"ts": "2026-12-14T13:06:37+00:00", "event": "fields_updated", "content_id": "AS2-20261214-001", "agent": "11-publishing", "detail": "facebook_status,error_message"}
 {"ts": "2026-12-14T13:06:38+00:00", "event": "fields_updated", "content_id": "AS2-20261214-002", "agent": "11-publishing", "detail": "facebook_status,error_message"}
 {"ts": "2026-12-14T13:06:38+00:00", "event": "fields_updated", "content_id": "AS2-EG-001", "agent": "11-publishing", "detail": "facebook_status,error_message"}
+{"ts": "2026-12-14T13:30:14+00:00", "event": "fields_updated", "content_id": "AS2-20261214-002", "agent": "09-technical-qc", "detail": "render_status,technical_qc_status"}
+{"ts": "2026-12-14T13:32:52+00:00", "event": "fields_updated", "content_id": "AS2-20261214-001", "agent": "09-technical-qc", "detail": "render_status,technical_qc_status"}
+{"ts": "2026-12-14T13:35:07+00:00", "event": "fields_updated", "content_id": "AS2-EG-001", "agent": "09-technical-qc", "detail": "render_status,technical_qc_status"}
+{"ts": "2026-12-14T13:35:12+00:00", "event": "fields_updated", "content_id": "AS2-20261214-001", "agent": "11-publishing", "detail": "facebook_status,error_message"}
+{"ts": "2026-12-14T13:35:13+00:00", "event": "fields_updated", "content_id": "AS2-20261214-002", "agent": "11-publishing", "detail": "facebook_status,error_message"}
+{"ts": "2026-12-14T13:35:13+00:00", "event": "fields_updated", "content_id": "AS2-EG-001", "agent": "11-publishing", "detail": "facebook_status,error_message"}
