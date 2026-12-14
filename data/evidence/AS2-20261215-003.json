@@ -1,0 +1,42 @@
+{
+  "content_id": "AS2-20261215-003",
+  "topic": "Randomized trial in Nature Medicine: doctors using open-source AI 'RaDaR' diagnose rare diseases more accurately than with search alone",
+  "main_claim": "Nature Medicine (published 9 Dec 2026, doi:10.1038/s41591-026-04765-0): randomized trial led by Tsinghua University and Peking Union Medical College Hospital; 76 physicians completed (36 RaDaR, 40 search only); accuracy with help 49.4% (RaDaR) vs 28.0% (search).",
+  "supporting_claims": [
+    "Unaided accuracy 13.3% (RaDaR group) and 11.5% (search group)",
+    "Overconfidence: 65.9% of wrong RaDaR answers high/very high confidence vs 27.1% with search",
+    "Authors: \"the need for safeguards against overconfidence and automation bias before deployment\"",
+    "Caveats: 50 prepared real cases from one Beijing hospital, not live patients; no patient-outcome data; model open-source, 32B parameters"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Study preprint by the authors (arXiv 2606.24510); Nature Medicine page could not be opened (network block) - numbers cross-checked",
+      "url": "https://arxiv.org/pdf/2606.24510",
+      "headline_verbatim": "A specialized reasoning large language model for accelerating rare disease diagnosis: a randomized AI physician assistance trial"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Science Blog, 10 Dec 2026",
+      "url": "https://scienceblog.com/in-a-randomized-trial-in-nature-medicine-physicians-using-a-new-reasoning-language-model-for-rare-disease-diagnosis-were-markedly-more-accurate-than-physicians-using-internet-search-alone/"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Emergent, 10 Dec 2026",
+      "url": "https://emergent.sh/news/radar-ai-lifts-rare-disease-diagnosis",
+      "headline_verbatim": "RaDaR AI Lifts Rare-Disease Diagnosis Accuracy 21.4 Points"
+    },
+    {
+      "role": "NOT OPENED",
+      "label": "Nature Medicine (blocked from this cloud)",
+      "url": "https://www.nature.com/articles/s41591-026-04765-0"
+    }
+  ],
+  "event_date": "2026-12-09",
+  "verification_date": "2026-12-15",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Results are the authors'; script attributes them and states the overconfidence caveat. No claim that patients were diagnosed sooner.",
+  "analyst_notes": "Peer-reviewed publication date from Science Blog; preprint (Oct 2026) confirms 76 / 49.44% / 28.00% / Tsinghua / open-source.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

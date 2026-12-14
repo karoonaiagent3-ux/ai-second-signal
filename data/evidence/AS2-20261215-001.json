@@ -1,0 +1,41 @@
+{
+  "content_id": "AS2-20261215-001",
+  "topic": "Google launches Nano Banana 3 in the Gemini app: edit single objects, transparent backgrounds, image layers",
+  "main_claim": "On 8 Dec 2026 Google launched Nano Banana 3 in the Gemini app (blog by Kate Trono and Johnnie Manzari): object-level editing, transparent backgrounds by default, better typography and character consistency; all Gemini users 18+ have access, limits vary by plan; outputs carry SynthID watermark and C2PA Content Credentials.",
+  "supporting_claims": [
+    "9to5Google and Digital Trends: isolate an object by tap, doodle or prompt; split an image into background, object and text layers; 1K/2K output with upscaling to 8K on supported surfaces",
+    "Digital Trends: users can check SynthID/C2PA using Gemini or the SynthID Detector",
+    "Benchmark (0.824 vs 0.794 GPT-Image-2.5) is Google's own number: do not use"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Google blog (The Keyword), 8 Dec 2026",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+      "headline_verbatim": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "quotes_verbatim": [
+        "All Gemini users 18 and older have access to Nano Banana 3",
+        "You can also now generate images with transparent backgrounds out of the box."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "9to5Google (Abner Li), 8 Dec 2026",
+      "url": "https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+      "headline_verbatim": "Google rolling out Nano Banana 3 with precise control, new Gemini app image editor"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Digital Trends (Dwayne Cubbins), 8 Dec 2026",
+      "url": "https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/",
+      "headline_verbatim": "Gemini's Nano Banana 3 is here with precise object edits, image layers and transparent backgrounds"
+    }
+  ],
+  "event_date": "2026-12-08",
+  "verification_date": "2026-12-15",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Both secondary outlets summarise Google's announcement (no hands-on testing). Feature claims attributed to Google. Layers/upscaling come from the secondaries (Google's gemini-app post does not mention them; they are in Google's model post per coverage).",
+  "analyst_notes": "Event 7 days old (limit). Free-tier limits not stated: script must not say 'free'.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

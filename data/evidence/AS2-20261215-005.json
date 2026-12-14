@@ -1,0 +1,20 @@
+{
+  "content_id": "AS2-20261215-005",
+  "topic": "AI-led hacks via 'NemesIIS' IIS flaw hit dozens of US government websites (SOCRadar/InfraWatch say Artex AI tool used)",
+  "main_claim": "TechCrunch (14 Dec 2026): SOCRadar and InfraWatch say attackers used the AI tool Artex to exploit a Microsoft IIS flaw patched 8 Dec; at least 80 government systems targeted.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "SECONDARY",
+      "label": "TechCrunch, 14 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/"
+    }
+  ],
+  "event_date": "2026-12-12/2026-12-14",
+  "verification_date": "2026-12-15",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "Attribution to an AI tool is the security firms' claim.",
+  "analyst_notes": "ON HOLD: only 1 source opened; near-duplicate of yesterday's AS2-20261214-001 (AI-assisted attacks on US state systems). Re-check tomorrow with SOCRadar/Microsoft primaries.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

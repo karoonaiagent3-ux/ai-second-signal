@@ -1,0 +1,30 @@
+{
+  "content_id": "AS2-20261215-004",
+  "topic": "Tennessee securities regulator and NASAA warn of AI-enabled investment scams (deepfake endorsements, fake AI trading bots)",
+  "main_claim": "TDCI Securities Division, with NASAA (president Elizabeth Bowling), warned the week of 8 Dec 2026 that scammers use AI to make investment scams more convincing.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "SECONDARY (release reprint)",
+      "label": "Greeneville Sun, 13 Dec 2026",
+      "url": "http://www.greenevillesun.com/business/local_business_news/tdci-securities-division-beware-of-scammers-using-ai-to-perpetrate-investment-scams/article_1a86c10c-0be4-47b6-9769-d1d5a6d3cd28.html"
+    },
+    {
+      "role": "SECONDARY",
+      "label": "Wisevoter, 11 Dec 2026",
+      "url": "https://wisevoter.com/world/us/tn/2026/12/11/tennessee-warns-ai-investment-scams"
+    },
+    {
+      "role": "PRIMARY - NOT OPENED",
+      "label": "TDCI release on tn.gov (not located)",
+      "url": "https://www.tn.gov/commerce/securities"
+    }
+  ],
+  "event_date": "2026-12-08/2026-12-11",
+  "verification_date": "2026-12-15",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "ON HOLD: all coverage reprints one release; primary not opened. Overlaps with the deepfake-ad story already chosen today.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

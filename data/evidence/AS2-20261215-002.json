@@ -1,0 +1,47 @@
+{
+  "content_id": "AS2-20261215-002",
+  "topic": "Martin Lewis says viral '£150 per person TV licence' video is an AI deepfake; Full Fact debunks it",
+  "main_claim": "Full Fact (9 Dec 2026, updated 10 Dec) says a video appearing to show Martin Lewis on Good Morning Britain saying the TV licence fee will be £150 for every household member is a deepfake; Lewis confirmed on Facebook it is fake.",
+  "supporting_claims": [
+    "Lewis: \"I've done no interviews about BBC TV licence changes.\" (Facebook, quoted by Full Fact, Berkshire Live, Wisevoter)",
+    "Full Fact: blurring around his mouth; earliest version from a TikTok account that posts other AI clips of Lewis; shared thousands of times",
+    "Full Fact: standard licence currently costs £180 a year",
+    "The Brief (7 Dec, citing Deadline): 20-second clip passed 400,000 TikTok views"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY (fact-check + Lewis statement)",
+      "label": "Full Fact, 9 Dec 2026 (updated 10 Dec)",
+      "url": "https://fullfact.org/economy/deepfake-martin-lewis-bbc-tv-licence-fee/",
+      "headline_verbatim": "Deepfake video of Martin Lewis discussing TV licence fee changes circulates online",
+      "quotes_verbatim": [
+        "Martin Lewis did not say this.",
+        "I've done no interviews about BBC TV licence changes."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Berkshire Live / Reach, 12 Dec 2026 (relies on Full Fact + Lewis statement)",
+      "url": "https://www.getreading.co.uk/news/uk-world-news/martin-lewis-clears-up-150-35047593",
+      "headline_verbatim": "Martin Lewis clears up '£150 per person TV Licence' reports"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "The Brief (Putri Ardhana), 7 Dec 2026, cites Deadline",
+      "url": "https://www.thebrief.news/en/standard/article/51047/ai-fakes-ride-the-bbc-licence-fee-debate",
+      "headline_verbatim": "AI Fakes Ride the BBC Licence Fee Debate"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Wisevoter, 9 Dec 2026",
+      "url": "https://wisevoter.com/world/uk/2026/12/09/martin-lewis-deepfake-tv-licence-video"
+    }
+  ],
+  "event_date": "2026-12-07/2026-12-09",
+  "verification_date": "2026-12-15",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Deepfake finding is Full Fact's and Lewis's; script attributes it. Many older (2023-2025) Martin Lewis deepfake stories exist: only Dec 2026 sources used, all dated.",
+  "analyst_notes": "Previously AS2-20261214-006 ON_HOLD with 1 source; now 3 opened (+1 supporting). Clip first reported 7 Dec, debunk + Lewis denial 9 Dec (within 7 days).",
+  "editorial_approval": null,
+  "corrections_history": []
+}

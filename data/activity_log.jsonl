@@ -116,3 +116,25 @@
 {"ts": "2026-12-14T13:51:11+00:00", "event": "fields_updated", "content_id": "AS2-EG-001", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
 {"ts": "2026-12-14T13:51:11+00:00", "event": "youtube_published", "content_id": "AS2-EG-001", "agent": "11-publishing", "detail": "https://youtube.com/shorts/HSCsZbE1Htk"}
 {"ts": "2026-12-14T13:51:11+00:00", "event": "status_published", "content_id": "AS2-EG-001", "agent": "11-publishing", "detail": null}
+{"ts": "2026-12-14T22:44:31+00:00", "event": "news_discovered", "content_id": "AS2-20261215-001", "agent": "01-scout", "detail": "Google launches Nano Banana 3 in the Gemini app: edit single objects, transparent backgrounds, image layers"}
+{"ts": "2026-12-14T22:44:31+00:00", "event": "status_researching", "content_id": "AS2-20261215-001", "agent": "02-research", "detail": null}
+{"ts": "2026-12-14T22:44:31+00:00", "event": "status_verified", "content_id": "AS2-20261215-001", "agent": "03-fact-check", "detail": null}
+{"ts": "2026-12-14T22:44:31+00:00", "event": "news_discovered", "content_id": "AS2-20261215-002", "agent": "01-scout", "detail": "Martin Lewis says viral '£150 per person TV licence' video is an AI deepfake; Full Fact debunks it"}
+{"ts": "2026-12-14T22:44:31+00:00", "event": "status_researching", "content_id": "AS2-20261215-002", "agent": "02-research", "detail": null}
+{"ts": "2026-12-14T22:44:31+00:00", "event": "status_verified", "content_id": "AS2-20261215-002", "agent": "03-fact-check", "detail": null}
+{"ts": "2026-12-14T22:44:31+00:00", "event": "news_discovered", "content_id": "AS2-20261215-003", "agent": "01-scout", "detail": "Randomized trial in Nature Medicine: doctors using open-source AI 'RaDaR' diagnose rare diseases more accurately than with search alone"}
+{"ts": "2026-12-14T22:44:31+00:00", "event": "status_researching", "content_id": "AS2-20261215-003", "agent": "02-research", "detail": null}
+{"ts": "2026-12-14T22:44:31+00:00", "event": "status_verified", "content_id": "AS2-20261215-003", "agent": "03-fact-check", "detail": null}
+{"ts": "2026-12-14T22:44:31+00:00", "event": "news_discovered", "content_id": "AS2-20261215-004", "agent": "01-scout", "detail": "Tennessee securities regulator and NASAA warn of AI-enabled investment scams (deepfake endorsements, fake AI trading bots)"}
+{"ts": "2026-12-14T22:44:31+00:00", "event": "status_researching", "content_id": "AS2-20261215-004", "agent": "02-research", "detail": null}
+{"ts": "2026-12-14T22:44:31+00:00", "event": "status_on_hold", "content_id": "AS2-20261215-004", "agent": "03-fact-check", "detail": "ON HOLD: all coverage reprints one release; primary not opened. Overlaps with the deepfake-ad story already chosen today."}
+{"ts": "2026-12-14T22:44:31+00:00", "event": "news_discovered", "content_id": "AS2-20261215-005", "agent": "01-scout", "detail": "AI-led hacks via 'NemesIIS' IIS flaw hit dozens of US government websites (SOCRadar/InfraWatch say Artex AI tool used)"}
+{"ts": "2026-12-14T22:44:31+00:00", "event": "status_researching", "content_id": "AS2-20261215-005", "agent": "02-research", "detail": null}
+{"ts": "2026-12-14T22:44:31+00:00", "event": "status_on_hold", "content_id": "AS2-20261215-005", "agent": "03-fact-check", "detail": "ON HOLD: only 1 source opened; near-duplicate of yesterday's AS2-20261214-001 (AI-assisted attacks on US state systems). Re-check tomorrow with SOCRadar/Microsoft primaries."}
+{"ts": "2026-12-14T22:46:35+00:00", "event": "status_scripting", "content_id": "AS2-20261215-001", "agent": "05-script", "detail": null}
+{"ts": "2026-12-14T22:46:35+00:00", "event": "status_production", "content_id": "AS2-20261215-001", "agent": "06-editorial", "detail": null}
+{"ts": "2026-12-14T22:46:35+00:00", "event": "status_scripting", "content_id": "AS2-20261215-002", "agent": "05-script", "detail": null}
+{"ts": "2026-12-14T22:46:35+00:00", "event": "status_production", "content_id": "AS2-20261215-002", "agent": "06-editorial", "detail": null}
+{"ts": "2026-12-14T22:46:35+00:00", "event": "status_scripting", "content_id": "AS2-20261215-003", "agent": "05-script", "detail": null}
+{"ts": "2026-12-14T22:46:35+00:00", "event": "status_production", "content_id": "AS2-20261215-003", "agent": "06-editorial", "detail": null}
+{"ts": "2026-12-14T22:46:35+00:00", "event": "fields_updated", "content_id": "AS2-20261214-006", "agent": "03-fact-check", "detail": "error_message"}

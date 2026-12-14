@@ -1,0 +1,192 @@
+{
+ "content_id": "AS2-20261215-002",
+ "design": "A",
+ "line1": "That Martin Lewis clip is fake",
+ "line2": "Full Fact: it's a deepfake",
+ "keywords": [
+  "deepfake",
+  "blurring",
+  "mouth",
+  "interviews",
+  "official",
+  "fact-checker",
+  "share",
+  "fifty"
+ ],
+ "source_label": "SOURCES: FULL FACT · BERKSHIRE LIVE · THE BRIEF · DEC 7-12, 2026",
+ "lines": [
+  "That viral clip of Martin Lewis? He never said it.",
+  "Stay to the end for the two-step check that catches fakes.",
+  "A video shows money expert Martin Lewis on Good Morning Britain, saying the TV licence will be a hundred and fifty pounds per person.",
+  "Fact-checkers at Full Fact say it is a deepfake, and point to blurring around his mouth.",
+  "Lewis says he has done no interviews about BBC TV licence changes.",
+  "Full Fact says the standard licence costs one hundred and eighty pounds a year.",
+  "Step one: check their official channels. Step two: check a fact-checker before sharing.",
+  "Because next time,"
+ ],
+ "yt_title": "That viral Martin Lewis TV licence video is a deepfake #Shorts",
+ "fb_title": "That viral Martin Lewis TV licence video is a deepfake",
+ "hashtags": [
+  "#Deepfake",
+  "#FactCheck",
+  "#ScamAlert",
+  "#AI",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "Full Fact, Dec 9 2026: https://fullfact.org/economy/deepfake-martin-lewis-bbc-tv-licence-fee/",
+  "Berkshire Live, Dec 12 2026: https://www.getreading.co.uk/news/uk-world-news/martin-lewis-clears-up-150-35047593",
+  "The Brief, Dec 7 2026: https://www.thebrief.news/en/standard/article/51047/ai-fakes-ride-the-bbc-licence-fee-debate"
+ ],
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "cover_hook": "Did Martin Lewis really say this?",
+ "yt_description": "That viral clip of Martin Lewis talking about the TV licence? He never said it. Fact-checkers at Full Fact say the video is a deepfake.\n\nPresenter and narration are AI-generated.\n\n#Deepfake #FactCheck #ScamAlert #AI #OnlineSafety",
+ "fb_caption": "That viral Martin Lewis TV licence video is a deepfake\n\nStep one: check their official channels. Step two: check a fact-checker before sharing.\n\nAI-generated presenter and narration.\n\n#Deepfake #FactCheck #ScamAlert #AI #OnlineSafety",
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "never": "bad",
+    "lewis": "acc"
+   },
+   "glitch_at": "viral",
+   "scan_at": "never",
+   "tag": "DEEPFAKE"
+  },
+  "teaser": {
+   "value": "2",
+   "label": "STEPS ↓ END",
+   "from_line": 1,
+   "from_key": "check",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "saying"
+   ],
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "step",
+    1
+   ],
+   7
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "2",
+    "label": "STEPS",
+    "key": "two",
+    "label_key": "check",
+    "sub": "THAT CATCH FAKES",
+    "sub_key": "catches"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "until": "saying",
+    "items": [
+     {
+      "outlet": "THE BRIEF",
+      "date": "DECEMBER 7, 2026",
+      "headline": "AI Fakes Ride the BBC Licence Fee Debate",
+      "key": "video"
+     },
+     {
+      "outlet": "FULL FACT",
+      "date": "DECEMBER 9, 2026",
+      "headline": "Deepfake video of Martin Lewis discussing TV licence fee changes circulates online",
+      "hl": "Deepfake video",
+      "key": "money"
+     },
+     {
+      "outlet": "BERKSHIRE LIVE",
+      "date": "DECEMBER 12, 2026",
+      "headline": "Martin Lewis clears up '£150 per person TV Licence' reports",
+      "key": "good"
+     }
+    ]
+   },
+   {
+    "type": "faceswap",
+    "line": 2,
+    "at": "saying",
+    "label": "FAKE CLIP: £150 PER PERSON"
+   },
+   {
+    "type": "notice",
+    "line": 3,
+    "until": "blurring",
+    "outlet": "FULL FACT",
+    "date": "DECEMBER 9, 2026",
+    "title": "Deepfake video of Martin Lewis discussing TV licence fee changes circulates online",
+    "quote": "Martin Lewis did not say this.",
+    "highlight": "did not say this",
+    "key": "full",
+    "stamp": "FACT CHECK"
+   },
+   {
+    "type": "check",
+    "line": 3,
+    "at": "blurring",
+    "label": "MOUTH MOVEMENT",
+    "key": "mouth",
+    "fail_text": "BLURRED"
+   },
+   {
+    "type": "quote",
+    "line": 4,
+    "who": "MARTIN LEWIS, ON FACEBOOK",
+    "text": "I've done no interviews about BBC TV licence changes.",
+    "highlight": "no interviews",
+    "at": "says"
+   },
+   {
+    "type": "counter",
+    "line": 5,
+    "to": 180,
+    "prefix": "£",
+    "suffix": " / YEAR",
+    "label": "STANDARD TV LICENCE (FULL FACT)",
+    "key": "hundred"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "until": "step",
+    "until_nth": 1,
+    "kicker": "STEP 1",
+    "title": "CHECK OFFICIAL CHANNELS",
+    "visual": "shield",
+    "key": "official"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "at": "step",
+    "at_nth": 1,
+    "kicker": "STEP 2",
+    "title": "CHECK A FACT-CHECKER",
+    "visual": "link",
+    "key": "factchecker",
+    "from_right": true
+   },
+   {
+    "type": "ticker",
+    "line": 4,
+    "label": "FULL FACT",
+    "text": "FACT-CHECKERS POINT TO BLURRING AROUND HIS MOUTH"
+   }
+  ]
+ }
+}

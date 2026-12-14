@@ -1,0 +1,199 @@
+{
+ "content_id": "AS2-20261215-003",
+ "design": "B",
+ "line1": "AI helps spot rare diseases",
+ "line2": "New Nature Medicine trial",
+ "keywords": [
+  "RaDaR",
+  "rare",
+  "forty-nine",
+  "twenty-eight",
+  "confident",
+  "safeguards",
+  "second",
+  "opinion"
+ ],
+ "source_label": "SOURCES: NATURE MEDICINE TRIAL (TSINGHUA / PUMCH) · SCIENCE BLOG · EMERGENT · DEC 9, 2026",
+ "lines": [
+  "Doctors using this AI got rare diseases right far more often.",
+  "Stay to the end for the one catch the researchers flagged.",
+  "In a trial in Nature Medicine, seventy-six doctors worked through real rare-disease cases.",
+  "Some used an open-source AI called RaDaR, others only internet search.",
+  "With RaDaR, doctors got it right about forty-nine percent of the time. With search alone, twenty-eight percent.",
+  "The team was led by Tsinghua University and Peking Union Medical College Hospital.",
+  "The catch: doctors using RaDaR were more often confident when they were wrong. The authors call for safeguards.",
+  "So treat AI as a second opinion, not the final word.",
+  "Because remember,"
+ ],
+ "yt_title": "Doctors using this AI got rare diseases right far more often #Shorts",
+ "fb_title": "Doctors using this AI got rare diseases right far more often",
+ "hashtags": [
+  "#AI",
+  "#Health",
+  "#RareDisease",
+  "#MedicalAI",
+  "#TechNews"
+ ],
+ "sources": [
+  "Study preprint (authors), arXiv 2606.24510: https://arxiv.org/pdf/2606.24510",
+  "Science Blog, Dec 10 2026: https://scienceblog.com/in-a-randomized-trial-in-nature-medicine-physicians-using-a-new-reasoning-language-model-for-rare-disease-diagnosis-were-markedly-more-accurate-than-physicians-using-internet-search-alone/",
+  "Emergent, Dec 10 2026: https://emergent.sh/news/radar-ai-lifts-rare-disease-diagnosis",
+  "Nature Medicine, Dec 9 2026 (doi:10.1038/s41591-026-04765-0): https://www.nature.com/articles/s41591-026-04765-0"
+ ],
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "cover_hook": "Can AI help diagnose rare diseases?",
+ "yt_description": "Doctors using this AI got rare diseases right far more often. In a randomized trial published in Nature Medicine on December 9, doctors using the open-source model RaDaR named the right diagnosis about 49% of the time, versus 28% with search alone.\n\nPresenter and narration are AI-generated.\n\n#AI #Health #RareDisease #MedicalAI #TechNews",
+ "fb_caption": "Doctors using this AI got rare diseases right far more often\n\nThe catch: doctors using RaDaR were more often confident when they were wrong. Treat AI as a second opinion, not the final word. This is not medical advice.\n\nAI-generated presenter and narration.\n\n#AI #Health #RareDisease #MedicalAI #TechNews",
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "rare": "acc",
+    "right": "acc"
+   },
+   "glitch_at": "ai",
+   "scan_at": "doctors",
+   "tag": "RARE DISEASE AI"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "CATCH ↓ END",
+   "from_line": 1,
+   "from_key": "catch",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   [
+    4,
+    "with",
+    1
+   ],
+   5,
+   6,
+   [
+    6,
+    "authors"
+   ],
+   7,
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "CATCH",
+    "key": "one",
+    "label_key": "catch",
+    "sub": "THE RESEARCHERS FLAGGED",
+    "sub_key": "researchers"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "STUDY PREPRINT · ARXIV",
+      "date": "2026",
+      "headline": "A specialized reasoning large language model for accelerating rare disease diagnosis: a randomized AI physician assistance trial",
+      "hl": "randomized AI physician assistance trial",
+      "key": "trial"
+     },
+     {
+      "outlet": "EMERGENT",
+      "date": "DECEMBER 10, 2026",
+      "headline": "RaDaR AI Lifts Rare-Disease Diagnosis Accuracy 21.4 Points",
+      "hl": "21.4 Points",
+      "key": "seventysix"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "title": "THE TRIAL",
+    "tag": "VS",
+    "items": [
+     {
+      "icon": "robot",
+      "text": "RADAR AI (OPEN-SOURCE)",
+      "key": "radar"
+     },
+     {
+      "icon": "globe",
+      "text": "INTERNET SEARCH ONLY",
+      "key": "internet"
+     }
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 4,
+    "until": "with",
+    "until_nth": 1,
+    "to": 49,
+    "suffix": "%",
+    "label": "RIGHT DIAGNOSIS WITH RADAR",
+    "key": "fortynine"
+   },
+   {
+    "type": "counter",
+    "line": 4,
+    "at": "with",
+    "at_nth": 1,
+    "to": 28,
+    "suffix": "%",
+    "label": "WITH SEARCH ALONE",
+    "key": "twentyeight"
+   },
+   {
+    "type": "iconpop",
+    "line": 5,
+    "icon": "heart",
+    "effect": "pulse",
+    "label": "TSINGHUA + PEKING UNION",
+    "sub": "BEIJING",
+    "key": "tsinghua",
+    "color": "good"
+   },
+   {
+    "type": "iconpop",
+    "line": 6,
+    "until": "authors",
+    "icon": "warn",
+    "effect": "shake",
+    "label": "CONFIDENT WHEN WRONG",
+    "key": "confident",
+    "color": "bad"
+   },
+   {
+    "type": "quote",
+    "line": 6,
+    "at": "authors",
+    "who": "STUDY AUTHORS",
+    "text": "the need for safeguards against overconfidence and automation bias before deployment",
+    "highlight": "safeguards"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "kicker": "THE RULE",
+    "title": "A SECOND OPINION, NOT THE FINAL WORD",
+    "visual": "shield",
+    "key": "second"
+   },
+   {
+    "type": "ticker",
+    "line": 4,
+    "label": "NATURE MEDICINE",
+    "text": "76 DOCTORS · 50 REAL CASES · PREPARED CASES, NOT LIVE PATIENTS"
+   }
+  ]
+ }
+}

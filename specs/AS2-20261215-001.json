@@ -1,0 +1,194 @@
+{
+ "content_id": "AS2-20261215-001",
+ "design": "D",
+ "line1": "Gemini edits one object",
+ "line2": "Google's Nano Banana 3",
+ "keywords": [
+  "object",
+  "layers",
+  "transparent",
+  "SynthID",
+  "Credentials",
+  "eighteen",
+  "labels",
+  "check"
+ ],
+ "source_label": "SOURCES: GOOGLE · 9TO5GOOGLE · DIGITAL TRENDS · DEC 8, 2026",
+ "lines": [
+  "Google's Gemini can now edit just one object in your photo.",
+  "Stay to the end for the two hidden labels on every image.",
+  "On December eighth, Google launched Nano Banana 3 in the Gemini app.",
+  "Google says you tap or describe one object, and only that part changes.",
+  "It also makes transparent backgrounds, and splits a picture into layers.",
+  "All Gemini users eighteen and older can use it. Limits depend on your plan.",
+  "Every image carries two hidden labels: a SynthID watermark, and Content Credentials.",
+  "Ask Gemini to check if a picture came from Google's AI.",
+  "And remember,"
+ ],
+ "yt_title": "Gemini can now edit one object in your photo - Google's Nano Banana 3 #Shorts",
+ "fb_title": "Gemini can now edit one object in your photo - Google's Nano Banana 3",
+ "hashtags": [
+  "#AI",
+  "#Gemini",
+  "#NanoBanana3",
+  "#AITools",
+  "#TechNews"
+ ],
+ "sources": [
+  "Google, Dec 8 2026: https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+  "9to5Google, Dec 8 2026: https://9to5google.com/2026/12/08/nano-banana-3-launch/",
+  "Digital Trends, Dec 8 2026: https://www.digitaltrends.com/computing/geminis-nano-banana-3-is-here-with-precise-object-edits-image-layers-and-transparent-backgrounds/"
+ ],
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "cover_hook": "Edit just one object in a photo?",
+ "yt_description": "Google's Gemini can now edit just one object in your photo. On December 8, Google launched Nano Banana 3, its new image model in the Gemini app.\n\nPresenter and narration are AI-generated.\n\n#AI #Gemini #NanoBanana3 #AITools #TechNews",
+ "fb_caption": "Gemini can now edit one object in your photo - Google's Nano Banana 3\n\nGoogle says every image carries two hidden labels: a SynthID watermark and Content Credentials. You can ask Gemini to check.\n\nAI-generated presenter and narration.\n\n#AI #Gemini #NanoBanana3 #AITools #TechNews",
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "object": "acc",
+    "one": "acc"
+   },
+   "glitch_at": "gemini",
+   "scan_at": "object",
+   "tag": "NANO BANANA 3"
+  },
+  "teaser": {
+   "value": "2",
+   "label": "LABELS ↓ END",
+   "from_line": 1,
+   "from_key": "hidden",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "content"
+   ],
+   7,
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "2",
+    "label": "HIDDEN LABELS",
+    "key": "two",
+    "label_key": "hidden",
+    "sub": "ON EVERY IMAGE",
+    "sub_key": "every"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "GOOGLE BLOG",
+      "date": "DECEMBER 8, 2026",
+      "headline": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+      "key": "december"
+     },
+     {
+      "outlet": "9TO5GOOGLE",
+      "date": "DECEMBER 8, 2026",
+      "headline": "Google rolling out Nano Banana 3 with precise control, new Gemini app image editor",
+      "hl": "precise control",
+      "key": "google"
+     },
+     {
+      "outlet": "DIGITAL TRENDS",
+      "date": "DECEMBER 8, 2026",
+      "headline": "Gemini's Nano Banana 3 is here with precise object edits, image layers and transparent backgrounds",
+      "hl": "precise object edits",
+      "key": "nano"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "icon": "screen",
+    "effect": "pulse",
+    "label": "EDIT ONE OBJECT",
+    "sub": "ONLY THAT PART CHANGES",
+    "key": "object",
+    "color": "good"
+   },
+   {
+    "type": "iconcards",
+    "line": 4,
+    "title": "ALSO NEW",
+    "tag": "NEW",
+    "color": "good",
+    "items": [
+     {
+      "icon": "app",
+      "text": "TRANSPARENT BACKGROUNDS",
+      "key": "transparent"
+     },
+     {
+      "icon": "code",
+      "text": "IMAGE LAYERS",
+      "key": "layers"
+     }
+    ]
+   },
+   {
+    "type": "notice",
+    "line": 5,
+    "outlet": "GOOGLE · THE KEYWORD",
+    "date": "DECEMBER 8, 2026",
+    "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+    "quote": "All Gemini users 18 and older have access to Nano Banana 3",
+    "highlight": "18 and older",
+    "key": "gemini",
+    "stamp": "SOURCE"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "until": "content",
+    "kicker": "LABEL 1",
+    "title": "SYNTHID WATERMARK",
+    "visual": "shield",
+    "key": "synthid"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "at": "content",
+    "kicker": "LABEL 2",
+    "title": "CONTENT CREDENTIALS",
+    "visual": "lock",
+    "key": "content",
+    "from_right": true
+   },
+   {
+    "type": "iconpop",
+    "line": 7,
+    "icon": "eye",
+    "effect": "pulse",
+    "label": "ASK GEMINI TO CHECK",
+    "sub": "MADE WITH GOOGLE AI?",
+    "key": "check",
+    "color": "good"
+   },
+   {
+    "type": "ticker",
+    "line": 4,
+    "label": "GOOGLE",
+    "text": "NANO BANANA 3 IS ROLLING OUT IN THE GEMINI APP"
+   }
+  ]
+ }
+}
