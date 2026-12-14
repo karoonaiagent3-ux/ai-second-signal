@@ -1,86 +1,88 @@
 {
- "scoring_weights": {
-  "audience_impact": 25,
-  "source_reliability": 25,
-  "timeliness": 15,
-  "global_relevance": 15,
-  "storytelling": 10,
-  "actionable": 10
- },
- "verification_rule": {
-  "min_sources": 3,
-  "min_primary": 1,
-  "min_independent": 2,
-  "must_open_source": true,
-  "only_status_allowed_into_production": "VERIFIED"
- },
- "freshness_rule": {
-  "news_max_event_age_days": 7,
-  "older_events": "allowed only as Pillar D with explicit date on screen",
-  "check_for_recycled_old_stories": true
- },
- "pillar_target_mix": {
-  "A_threats_cybercrime": 0.3,
-  "B_latest_ai_news": 0.25,
-  "C_protect_yourself": 0.25,
-  "D_real_cases": 0.15,
-  "E_future_risks": 0.05
- },
- "daily_slots": 3,
- "design_rotation_start": {
-  "date": "2026-12-14",
-  "sequence": [
-   "A",
-   "B",
-   "C",
-   "D"
-  ],
-  "note": "slot i on day n uses sequence[(3*n + i) % 4]; Mon 14 Dec = A/B/C"
- },
- "video": {
-  "width": 1080,
-  "height": 1920,
-  "fps": 30,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "audio_rate": 48000,
-  "duration_s": [
-   20,
-   60
-  ],
-  "facebook_reel_max_s": 90
- },
- "retry": {
-  "max_retries": 3,
-  "backoff_seconds": [
-   60,
-   300,
-   1800
-  ]
- },
- "reporting": {
-  "daily_report_to": "slowpaceloudmouth@gmail.com",
-  "language": "th",
-  "set_by_owner": "2026-12-14"
- },
- "channels": {
-  "youtube": "https://www.youtube.com/@AISecondSignal",
-  "facebook": "https://www.facebook.com/AISecondSignal"
- },
- "go_live": true,
- "go_live_note": "Owner approved Go-Live on 2026-12-14 17:07 Bangkok (decision card in project thread).",
- "caption_rule": "Owner rule 2026-12-14: no URLs, no source list, no reference credits in YouTube descriptions or Facebook captions. Keep the AI-generated disclosure line and hashtags. Sources stay in data/evidence and the content DB only.",
- "channels_note": "Channel URLs are for the bios/About sections only. Do NOT put them (or any URL) in yt_description or fb_caption: see caption_rule.",
- "approval_required": true,
- "approval": {
-  "email_to": "slowpaceloudmouth@gmail.com",
-  "email_at": "14:30 Asia/Bangkok",
-  "slots": [
-   "18:30",
-   "19:15",
-   "20:00"
-  ],
-  "tz": "Asia/Bangkok",
-  "rule": "Owner rule 2026-12-14: every clip needs the owner's email reply before it can be public. Reply words: 'อนุมัติทั้งหมด' (all), 'อนุมัติ 1 3' (some), 'ไม่อนุมัติ 2' (reject). No reply = nothing is posted that day."
- }
+  "scoring_weights": {
+    "audience_impact": 25,
+    "source_reliability": 25,
+    "timeliness": 15,
+    "global_relevance": 15,
+    "storytelling": 10,
+    "actionable": 10
+  },
+  "verification_rule": {
+    "min_sources": 3,
+    "min_primary": 1,
+    "min_independent": 2,
+    "must_open_source": true,
+    "only_status_allowed_into_production": "VERIFIED"
+  },
+  "freshness_rule": {
+    "news_max_event_age_days": 7,
+    "older_events": "allowed only as Pillar D with explicit date on screen",
+    "check_for_recycled_old_stories": true
+  },
+  "pillar_target_mix": {
+    "F_cool_new_ai": 0.25,
+    "G_use_cases": 0.2,
+    "H_ai_earning_opportunities": 0.15,
+    "A_threats_cybercrime": 0.15,
+    "C_protect_yourself": 0.15,
+    "B_latest_ai_news": 0.1
+  },
+  "daily_slots": 3,
+  "design_rotation_start": {
+    "date": "2026-12-14",
+    "sequence": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "note": "slot i on day n uses sequence[(3*n + i) % 4]; Mon 14 Dec = A/B/C"
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "vcodec": "h264",
+    "acodec": "aac",
+    "audio_rate": 48000,
+    "duration_s": [
+      20,
+      60
+    ],
+    "facebook_reel_max_s": 90
+  },
+  "retry": {
+    "max_retries": 3,
+    "backoff_seconds": [
+      60,
+      300,
+      1800
+    ]
+  },
+  "reporting": {
+    "daily_report_to": "slowpaceloudmouth@gmail.com",
+    "language": "th",
+    "set_by_owner": "2026-12-14"
+  },
+  "channels": {
+    "youtube": "https://www.youtube.com/@AISecondSignal",
+    "facebook": "https://www.facebook.com/AISecondSignal"
+  },
+  "go_live": true,
+  "go_live_note": "Owner approved Go-Live on 2026-12-14 17:07 Bangkok (decision card in project thread).",
+  "caption_rule": "Owner rule 2026-12-14: no URLs, no source list, no reference credits in YouTube descriptions or Facebook captions. Keep the AI-generated disclosure line and hashtags. Sources stay in data/evidence and the content DB only.",
+  "channels_note": "Channel URLs are for the bios/About sections only. Do NOT put them (or any URL) in yt_description or fb_caption: see caption_rule.",
+  "approval_required": true,
+  "approval": {
+    "email_to": "slowpaceloudmouth@gmail.com",
+    "email_at": "14:30 Asia/Bangkok",
+    "slots": [
+      "18:30",
+      "19:15",
+      "20:00"
+    ],
+    "tz": "Asia/Bangkok",
+    "rule": "Owner rule 2026-12-14: every clip needs the owner's email reply before it can be public. Reply words: 'อนุมัติทั้งหมด' (all), 'อนุมัติ 1 3' (some), 'ไม่อนุมัติ 2' (reject). No reply = nothing is posted that day."
+  },
+  "tone_mix_rule": "Owner rule 14 Dec 2026: not only bad news. Every day at least 1 of 3 clips is positive (F/G/H: cool new AI tools or features, real use cases, real ways people earn with AI) and at most 2 are threat/safety. Never 2 days in a row of all-negative. H clips: only verified real examples (named person, company or official program, with the 1+2 source rule); no income promises, no 'get rich' claims, no investment, crypto or trading tips, no paid course or affiliate promotion; say results vary."
 }
