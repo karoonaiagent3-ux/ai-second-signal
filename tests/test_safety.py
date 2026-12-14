@@ -5,7 +5,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, "..", "pipeline"))
 import db, publish_common as pc, publish_youtube as yt, publish_facebook as fb
 
-os.environ.update(YT_CLIENT_ID="x", YT_CLIENT_SECRET="x", YT_REFRESH_TOKEN="x", FB_PAGE_ID="1", FB_PAGE_TOKEN="x")
+os.environ.update(YT_CLIENT_ID="x", YT_CLIENT_SECRET="x", YT_REFRESH_TOKEN="x", FB_PAGE_ID="1", FB_PAGE_TOKEN="x", FB_TEST_MODE="1")
 yt.SLEEP = fb.SLEEP = lambda s: None
 
 

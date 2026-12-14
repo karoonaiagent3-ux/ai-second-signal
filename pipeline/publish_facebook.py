@@ -44,6 +44,21 @@ def retry(fn, what, tries=4):
     raise err
 
 
+def page_token(page, tok):
+    """If the secret holds a user token with a role on the Page, swap it for the Page's own token
+    (a Page token made from a long-lived user token does not expire). Never printed."""
+    try:
+        if os.environ.get("FB_TEST_MODE"):
+            return tok
+        r = json.load(urllib.request.urlopen(urllib.request.Request(f"{G}/{page}?" + urllib.parse.urlencode(
+            {"fields": "access_token", "access_token": tok})), 30))
+        if isinstance(r, dict) and isinstance(r.get("access_token"), str) and len(r["access_token"]) > 20:
+            return r["access_token"]
+    except Exception:
+        pass
+    return tok
+
+
 def main(spec_path, video, draft=False, schedule=None):
     sp = json.load(open(spec_path)); cid = sp["content_id"]
     pc.require_go_live(not draft, cid)
@@ -58,6 +73,7 @@ def main(spec_path, video, draft=False, schedule=None):
         print(json.dumps({"skipped": "already posted", "post_id": it["facebook_post_id"]})); return
     pc.check_marker(cid, "facebook")
     page, tok = os.environ["FB_PAGE_ID"], os.environ["FB_PAGE_TOKEN"]
+    tok = page_token(page, tok)
     size = os.path.getsize(video)
     try:
         vid = retry(lambda: post(f"{G}/{page}/video_reels", {"upload_phase": "start", "access_token": tok})["video_id"], "start")
