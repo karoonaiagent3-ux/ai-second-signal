@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>html,body{margin:0;background:transparent}canvas{display:block}</style>
+</head><body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<script>
+// Two style-switch inserts for a sample clip: a blueprint drawing and a red/blue risograph halftone print.
+// window.DATA = {scenes:[{kind,t0,t1,words:[[s,e,w],...]}]}; window.seek(t) draws the frame at clip time t (transparent outside a scene).
+const C = document.getElementById('c'), X = C.getContext('2d'), W = 1080, H = 1920;
+const off = document.createElement('canvas'); off.width = W; off.height = H; const O = off.getContext('2d');
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const ease = v => { v = clamp(v); return v < .5 ? 4 * v * v * v : 1 - Math.pow(-2 * v + 2, 3) / 2; };
+const back = v => { v = clamp(v); const c1 = 1.9, c3 = c1 + 1; return 1 + c3 * Math.pow(v - 1, 3) + c1 * Math.pow(v - 1, 2); };
+const P = (t, a, d) => clamp((t - a) / d);
+const logo = new Image(); logo.src = 'logo.png';
+
+function rnd(seed) { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
+
+// ---------------------------------------------------------------- shared caption (same 3-word groups as the engine)
+function caption(ctx, t, words, base, act, stroke, font) {
+  const groups = []; for (let i = 0; i < words.length; i += 3) groups.push(words.slice(i, i + 3));
+  const g = groups.find(c => t >= c[0][0] - .02 && t < c[c.length - 1][1] + .08); if (!g) return;
+  ctx.save(); ctx.font = font; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  const gap = 34, ws = g.map(w => ctx.measureText(w[2]).width), tot = ws.reduce((a, b) => a + b, 0) + gap * (g.length - 1);
+  let x = (W - tot) / 2; const y = 1403;
+  const xs = []; g.forEach((_, i) => { xs.push(x); x += ws[i] + gap; });
+  for (const pass of [0, 1]) g.forEach(([s0, s1, w], i) => {
+    const on = t >= s0, a = on && t < s1, sc = on ? (0.7 + 0.3 * back(P(t, s0, .15))) * (a ? 1.08 : 1) : .9;
+    ctx.save(); ctx.translate(xs[i] + ws[i] / 2, y); ctx.scale(sc, sc); ctx.globalAlpha = on ? 1 : .35;
+    if (!pass) { ctx.lineWidth = 14; ctx.strokeStyle = stroke; ctx.strokeText(w, -ws[i] / 2, 0); }
+    else { ctx.fillStyle = a ? act : base; ctx.fillText(w, -ws[i] / 2, 0); } ctx.restore();
+  });
+  ctx.restore();
+}
+
+function crosshair(ctx, x, y, r, col, lw = 2.5) {
+  ctx.save(); ctx.strokeStyle = col; ctx.lineWidth = lw; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.moveTo(x - r * 1.6, y); ctx.lineTo(x + r * 1.6, y);
+  ctx.moveTo(x, y - r * 1.6); ctx.lineTo(x, y + r * 1.6); ctx.stroke(); ctx.restore();
+}
+
+function gearPath(ctx, cx, cy, R, teeth, ang, depth = 16) {
+  ctx.beginPath();
+  for (let i = 0; i < teeth; i++) {
+    const a0 = ang + i * 2 * Math.PI / teeth, st = 2 * Math.PI / teeth;
+    const pts = [[a0, R - depth], [a0 + st * .18, R], [a0 + st * .48, R], [a0 + st * .66, R - depth]];
+    pts.forEach(([a, r], j) => { const px = cx + r * Math.cos(a), py = cy + r * Math.sin(a); (i === 0 && j === 0) ? ctx.moveTo(px, py) : ctx.lineTo(px, py); });
+    ctx.arc(cx, cy, R - depth, a0 + st * .66, a0 + st);
+  }
+  ctx.closePath();
+}
+
+function arrowLine(ctx, x0, y0, x1, y1, hs = 16) {
+  ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+  const a = Math.atan2(y1 - y0, x1 - x0);
+  for (const [x, y, d] of [[x1, y1, a], [x0, y0, a + Math.PI]]) {
+    ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - hs * Math.cos(d - .4), y - hs * Math.sin(d - .4));
+    ctx.moveTo(x, y); ctx.lineTo(x - hs * Math.cos(d + .4), y - hs * Math.sin(d + .4)); ctx.stroke();
+  }
+}
+
+// ================================================================ BLUEPRINT
+const BP = {bg0: '#2a5bc9', bg1: '#173a92', ink: '#eaf2ff', dim: 'rgba(234,242,255,.55)', acc: '#5df2b5', bad: '#ff6b6b'};
+function blueprint(ctx, t, s) {
+  const u = t - s.t0, R = rnd(Math.floor(t * 30 / 3) + 11), jit = () => (R() - .5) * .8; // subtle hand-drawn boil
+  const g = ctx.createRadialGradient(540, 860, 120, 540, 960, 1250); g.addColorStop(0, BP.bg0); g.addColorStop(1, BP.bg1);
+  ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(255,255,255,.07)'; ctx.beginPath();
+  for (let x = 0; x <= W; x += 30) { ctx.moveTo(x + .5, 0); ctx.lineTo(x + .5, H); } for (let y = 0; y <= H; y += 30) { ctx.moveTo(0, y + .5); ctx.lineTo(W, y + .5); } ctx.stroke();
+  ctx.lineWidth = 1.5; ctx.strokeStyle = 'rgba(255,255,255,.16)'; ctx.beginPath();
+  for (let x = 0; x <= W; x += 150) { ctx.moveTo(x, 0); ctx.lineTo(x, H); } for (let y = 0; y <= H; y += 150) { ctx.moveTo(0, y); ctx.lineTo(W, y); } ctx.stroke();
+  // frame border + corner marks
+  ctx.strokeStyle = BP.dim; ctx.lineWidth = 2; ctx.strokeRect(36, 36, W - 72, H - 72); ctx.strokeRect(46, 46, W - 92, H - 92);
+  [[46, 46], [W - 46, 46], [46, H - 46], [W - 46, H - 46]].forEach(([x, y]) => crosshair(ctx, x, y, 14, BP.dim, 2));
+  if (logo.complete && logo.naturalWidth) ctx.drawImage(logo, W / 2 - 60, 40, 120, 120);
+
+  // plotter reveal: everything below is drawn inside a growing clip
+  const rv = ease(P(u, .05, .9)), ry = 210 + rv * 1500;
+  ctx.save(); ctx.beginPath(); ctx.rect(0, 0, W, ry); ctx.clip();
+  ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+  ctx.font = "700 30px 'JetBrains Mono'"; ctx.fillStyle = BP.dim; ctx.fillText('FIG. 02 — STATE BENEFIT PORTALS', W / 2, 238);
+  ctx.font = "800 84px 'Inter'"; ctx.fillStyle = BP.ink; ctx.fillText('AT LEAST 7 STATES', W / 2, 330);
+  ctx.font = "800 58px 'Inter'"; ctx.fillStyle = BP.acc; ctx.fillText('PULLED PORTALS OFFLINE', W / 2, 400);
+
+  // portal window
+  const wx = 150, wy = 470, ww = 780, wh = 370;
+  ctx.lineJoin = 'round'; ctx.strokeStyle = BP.ink; ctx.lineWidth = 4;
+  ctx.strokeRect(wx + jit(), wy + jit(), ww, wh); ctx.beginPath(); ctx.moveTo(wx, wy + 56); ctx.lineTo(wx + ww, wy + 56); ctx.stroke();
+  [0, 1, 2].forEach(i => { ctx.beginPath(); ctx.arc(wx + 34 + i * 34, wy + 28, 10, 0, 7); ctx.stroke(); });
+  ctx.lineWidth = 2.5; ctx.strokeRect(wx + 150, wy + 14, 480, 30);
+  ctx.font = "700 22px 'JetBrains Mono'"; ctx.fillStyle = BP.dim; ctx.textAlign = 'left'; ctx.fillText('https://  state benefits portal', wx + 166, wy + 37);
+  // status inside the window: ONLINE -> OFFLINE at the word "offline"
+  const offT = s.mark.offline, off = P(t, offT - .1, .25);
+  const pcx = wx + 200, pcy = wy + 215;
+  ctx.strokeStyle = off > .5 ? BP.bad : BP.acc; ctx.lineWidth = 7; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.arc(pcx, pcy, 62, -Math.PI / 2 + .55, -Math.PI / 2 - .55 + 2 * Math.PI); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(pcx, pcy - 80); ctx.lineTo(pcx, pcy - 10); ctx.stroke(); ctx.lineCap = 'butt';
+  ctx.font = "800 64px 'Inter'"; ctx.textAlign = 'left'; ctx.fillStyle = off > .5 ? BP.bad : BP.acc;
+  ctx.save(); ctx.translate(wx + 310, pcy + 22); const sc = off > .5 ? back((off - .5) * 2) : 1; ctx.scale(sc, sc);
+  ctx.fillText(off > .5 ? 'OFFLINE' : 'ONLINE', 0, 0); ctx.restore();
+  ctx.font = "700 24px 'JetBrains Mono'"; ctx.fillStyle = BP.dim; ctx.fillText('STATUS', wx + 312, pcy - 46);
+  // hatched base under the window
+  ctx.save(); ctx.beginPath(); ctx.rect(wx, wy + wh, ww, 26); ctx.clip(); ctx.strokeStyle = BP.dim; ctx.lineWidth = 2; ctx.beginPath();
+  for (let x = wx - 30; x < wx + ww; x += 16) { ctx.moveTo(x, wy + wh + 26); ctx.lineTo(x + 26, wy + wh); } ctx.stroke(); ctx.restore();
+  ctx.strokeStyle = BP.ink; ctx.lineWidth = 3; ctx.strokeRect(wx, wy + wh, ww, 26);
+
+  // vertical dimension: 17+ targeted
+  ctx.strokeStyle = BP.dim; ctx.lineWidth = 2; arrowLine(ctx, 92, wy, 92, wy + wh + 26, 14);
+  ctx.save(); ctx.translate(82, wy + wh / 2 + 13); ctx.rotate(-Math.PI / 2); ctx.fillStyle = BP.bg1; ctx.fillRect(-120, -22, 240, 40);
+  ctx.font = "800 26px 'JetBrains Mono'"; ctx.fillStyle = BP.ink; ctx.textAlign = 'center'; ctx.fillText('17+ TARGETED', 0, 8); ctx.restore();
+
+  // gears, slowing to a stop when the portals go offline
+  const ts = offT - s.t0, d = 1.0, w0 = 1.6;
+  const ang = u < ts - d ? w0 * u : u < ts ? w0 * (ts - d) + w0 * ((u - ts + d) - (u - ts + d) ** 2 / (2 * d)) : w0 * (ts - d) + w0 * d / 2;
+  const gears = [[300, 1110, 150, 16, 1], [505, 1005, 96, 11, -150 / 96], [205, 935, 70, 8, -150 / 70]];
+  gears.forEach(([cx, cy, r, n, ratio], i) => {
+    ctx.strokeStyle = BP.ink; ctx.lineWidth = 3.5; gearPath(ctx, cx + jit(), cy + jit(), r, n, ang * ratio + i * .2, r * .13); ctx.stroke();
+    ctx.lineWidth = 2.5; ctx.beginPath(); ctx.arc(cx, cy, r * .62, 0, 7); ctx.stroke(); ctx.beginPath(); ctx.arc(cx, cy, r * .2, 0, 7); ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, cy, r * .08, 0, 7); ctx.stroke();
+    for (let k = 0; k < 5; k++) { const a = ang * ratio + k * 2 * Math.PI / 5; ctx.beginPath(); ctx.moveTo(cx + r * .22 * Math.cos(a), cy + r * .22 * Math.sin(a)); ctx.lineTo(cx + r * .6 * Math.cos(a), cy + r * .6 * Math.sin(a)); ctx.stroke(); }
+    ctx.setLineDash([10, 8]); ctx.strokeStyle = BP.dim; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(cx - r - 20, cy); ctx.lineTo(cx + r + 20, cy); ctx.moveTo(cx, cy - r - 20); ctx.lineTo(cx, cy + r + 20); ctx.stroke(); ctx.setLineDash([]);
+  });
+  // rotation arrow over the big gear (fades once stopped)
+  ctx.globalAlpha = 1 - off; ctx.strokeStyle = BP.acc; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(300, 1110, 185, -2.6, -1.9); ctx.stroke();
+  const ea = -1.9; ctx.beginPath(); ctx.moveTo(300 + 185 * Math.cos(ea), 1110 + 185 * Math.sin(ea)); ctx.lineTo(300 + 185 * Math.cos(ea) - 18, 1110 + 185 * Math.sin(ea) - 10);
+  ctx.moveTo(300 + 185 * Math.cos(ea), 1110 + 185 * Math.sin(ea)); ctx.lineTo(300 + 185 * Math.cos(ea) - 8, 1110 + 185 * Math.sin(ea) + 16); ctx.stroke(); ctx.globalAlpha = 1;
+
+  // seven state nodes; each one flips to an X between "seven" and "offline"
+  const nodes = []; for (let i = 0; i < 7; i++) nodes.push([660 + (i % 3) * 112 + (i >= 6 ? 112 : 0), 940 + Math.floor(i / 3) * 112]);
+  ctx.setLineDash([8, 7]); ctx.strokeStyle = BP.dim; ctx.lineWidth = 2; ctx.beginPath();
+  nodes.forEach(([x, y]) => { ctx.moveTo(x + 40, y); ctx.lineTo(x + 40, wy + wh + 26); }); ctx.stroke(); ctx.setLineDash([]);
+  nodes.forEach(([x, y], i) => {
+    const fl = P(t, s.mark.seven + i * ((offT - s.mark.seven) / 7), .18);
+    ctx.fillStyle = BP.bg1; ctx.fillRect(x, y, 80, 70); ctx.strokeStyle = fl > 0 ? BP.bad : BP.ink; ctx.lineWidth = 3.5; ctx.strokeRect(x + jit(), y + jit(), 80, 70);
+    ctx.font = "800 26px 'JetBrains Mono'"; ctx.textAlign = 'center'; ctx.fillStyle = fl > 0 ? BP.bad : BP.ink; ctx.fillText(String(i + 1).padStart(2, '0'), x + 40, y + 44);
+    if (fl > 0) { ctx.save(); ctx.strokeStyle = BP.bad; ctx.lineWidth = 6; ctx.lineCap = 'round'; const e = fl * 1.2; ctx.beginPath();
+      ctx.moveTo(x - 6, y - 6); ctx.lineTo(x - 6 + 92 * clamp(e), y - 6 + 82 * clamp(e));
+      if (e > .5) { const e2 = clamp((e - .5) * 2); ctx.moveTo(x + 86, y - 6); ctx.lineTo(x + 86 - 92 * e2, y - 6 + 82 * e2); } ctx.stroke(); ctx.restore(); }
+  });
+  // callout bubbles
+  [[['01', 760, 900], [700, 840]], [['02', 470, 1260], [420, 1190]]].forEach(([[lab, bx, by], [tx, ty]]) => {
+    ctx.strokeStyle = BP.ink; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(bx, by); ctx.lineTo(tx, ty); ctx.stroke(); ctx.beginPath(); ctx.arc(tx, ty, 6, 0, 7); ctx.fillStyle = BP.ink; ctx.fill();
+    ctx.beginPath(); ctx.arc(bx, by, 30, 0, 7); ctx.fillStyle = BP.bg1; ctx.fill(); ctx.lineWidth = 3; ctx.stroke(); ctx.beginPath(); ctx.arc(bx, by, 24, 0, 7); ctx.lineWidth = 1.5; ctx.stroke();
+    ctx.font = "800 24px 'JetBrains Mono'"; ctx.textAlign = 'center'; ctx.fillStyle = BP.ink; ctx.fillText(lab, bx, by + 8);
+  });
+  // horizontal dimension under everything
+  ctx.strokeStyle = BP.dim; ctx.lineWidth = 2; arrowLine(ctx, 150, 1300, 930, 1300, 14);
+  ctx.fillStyle = BP.bg1; ctx.fillRect(390, 1280, 300, 40); ctx.strokeStyle = BP.ink; ctx.strokeRect(390, 1280, 300, 40);
+  ctx.font = "800 24px 'JetBrains Mono'"; ctx.fillStyle = BP.ink; ctx.textAlign = 'center'; ctx.fillText('≥ 7 STATES OFFLINE', 540, 1308);
+  // bottom ruler
+  ctx.strokeStyle = BP.dim; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(80, 1520); ctx.lineTo(1000, 1520);
+  for (let x = 80; x <= 1000; x += 23) { const L = (x - 80) % 115 === 0 ? 22 : 10; ctx.moveTo(x, 1520); ctx.lineTo(x, 1520 - L); } ctx.stroke();
+  ctx.restore();
+  // plotter head line while revealing
+  if (rv < 1) { ctx.fillStyle = BP.acc; ctx.globalAlpha = .9; ctx.fillRect(0, ry - 3, W, 6); ctx.globalAlpha = .25; ctx.fillRect(0, ry - 30, W, 30); ctx.globalAlpha = 1; }
+
+  // drafting pen tracing the big gear rim
+  const pa = -0.4 + u * 1.4, px = 300 + 165 * Math.cos(pa), py = 1110 + 165 * Math.sin(pa);
+  pen(ctx, px, py, -0.75, BP);
+  caption(ctx, t, s.words, BP.ink, BP.acc, BP.bg1, "800 66px 'Inter'");
+}
+function pen(ctx, x, y, rot, pal) {
+  ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
+  ctx.fillStyle = '#0e2a6e'; ctx.strokeStyle = pal.ink; ctx.lineWidth = 3;
+  ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(-14, -40); ctx.lineTo(14, -40); ctx.closePath(); ctx.fillStyle = pal.ink; ctx.fill();
+  ctx.fillStyle = pal.acc; ctx.fillRect(-16, -70, 32, 30); ctx.strokeRect(-16, -70, 32, 30);
+  ctx.fillStyle = '#0e2a6e'; ctx.fillRect(-16, -260, 32, 190); ctx.strokeRect(-16, -260, 32, 190);
+  ctx.beginPath(); ctx.arc(0, 0, 7, 0, 7); ctx.fillStyle = pal.acc; ctx.fill(); ctx.restore();
+}
+
+// ================================================================ RISO HALFTONE
+const RZ = {paper: '#f0e8d5', red: '#e2493a', blue: '#2f4fb3', ink: '#1e2540'};
+const patCache = {};
+function dotPat(col, r, sp) {
+  const k = col + r + sp; if (patCache[k]) return patCache[k];
+  const c = document.createElement('canvas'); c.width = c.height = sp; const g = c.getContext('2d');
+  g.fillStyle = col; g.beginPath(); g.arc(sp / 2, sp / 2, r, 0, 7); g.fill();
+  return (patCache[k] = X.createPattern(c, 'repeat'));
+}
+function htFill(ctx, col, r, sp, angDeg, jx, jy) {
+  const p = dotPat(col, r, sp); p.setTransform(new DOMMatrix().translate(jx, jy).rotate(angDeg)); ctx.fillStyle = p; ctx.fill();
+}
+function htGrad(ctx, col, x0, y0, x1, y1, sp, ang, toneFn, jx, jy) { // dots that grow with tone, inside the current clip
+  ctx.fillStyle = col; const ca = Math.cos(ang), sa = Math.sin(ang);
+  ctx.beginPath();
+  for (let i = -60; i < 60; i++) for (let j = -60; j < 60; j++) {
+    const x = 540 + (i * ca - j * sa) * sp + jx, y = 900 + (i * sa + j * ca) * sp + jy; if (x < x0 - sp || x > x1 + sp || y < y0 - sp || y > y1 + sp) continue;
+    const r = toneFn(x, y) * sp * .55; if (r < .6) continue; ctx.moveTo(x + r, y); ctx.arc(x, y, r, 0, 7);
+  }
+  ctx.fill();
+}
+function rrect(ctx, x, y, w, h, r) { ctx.beginPath(); ctx.roundRect(x, y, w, h, r); }
+
+function riso(ctx, t, s) {
+  const u = t - s.t0, f = Math.floor(t * 30 / 3), R = rnd(f + 5), jx = (R() - .5) * 3, jy = (R() - .5) * 3, mis = 5 + (R() - .5) * 2;
+  ctx.fillStyle = RZ.paper; ctx.fillRect(0, 0, W, H);
+  // paper grain
+  const G = rnd(f * 7 + 1); ctx.fillStyle = 'rgba(80,60,30,.08)'; for (let i = 0; i < 2200; i++) ctx.fillRect(G() * W, G() * H, 2, 2);
+  ctx.fillStyle = 'rgba(255,255,255,.25)'; for (let i = 0; i < 900; i++) ctx.fillRect(G() * W, G() * H, 2, 2);
+  // print marks
+  [[60, 120], [W - 60, 120], [60, 1580], [W - 60, 1580], [36, 900], [W - 36, 900]].forEach(([x, y], i) => { crosshair(ctx, x + mis * .4, y, 14, RZ.red, 2.5); crosshair(ctx, x, y, 14, RZ.blue, 2.5); });
+  if (logo.complete && logo.naturalWidth) ctx.drawImage(logo, W / 2 - 60, 40, 120, 120);
+  // swatch bars
+  [[260, RZ.red], [640, RZ.blue]].forEach(([x, col]) => { for (let i = 0; i < 4; i++) { ctx.strokeStyle = col; ctx.lineWidth = 3; ctx.strokeRect(x + i * 46, 176, 38, 22); if (i === 3 || i === 0) { ctx.fillStyle = col; ctx.fillRect(x + i * 46, 176, 38, 22); } } });
+
+  // header, printed twice (blue under, red over) with misregistration
+  ctx.textAlign = 'center'; ctx.font = "800 82px 'Inter'";
+  ctx.fillStyle = RZ.ink; ctx.fillText('SOUTH CAROLINA', W / 2, 310);
+  ctx.font = "800 60px 'Inter'"; ctx.globalAlpha = .9; ctx.fillStyle = RZ.blue; ctx.fillText("WORKERS' DATA ACCESSED", W / 2 + mis, 392 + mis * .5);
+  ctx.fillStyle = RZ.red; ctx.globalCompositeOperation = 'multiply'; ctx.fillText("WORKERS' DATA ACCESSED", W / 2, 392); ctx.globalCompositeOperation = 'source-over'; ctx.globalAlpha = 1;
+
+  // big panel: blue dot field + red tone corner, double border
+  const px0 = 80, py0 = 450, pw = 920, ph = 820;
+  ctx.save(); rrect(ctx, px0, py0, pw, ph, 26); ctx.clip();
+  rrect(ctx, px0, py0, pw, ph, 26); htFill(ctx, 'rgba(47,79,179,.75)', 3.2, 15, 15, jx, jy);
+  ctx.globalCompositeOperation = 'multiply';
+  htGrad(ctx, 'rgba(226,73,58,.9)', px0, py0, px0 + pw, py0 + ph, 17, .3, (x, y) => clamp(1 - Math.hypot(x - 980, y - 470) / 520), jx + mis, jy);
+  ctx.globalCompositeOperation = 'source-over'; ctx.restore();
+  ctx.lineWidth = 8; ctx.strokeStyle = RZ.red; rrect(ctx, px0 - 4 + mis * .6, py0 - 4, pw + 8, ph + 8, 30); ctx.stroke();
+  ctx.lineWidth = 5; ctx.strokeStyle = RZ.blue; rrect(ctx, px0 + 14, py0 + 14, pw - 28, ph - 28, 18); ctx.stroke();
+
+  // folder (red halftone) with a worker file being pulled out of it
+  const fx = 210, fy = 930, fw = 660, fh = 330;
+  const pull = ease(P(u, .1, 1.6)) * 230;
+  // folder back
+  ctx.beginPath(); ctx.moveTo(fx, fy - 40); ctx.lineTo(fx + 220, fy - 40); ctx.lineTo(fx + 260, fy); ctx.lineTo(fx + fw, fy); ctx.lineTo(fx + fw, fy + fh); ctx.lineTo(fx, fy + fh); ctx.closePath();
+  ctx.fillStyle = RZ.paper; ctx.fill(); htFill(ctx, RZ.red, 4.2, 13, 45, jx, jy); ctx.lineWidth = 6; ctx.strokeStyle = RZ.ink; ctx.stroke();
+  // file card
+  const cx = 290, cy = 560 - pull + 150, cw = 500, ch = 560, rot = -.05 + .02 * Math.sin(u * 2);
+  ctx.save(); ctx.translate(cx + cw / 2, cy + ch / 2); ctx.rotate(rot); ctx.translate(-cw / 2, -ch / 2);
+  rrect(ctx, 0, 0, cw, ch, 14); ctx.fillStyle = '#f7f1e2'; ctx.fill(); ctx.lineWidth = 6; ctx.strokeStyle = RZ.blue; ctx.stroke();
+  rrect(ctx, mis, mis * .5, cw, ch, 14); ctx.lineWidth = 3; ctx.strokeStyle = 'rgba(226,73,58,.8)'; ctx.stroke();
+  rrect(ctx, 0, 0, cw, 86, 14); ctx.fillStyle = RZ.paper; ctx.fill(); htFill(ctx, RZ.red, 5, 12, 30, jx, jy);
+  ctx.font = "800 40px 'Inter'"; ctx.textAlign = 'left'; ctx.fillStyle = RZ.ink; ctx.fillText('WORKER FILE', 34, 58);
+  const rows = [['NAME', s.mark.names], ['WAGES', s.mark.wages], ['SSN (PARTIAL)', s.mark.partial]];
+  rows.forEach(([lab, at], i) => {
+    const p = back(P(t, at - .05, .3)); if (p <= 0) return; const y = 150 + i * 120;
+    ctx.save(); ctx.translate(34, y); ctx.scale(p, p);
+    ctx.font = "800 30px 'JetBrains Mono'"; ctx.fillStyle = RZ.blue; ctx.fillText(lab, 0, 0);
+    rrect(ctx, 0, 18, 360, 50, 8); ctx.fillStyle = '#f7f1e2'; ctx.fill(); htFill(ctx, RZ.blue, 4.6, 11, 75, jx, jy); ctx.lineWidth = 3; ctx.strokeStyle = RZ.ink; ctx.stroke();
+    ctx.restore();
+  });
+  // ACCESSED stamp
+  const st = P(t, s.mark.social, .22);
+  if (st > 0) { ctx.save(); ctx.translate(cw / 2 + 20, 300); ctx.rotate(-.18); const k = 1.8 - .8 * ease(st); ctx.scale(k, k); ctx.globalAlpha = ease(st) * .92;
+    ctx.lineWidth = 7; ctx.strokeStyle = RZ.red; rrect(ctx, -170, -48, 340, 90, 10); ctx.stroke();
+    ctx.font = "800 58px 'Inter'"; ctx.textAlign = 'center'; ctx.fillStyle = RZ.red; ctx.fillText('ACCESSED', 0, 20); ctx.restore(); }
+  ctx.restore();
+  // folder front pocket on top of the card
+  ctx.beginPath(); ctx.moveTo(fx - 10, fy + 70); ctx.lineTo(fx + fw + 10, fy + 70); ctx.lineTo(fx + fw - 10, fy + fh + 10); ctx.lineTo(fx + 10, fy + fh + 10); ctx.closePath();
+  ctx.fillStyle = RZ.paper; ctx.fill(); htFill(ctx, RZ.blue, 2.6, 12, 15, jx, jy);
+  ctx.save(); ctx.clip(); htGrad(ctx, RZ.red, fx, fy + 70, fx + fw, fy + fh + 10, 16, 1.1, (x, y) => clamp((x - fx) / fw * .75), jx + mis, jy); ctx.restore();
+  ctx.beginPath(); ctx.moveTo(fx - 10, fy + 70); ctx.lineTo(fx + fw + 10, fy + 70); ctx.lineTo(fx + fw - 10, fy + fh + 10); ctx.lineTo(fx + 10, fy + fh + 10); ctx.closePath();
+  ctx.lineWidth = 6; ctx.strokeStyle = RZ.ink; ctx.stroke();
+  // cursor arrow grabbing the card
+  const ax = 740 + 20 * Math.sin(u * 3), ay = cy + 20;
+  ctx.save(); ctx.translate(ax, ay); ctx.rotate(-.35); ctx.scale(1.5, 1.5);
+  ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(0, 74); ctx.lineTo(18, 58); ctx.lineTo(32, 88); ctx.lineTo(44, 82); ctx.lineTo(30, 53); ctx.lineTo(54, 52); ctx.closePath();
+  ctx.fillStyle = '#f7f1e2'; ctx.fill(); htFill(ctx, RZ.red, 2.6, 7, 45, 0, 0); ctx.lineWidth = 4; ctx.strokeStyle = RZ.ink; ctx.stroke(); ctx.restore();
+
+  // bottom ruler
+  ctx.strokeStyle = RZ.red; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(80, 1520); ctx.lineTo(1000, 1520);
+  for (let x = 80; x <= 1000; x += 46) { ctx.moveTo(x, 1520); ctx.lineTo(x, 1520 - ((x - 80) % 230 === 0 ? 26 : 12)); } ctx.stroke();
+  caption(ctx, t, s.words, RZ.ink, RZ.red, RZ.paper, "800 66px 'Inter'");
+}
+
+// ================================================================ transitions
+function seek(t) {
+  X.clearRect(0, 0, W, H);
+  const s = DATA.scenes.find(s => t >= s.t0 && t < s.t1); if (!s) return;
+  O.clearRect(0, 0, W, H); (s.kind === 'blueprint' ? blueprint : riso)(O, t, s);
+  const qi = P(t, s.t0, .3), qo = P(t, s.t1 - .28, .28); // in / out progress
+  if (s.kind === 'blueprint') { // wipe in from the left with a scan bar, wipe out to the right
+    const a = ease(qi) * W, b = 0; // exit is a hard cut into the engine's own glitch transition
+    X.save(); X.beginPath(); X.rect(b, 0, a - b, H); X.clip(); X.drawImage(off, 0, 0); X.restore();
+    X.fillStyle = BP.acc; if (qi < 1) X.fillRect(a - 8, 0, 8, H); if (qo > 0 && qo < 1) X.fillRect(b, 0, 8, H);
+  } else { // halftone dot dissolve, diagonal sweep
+    const m = 54; X.save(); X.beginPath();
+    for (let y = 0; y <= H + m; y += m) for (let x = 0; x <= W + m; x += m) {
+      const d = (x / W + y / H) / 2, rin = clamp((qi * 1.6 - d * .6) * 1.4) , rout = 1 - clamp((qo * 1.6 - d * .6) * 1.4);
+      const r = Math.min(rin, rout) * m * .75; if (r > .5) { X.moveTo(x + r, y); X.arc(x, y, r, 0, 7); }
+    }
+    X.clip(); X.drawImage(off, 0, 0); X.restore();
+  }
+}
+window.seek = seek;
+</script></body></html>
