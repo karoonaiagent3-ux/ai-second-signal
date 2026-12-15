@@ -74,6 +74,7 @@ body{background:radial-gradient(ellipse at 20% 0%,rgba(255,43,214,.18),transpare
 @keyframes flow{to{stroke-dashoffset:-120}}
 .rf{margin-left:10px;background:transparent;color:var(--ink);border:1px solid var(--mg);border-radius:10px;padding:8px 14px;font:800 14px Inter;cursor:pointer;min-height:44px;white-space:nowrap}
 .more{margin:10px 0 0}
+a.rf{display:inline-flex;align-items:center;text-decoration:none}
 .rf:hover,.rf:focus-visible{background:var(--mg);color:#14001a;outline:none}
 .hint{position:absolute;left:10px;top:8px;font:700 12px "JetBrains Mono",monospace;color:var(--dim);background:rgba(7,4,13,.7);padding:4px 10px;border-radius:99px;pointer-events:none}
 .scan{pointer-events:none;position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(0,0,0,.18) 0 1px,transparent 1px 3px);mix-blend-mode:multiply}
@@ -88,7 +89,7 @@ dialog button{margin-top:14px;background:var(--mg);color:#14001a;border:0;border
 </head>
 <body>
 <div class="top">
- <div class="hd"><img src="__LOGO__" alt="AI SECOND SIGNAL logo"><h1 data-t="AI Second Signal">AI Second Signal</h1><span class="tag">see beyond the headlines</span><div class="posted" id="posted" title="Clips posted on both YouTube and Facebook today"></div><div class="fresh" id="fresh"><b>Loading…</b></div><button class="rf" id="rf" type="button" aria-label="Refresh to the latest snapshot">⟳<span> Refresh</span></button></div>
+ <div class="hd"><img src="__LOGO__" alt="AI SECOND SIGNAL logo"><h1 data-t="AI Second Signal">AI Second Signal</h1><span class="tag">see beyond the headlines</span><div class="posted" id="posted" title="Clips posted on both YouTube and Facebook today"></div><div class="fresh" id="fresh"><b>Loading…</b></div><button class="rf" id="rf" type="button" aria-label="Refresh to the latest snapshot">⟳<span> Refresh</span></button><a class="rf chat" href="https://claude.ai/code/project/chan_01Qy9Dq63KJ3P8tcBWiPhT9f" target="_blank" rel="noopener" aria-label="Open the Claude project chat">Claude chat ↗</a></div>
  <div class="sc" id="sc"></div>
 </div>
 <div class="below">
