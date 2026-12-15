@@ -1,6 +1,7 @@
 # AI SECOND SIGNAL — automated AI news & digital-safety newsroom
 
 ## Daily run: owner rules that override the scheduled prompt (read first)
+- **Storage (owner rule 15 Dec 2026):** after clips are posted, stored video copies are deleted automatically (approval.yml `cleanup` at 21:30/22:52 deletes the rendered-video artifacts; artifacts also expire after 3 days). Never delete the posts themselves. Do not keep posted clips' .mp4 in project files.
 - **Branch (owner rule 15 Dec 2026):** the daily run commits its work to `main` every day without asking (approval.yml, scheduling and the content DB all read `main`). If the session's own branch differs, fast-forward `main` to it after each push.
 0. **Publishing = approval + schedule (owner rule 14 Dec 2026, overrides step 6 and step 8 email of the scheduled prompt):**
    - Morning run: after render + QC, dispatch produce with `publish=stage` (YouTube PRIVATE preview only). **Never dispatch `live`.**

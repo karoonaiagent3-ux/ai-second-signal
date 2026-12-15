@@ -64,7 +64,7 @@ jobs:
           done
           echo "BAD=$BAD" >> $GITHUB_ENV
       - uses: actions/upload-artifact@v4
-        with: { name: videos, path: out/, retention-days: 14 }
+        with: { name: videos, path: out/, retention-days: 3 }
       - name: Publish (only when requested and secrets exist)
         if: ${{ github.event.inputs.publish != '' && github.event.inputs.publish != 'none' }}
         env:
