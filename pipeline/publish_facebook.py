@@ -128,6 +128,9 @@ def check():
     pt = page_token(page, tok)
     out["page_token_derived"] = pt != tok
     out["accounts"] = [{"id": a.get("id"), "name": a.get("name"), "tasks": a.get("tasks")} for a in get("me/accounts", tok).get("data", [])]
+    dbg = get(f"debug_token?input_token={urllib.parse.quote(tok)}", tok).get("data", {})
+    out["token"] = {"type": dbg.get("type"), "valid": dbg.get("is_valid"), "expires_at": dbg.get("expires_at"),
+                    "data_access_expires_at": dbg.get("data_access_expires_at"), "scopes": dbg.get("scopes")} if dbg else "debug_token unavailable"
     out["configured_page_id"] = page
     print(json.dumps(out, ensure_ascii=False))
 
