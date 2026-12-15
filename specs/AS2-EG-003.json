@@ -1,0 +1,240 @@
+{
+ "content_id": "AS2-EG-003",
+ "design": "C",
+ "evergreen": "EG-005",
+ "line1": "Fake AI apps hide malware",
+ "line2": "Kaspersky: attacks tripled",
+ "terminal": [
+  "> app: \"ChatGPT\"",
+  "[!] DEVELOPER NOT VERIFIED"
+ ],
+ "keywords": [
+  "tripled",
+  "ChatGPT",
+  "Claude",
+  "Gemini",
+  "ten",
+  "working",
+  "official",
+  "permissions",
+  "security"
+ ],
+ "source_label": "SOURCES: KASPERSKY DEC 8, 2026 · TECHCRUNCH · AXIOS MAY 3, 2023",
+ "lines": [
+  "That AI app you just downloaded could be malware.",
+  "Stay to the end for three checks before you install.",
+  "On December eighth, Kaspersky said attacks using malware disguised as AI tools tripled in 2026.",
+  "It says the fakes borrowed names like ChatGPT, Claude and Gemini.",
+  "Back in 2023, Meta found ten malware families using ChatGPT lures, including fake browser extensions.",
+  "Some even had working ChatGPT features, living alongside the malware.",
+  "Check one: install only from the official developer. Check two: read the permissions. Check three: never turn off your security because an app asks.",
+  "Because next time,"
+ ],
+ "yt_title": "Fake AI apps can hide malware - 3 checks before you install #Shorts",
+ "fb_title": "Fake AI apps can hide malware - 3 checks before you install",
+ "hashtags": [
+  "#CyberSecurity",
+  "#Malware",
+  "#AI",
+  "#ScamAlert",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "Kaspersky, Dec 8 2026: https://www.kaspersky.com/about/press-releases/kaspersky-numbers-of-the-year-2026-522000-malicious-files-blocked-daily-and-a-threefold-increase-in-attacks-by-fake-ai-tools",
+  "TechCrunch, May 3 2023: https://techcrunch.com/2023/05/03/malware-chatgpt-lures-facebook/",
+  "Axios, May 3 2023: https://www.axios.com/2023/05/03/meta-security-chatgpt-malware-extensions"
+ ],
+ "cover_hook": "Is your AI app really malware?",
+ "yt_description": "That AI app you just downloaded could be malware. On December 8, Kaspersky said attacks using malware disguised as AI tools tripled in 2026.\n\nPresenter and narration are AI-generated.\n\n#CyberSecurity #Malware #AI #ScamAlert #OnlineSafety",
+ "fb_caption": "Fake AI apps can hide malware - 3 checks before you install\n\nInstall only from the official developer, read the permissions, and never turn off your security because an app asks.\n\nAI-generated presenter and narration.\n\n#CyberSecurity #Malware #AI #ScamAlert #OnlineSafety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "malware": "bad",
+    "app": "acc"
+   },
+   "glitch_at": "downloaded",
+   "scan_at": "malware",
+   "tag": "FAKE APP"
+  },
+  "teaser": {
+   "value": "3",
+   "label": "CHECKS ↓ END",
+   "from_line": 1,
+   "from_key": "checks",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "tripled"
+   ],
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "check",
+    1
+   ],
+   [
+    6,
+    "check",
+    2
+   ],
+   7
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "3",
+    "label": "CHECKS",
+    "key": "three",
+    "label_key": "checks",
+    "sub": "BEFORE YOU INSTALL",
+    "sub_key": "install"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "until": "tripled",
+    "items": [
+     {
+      "outlet": "KASPERSKY",
+      "date": "DECEMBER 8, 2026",
+      "headline": "Kaspersky numbers of the year-2026: 522,000 malicious files blocked daily and a threefold increase in attacks by fake AI tools",
+      "hl": "threefold increase in attacks by fake AI tools",
+      "key": "december"
+     },
+     {
+      "outlet": "TBREAK",
+      "date": "DECEMBER 8, 2026",
+      "headline": "Attacks using fake AI tools tripled, Kaspersky says",
+      "hl": "tripled",
+      "key": "kaspersky"
+     }
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 2,
+    "at": "tripled",
+    "to": 3,
+    "suffix": "X",
+    "label": "VS 2025 (KASPERSKY)",
+    "key": "tripled"
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "title": "FAKES BORROWED",
+    "tag": "NAMES",
+    "color": "bad",
+    "items": [
+     {
+      "icon": "robot",
+      "text": "CHATGPT",
+      "key": "chatgpt"
+     },
+     {
+      "icon": "robot",
+      "text": "CLAUDE",
+      "key": "claude"
+     },
+     {
+      "icon": "robot",
+      "text": "GEMINI",
+      "key": "gemini"
+     }
+    ]
+   },
+   {
+    "type": "terminal",
+    "line": 4,
+    "until": "including",
+    "cmds": [
+     "> year: 2023 · source: meta",
+     "> malware_families: 10",
+     "[!] LURE: CHATGPT"
+    ],
+    "keys": [
+     "back",
+     "ten",
+     "chatgpt"
+    ]
+   },
+   {
+    "type": "headlines",
+    "line": 4,
+    "at": "including",
+    "items": [
+     {
+      "outlet": "TECHCRUNCH",
+      "date": "MAY 3, 2023",
+      "headline": "Hackers are increasingly using ChatGPT lures to spread malware on Facebook",
+      "hl": "ChatGPT lures",
+      "key": "including"
+     }
+    ]
+   },
+   {
+    "type": "clipping",
+    "line": 5,
+    "outlet": "AXIOS",
+    "date": "MAY 3, 2023",
+    "headline": "Meta finds more than 1,000 domains sharing ChatGPT-themed malware",
+    "quote": "Some of those extensions have actual working ChatGPT functions living alongside the malware",
+    "highlight": "working ChatGPT functions",
+    "key": "working",
+    "stamp": "2023"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "until": "check",
+    "until_nth": 1,
+    "kicker": "CHECK 1",
+    "title": "OFFICIAL DEVELOPER ONLY",
+    "visual": "shield",
+    "key": "official"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "at": "check",
+    "at_nth": 1,
+    "until": "check",
+    "until_nth": 2,
+    "kicker": "CHECK 2",
+    "title": "READ THE PERMISSIONS",
+    "visual": "lock",
+    "key": "permissions",
+    "from_right": true
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "at": "check",
+    "at_nth": 2,
+    "kicker": "CHECK 3",
+    "title": "KEEP SECURITY ON",
+    "visual": "update",
+    "key": "security"
+   },
+   {
+    "type": "ticker",
+    "line": 3,
+    "label": "KASPERSKY",
+    "text": "ATTACKS USING MALWARE DISGUISED AS AI TOOLS TRIPLED IN 2026"
+   }
+  ]
+ }
+}

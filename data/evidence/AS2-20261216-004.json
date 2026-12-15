@@ -1,0 +1,29 @@
+{
+  "content_id": "AS2-20261216-004",
+  "topic": "Wyoming police warn of fake kidnapping calls using voices that sound like family members",
+  "main_claim": "Rawlins, Casper and Sheridan police warned of fake kidnapping/ransom calls in Dec 2026; Rawlins police said the caller 'used a simulated voice'.",
+  "supporting_claims": [
+    "Casper PD (4 Dec): multiple complaints over two weeks; at least one resident sent more than $10,000 (Cowboy State Daily)",
+    "AI voice cloning link comes from a CyberWyoming expert, not confirmed by police"
+  ],
+  "sources": [
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Cowboy State Daily (Kolby Fedore), 14 Dec 2026",
+      "url": "https://cowboystatedaily.com/2026/12/14/how-scammers-are-turning-videos-of-wyoming-children-into-ai-ransom-calls/",
+      "headline_verbatim": "Fake Kidnapping Calls Hit Wyoming Using Voices That Sound Like Your Kids"
+    },
+    {
+      "role": "AGGREGATOR",
+      "label": "ByteWire News",
+      "url": "https://bytewire.news/wyoming-police-warn-of-ai-voice-cloning-kidnapping-scams-demanding-ransom/"
+    }
+  ],
+  "event_date": "2026-12-04/2026-12-12",
+  "verification_date": "2026-12-16",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "Police did not confirm AI voice cloning; headlines saying 'AI voice-cloning' go further than the police statements.",
+  "analyst_notes": "ON HOLD: no police primary opened; AI not confirmed; overlaps evergreen family code-word clip AS2-EG-002.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

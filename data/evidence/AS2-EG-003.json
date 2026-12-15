@@ -1,0 +1,57 @@
+{
+  "content_id": "AS2-EG-003",
+  "topic": "Fake 'AI' apps that hide malware: Kaspersky says attacks via fake AI tools tripled in 2026 (evergreen EG-005)",
+  "main_claim": "Kaspersky (press release 8 Dec 2026) says attacks involving malware and potentially unwanted applications disguised as popular AI tools tripled worldwide in 2026 compared with 2025 (data Nov 2025-Oct 2026).",
+  "supporting_claims": [
+    "Kaspersky footnote: the count includes malware disguised as software from ChatGPT, Claude, DeepSeek, Gemini, Grok, OpenClaw, Cursor, Devin, Manus, LangGraph, LangChain and Aider",
+    "Kaspersky advice: do not install apps from untrusted sources; ignore messages asking to disable security systems; install updates; use 2FA",
+    "2023 (evergreen EG-005): Meta found 10 malware families using ChatGPT-themed lures since March 2023, including fake browser extensions in official stores (TechCrunch, Axios, 3 May 2023)",
+    "Axios 2023: some extensions had working ChatGPT functions alongside the malware; they could siphon passwords and Facebook logins"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Kaspersky press release, 8 Dec 2026",
+      "url": "https://www.kaspersky.com/about/press-releases/kaspersky-numbers-of-the-year-2026-522000-malicious-files-blocked-daily-and-a-threefold-increase-in-attacks-by-fake-ai-tools",
+      "headline_verbatim": "Kaspersky numbers of the year-2026: 522,000 malicious files blocked daily and a threefold increase in attacks by fake AI tools",
+      "quotes_verbatim": [
+        "Do not download and install applications from untrusted sources",
+        "Ignore messages asking to disable security systems"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1 (2023 case, evergreen)",
+      "label": "TechCrunch (Carly Page), 3 May 2023",
+      "url": "https://techcrunch.com/2023/05/03/malware-chatgpt-lures-facebook/",
+      "headline_verbatim": "Hackers are increasingly using ChatGPT lures to spread malware on Facebook"
+    },
+    {
+      "role": "INDEPENDENT 2 (2023 case, evergreen)",
+      "label": "Axios, 3 May 2023",
+      "url": "https://www.axios.com/2023/05/03/meta-security-chatgpt-malware-extensions",
+      "headline_verbatim": "Meta finds more than 1,000 domains sharing ChatGPT-themed malware",
+      "quotes_verbatim": [
+        "Some of those extensions have actual working ChatGPT functions living alongside the malware"
+      ]
+    },
+    {
+      "role": "SUPPORTING (coverage of Kaspersky figure)",
+      "label": "tbreak (Abbas Jaffar Ali), 8 Dec 2026",
+      "url": "https://tbreak.com/kaspersky-fake-ai-tools-attacks-tripled-2026/",
+      "headline_verbatim": "Attacks using fake AI tools tripled, Kaspersky says"
+    },
+    {
+      "role": "SUPPORTING (coverage of Kaspersky figure)",
+      "label": "Back End News, 11 Dec 2026",
+      "url": "https://backendnews.net/kaspersky-says-attacks-using-fake-ai-tools-tripled-in-2026/",
+      "headline_verbatim": "Kaspersky says attacks using fake AI tools tripled in 2026"
+    }
+  ],
+  "event_date": "2026-12-08 (Kaspersky); 2023-05-03 (Meta case)",
+  "verification_date": "2026-12-16",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "The 'tripled' figure is Kaspersky's own telemetry (Kaspersky Security Network) with no stated baseline; tbreak and Back End News only repeat Kaspersky, so they count as supporting, not independent. Script attributes it ('Kaspersky says') and says the date (Dec 8) on screen. The 2023 Meta case carries its year.",
+  "analyst_notes": "Evergreen backup (bank EG-005) used because only 2 fresh stories passed verification; caution slot. Ready clip AS2-EG-002 not used: it has no reel block / news inserts required by the owner's 14 Dec rule, and it repeats the 'verify the caller' theme of today's FBI clip. New ID series AS2-EG-003.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

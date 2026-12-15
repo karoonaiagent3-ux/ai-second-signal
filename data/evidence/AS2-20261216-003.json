@@ -1,0 +1,35 @@
+{
+  "content_id": "AS2-20261216-003",
+  "topic": "UN scientific panel brief lists 10 ways AI puts children's rights and safety at risk",
+  "main_claim": "The UN Independent International Scientific Panel on AI published a thematic brief, 'The Impact of AI on Children's Rights and Safety' (dated 13 Dec 2026), listing 10 risk areas.",
+  "supporting_claims": [
+    "10 risk areas incl. sexual exploitation, harmful content, emotional dependence on human-like AI, data extraction, compulsive use (The Star; TNW)",
+    "Findings to be presented at the IGF in Nairobi on 16 Dec (The Star)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY (not opened)",
+      "label": "UN IISP-AI thematic brief PDF, 13 Dec 2026",
+      "url": "https://www.un.org/independent-international-scientific-panel-ai/sites/default/files/2026-12/Thematic%20Brief_The%20Impact%20of%20AI%20on%20Children's%20Rights%20and%20Safety_Independent%20International%20Scientific%20Panel%20on%20AI_13%20Dec%202026.pdf"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "The Star (Kenya), 14 Dec 2026",
+      "url": "https://www.the-star.co.ke/news/2026-12-14-ai-poses-10-risks-to-childrens-rights-and-safety-panel-finds",
+      "headline_verbatim": "AI poses 10 risks to children's rights and safety, scientific panel finds"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "The Next Web, 14 Dec 2026",
+      "url": "https://thenextweb.com/news/un-panel-10-ai-risks-children-rights",
+      "headline_verbatim": "UN scientific panel lists 10 ways AI puts children's rights at risk"
+    }
+  ],
+  "event_date": "2026-12-13/2026-12-14",
+  "verification_date": "2026-12-16",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": null,
+  "analyst_notes": "ON HOLD: un.org (PDF and panel home page) blocked from this cloud (proxy 403 / client error), so the primary was not opened. Retry tomorrow; strong candidate for a 'protect your kids' caution clip.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

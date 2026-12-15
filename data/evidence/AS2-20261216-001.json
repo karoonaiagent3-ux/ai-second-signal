@@ -1,0 +1,60 @@
+{
+  "content_id": "AS2-20261216-001",
+  "topic": "OpenAI launches Skydive: ChatGPT controls your Mac by voice in near real time",
+  "main_claim": "On 14 Dec 2026 OpenAI launched Skydive in the ChatGPT desktop app for macOS: users speak or type and it operates the computer (clicks, types) from a live view of the screen.",
+  "supporting_claims": [
+    "Availability: all Pro users outside the EEA, UK and Switzerland, and all Business Premium users globally; Windows and remaining regions 'soon' (OpenAI; 9to5Mac; Help Net Security; VentureBeat)",
+    "OpenAI: on OSWorld 2.1 accuracy similar to existing computer use, tasks about 2 minutes instead of 11 (over 5x faster) (OpenAI; Help Net Security; VentureBeat)",
+    "OpenAI: response time 17x faster (Default) and 26x faster (Fastest tier) than existing ChatGPT computer use",
+    "Safety: pauses a few seconds before actions like sending a message or permanently deleting files; moving the mouse takes control; stop button or press Escape twice (OpenAI; Help Net Security; VentureBeat)",
+    "Privacy: OpenAI says images, video and microphone audio are not saved; a transcript, text summary of the screen and action record may be kept if safety checks flag a concern (OpenAI; VentureBeat: 30 days)",
+    "Runs on GPT-6.1 Terra (9to5Mac; VentureBeat)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "OpenAI, 'Meet Skydive', 14 Dec 2026",
+      "url": "https://openai.com/index/meet-skydive/",
+      "headline_verbatim": "Meet Skydive",
+      "quotes_verbatim": [
+        "Use your computer at the speed of thought.",
+        "Skydive will always prioritize user inputs over agent inputs",
+        "we don’t save images or video of your screen"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "9to5Mac (Zac Hall), 14 Dec 2026",
+      "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+      "headline_verbatim": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "VentureBeat (Carl Franzen), 14 Dec 2026, interviews with OpenAI staff",
+      "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+      "headline_verbatim": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+      "quotes_verbatim": [
+        "We built Skydive to keep you in control"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 3",
+      "label": "Help Net Security (Anamarija Pogorelec), 15 Dec 2026",
+      "url": "https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/",
+      "headline_verbatim": "OpenAI's Skydive brings voice-driven computer control to ChatGPT"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Al Jazeera, 15 Dec 2026",
+      "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice",
+      "headline_verbatim": "OpenAI launches AI tool allowing users to control their computer by voice"
+    }
+  ],
+  "event_date": "2026-12-14",
+  "verification_date": "2026-12-16",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Speed figures are OpenAI's own benchmark claims (OSWorld 2.1); script attributes them ('OpenAI says'). VentureBeat notes there are no on-device blackout zones and background windows can be seen: script says it watches the screen live.",
+  "analyst_notes": "Positive slot (Pillar F). All 4 pages opened 2026-12-16 (Bangkok). Pro/Business Premium only at launch: stated on screen so viewers are not misled about access.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

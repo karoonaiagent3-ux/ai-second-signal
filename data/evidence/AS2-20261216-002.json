@@ -1,0 +1,67 @@
+{
+  "content_id": "AS2-20261216-002",
+  "topic": "FBI Atlanta warns scammers use AI-made fake credentials and real agents' identities to pose as FBI agents",
+  "main_claim": "FBI Atlanta (warning reported 14-15 Dec 2026) says criminals use AI to create fake FBI credentials, spoof official phone numbers and impersonate agents, including a version of Special Agent Daniel Polk's credentials, to demand money or personal information.",
+  "supporting_claims": [
+    "Flow: unsolicited call claiming to be a bank, transfer to a fake FBI agent, threats of arrest / fake warrants / frozen assets, demands for 'bond' or transfer to a 'secure account', told to keep it secret or use encrypted apps (41NBC; News4JAX; Rough Draft Atlanta)",
+    "WSB-TV: scammers impersonated Polk with fake credentials, video calls from what looked like an FBI office, and his LinkedIn photo (interviews with Polk, victims and SAC Marlo Graham)",
+    "Marlo Graham (SAC FBI Atlanta): 'The FBI will never ask you for money.' (News4JAX)",
+    "Graham: 'If someone claiming to be an FBI agent contacts you, stop communicating and independently verify their identity' (41NBC; News4JAX)",
+    "FBI IC3 PSA I-091726-PSA (17 Sep 2026): about 61,000 law-enforcement/government impersonation complaints Jan 2025-Jul 2026, losses over $1.6 billion; scammers have used AI to appear as officials on video calls",
+    "CBS Atlanta: more than 1,300 government impersonation reports in Georgia in 2025, $15 million lost (FBI); Polk: no agency will ask you to move the conversation to Signal"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY (FBI national advisory)",
+      "label": "FBI IC3 PSA I-091726-PSA, 17 Sep 2026",
+      "url": "https://www.ic3.gov/PSA/2026/PSA260917",
+      "headline_verbatim": "Scammers Impersonating Law Enforcement and Government Officials in Fraud Schemes",
+      "quotes_verbatim": [
+        "Scammers often spoof authentic phone numbers, email addresses"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1 (FBI Atlanta warning)",
+      "label": "41NBC / WMGT (Brandon Hill), 14 Dec 2026",
+      "url": "https://www.41nbc.com/fbi-atlanta-fake-agent-credentials-impersonation-scams/",
+      "headline_verbatim": "Scammers are using AI to impersonate FBI agents, agency warns",
+      "quotes_verbatim": [
+        "Criminals are exploiting the public’s trust in the FBI",
+        "If someone claiming to be an FBI agent contacts you, stop communicating and independently verify their identity"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2 (own interviews)",
+      "label": "WSB-TV (Justin Gray), 14 Dec 2026",
+      "url": "https://www.wsbtv.com/news/local/atlanta/fbi-impostors-use-real-atlanta-agents-identities-trick-scam-victims/QXE2V6HLERBHXJNYXBSS72RVTA/",
+      "headline_verbatim": "FBI impostors use real Atlanta agents' identities to trick scam victims"
+    },
+    {
+      "role": "INDEPENDENT 3",
+      "label": "News4JAX / WJXT, 15 Dec 2026",
+      "url": "https://www.news4jax.com/news/local/2026/12/15/scammers-using-ai-to-impersonate-fbi-agents-steal-money-personal-information/",
+      "headline_verbatim": "Scammers using AI to impersonate FBI agents, steal money, personal information",
+      "quotes_verbatim": [
+        "The FBI will never ask you for money."
+      ]
+    },
+    {
+      "role": "SUPPORTING (own interviews)",
+      "label": "CBS News Atlanta (Monique John), 15 Dec 2026",
+      "url": "https://www.cbsnews.com/atlanta/news/government-impersonation-scams-cost-georgians-15-million-in-2025-fbi-says/",
+      "headline_verbatim": "Government impersonation scams cost Georgians $15 million in 2025, FBI says"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Rough Draft Atlanta, 15 Dec 2026",
+      "url": "https://roughdraftatlanta.com/2026/12/15/fbi-warns-ai-scammers/"
+    }
+  ],
+  "event_date": "2026-12-14",
+  "verification_date": "2026-12-16",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "The FBI Atlanta release itself is not posted on fbi.gov's Atlanta news page (checked 2026-12-16: newest item 3 Dec); its content and quotes are taken from 41NBC and News4JAX, which match each other, and WSB-TV/CBS interviewed the FBI officials on record. WSB-TV gives national losses as $6.1 billion; the FBI's own PSA says over $1.6 billion: script uses the PSA figure. The 61,000 / $1.6B figures are national, Jan 2025-Jul 2026, and are said with their period.",
+  "analyst_notes": "Caution slot (Pillar C). Primary for the national pattern and numbers = FBI IC3 PSA (opened). Fresh event (14 Dec) confirmed by 3 separate outlets plus 2 supporting. No attack how-to; defensive advice from FBI.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

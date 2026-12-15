@@ -1,0 +1,198 @@
+{
+ "content_id": "AS2-20261216-002",
+ "design": "A",
+ "line1": "That FBI agent may be fake",
+ "line2": "FBI Atlanta: AI-made credentials",
+ "keywords": [
+  "fake",
+  "AI",
+  "credentials",
+  "photo",
+  "sixty-one",
+  "billion",
+  "never",
+  "hang"
+ ],
+ "source_label": "SOURCES: FBI IC3 · 41NBC · WSB-TV · NEWS4JAX · DEC 14-15, 2026",
+ "lines": [
+  "That FBI agent on your video call might be fake.",
+  "Stay to the end for the one rule that stops this scam.",
+  "FBI Atlanta warns that scammers use AI to make fake FBI credentials, and spoof official phone numbers.",
+  "WSB-TV reports they even used a real agent's name and photo on video calls.",
+  "The FBI counted about sixty-one thousand complaints about fake officials from January 2025 to July 2026, with over one point six billion dollars lost.",
+  "Its Atlanta office says the FBI will never ask you for money.",
+  "The rule: hang up, and call your local FBI office on a number you look up yourself.",
+  "Because next time,"
+ ],
+ "yt_title": "Scammers use AI to fake FBI agents - the FBI's one rule #Shorts",
+ "fb_title": "Scammers use AI to fake FBI agents - the FBI's one rule",
+ "hashtags": [
+  "#ScamAlert",
+  "#FBI",
+  "#AI",
+  "#Impersonation",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "FBI IC3 PSA I-091726-PSA, Sep 17 2026: https://www.ic3.gov/PSA/2026/PSA260917",
+  "41NBC, Dec 14 2026: https://www.41nbc.com/fbi-atlanta-fake-agent-credentials-impersonation-scams/",
+  "WSB-TV, Dec 14 2026: https://www.wsbtv.com/news/local/atlanta/fbi-impostors-use-real-atlanta-agents-identities-trick-scam-victims/QXE2V6HLERBHXJNYXBSS72RVTA/",
+  "News4JAX, Dec 15 2026: https://www.news4jax.com/news/local/2026/12/15/scammers-using-ai-to-impersonate-fbi-agents-steal-money-personal-information/",
+  "CBS News Atlanta, Dec 15 2026: https://www.cbsnews.com/atlanta/news/government-impersonation-scams-cost-georgians-15-million-in-2025-fbi-says/"
+ ],
+ "cover_hook": "Is that FBI agent even real?",
+ "yt_description": "That FBI agent on your video call might be fake. FBI Atlanta warns that scammers use AI to make fake FBI credentials and spoof official phone numbers.\n\nPresenter and narration are AI-generated.\n\n#ScamAlert #FBI #AI #Impersonation #OnlineSafety",
+ "fb_caption": "Scammers use AI to fake FBI agents - the FBI's one rule\n\nFBI Atlanta says the FBI will never ask you for money. Hang up, and call your local FBI office on a number you look up yourself.\n\nAI-generated presenter and narration.\n\n#ScamAlert #FBI #AI #Impersonation #OnlineSafety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "fake": "bad",
+    "fbi": "acc"
+   },
+   "glitch_at": "video",
+   "scan_at": "fake",
+   "tag": "IMPOSTOR"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "RULE ↓ END",
+   "from_line": 1,
+   "from_key": "stops",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "fake"
+   ],
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "call"
+   ],
+   7
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "RULE",
+    "key": "one",
+    "label_key": "rule",
+    "sub": "THAT STOPS THIS SCAM",
+    "sub_key": "stops"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "until": "fake",
+    "items": [
+     {
+      "outlet": "41NBC",
+      "date": "DECEMBER 14, 2026",
+      "headline": "Scammers are using AI to impersonate FBI agents, agency warns",
+      "hl": "using AI to impersonate FBI agents",
+      "key": "fbi"
+     },
+     {
+      "outlet": "NEWS4JAX",
+      "date": "DECEMBER 15, 2026",
+      "headline": "Scammers using AI to impersonate FBI agents, steal money, personal information",
+      "hl": "steal money",
+      "key": "scammers"
+     }
+    ]
+   },
+   {
+    "type": "idcard",
+    "line": 2,
+    "at": "fake",
+    "title": "FBI CREDENTIALS",
+    "field_label": "SPECIAL AGENT",
+    "field": "ID: ??????",
+    "ok": "LOOKS REAL",
+    "bad": "AI-MADE FAKE",
+    "key": "credentials",
+    "stamp": "FAKE",
+    "stamp_key": "spoof"
+   },
+   {
+    "type": "headlines",
+    "line": 3,
+    "items": [
+     {
+      "outlet": "WSB-TV",
+      "date": "DECEMBER 14, 2026",
+      "headline": "FBI impostors use real Atlanta agents' identities to trick scam victims",
+      "hl": "real Atlanta agents' identities",
+      "key": "real"
+     }
+    ]
+   },
+   {
+    "type": "notice",
+    "line": 4,
+    "until": "sixty",
+    "outlet": "FBI · IC3",
+    "date": "SEPTEMBER 17, 2026",
+    "title": "Scammers Impersonating Law Enforcement and Government Officials in Fraud Schemes",
+    "quote": "Scammers often spoof authentic phone numbers, email addresses",
+    "highlight": "spoof authentic phone numbers",
+    "key": "fbi",
+    "stamp": "FBI PSA"
+   },
+   {
+    "type": "counter",
+    "line": 4,
+    "at": "sixty",
+    "to": 61000,
+    "prefix": "~",
+    "label": "COMPLAINTS · JAN 2025-JUL 2026 (FBI)",
+    "key": "sixtyone"
+   },
+   {
+    "type": "quote",
+    "line": 5,
+    "who": "FBI ATLANTA",
+    "text": "The FBI will never ask you for money.",
+    "highlight": "never ask you for money",
+    "at": "office"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "until": "call",
+    "kicker": "THE RULE",
+    "title": "HANG UP",
+    "visual": "hangup",
+    "key": "hang"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "at": "call",
+    "kicker": "THEN",
+    "title": "CALL A NUMBER YOU LOOK UP",
+    "visual": "call",
+    "key": "look",
+    "from_right": true
+   },
+   {
+    "type": "ticker",
+    "line": 3,
+    "label": "FBI ATLANTA",
+    "text": "SCAMMERS USE AI-MADE FAKE CREDENTIALS AND SPOOFED NUMBERS"
+   }
+  ]
+ }
+}

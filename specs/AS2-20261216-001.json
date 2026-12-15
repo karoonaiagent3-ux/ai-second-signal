@@ -1,0 +1,194 @@
+{
+ "content_id": "AS2-20261216-001",
+ "design": "D",
+ "line1": "ChatGPT runs your Mac by voice",
+ "line2": "OpenAI's new Skydive",
+ "keywords": [
+  "Skydive",
+  "speak",
+  "two",
+  "eleven",
+  "Pro",
+  "pauses",
+  "mouse",
+  "Escape"
+ ],
+ "source_label": "SOURCES: OPENAI · 9TO5MAC · VENTUREBEAT · HELP NET SECURITY · DEC 14-15, 2026",
+ "lines": [
+  "ChatGPT can now run your Mac while you just talk.",
+  "Stay to the end for the two ways to take back control.",
+  "On December fourteenth, OpenAI launched Skydive in the ChatGPT app for Mac.",
+  "You speak or type, and it clicks and types for you, while watching your screen live.",
+  "OpenAI says that on one benchmark, tasks took about two minutes instead of eleven.",
+  "For now it is for Pro users outside the European Economic Area, the UK and Switzerland, and for Business Premium.",
+  "OpenAI says it pauses before sending messages or deleting files, and does not save video of your screen.",
+  "To take over, just move your mouse, or press Escape twice.",
+  "And remember,"
+ ],
+ "yt_title": "ChatGPT can now run your Mac by voice - OpenAI's Skydive #Shorts",
+ "fb_title": "ChatGPT can now run your Mac by voice - OpenAI's Skydive",
+ "hashtags": [
+  "#AI",
+  "#ChatGPT",
+  "#OpenAI",
+  "#AITools",
+  "#TechNews"
+ ],
+ "sources": [
+  "OpenAI, Dec 14 2026: https://openai.com/index/meet-skydive/",
+  "9to5Mac, Dec 14 2026: https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+  "VentureBeat, Dec 14 2026: https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+  "Help Net Security, Dec 15 2026: https://www.helpnetsecurity.com/2026/12/15/openai-skydive-chatgpt-feature/"
+ ],
+ "cover_hook": "Your Mac, run by your voice?",
+ "yt_description": "ChatGPT can now run your Mac while you just talk. On December 14, OpenAI launched Skydive in the ChatGPT app for Mac, starting with Pro users outside the EEA, UK and Switzerland and Business Premium users.\n\nPresenter and narration are AI-generated.\n\n#AI #ChatGPT #OpenAI #AITools #TechNews",
+ "fb_caption": "ChatGPT can now run your Mac by voice - OpenAI's Skydive\n\nOpenAI says Skydive pauses before sending messages or deleting files. To take over, move your mouse or press Escape twice.\n\nAI-generated presenter and narration.\n\n#AI #ChatGPT #OpenAI #AITools #TechNews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "mac": "acc",
+    "talk": "acc"
+   },
+   "glitch_at": "chatgpt",
+   "scan_at": "mac",
+   "tag": "SKYDIVE"
+  },
+  "teaser": {
+   "value": "2",
+   "label": "WAYS ↓ END",
+   "from_line": 1,
+   "from_key": "control",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   [
+    7,
+    "or"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "2",
+    "label": "WAYS",
+    "key": "two",
+    "label_key": "ways",
+    "sub": "TO TAKE BACK CONTROL",
+    "sub_key": "control"
+   },
+   {
+    "type": "notice",
+    "line": 2,
+    "outlet": "OPENAI",
+    "date": "DECEMBER 14, 2026",
+    "title": "Meet Skydive",
+    "quote": "Use your computer at the speed of thought.",
+    "highlight": "speed of thought",
+    "key": "openai",
+    "stamp": "LAUNCH"
+   },
+   {
+    "type": "headlines",
+    "line": 3,
+    "items": [
+     {
+      "outlet": "9TO5MAC",
+      "date": "DECEMBER 14, 2026",
+      "headline": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
+      "hl": "control your Mac by voice",
+      "key": "speak"
+     },
+     {
+      "outlet": "VENTUREBEAT",
+      "date": "DECEMBER 14, 2026",
+      "headline": "OpenAI unveils Skydive, a persistent audio-visual agent that controls your entire computer by voice in near realtime",
+      "hl": "near realtime",
+      "key": "clicks"
+     },
+     {
+      "outlet": "HELP NET SECURITY",
+      "date": "DECEMBER 15, 2026",
+      "headline": "OpenAI's Skydive brings voice-driven computer control to ChatGPT",
+      "hl": "voice-driven computer control",
+      "key": "watching"
+     }
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 4,
+    "to": 2,
+    "prefix": "~",
+    "suffix": " MIN",
+    "label": "PER TASK, WAS 11 (OPENAI)",
+    "key": "two",
+    "from": 11
+   },
+   {
+    "type": "iconcards",
+    "line": 5,
+    "title": "WHO GETS IT FIRST",
+    "tag": "MAC",
+    "color": "good",
+    "items": [
+     {
+      "icon": "user",
+      "text": "PRO (NOT EEA, UK, SWITZERLAND)",
+      "key": "pro"
+     },
+     {
+      "icon": "app",
+      "text": "BUSINESS PREMIUM",
+      "key": "business"
+     }
+    ]
+   },
+   {
+    "type": "quote",
+    "line": 6,
+    "who": "OPENAI",
+    "text": "we don’t save images or video of your screen",
+    "highlight": "don’t save",
+    "at": "pauses"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "or",
+    "kicker": "WAY 1",
+    "title": "MOVE YOUR MOUSE",
+    "visual": "hangup",
+    "key": "move"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "or",
+    "kicker": "WAY 2",
+    "title": "PRESS ESCAPE TWICE",
+    "visual": "lock",
+    "key": "escape",
+    "from_right": true
+   },
+   {
+    "type": "ticker",
+    "line": 5,
+    "label": "OPENAI",
+    "text": "SKYDIVE IS ROLLING OUT IN THE CHATGPT APP FOR MAC"
+   }
+  ]
+ }
+}
