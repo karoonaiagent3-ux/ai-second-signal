@@ -18,6 +18,7 @@ from email.mime.text import MIMEText
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import db
+import unicodedata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CFG = json.load(open(os.path.join(ROOT, "config/editorial.json")))
@@ -62,17 +63,22 @@ def own_text(body):
     return "\n".join(out)
 
 
+APP = r"(?:อนุม\u0e31?ต\u0e34?|approved?)"          # tolerant of a missing vowel mark (iPhone typo "อนุมติ")
+REJ = r"(?:ไม่\s*อนุม\u0e31?ต\u0e34?|reject(?:ed)?)"
+ALL = r"(?:ท\u0e31?\u0e49?งหมด|all)"
+
+
 def parse(text, n):
     """-> (approved set, rejected set) of clip numbers 1..n"""
-    t = own_text(text).replace(",", " ")
+    t = unicodedata.normalize("NFC", own_text(text)).replace(",", " ").replace("\u200b", "")
     rej, app = set(), set()
-    for m in re.finditer(r"(ไม่อนุมัติ|reject)\s*((?:\d+\s*)+)", t, re.I):
-        rej |= {int(x) for x in m.group(2).split()}
-    t2 = re.sub(r"(ไม่อนุมัติ|reject)\s*((?:\d+\s*)*)", " ", t, flags=re.I)
-    if re.search(r"(อนุมัติ\s*ทั้งหมด|approve\s*all)", t2, re.I):
+    for m in re.finditer(REJ + r"\s*((?:\d+\s*)+)", t, re.I):
+        rej |= {int(x) for x in m.group(1).split()}
+    t2 = re.sub(REJ + r"\s*((?:\d+\s*)*)", " ", t, flags=re.I)
+    if re.search(APP + r"\s*" + ALL, t2, re.I):
         app = set(range(1, n + 1))
-    for m in re.finditer(r"(อนุมัติ|approve)\s*((?:\d+\s*)+)", t2, re.I):
-        app |= {int(x) for x in m.group(2).split()}
+    for m in re.finditer(APP + r"\s*((?:\d+\s*)+)", t2, re.I):
+        app |= {int(x) for x in m.group(1).split()}
     app = {x for x in app if 1 <= x <= n} - rej
     return app, {x for x in rej if 1 <= x <= n}
 
@@ -166,8 +172,11 @@ def find_reply(entry):
 
 
 # ------------------------------------------------------------------ commands
-def cmd_send():
-    d = today(); clips = todays_clips(d)
+def cmd_send(force=False):
+    d = today()
+    if not force and any(x["date"] == d.isoformat() for x in load_approvals()):
+        print(json.dumps({"skip": "today's request was already sent"})); return
+    clips = todays_clips(d)
     lines = [f"รายงานและขออนุมัติคลิปประจำวันที่ {d.isoformat()}", ""]
     if not clips:
         lines += ["วันนี้ไม่มีคลิปที่ผ่าน QC จึงไม่มีอะไรต้องอนุมัติ", "รายละเอียดอยู่ใน reports/ ของ repo และ Agent Office"]
@@ -207,6 +216,9 @@ def cmd_check():
         print(json.dumps({"waiting": "no reply from the owner yet"})); return
     when, rid, text = rep
     app, rej = parse(text, len(e["clips"]))
+    if not app and not rej:  # a reply we cannot read must not close the day's request
+        db.log("approval_reply_unreadable", "-", "owner-email", own_text(text)[:80])
+        print(json.dumps({"waiting": "owner replied but no approve/reject words were recognised", "text": own_text(text)[:80]})); return
     now = dt.datetime.now(TZ)
     free = [s for s in AP["slots"] if dt.datetime.combine(d, dt.time(*map(int, s.split(":"))), TZ) - now > dt.timedelta(minutes=40)]
     ids, slots, held = [], [], []
@@ -303,4 +315,4 @@ if __name__ == "__main__":
     if c == "parse":
         print(parse(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 3))
     else:
-        {"send": cmd_send, "check": cmd_check, "confirm": cmd_confirm, "test": cmd_test, "ytcheck": cmd_ytcheck, "gmailcheck": cmd_gmailcheck}[c]()
+        {"send": cmd_send, "resend": lambda: cmd_send(True), "check": cmd_check, "confirm": cmd_confirm, "test": cmd_test, "ytcheck": cmd_ytcheck, "gmailcheck": cmd_gmailcheck}[c]()

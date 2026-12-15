@@ -8,28 +8,20 @@
    {
     "n": 1,
     "content_id": "AS2-20261215-001",
-    "slot": "18:30",
-    "result": "not approved"
+    "slot": "18:30"
    },
    {
     "n": 2,
     "content_id": "AS2-20261215-002",
-    "slot": "19:15",
-    "result": "not approved"
+    "slot": "19:15"
    },
    {
     "n": 3,
     "content_id": "AS2-20261215-003",
-    "slot": "20:00",
-    "result": "not approved"
+    "slot": "20:00"
    }
   ],
-  "scheduled": true,
-  "reply_message_id": "<53507F4F-552F-4E43-990F-90FAFFB64664@gmail.com>",
-  "reply_at": "2026-12-15T14:59:48+07:00",
-  "dispatch": {
-   "ids": [],
-   "slots": []
-  }
+  "scheduled": false,
+  "note": "Reply 'อนุมติทั้งหมด' (typo) was not recognised at 15:00; parser fixed and request reopened"
  }
 ]

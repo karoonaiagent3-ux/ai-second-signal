@@ -4,12 +4,17 @@ name: approval
 # approved clips for 18:30 / 19:15 / 20:00 · 18:20: email the scheduling result. No reply = nothing posts.
 on:
   schedule:
-    - cron: "30 7 * * *"    # 14:30 Asia/Bangkok
-    - cron: "45 8-10 * * *" # 15:45, 16:45, 17:45
-    - cron: "20 11 * * *"   # 18:20 result
+    # GitHub runs scheduled jobs late or skips them when busy (14:30 was skipped on 15 Dec 2026),
+    # so every step has backup times. send and confirm run once a day only; check stops once scheduled.
+    - cron: "30 7 * * *"     # 14:30 Asia/Bangkok send
+    - cron: "47 7 * * *"     # 14:47 send (backup)
+    - cron: "13 8 * * *"     # 15:13 send (backup)
+    - cron: "*/15 8-10 * * *" # check every 15 min 15:00-17:45
+    - cron: "20 11 * * *"    # 18:20 result
+    - cron: "41 11 * * *"    # 18:41 result (backup)
   workflow_dispatch:
     inputs:
-      step: { description: "send | check | confirm | test | ytcheck | gmailcheck | fbcheck", required: true, default: "check" }
+      step: { description: "send | resend | check | confirm | test | ytcheck | gmailcheck | fbcheck", required: true, default: "check" }
 concurrency: { group: approval, cancel-in-progress: false }
 permissions: { contents: write, actions: write }
 jobs:
@@ -24,7 +29,7 @@ jobs:
         run: |
           S="${{ github.event.inputs.step }}"
           if [ -z "$S" ]; then case "${{ github.event.schedule }}" in
-            "30 7 * * *") S=send ;; "20 11 * * *") S=confirm ;; *) S=check ;; esac; fi
+            "30 7 * * *"|"47 7 * * *"|"13 8 * * *") S=send ;; "20 11 * * *"|"41 11 * * *") S=confirm ;; *) S=check ;; esac; fi
           echo "STEP=$S" >> $GITHUB_ENV
       - name: Run
         env:

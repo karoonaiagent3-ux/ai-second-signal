@@ -6,7 +6,7 @@
    - Morning run: after render + QC, dispatch produce with `publish=stage` (YouTube PRIVATE preview only). **Never dispatch `live`.**
      Code also refuses public/scheduled posts unless `approval_status` is APPROVED (`approval_required: true`).
    - Do not email from the morning run, and never approve anything yourself. `.github/workflows/approval.yml` (pipeline/approval.py) does it:
-     14:30 emails the owner (approval request with private YouTube links), 15:45 / 16:45 / 17:45 reads the owner's reply
+     14:30 emails the owner (backups 14:47 / 15:13; `send` runs once a day), 15:00-17:45 every 15 min reads the owner's reply (typo-tolerant, e.g. "อนุมติ")
      (only From slowpaceloudmouth@gmail.com), sets approval_status and dispatches `publish=schedule` with slots
      18:30 / 19:15 / 20:00 Asia/Bangkok in the order of the email; 18:20 emails the result. The morning run must finish staging by 14:00.
    - No approval by 17:45 = nothing is posted that day; say so in the next report.
