@@ -16,7 +16,7 @@ on:
     - cron: "52 15 * * *"    # 22:52 same (backup)
   workflow_dispatch:
     inputs:
-      step: { description: "send | resend | check | confirm | cleanup | test | ytcheck | gmailcheck | fbcheck", required: true, default: "check" }
+      step: { description: "send | resend | check | confirm | cleanup | test | ytcheck | gmailcheck | fbcheck | fbstatus", required: true, default: "check" }
 concurrency: { group: approval, cancel-in-progress: false }
 permissions: { contents: write, actions: write }
 jobs:
@@ -47,6 +47,7 @@ jobs:
           if [ "$STEP" = cleanup ]; then GH_TOKEN="${{ github.token }}" python pipeline/cleanup.py; exit 0; fi
           [ -n "$GMAIL_APP_PASSWORD$GMAIL_REFRESH_TOKEN" ] || { echo "Gmail secret missing: nothing sent, nothing scheduled"; exit 1; }
           if [ "$STEP" = fbcheck ]; then python pipeline/publish_facebook.py --check; exit 0; fi
+          if [ "$STEP" = fbstatus ]; then python pipeline/publish_facebook.py --status; exit 0; fi
           python pipeline/approval.py $STEP | tee out.txt
       - name: Commit approval record
         if: always()

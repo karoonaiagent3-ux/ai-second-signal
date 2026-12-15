@@ -8,6 +8,7 @@ finish step has succeeded the ID is saved and nothing is uploaded again. Prints 
 import json, os, sys, time, urllib.error, urllib.parse, urllib.request
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import publish_common as pc
+import db
 
 G = "https://graph.facebook.com/v25.0"
 SLEEP = time.sleep
@@ -135,7 +136,24 @@ def check():
     print(json.dumps(out, ensure_ascii=False))
 
 
+def status_report():
+    """Diagnostics only: live state of today's Facebook posts. Prints no token."""
+    import datetime as _dt
+    page, tok = os.environ["FB_PAGE_ID"], os.environ["FB_PAGE_TOKEN"]
+    tok = page_token(page, tok)
+    pre = "AS2-" + _dt.datetime.now(_dt.timezone(_dt.timedelta(hours=7))).strftime("%Y%m%d")
+    for it in db.load()["items"]:
+        if it["content_id"].startswith(pre) and it.get("facebook_post_id"):
+            try:
+                r = json.load(urllib.request.urlopen(f"{G}/{it['facebook_post_id']}?fields=status,published,permalink_url,created_time&access_token={urllib.parse.quote(tok)}", timeout=30))
+            except urllib.error.HTTPError as e:
+                r = {"http": e.code, "error": e.read().decode()[:200]}
+            print(json.dumps({"id": it["content_id"], "post": it["facebook_post_id"], "result": r}, ensure_ascii=False))
+
+
 if __name__ == "__main__":
+    if sys.argv[1:] == ["--status"]:
+        status_report(); sys.exit(0)
     if sys.argv[1:] == ["--check"]:
         check(); sys.exit(0)
     sch = sys.argv[sys.argv.index("--schedule") + 1] if "--schedule" in sys.argv else None
