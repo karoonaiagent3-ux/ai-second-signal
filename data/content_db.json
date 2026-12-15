@@ -492,26 +492,26 @@
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
       "approval_status": "APPROVED email 14:59",
-      "youtube_status": "PRIVATE",
-      "facebook_status": "NOT_STARTED",
-      "scheduled_at": null,
+      "youtube_status": "SCHEDULED",
+      "facebook_status": "FAILED",
+      "scheduled_at": "2026-12-15T18:30:00+07:00",
       "youtube_video_id": "qxkpvR2QAsA",
       "facebook_post_id": null,
       "published_urls": [
         {
           "platform": "youtube",
           "url": "https://youtube.com/shorts/qxkpvR2QAsA",
-          "status": "PRIVATE"
+          "status": "SCHEDULED"
         }
       ],
       "performance_metrics": {},
-      "error_message": null,
+      "error_message": "HTTPError: HTTP Error 400: Bad Request: code 190/463 Error validating access token: Session has expired on Monday, 14-Dec-26 06:00:00 PST. The current time is Tuesday, 15-Dec-26 00:15:15 PST.",
       "retry_count": 0,
       "evidence_file": "data/evidence/AS2-20261215-001.json",
       "event_date": "2026-12-08",
       "discovered_at": "2026-12-14T22:44:31+00:00",
-      "last_updated": "2026-12-15T08:02:29+00:00",
-      "rev": 9
+      "last_updated": "2026-12-15T08:15:15+00:00",
+      "rev": 13
     },
     {
       "content_id": "AS2-20261215-002",
@@ -540,26 +540,26 @@
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
       "approval_status": "APPROVED email 14:59",
-      "youtube_status": "PRIVATE",
-      "facebook_status": "NOT_STARTED",
-      "scheduled_at": null,
+      "youtube_status": "SCHEDULED",
+      "facebook_status": "FAILED",
+      "scheduled_at": "2026-12-15T19:15:00+07:00",
       "youtube_video_id": "FbzeP2x3y6g",
       "facebook_post_id": null,
       "published_urls": [
         {
           "platform": "youtube",
           "url": "https://youtube.com/shorts/FbzeP2x3y6g",
-          "status": "PRIVATE"
+          "status": "SCHEDULED"
         }
       ],
       "performance_metrics": {},
-      "error_message": null,
+      "error_message": "HTTPError: HTTP Error 400: Bad Request: code 190/463 Error validating access token: Session has expired on Monday, 14-Dec-26 06:00:00 PST. The current time is Tuesday, 15-Dec-26 00:15:17 PST.",
       "retry_count": 0,
       "evidence_file": "data/evidence/AS2-20261215-002.json",
       "event_date": "2026-12-07/2026-12-09",
       "discovered_at": "2026-12-14T22:44:31+00:00",
-      "last_updated": "2026-12-15T08:02:29+00:00",
-      "rev": 9
+      "last_updated": "2026-12-15T08:15:17+00:00",
+      "rev": 13
     },
     {
       "content_id": "AS2-20261215-003",
@@ -588,26 +588,26 @@
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
       "approval_status": "APPROVED email 14:59",
-      "youtube_status": "PRIVATE",
-      "facebook_status": "NOT_STARTED",
-      "scheduled_at": null,
+      "youtube_status": "SCHEDULED",
+      "facebook_status": "FAILED",
+      "scheduled_at": "2026-12-15T20:00:00+07:00",
       "youtube_video_id": "iZLQKUxwtqE",
       "facebook_post_id": null,
       "published_urls": [
         {
           "platform": "youtube",
           "url": "https://youtube.com/shorts/iZLQKUxwtqE",
-          "status": "PRIVATE"
+          "status": "SCHEDULED"
         }
       ],
       "performance_metrics": {},
-      "error_message": null,
+      "error_message": "HTTPError: HTTP Error 400: Bad Request: code 190/463 Error validating access token: Session has expired on Monday, 14-Dec-26 06:00:00 PST. The current time is Tuesday, 15-Dec-26 00:15:18 PST.",
       "retry_count": 0,
       "evidence_file": "data/evidence/AS2-20261215-003.json",
       "event_date": "2026-12-09",
       "discovered_at": "2026-12-14T22:44:31+00:00",
-      "last_updated": "2026-12-15T08:02:29+00:00",
-      "rev": 9
+      "last_updated": "2026-12-15T08:15:18+00:00",
+      "rev": 13
     },
     {
       "content_id": "AS2-20261215-004",
