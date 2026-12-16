@@ -241,3 +241,11 @@
 {"ts": "2026-12-16T08:56:47+00:00", "event": "facebook_scheduled", "content_id": "AS2-20261216-002", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/2230968127804523"}
 {"ts": "2026-12-16T08:56:47+00:00", "event": "fields_updated", "content_id": "AS2-20261216-002", "agent": "11-publishing", "detail": "scheduled_at"}
 {"ts": "2026-12-16T12:04:30+00:00", "event": "fields_updated", "content_id": "AS2-EG-003", "agent": "owner-chat", "detail": "approval_status"}
+{"ts": "2026-12-16T12:08:13+00:00", "event": "fields_updated", "content_id": "AS2-EG-003", "agent": "09-technical-qc", "detail": "render_status,technical_qc_status"}
+{"ts": "2026-12-16T12:08:16+00:00", "event": "fields_updated", "content_id": "AS2-EG-003", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-16T12:08:16+00:00", "event": "youtube_scheduled", "content_id": "AS2-EG-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/xzZxSQa0ygE"}
+{"ts": "2026-12-16T12:08:16+00:00", "event": "fields_updated", "content_id": "AS2-EG-003", "agent": "11-publishing", "detail": "scheduled_at"}
+{"ts": "2026-12-16T12:08:23+00:00", "event": "fields_updated", "content_id": "AS2-EG-003", "agent": "11-publishing", "detail": "facebook_status"}
+{"ts": "2026-12-16T12:08:25+00:00", "event": "fields_updated", "content_id": "AS2-EG-003", "agent": "11-publishing", "detail": "facebook_status,published_urls,error_message,facebook_post_id"}
+{"ts": "2026-12-16T12:08:25+00:00", "event": "facebook_scheduled", "content_id": "AS2-EG-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/1191878806710998"}
+{"ts": "2026-12-16T12:08:25+00:00", "event": "fields_updated", "content_id": "AS2-EG-003", "agent": "11-publishing", "detail": "scheduled_at"}
