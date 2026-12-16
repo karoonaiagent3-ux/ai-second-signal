@@ -1,0 +1,38 @@
+name: status
+# Near-real-time post status (owner request 16 Dec 2026): every 15 min during the posting window,
+# ask YouTube and Facebook (read-only) whether today's scheduled posts are live, record PUBLISHED,
+# and rebuild office/index.html. Free: a few seconds of Actions time per run.
+on:
+  schedule:
+    - cron: "*/15 11-13 * * *"   # 18:00-20:45 Asia/Bangkok
+    - cron: "0,30 14 * * *"      # 21:00 and 21:30 (late posts, GitHub cron delays)
+  workflow_dispatch:
+concurrency: { group: status, cancel-in-progress: false }
+permissions: { contents: write, actions: read }
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q pillow
+      - name: Check live state
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python pipeline/livestatus.py
+      - name: Rebuild Agent Office (only when a status changed)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          git diff --quiet data/ && { echo "no status change"; exit 0; }
+          gh api "repos/${{ github.repository }}/actions/runs?per_page=100" --jq '[.workflow_runs[]|{status,conclusion,run_started_at,updated_at,event,name}]' > /tmp/runs.json || echo "[]" > /tmp/runs.json
+          python pipeline/build_office.py /tmp/runs.json
+      - name: Commit
+        run: |
+          git config user.name "ai-second-signal-bot"; git config user.email "actions@users.noreply.github.com"
+          git add data/ office/ && git commit -m "status: live post check [skip ci]" && { git pull --rebase -q && git push || { sleep 5; git pull --rebase -q && git push; }; } || echo "no changes"
