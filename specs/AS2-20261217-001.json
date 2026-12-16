@@ -1,0 +1,228 @@
+{
+ "content_id": "AS2-20261217-001",
+ "design": "B",
+ "line1": "Free AI helpers for everyone",
+ "line2": "South Korea's AI for All",
+ "hud": [
+  [
+   "PROGRAM",
+   "AI FOR ALL"
+  ],
+  [
+   "LAUNCH",
+   "DEC 15, 2026"
+  ]
+ ],
+ "keywords": [
+  "free",
+  "call",
+  "AI",
+  "three",
+  "trains",
+  "certificates",
+  "ninety",
+  "text",
+  "KakaoTalk"
+ ],
+ "source_label": "SOURCES: KOREA MSIT · KOREA TIMES · YONHAP · KYUNGHYANG · DEC 14-15, 2026",
+ "lines": [
+  "South Korea just launched free AI helpers you can simply call.",
+  "Stay to the end for the three ways people can use them.",
+  "On December fifteenth, South Korea's science ministry launched a program called AI for All.",
+  "It is built with three Korean companies: SK Telecom, KT and Kakao.",
+  "Yonhap reports one assistant can book trains, call restaurants and get public certificates.",
+  "The ministry says basic services are free, though some special services could become paid later.",
+  "In their own tests, the companies say they reach about ninety percent of free ChatGPT and Claude.",
+  "Way one, just call. Way two, send a text. Way three, use KakaoTalk or your TV.",
+  "Because now,"
+ ],
+ "yt_title": "South Korea launches free AI helpers you can just call - AI for All #Shorts",
+ "fb_title": "South Korea launches free AI helpers you can just call",
+ "hashtags": [
+  "#AI",
+  "#SouthKorea",
+  "#AIForAll",
+  "#AINews",
+  "#TechNews"
+ ],
+ "sources": [
+  "Korea Ministry of Science and ICT, Dec 15 2026: https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188092",
+  "The Korea Times, Dec 14 2026: https://koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use",
+  "Korea JoongAng Daily (Yonhap), Dec 14 2026: https://www.koreajoongangdaily.com/business/korea-to-launch-free-ai-agents-for-trains-benefits-and-everyday-advice-this-week/13022071",
+  "The Kyunghyang Shinmun, Dec 15 2026: https://www.khan.co.kr/en/article/202612150717137/"
+ ],
+ "cover_hook": "Free AI you can just call?",
+ "yt_description": "South Korea just launched free AI helpers you can simply call. On December 15, its science ministry launched AI for All, built with SK Telecom, KT and Kakao. The ministry says basic services are free.\n\nPresenter and narration are AI-generated.\n\n#AI #SouthKorea #AIForAll #AINews #TechNews",
+ "fb_caption": "South Korea launches free AI helpers you can just call\n\nAI for All works by phone call, text, KakaoTalk or TV. Yonhap reports one assistant can book trains, call restaurants and get public certificates.\n\nAI-generated presenter and narration.\n\n#AI #SouthKorea #AIForAll #AINews #TechNews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "free": "acc",
+    "call": "acc"
+   },
+   "glitch_at": "korea",
+   "scan_at": "helpers",
+   "tag": "AI FOR ALL"
+  },
+  "teaser": {
+   "value": "3",
+   "label": "WAYS ↓ END",
+   "from_line": 1,
+   "from_key": "ways",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   [
+    7,
+    "way",
+    1
+   ],
+   [
+    7,
+    "way",
+    2
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "3",
+    "label": "WAYS",
+    "key": "three",
+    "label_key": "ways",
+    "sub": "TO USE THEM",
+    "sub_key": "use"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "THE KOREA TIMES",
+      "date": "DECEMBER 14, 2026",
+      "headline": "Korea debuts state-backed AI agents for free public use",
+      "hl": "free public use",
+      "key": "december"
+     },
+     {
+      "outlet": "THE KYUNGHYANG SHINMUN",
+      "date": "DECEMBER 15, 2026",
+      "headline": "Free for everyone in South Korea… 'AI for all' launches Dec. 15",
+      "hl": "Free for everyone",
+      "key": "ministry"
+     },
+     {
+      "outlet": "KOREA JOONGANG DAILY · YONHAP",
+      "date": "DECEMBER 14, 2026",
+      "headline": "Korea to open free homegrown AI assistants to bring public services closer to everyone",
+      "hl": "free homegrown AI assistants",
+      "key": "program"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "title": "BUILT WITH",
+    "tag": "KOREA",
+    "color": "good",
+    "items": [
+     {
+      "icon": "phone",
+      "text": "SK TELECOM · A.LL",
+      "key": "sk"
+     },
+     {
+      "icon": "screen",
+      "text": "KT · EEUMCUBE",
+      "key": "kt"
+     },
+     {
+      "icon": "mail",
+      "text": "KAKAO · DR. TALKTALK",
+      "key": "kakao"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 4,
+    "icon": "robot",
+    "effect": "pulse",
+    "label": "BOOK TRAINS",
+    "sub": "CALL RESTAURANTS · GET CERTIFICATES",
+    "key": "book",
+    "color": "good"
+   },
+   {
+    "type": "quote",
+    "line": 5,
+    "who": "MINISTER BAE KYUNG-HOON",
+    "text": "We will develop 'AI for all' into a service that people around the world can use",
+    "highlight": "people around the world",
+    "at": "free"
+   },
+   {
+    "type": "counter",
+    "line": 6,
+    "to": 90,
+    "prefix": "~",
+    "suffix": "%",
+    "label": "OF FREE CHATGPT AND CLAUDE (COMPANIES' OWN TESTS)",
+    "key": "ninety"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "way",
+    "until_nth": 1,
+    "kicker": "WAY 1",
+    "title": "JUST CALL",
+    "visual": "call",
+    "key": "call"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "way",
+    "at_nth": 1,
+    "until": "way",
+    "until_nth": 2,
+    "kicker": "WAY 2",
+    "title": "SEND A TEXT",
+    "visual": "otp",
+    "key": "text",
+    "from_right": true
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "way",
+    "at_nth": 2,
+    "kicker": "WAY 3",
+    "title": "KAKAOTALK OR TV",
+    "visual": "shield",
+    "key": "kakaotalk"
+   },
+   {
+    "type": "ticker",
+    "line": 5,
+    "label": "KOREA MSIT",
+    "text": "BASIC SERVICES FREE · SOME SPECIAL SERVICES COULD BECOME PAID LATER"
+   }
+  ]
+ }
+}

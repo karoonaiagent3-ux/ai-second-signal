@@ -1,0 +1,189 @@
+{
+ "content_id": "AS2-20261217-003",
+ "design": "D",
+ "line1": "AI that edits one part of a song",
+ "line2": "Google's Lyria 4",
+ "keywords": [
+  "rewrite",
+  "song",
+  "Lyria",
+  "plans",
+  "hum",
+  "five",
+  "Ultra",
+  "SynthID",
+  "check"
+ ],
+ "source_label": "SOURCES: GOOGLE · NEOWIN · GADGETBOND · ITECH POST · DEC 15-16, 2026",
+ "lines": [
+  "Google's new AI can rewrite just one part of your song.",
+  "Stay to the end for how to tell a track is AI-made.",
+  "On December fifteenth, Google DeepMind released Lyria 4, its newest music model.",
+  "Google says it plans a song first, with tempo, instruments and lyrics, then builds the audio.",
+  "You can hum a melody or upload your own recording, then change one section or one instrument.",
+  "Tracks run from forty-five seconds to five minutes. It is in Google Flow Music now, and rolling out in YouTube Shorts.",
+  "In the Gemini app, it is an early preview for eligible Google AI Ultra subscribers.",
+  "And Google says every track carries a hidden SynthID watermark, which you can check in the Gemini app.",
+  "And remember,"
+ ],
+ "yt_title": "Google's Lyria 4 can rewrite one part of your song - and how to spot AI music #Shorts",
+ "fb_title": "Google's Lyria 4 can rewrite one part of your song",
+ "hashtags": [
+  "#AI",
+  "#AIMusic",
+  "#Google",
+  "#AITools",
+  "#TechNews"
+ ],
+ "sources": [
+  "Google, Dec 15 2026: https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+  "Neowin, Dec 15 2026: https://www.neowin.net/news/google-announces-lyria-4-with-longer-music-generation-and-more-granular-editing-controls/",
+  "GadgetBond, Dec 16 2026: https://gadgetbond.com/google-lyria-4-music-generation-model/",
+  "iTech Post, Dec 16 2026: https://www.itechpost.com/articles/238050/20261216/google-deepminds-lyria-4-brings-more-creative-freedom-ai-music-generation.htm"
+ ],
+ "cover_hook": "AI that fixes one part of your song?",
+ "yt_description": "Google's new AI can rewrite just one part of your song. On December 15, Google DeepMind released Lyria 4. You can hum a melody or upload your own recording, then change one section or one instrument.\n\nPresenter and narration are AI-generated.\n\n#AI #AIMusic #Google #AITools #TechNews",
+ "fb_caption": "Google's Lyria 4 can rewrite one part of your song\n\nGoogle says every Lyria 4 track carries a hidden SynthID watermark, which you can check in the Gemini app.\n\nAI-generated presenter and narration.\n\n#AI #AIMusic #Google #AITools #TechNews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "one": "acc",
+    "song": "acc"
+   },
+   "glitch_at": "rewrite",
+   "scan_at": "song",
+   "tag": "LYRIA 4"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "CHECK ↓ END",
+   "from_line": 1,
+   "from_key": "tell",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   [
+    4,
+    "then"
+   ],
+   5,
+   6,
+   7,
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "CHECK",
+    "key": "how",
+    "label_key": "tell",
+    "sub": "TO SPOT AI MUSIC",
+    "sub_key": "aimade"
+   },
+   {
+    "type": "notice",
+    "line": 2,
+    "outlet": "GOOGLE DEEPMIND",
+    "date": "DECEMBER 15, 2026",
+    "title": "Lyria 4: Evolving music generation into co-production",
+    "quote": "plans a song before it generates, builds around your own recordings, and lets you change a single section or instrument",
+    "highlight": "change a single section",
+    "key": "google",
+    "stamp": "LAUNCH"
+   },
+   {
+    "type": "headlines",
+    "line": 3,
+    "items": [
+     {
+      "outlet": "NEOWIN",
+      "date": "DECEMBER 15, 2026",
+      "headline": "Google announces Lyria 4 with longer music generation and more granular editing controls",
+      "hl": "more granular editing controls",
+      "key": "google"
+     },
+     {
+      "outlet": "GADGETBOND",
+      "date": "DECEMBER 16, 2026",
+      "headline": "Google DeepMind unveils Lyria 4 to turn AI music generation into studio co-production",
+      "hl": "studio co-production",
+      "key": "tempo"
+     },
+     {
+      "outlet": "ITECH POST",
+      "date": "DECEMBER 16, 2026",
+      "headline": "Google DeepMind's Lyria 4 Brings More Creative Freedom to AI Music Generation",
+      "hl": "More Creative Freedom",
+      "key": "lyrics"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 4,
+    "title": "YOUR SONG, YOUR WAY",
+    "tag": "NEW",
+    "color": "good",
+    "items": [
+     {
+      "icon": "user",
+      "text": "HUM A MELODY",
+      "key": "hum"
+     },
+     {
+      "icon": "update",
+      "text": "UPLOAD YOUR RECORDING",
+      "key": "upload"
+     },
+     {
+      "icon": "code",
+      "text": "CHANGE ONE SECTION",
+      "key": "change"
+     }
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 5,
+    "to": 5,
+    "suffix": " MIN",
+    "label": "LONGEST TRACK (FROM 45 SEC)",
+    "key": "five"
+   },
+   {
+    "type": "iconpop",
+    "line": 6,
+    "icon": "lock",
+    "effect": "pulse",
+    "label": "GEMINI APP: EARLY PREVIEW",
+    "sub": "ELIGIBLE GOOGLE AI ULTRA SUBSCRIBERS",
+    "key": "early",
+    "color": "good"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "kicker": "THE CHECK",
+    "title": "LOOK FOR SYNTHID",
+    "visual": "shield",
+    "key": "synthid"
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "GOOGLE",
+    "text": "LYRIA 4 IS IN GOOGLE FLOW MUSIC NOW · GEMINI API ROLLING OUT"
+   }
+  ]
+ }
+}

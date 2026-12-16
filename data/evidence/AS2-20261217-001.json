@@ -1,0 +1,52 @@
+{
+  "content_id": "AS2-20261217-001",
+  "topic": "South Korea launches 'AI for All': free state-backed AI assistants by phone, text, KakaoTalk and TV",
+  "main_claim": "On 15 Dec 2026 (10 a.m. KST) South Korea's Ministry of Science and ICT launched 'AI for All' (모두의 AI) with three services built by SK Telecom (A.ll), KT (EeumCube) and Kakao (Dr. TalkTalk), usable by phone call, text, KakaoTalk, apps/web and KT's TV service.",
+  "supporting_claims": [
+    "Launch: nationwide rollout 10 a.m. Tuesday 15 Dec; shown to press 14 Dec in Seoul (Korea Times; Kyunghyang; Yonhap via JoongAng Daily)",
+    "Yonhap: SK Telecom's A.ll can book trains, call restaurants, issue public certificates (JoongAng Daily/Yonhap)",
+    "Korea Times: free with no fees or usage limits; the ministry says basic chatbot and public-service functions stay free, but some specialized services could become paid",
+    "Korea Times: companies say their services reached about 90 percent of the free versions of ChatGPT and Claude in their own tests",
+    "Public testing 15-30 Dec with selected users (Korea Times; New Era Korea)",
+    "Minister Bae Kyung-hoon (Korea Times): \"We will develop 'AI for all' into a service that people around the world can use\""
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Ministry of Science and ICT press release (filed 261215)",
+      "url": "https://www.msit.go.kr/bbs/view.do?sCode=user&bbsSeqNo=94&nttSeqNo=3188092",
+      "headline_verbatim": "국민과 함께 만들어 가는 '모두의 AI'(약칭 \"모두 아이\")가 여러분의 일상에 찾아옵니다"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "The Korea Times (Lee Gyu-lee), 14 Dec 2026, updated 15 Dec",
+      "url": "https://koreatimes.co.kr/business/tech-science/20261214/korea-debuts-state-backed-ai-agents-for-free-public-use",
+      "headline_verbatim": "Korea debuts state-backed AI agents for free public use",
+      "quotes_verbatim": [
+        "We will develop 'AI for all' into a service that people around the world can use"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Korea JoongAng Daily (Yonhap), 14 Dec 2026",
+      "url": "https://www.koreajoongangdaily.com/business/korea-to-launch-free-ai-agents-for-trains-benefits-and-everyday-advice-this-week/13022071",
+      "headline_verbatim": "Korea to open free homegrown AI assistants to bring public services closer to everyone",
+      "quotes_verbatim": [
+        "It is a bold challenge, one that is unprecedented in other countries,"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 3",
+      "label": "The Kyunghyang Shinmun (Lee Hye-Ri), 15 Dec 2026",
+      "url": "https://www.khan.co.kr/en/article/202612150717137/",
+      "headline_verbatim": "Free for everyone in South Korea… 'AI for all' launches Dec. 15"
+    }
+  ],
+  "event_date": "2026-12-15",
+  "verification_date": "2026-12-17",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "'Free': ministry says basic functions stay free, some specialized services could become paid later (stated in script). '90 percent' is the companies' own test result (attributed). The MSIT page body was mostly placeholder; the title and partner names were read, detail comes from three independent Korean outlets that agree.",
+  "analyst_notes": "Positive slot (Pillar G, real-world use). All 4 pages opened 2026-12-17 (Bangkok). Follows up the 16 Dec report's plan.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

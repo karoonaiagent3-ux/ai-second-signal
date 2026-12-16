@@ -1,0 +1,51 @@
+{
+  "content_id": "AS2-20261217-002",
+  "topic": "Anthropic, OpenAI and Meta expose AI-assisted fake job ads recruiting foreigners for Russia's army",
+  "main_claim": "On 15 Dec 2026 Anthropic reported a Russia-based operation (GTG-23003) that used Claude as its 'back office' to recruit economically vulnerable foreign nationals, mainly from Southern Africa, with deceptive civilian job ads into one-year contracts with the Russian Armed Forces; OpenAI and Meta disrupted related activity.",
+  "supporting_claims": [
+    "Anthropic assesses with high confidence the operation was managed by Skala Technologies LLC, a Moscow software company; team of at least 52 people (Anthropic; NV)",
+    "Paid Facebook and Instagram ads in at least nine countries promised work such as drivers, plumbers and technicians, a one-time payment of about $15,000 and about $2,500 a month (Anthropic; NV gives up to $18,000 and $2,500-3,000)",
+    "Anthropic: \"the operation never intended to make the one-time payment in full\"",
+    "A bot posing as a human recruiter collected contact and passport details (Anthropic; Tech Times: chatbot 'Andrey' asked for passport photos)",
+    "Recruits pushed to install the OneClickVisa app from outside the Google Play Store; Anthropic says it tracked location, accessed call logs and SMS, could record audio (Anthropic; Tech Times; NV)",
+    "Anthropic banned at least 12 accounts; Meta removed the network; OpenAI (Ben Nimmo) says it spanned more than 60 technologies (Anthropic; Tech Times; NV)",
+    "At least 15 recruits recorded as arriving in Russia (Anthropic; NV)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Anthropic, 'Disrupting a deceptive recruitment operation', 15 Dec 2026",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "headline_verbatim": "Disrupting a deceptive recruitment operation",
+      "quotes_verbatim": [
+        "the operation never intended to make the one-time payment in full",
+        "In September 2026, Anthropic’s automated systems flagged an account for violating our usage policy.",
+        "individual account bans aren’t enough to stop these networks"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Tech Times (Clayton Lewis), 16 Dec 2026, with OpenAI/Meta statements",
+      "url": "https://www.techtimes.com/articles/332640/20261216/russian-army-recruitment-scam-fake-job-app-could-record-audio-wipe-phones-ai-labs-say.htm",
+      "headline_verbatim": "Russian Army Recruitment Scam: Fake-Job App Could Record Audio and Wipe Phones, AI Labs Say"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "The New Voice of Ukraine (NV), 16 Dec 2026 (also cites Al Jazeera)",
+      "url": "https://english.nv.ua/nation/claude-ai-scheme-used-to-recruit-foreigners-into-russian-army-exposed-50668570.html",
+      "headline_verbatim": "Anthropic and tech firms uncover Russian AI recruitment scam"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "The Neuron digest 16 Dec 2026 (links Semafor 15 Dec, not openable: robots)",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-16-2026/"
+    }
+  ],
+  "event_date": "2026-12-15",
+  "verification_date": "2026-12-17",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Attribution to Skala Technologies is Anthropic's 'high confidence' assessment: script says 'Anthropic says'. Bonus figure differs (Anthropic ~$15,000; NV 'up to $18,000'): script uses Anthropic's. No how-to: only red flags for job seekers.",
+  "analyst_notes": "Caution slot (Pillar C protect yourself). Primary + 2 independent opened 2026-12-17. Semafor blocked to the fetcher.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

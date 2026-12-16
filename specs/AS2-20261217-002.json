@@ -1,0 +1,222 @@
+{
+ "content_id": "AS2-20261217-002",
+ "design": "C",
+ "line1": "Fake job ads, real recruiters",
+ "line2": "AI labs expose the network",
+ "terminal": [
+  "> promised_upfront: ~$15,000 (Anthropic)",
+  "[!] APP: OUTSIDE GOOGLE PLAY"
+ ],
+ "keywords": [
+  "driving",
+  "military",
+  "three",
+  "Claude",
+  "fifteen",
+  "never",
+  "passport",
+  "outside",
+  "official"
+ ],
+ "source_label": "SOURCES: ANTHROPIC · TECH TIMES · NV · DEC 15-16, 2026",
+ "lines": [
+  "This job ad promised driving work. It was military recruitment.",
+  "Stay to the end for three red flags to check.",
+  "On December fifteenth, Anthropic said a Moscow firm used Claude to help run deceptive recruiting for Russia's army.",
+  "Facebook and Instagram ads promised jobs like driver or plumber, and about fifteen thousand dollars up front.",
+  "But Anthropic says the operation never intended to pay that in full.",
+  "A fake recruiter bot collected passport details, and recruits were pushed to install an app from outside Google Play.",
+  "Anthropic says it could track location and access call logs and texts. OpenAI and Meta also disrupted the network.",
+  "Flag one, huge pay abroad. Two, a bot wants your passport. Three, an app outside the official store.",
+  "Because next time,"
+ ],
+ "yt_title": "Fake job ads recruited people for Russia's army, AI labs say - 3 red flags #Shorts",
+ "fb_title": "Fake job ads recruited people for Russia's army, AI labs say",
+ "hashtags": [
+  "#ScamAlert",
+  "#AI",
+  "#JobScam",
+  "#CyberSecurity",
+  "#AINews"
+ ],
+ "sources": [
+  "Anthropic, Dec 15 2026: https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+  "Tech Times, Dec 16 2026: https://www.techtimes.com/articles/332640/20261216/russian-army-recruitment-scam-fake-job-app-could-record-audio-wipe-phones-ai-labs-say.htm",
+  "NV (The New Voice of Ukraine), Dec 16 2026: https://english.nv.ua/nation/claude-ai-scheme-used-to-recruit-foreigners-into-russian-army-exposed-50668570.html"
+ ],
+ "cover_hook": "Dream job abroad, or a trap?",
+ "yt_description": "This job ad promised driving work. It was military recruitment. On December 15, Anthropic said a Moscow firm used Claude to help run deceptive recruiting for Russia's army. OpenAI and Meta also disrupted the network.\n\nPresenter and narration are AI-generated.\n\n#ScamAlert #AI #JobScam #CyberSecurity #AINews",
+ "fb_caption": "Fake job ads recruited people for Russia's army, AI labs say\n\nThree red flags: huge pay for work abroad, a bot that wants your passport, and an app from outside the official store.\n\nAI-generated presenter and narration.\n\n#ScamAlert #AI #JobScam #CyberSecurity #AINews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "driving": "acc",
+    "military": "bad"
+   },
+   "glitch_at": "military",
+   "scan_at": "ad",
+   "tag": "FAKE JOB AD"
+  },
+  "teaser": {
+   "value": "3",
+   "label": "RED FLAGS ↓ END",
+   "from_line": 1,
+   "from_key": "red",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "openai"
+   ],
+   7,
+   [
+    7,
+    "two"
+   ],
+   [
+    7,
+    "three"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "3",
+    "label": "RED FLAGS",
+    "key": "three",
+    "label_key": "red",
+    "sub": "TO CHECK",
+    "sub_key": "check"
+   },
+   {
+    "type": "notice",
+    "line": 2,
+    "outlet": "ANTHROPIC",
+    "date": "DECEMBER 15, 2026",
+    "title": "Disrupting a deceptive recruitment operation",
+    "quote": "In September 2026, Anthropic’s automated systems flagged an account for violating our usage policy.",
+    "highlight": "flagged an account",
+    "key": "anthropic",
+    "stamp": "REPORT"
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "title": "THE AD PROMISED",
+    "tag": "FAKE",
+    "color": "bad",
+    "items": [
+     {
+      "icon": "user",
+      "text": "DRIVER",
+      "key": "driver"
+     },
+     {
+      "icon": "key",
+      "text": "PLUMBER",
+      "key": "plumber"
+     }
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 3,
+    "at": "fifteen",
+    "to": 15000,
+    "prefix": "~$",
+    "label": "PROMISED UP FRONT (ANTHROPIC)",
+    "key": "fifteen"
+   },
+   {
+    "type": "quote",
+    "line": 4,
+    "who": "ANTHROPIC",
+    "text": "the operation never intended to make the one-time payment in full",
+    "highlight": "never intended",
+    "at": "anthropic"
+   },
+   {
+    "type": "terminal",
+    "line": 5,
+    "cmds": [
+     "> recruiter: bot",
+     "> request: passport_details",
+     "[!] APP: OUTSIDE GOOGLE PLAY"
+    ],
+    "keys": [
+     "bot",
+     "passport",
+     "outside"
+    ]
+   },
+   {
+    "type": "headlines",
+    "line": 6,
+    "items": [
+     {
+      "outlet": "TECH TIMES",
+      "date": "DECEMBER 16, 2026",
+      "headline": "Russian Army Recruitment Scam: Fake-Job App Could Record Audio and Wipe Phones, AI Labs Say",
+      "hl": "Fake-Job App",
+      "key": "anthropic"
+     },
+     {
+      "outlet": "NV",
+      "date": "DECEMBER 16, 2026",
+      "headline": "Anthropic and tech firms uncover Russian AI recruitment scam",
+      "hl": "Russian AI recruitment scam",
+      "key": "openai"
+     }
+    ]
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "two",
+    "kicker": "RED FLAG 1",
+    "title": "HUGE PAY ABROAD",
+    "visual": "bank",
+    "key": "huge"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "two",
+    "until": "three",
+    "kicker": "RED FLAG 2",
+    "title": "A BOT WANTS YOUR PASSPORT",
+    "visual": "lock",
+    "key": "bot",
+    "from_right": true
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "three",
+    "kicker": "RED FLAG 3",
+    "title": "APP NOT FROM THE STORE",
+    "visual": "update",
+    "key": "app"
+   },
+   {
+    "type": "ticker",
+    "line": 4,
+    "label": "ANTHROPIC",
+    "text": "SAYS OPENAI AND META EACH DISRUPTED RELATED ACTIVITY"
+   }
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+  "content_id": "AS2-20261217-003",
+  "topic": "Google DeepMind launches Lyria 4: plan a song, build on your own recording, edit one section or instrument",
+  "main_claim": "On 15 Dec 2026 Google DeepMind released Lyria 4, a music model that drafts a timestamped song plan (tempo, instruments, lyrics) before generating, builds around a user's own recordings (stems, hummed melody, voice), and lets users change a single section, stem or genre.",
+  "supporting_claims": [
+    "Tracks 45 seconds to five minutes, 48 kHz (Google; Neowin; GadgetBond; iTechPost)",
+    "Availability: Google Flow Music now; Gemini API/AI Studio rolling out (instrumental uploads; vocal uploads coming soon); Gemini app early preview for eligible Google AI Ultra subscribers; YouTube Dream Track rolling out in Shorts (Google; GadgetBond; iTechPost)",
+    "Every generated or edited track carries an imperceptible SynthID audio watermark, checkable with audio verification in the Gemini app or the SynthID detection portal (Google; Neowin)",
+    "Naming an artist is taken as broad inspiration; Gemini API blocks prompts naming certain artists or songs (Google)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Google blog (The Lyria Team), 15 Dec 2026",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+      "headline_verbatim": "Lyria 4: Evolving music generation into co-production",
+      "quotes_verbatim": [
+        "plans a song before it generates, builds around your own recordings, and lets you change a single section or instrument",
+        "Every generated or edited track carries an imperceptible SynthID audio watermark to support transparency."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Neowin (Pradeep Viswanathan), 15 Dec 2026",
+      "url": "https://www.neowin.net/news/google-announces-lyria-4-with-longer-music-generation-and-more-granular-editing-controls/",
+      "headline_verbatim": "Google announces Lyria 4 with longer music generation and more granular editing controls"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "GadgetBond (Shubham Sawarkar), 16 Dec 2026",
+      "url": "https://gadgetbond.com/google-lyria-4-music-generation-model/",
+      "headline_verbatim": "Google DeepMind unveils Lyria 4 to turn AI music generation into studio co-production"
+    },
+    {
+      "role": "INDEPENDENT 3",
+      "label": "iTech Post (Gio Farley), 16 Dec 2026 (cites Google and Ars Technica)",
+      "url": "https://www.itechpost.com/articles/238050/20261216/google-deepminds-lyria-4-brings-more-creative-freedom-ai-music-generation.htm",
+      "headline_verbatim": "Google DeepMind's Lyria 4 Brings More Creative Freedom to AI Music Generation"
+    }
+  ],
+  "event_date": "2026-12-15",
+  "verification_date": "2026-12-17",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Product launch: independent outlets largely restate Google's announcement (no hands-on testing). Script attributes capability claims ('Google says') and states the limited Gemini-app access.",
+  "analyst_notes": "Positive slot (Pillar F). All 4 pages opened 2026-12-17 (Bangkok).",
+  "editorial_approval": null,
+  "corrections_history": []
+}

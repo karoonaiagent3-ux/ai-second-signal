@@ -280,3 +280,18 @@
 {"ts": "2026-12-16T13:15:04+00:00", "event": "facebook_published", "content_id": "AS2-EG-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/1191878806710998"}
 {"ts": "2026-12-16T13:15:04+00:00", "event": "status_published", "content_id": "AS2-EG-003", "agent": "11-publishing", "detail": null}
 {"ts": "2026-12-16T15:13:56+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 3 video artifacts, 161 MB"}
+{"ts": "2026-12-16T22:43:36+00:00", "event": "news_discovered", "content_id": "AS2-20261217-001", "agent": "02-news-scout", "detail": "South Korea launches 'AI for All': free state-backed AI assistants by phone, text, KakaoTalk and TV"}
+{"ts": "2026-12-16T22:43:36+00:00", "event": "status_researching", "content_id": "AS2-20261217-001", "agent": "03-research", "detail": null}
+{"ts": "2026-12-16T22:43:36+00:00", "event": "status_verified", "content_id": "AS2-20261217-001", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-16T22:43:36+00:00", "event": "status_scripting", "content_id": "AS2-20261217-001", "agent": "05-script", "detail": null}
+{"ts": "2026-12-16T22:43:36+00:00", "event": "status_production", "content_id": "AS2-20261217-001", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-16T22:43:36+00:00", "event": "news_discovered", "content_id": "AS2-20261217-002", "agent": "02-news-scout", "detail": "Anthropic, OpenAI and Meta expose AI-assisted fake job ads recruiting foreigners for Russia's army"}
+{"ts": "2026-12-16T22:43:36+00:00", "event": "status_researching", "content_id": "AS2-20261217-002", "agent": "03-research", "detail": null}
+{"ts": "2026-12-16T22:43:36+00:00", "event": "status_verified", "content_id": "AS2-20261217-002", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-16T22:43:36+00:00", "event": "status_scripting", "content_id": "AS2-20261217-002", "agent": "05-script", "detail": null}
+{"ts": "2026-12-16T22:43:36+00:00", "event": "status_production", "content_id": "AS2-20261217-002", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-16T22:43:36+00:00", "event": "news_discovered", "content_id": "AS2-20261217-003", "agent": "02-news-scout", "detail": "Google DeepMind launches Lyria 4: plan a song, build on your own recording, edit one section or instrument"}
+{"ts": "2026-12-16T22:43:36+00:00", "event": "status_researching", "content_id": "AS2-20261217-003", "agent": "03-research", "detail": null}
+{"ts": "2026-12-16T22:43:36+00:00", "event": "status_verified", "content_id": "AS2-20261217-003", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-16T22:43:36+00:00", "event": "status_scripting", "content_id": "AS2-20261217-003", "agent": "05-script", "detail": null}
+{"ts": "2026-12-16T22:43:36+00:00", "event": "status_production", "content_id": "AS2-20261217-003", "agent": "08-editorial-qc", "detail": null}
