@@ -240,3 +240,4 @@
 {"ts": "2026-12-16T08:56:47+00:00", "event": "fields_updated", "content_id": "AS2-20261216-002", "agent": "11-publishing", "detail": "facebook_status,published_urls,error_message,facebook_post_id"}
 {"ts": "2026-12-16T08:56:47+00:00", "event": "facebook_scheduled", "content_id": "AS2-20261216-002", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/2230968127804523"}
 {"ts": "2026-12-16T08:56:47+00:00", "event": "fields_updated", "content_id": "AS2-20261216-002", "agent": "11-publishing", "detail": "scheduled_at"}
+{"ts": "2026-12-16T12:04:30+00:00", "event": "fields_updated", "content_id": "AS2-EG-003", "agent": "owner-chat", "detail": "approval_status"}
