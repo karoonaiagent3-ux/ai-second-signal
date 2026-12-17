@@ -1,0 +1,30 @@
+{
+  "content_id": "AS2-20261218-005",
+  "topic": "Deepfake videos of BBC journalist Laura Kuenssberg ran as ads on X, linking to a fake Guardian investment article",
+  "main_claim": "TechRadar (15-16 Dec 2026) found verified X accounts running deepfake ads of Laura Kuenssberg; at least 70,000 views before X suspended the accounts.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "PRIMARY (original investigation)",
+      "label": "TechRadar (Samuel Woodhams), 15 Dec 2026",
+      "url": "https://www.techradar.com/computing/computing-security/scammers-bypassed-xs-ad-checks-again-with-laura-kuenssberg-ai-deepfake"
+    },
+    {
+      "role": "BACKGROUND (June 2026, older campaign)",
+      "label": "Full Fact, 19 Jun 2026",
+      "url": "https://fullfact.org/politics/fake-guardian-article-laura-kuenssberg-jim-ratcliffe/"
+    },
+    {
+      "role": "AGGREGATOR",
+      "label": "Resemble AI Deepfake Watchlist 11-17 Dec 2026 (cites TechRadar)",
+      "url": "https://www.resemble.ai/resources/the-deepfake-watchlist-week-of-december-11-to-17-2026"
+    }
+  ],
+  "event_date": "2026-12-14",
+  "verification_date": "2026-12-18",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": null,
+  "analyst_notes": "ON HOLD: no independent outlet confirmed this week's campaign (Full Fact covers an older wave; aggregator copies TechRadar). X did not comment.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

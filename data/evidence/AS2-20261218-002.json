@@ -1,0 +1,56 @@
+{
+  "content_id": "AS2-20261218-002",
+  "topic": "FTC: Google to pay record $1 billion over turning Gemini on by default for children under 13; parents and schools get AI off controls",
+  "main_claim": "On 16 Dec 2026 the FTC announced Google will pay $1 billion, the largest amount ever obtained for a COPPA Rule violation, to settle charges that it turned on its Gemini chatbot by default for children under 13 without adequate notice to or consent from parents and schools.",
+  "supporting_claims": [
+    "FTC: Google pushed Gemini to children in May 2025 (FTC; CyberInsider)",
+    "FTC: \"its Gemini-powered Search AI mode cannot be disabled by parents or schools\" (FTC)",
+    "Proposed order: delete children's personal information collected through Gemini unless parents consented or schools manage deletion; parental controls to turn Gemini on and off; Search version without chatbot modes for under-13s at no extra cost; COPPA compliance program (FTC; CyberInsider)",
+    "Proposed stipulated order filed in US District Court, N.D. California; still needs a judge's approval (FTC; CyberInsider)",
+    "Google: K-12 administrators can choose Search without AI Overviews, AI Mode or Lens, with similar controls for parents (Family Link), rolling out 'in the months ahead' (TechCrunch; CyberInsider)",
+    "Christopher Mufarrige, FTC Bureau of Consumer Protection: \"Parents, not technology companies, get to decide when and how their children interact with powerful new technologies.\" (FTC)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "FTC press release, 16 Dec 2026",
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+      "headline_verbatim": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law by Turning its Gemini Service on by Default for Children",
+      "quotes_verbatim": [
+        "Parents, not technology companies, get to decide when and how their children interact with powerful new technologies.",
+        "its Gemini-powered Search AI mode cannot be disabled by parents or schools",
+        "the largest amount ever obtained for a violation of the Children's Online Privacy Protection Rule"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "TechCrunch (Sarah Perez), 16 Dec 2026, with Google statement",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "headline_verbatim": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "quotes_verbatim": [
+        "we're giving schools and families more control"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "CyberInsider (Alex Lekander), 17 Dec 2026",
+      "url": "https://cyberinsider.com/google-1-billion-settlement-childrens-privacy-gemini/",
+      "headline_verbatim": "Google to pay record $1 billion over Gemini privacy violations",
+      "quotes_verbatim": [
+        "Google offers parents tools to manage their children’s accounts and online activities through Family Link."
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "BBC (blocked to fetcher) and Deadline (blocked) also covered it; The Neuron digest 17 Dec 2026",
+      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-17-2026/"
+    }
+  ],
+  "event_date": "2026-12-16",
+  "verification_date": "2026-12-18",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "These are FTC charges settled by a proposed order awaiting court approval; no admission of wrongdoing reported. Script says 'the FTC says' and 'agreed to pay', and notes judge approval is pending. New school/parent controls are promised 'in the months ahead', not live yet.",
+  "analyst_notes": "Caution slot (Pillar C protect your kids). Primary + 2 independent opened 2026-12-18; headlines and quotes checked word for word.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

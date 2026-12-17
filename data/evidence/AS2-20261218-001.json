@@ -1,0 +1,55 @@
+{
+  "content_id": "AS2-20261218-001",
+  "topic": "Adobe adds a single 'Enable generative AI features' off switch to Photoshop and Lightroom",
+  "main_claim": "On 16 Dec 2026 Adobe added a Preferences setting, 'Enable generative AI features' (on by default), that turns off generative AI tools such as Generative Fill, Generative Expand and Generative Remove in Photoshop 28.1, Lightroom Classic 16.1 and Lightroom 10.1, while non-generative AI tools such as Select Subject and Masking keep working.",
+  "supporting_claims": [
+    "Setting is on by default; unchecking it greys out (Photoshop) or greys out/hides (Lightroom) generative tools (Adobe blog; MacRumors; TechCrunch)",
+    "Covers Photoshop desktop and web, Lightroom desktop, Classic and web (Adobe blog)",
+    "Non-generative AI tools such as Select Subject and Masking stay available (Adobe blog; TechCrunch)",
+    "Illustrator and InDesign get the setting in January; Premiere and After Effects in spring (Adobe blog; MacRumors; TechCrunch; PetaPixel)",
+    "Adobe: \"We know this addresses only part of what you've asked for\" (Adobe blog)",
+    "Context: photographers and creatives asked for a toggle; The New York Times asked freelance photographers not to update to the latest Photoshop (TechCrunch; PetaPixel)",
+    "Adobe says C2PA metadata is attached to content made or modified with its generative AI tools (Adobe blog; MacRumors)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Adobe blog (Deepa Subramaniam), 16 Dec 2026",
+      "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+      "headline_verbatim": "Expanding choice, control and transparency over Generative AI across Creative Cloud",
+      "quotes_verbatim": [
+        "Generative AI features are enabled by default",
+        "We know this addresses only part of what you've asked for",
+        "Enable generative AI features"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "TechCrunch (Ivan Mehta), 16 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "headline_verbatim": "Adobe will let Photoshop and Lightroom users turn off generative AI"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "MacRumors (Juli Clover), 16 Dec 2026",
+      "url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/",
+      "headline_verbatim": "Photoshop and Lightroom Now Let You Disable Generative AI",
+      "quotes_verbatim": [
+        "Adobe today added an option to disable generative AI features in Photoshop and Lightroom."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 3",
+      "label": "PetaPixel (Jeremy Gray), 16 Dec 2026",
+      "url": "https://petapixel.com/2026/12/16/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop/",
+      "headline_verbatim": "Adobe Adds Generative AI Kill Switch to Lightroom and Photoshop"
+    }
+  ],
+  "event_date": "2026-12-16",
+  "verification_date": "2026-12-18",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "None. Independent outlets describe Adobe's announcement (no hands-on test), so script attributes details to Adobe. Version numbers kept off narration to stay simple.",
+  "analyst_notes": "Positive slot (Pillar F cool new AI feature / user control). Primary + 3 independent opened 2026-12-18; headlines and quotes checked word for word.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

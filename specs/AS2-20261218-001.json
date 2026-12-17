@@ -1,0 +1,186 @@
+{
+ "content_id": "AS2-20261218-001",
+ "design": "A",
+ "line1": "An off switch for generative AI",
+ "line2": "Adobe Photoshop and Lightroom",
+ "keywords": [
+  "off",
+  "switch",
+  "Adobe",
+  "Preferences",
+  "Fill",
+  "Select",
+  "January",
+  "untick",
+  "default"
+ ],
+ "source_label": "SOURCES: ADOBE · TECHCRUNCH · MACRUMORS · PETAPIXEL · DEC 16, 2026",
+ "lines": [
+  "Photoshop now has an off switch for generative AI.",
+  "Stay to the end to see exactly where the switch is.",
+  "On December sixteenth, Adobe added a setting called Enable generative AI features. It is on by default.",
+  "Untick it, and Adobe says tools like Generative Fill, Expand and Remove switch off.",
+  "Adobe says non-generative tools, like Select Subject and Masking, keep working. Lightroom gets the same switch.",
+  "Adobe says Illustrator and InDesign get it in January, and Premiere and After Effects in spring.",
+  "Adobe also admits this addresses only part of what users asked for.",
+  "So, update the app, open Preferences, and untick Enable generative AI features.",
+  "And remember,"
+ ],
+ "yt_title": "Photoshop now has an off switch for generative AI - here's where #Shorts",
+ "fb_title": "Photoshop and Lightroom now have an off switch for generative AI",
+ "hashtags": [
+  "#AI",
+  "#Photoshop",
+  "#Adobe",
+  "#AINews",
+  "#TechNews"
+ ],
+ "sources": [
+  "Adobe blog, Dec 16 2026: https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+  "TechCrunch, Dec 16 2026: https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+  "MacRumors, Dec 16 2026: https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/",
+  "PetaPixel, Dec 16 2026: https://petapixel.com/2026/12/16/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop/"
+ ],
+ "cover_hook": "Want Photoshop without generative AI?",
+ "yt_description": "Photoshop now has an off switch for generative AI. On December 16, Adobe added a setting called \"Enable generative AI features\" to Photoshop and Lightroom. Adobe says non-generative tools like Select Subject keep working.\n\nPresenter and narration are AI-generated.\n\n#AI #Photoshop #Adobe #AINews #TechNews",
+ "fb_caption": "Photoshop and Lightroom now have an off switch for generative AI\n\nUpdate the app, open Preferences, and untick \"Enable generative AI features\". Adobe says tools like Select Subject and Masking keep working.\n\nAI-generated presenter and narration.\n\n#AI #Photoshop #Adobe #AINews #TechNews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "off": "acc",
+    "generative": "bad"
+   },
+   "glitch_at": "off",
+   "scan_at": "photoshop",
+   "tag": "NEW SETTING"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "SWITCH ↓ END",
+   "from_line": 1,
+   "from_key": "switch",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "it"
+   ],
+   3,
+   4,
+   [
+    4,
+    "lightroom"
+   ],
+   5,
+   6,
+   7,
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "SWITCH",
+    "key": "stay",
+    "label_key": "switch",
+    "sub": "WHERE IT IS",
+    "sub_key": "where"
+   },
+   {
+    "type": "notice",
+    "line": 2,
+    "outlet": "ADOBE",
+    "date": "DECEMBER 16, 2026",
+    "title": "Expanding choice, control and transparency over Generative AI across Creative Cloud",
+    "quote": "Generative AI features are enabled by default",
+    "highlight": "enabled by default",
+    "key": "enable",
+    "stamp": "UPDATE"
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "title": "SWITCHED OFF",
+    "tag": "GEN AI",
+    "color": "acc",
+    "items": [
+     {
+      "icon": "screen",
+      "text": "GENERATIVE FILL",
+      "key": "fill"
+     },
+     {
+      "icon": "app",
+      "text": "GENERATIVE EXPAND",
+      "key": "expand"
+     },
+     {
+      "icon": "eye",
+      "text": "GENERATIVE REMOVE",
+      "key": "remove"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 4,
+    "icon": "shield",
+    "effect": "pulse",
+    "label": "STILL WORKS",
+    "sub": "SELECT SUBJECT · MASKING",
+    "key": "select",
+    "color": "good"
+   },
+   {
+    "type": "headlines",
+    "line": 5,
+    "items": [
+     {
+      "outlet": "TECHCRUNCH",
+      "date": "DECEMBER 16, 2026",
+      "headline": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "hl": "turn off generative AI",
+      "key": "illustrator"
+     },
+     {
+      "outlet": "MACRUMORS",
+      "date": "DECEMBER 16, 2026",
+      "headline": "Photoshop and Lightroom Now Let You Disable Generative AI",
+      "hl": "Disable Generative AI",
+      "key": "premiere"
+     }
+    ]
+   },
+   {
+    "type": "ticker",
+    "line": 5,
+    "label": "ADOBE",
+    "text": "SAYS ILLUSTRATOR AND INDESIGN GET THE SWITCH IN JANUARY"
+   },
+   {
+    "type": "quote",
+    "line": 6,
+    "who": "ADOBE",
+    "text": "We know this addresses only part of what you've asked for",
+    "highlight": "only part",
+    "at": "admits"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "kicker": "WHERE IT IS",
+    "title": "PREFERENCES → UNTICK GEN AI",
+    "visual": "update",
+    "key": "preferences"
+   }
+  ]
+ }
+}

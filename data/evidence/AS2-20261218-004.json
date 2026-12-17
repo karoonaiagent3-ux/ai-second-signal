@@ -1,0 +1,37 @@
+{
+  "content_id": "AS2-20261218-004",
+  "topic": "After a Senate inquiry led by Sen. Hassan, Speechify removes voice cloning from its consumer app and adds consent checks",
+  "main_claim": "A JEC minority report (17 Dec 2026) says Speechify restricted voice cloning, added consent verification, a no-go list of 1,622 public officials, geofencing and a detection tool after Sen. Hassan's inquiry.",
+  "supporting_claims": [
+    "FTC: consumers lost $3.5 billion to imposter scams in 2025 (JEC report; Axios)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "JEC Democrats (Sen. Hassan) release + report, 17 Dec 2026",
+      "url": "https://www.jec.senate.gov/posts_dem/update-following-senator-hassan-investigation-ai-voice-cloning-company-takes-significant-steps-to-prevent-misuse-by-scammers/"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Axios (Sam Sabin) exclusive, 17 Dec 2026",
+      "url": "https://www.axios.com/2026/12/17/speechify-senate-ai-voice-scams-probe"
+    },
+    {
+      "role": "DERIVATIVE",
+      "label": "Clash Report, 17 Dec 2026 (builds on Axios, no own reporting)",
+      "url": "https://clashreport.com/world/articles/speechify-pulls-voice-cloning-from-consumer-app-after-senate-scam-probe-gn16gb76klo"
+    },
+    {
+      "role": "DERIVATIVE",
+      "label": "GazeWire, 17 Dec 2026 (labelled AI-synthesized; source Yahoo/Axios)",
+      "url": "https://gazewire.com/technology-innovation/ai-and-automation/speechify-strips-voice-cloning-from-consumer-app-after-congressional-probe"
+    }
+  ],
+  "event_date": "2026-12-17",
+  "verification_date": "2026-12-18",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": null,
+  "analyst_notes": "ON HOLD: only 1 independent outlet with its own reporting (Axios); the others copy Axios. Retry tomorrow for a second independent source.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

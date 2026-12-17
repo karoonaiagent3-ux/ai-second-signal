@@ -1,0 +1,207 @@
+{
+ "content_id": "AS2-20261218-003",
+ "design": "C",
+ "line1": "AI-driven attacks, Allstate says",
+ "line2": "Systems went offline in November",
+ "terminal": [
+  "> filing: SEC 8-K · DEC 15, 2026",
+  "[!] CAUSE: AI-DRIVEN (ALLSTATE BELIEVES)"
+ ],
+ "keywords": [
+  "Allstate",
+  "offline",
+  "AI",
+  "suspicious",
+  "believes",
+  "continuously",
+  "coverage",
+  "official",
+  "links"
+ ],
+ "source_label": "SOURCES: ALLSTATE SEC 8-K · INSURANCE JOURNAL · FORBES · HELP NET SECURITY · DEC 15-16, 2026",
+ "lines": [
+  "Allstate says AI-driven cyberattacks pushed its systems offline.",
+  "Stay to the end for three moves if a company you use gets hit.",
+  "In a December fifteenth filing, Allstate told US regulators it saw suspicious activity starting November eighteenth.",
+  "It now believes those were AI-driven cyberattacks.",
+  "Allstate took apps offline, which disrupted customer service, agent support and new sales.",
+  "Its CEO, Tom Wilson, wrote that the company was attacked almost continuously by AI tools.",
+  "Allstate says the full scope is not yet known, and affected customers will not lose coverage or pay late fees.",
+  "One, use only the official app or number. Two, skip links in messages about the outage. Three, watch your account.",
+  "Because next time,"
+ ],
+ "yt_title": "Allstate says AI-driven cyberattacks took its systems offline - 3 moves #Shorts",
+ "fb_title": "Allstate says AI-driven cyberattacks took its systems offline",
+ "hashtags": [
+  "#CyberSecurity",
+  "#AI",
+  "#Allstate",
+  "#AINews",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "Allstate SEC Form 8-K, Dec 15 2026: https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm",
+  "Insurance Journal, Dec 15 2026: https://www.insurancejournal.com/news/national/2026/12/15/895995.htm",
+  "Forbes, Dec 16 2026: https://www.forbes.com/sites/siladityaray/2026/12/16/allstate-reports-suspected-ai-driven-cyberattacks-were-behind-major-service-disruptions/",
+  "Help Net Security, Dec 16 2026: https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/"
+ ],
+ "cover_hook": "Your insurer was hacked. Now what?",
+ "yt_description": "Allstate says AI-driven cyberattacks pushed its systems offline. In a December 15 filing, Allstate said it saw suspicious activity starting November 18 and now believes those were AI-driven cyberattacks. The full scope is not yet known.\n\nPresenter and narration are AI-generated.\n\n#CyberSecurity #AI #Allstate #AINews #OnlineSafety",
+ "fb_caption": "Allstate says AI-driven cyberattacks took its systems offline\n\nIf a company you use gets hit: use only the official app or number, skip links in messages about the outage, and watch your account.\n\nAI-generated presenter and narration.\n\n#CyberSecurity #AI #Allstate #AINews #OnlineSafety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "allstate": "acc",
+    "offline": "bad"
+   },
+   "glitch_at": "offline",
+   "scan_at": "cyberattacks",
+   "tag": "SEC FILING"
+  },
+  "teaser": {
+   "value": "3",
+   "label": "MOVES ↓ END",
+   "from_line": 1,
+   "from_key": "three",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "suspicious"
+   ],
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "affected"
+   ],
+   7,
+   [
+    7,
+    "two"
+   ],
+   [
+    7,
+    "three"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "3",
+    "label": "MOVES",
+    "key": "three",
+    "label_key": "moves",
+    "sub": "IF A COMPANY GETS HIT",
+    "sub_key": "company"
+   },
+   {
+    "type": "notice",
+    "line": 2,
+    "outlet": "ALLSTATE · SEC FORM 8-K",
+    "date": "DECEMBER 15, 2026",
+    "title": "Item 8.01 Other Events",
+    "quote": "periods of suspicious activity in its technology environment",
+    "highlight": "suspicious activity",
+    "key": "suspicious",
+    "stamp": "FILING"
+   },
+   {
+    "type": "terminal",
+    "line": 3,
+    "cmds": [
+     "> since: 2026-11-18",
+     "> allstate_assessment: believes",
+     "[!] CAUSE: AI-DRIVEN CYBERATTACKS"
+    ],
+    "keys": [
+     "it",
+     "believes",
+     "cyberattacks"
+    ]
+   },
+   {
+    "type": "check",
+    "line": 4,
+    "label": "CUSTOMER SERVICE",
+    "key": "disrupted",
+    "fail_text": "DISRUPTED",
+    "at": "allstate"
+   },
+   {
+    "type": "quote",
+    "line": 5,
+    "who": "TOM WILSON, ALLSTATE CEO (VIA FORBES)",
+    "text": "attacked almost continuously by artificial intelligence tools",
+    "highlight": "almost continuously",
+    "at": "its"
+   },
+   {
+    "type": "headlines",
+    "line": 6,
+    "items": [
+     {
+      "outlet": "INSURANCE JOURNAL",
+      "date": "DECEMBER 15, 2026",
+      "headline": "Allstate Says It Suffered AI-Driven Cyberattack in November",
+      "hl": "AI-Driven Cyberattack",
+      "key": "allstate"
+     },
+     {
+      "outlet": "HELP NET SECURITY",
+      "date": "DECEMBER 16, 2026",
+      "headline": "Allstate blames AI-driven cyberattacks for widespread system outages",
+      "hl": "widespread system outages",
+      "key": "affected"
+     }
+    ]
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "ALLSTATE 8-K",
+    "text": "SAYS THE FULL SCOPE IS NOT YET KNOWN"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "two",
+    "kicker": "MOVE 1",
+    "title": "OFFICIAL APP OR NUMBER ONLY",
+    "visual": "call",
+    "key": "use"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "two",
+    "until": "three",
+    "kicker": "MOVE 2",
+    "title": "SKIP LINKS ABOUT THE OUTAGE",
+    "visual": "link",
+    "key": "skip",
+    "from_right": true
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "three",
+    "kicker": "MOVE 3",
+    "title": "WATCH YOUR ACCOUNT",
+    "visual": "bank",
+    "key": "watch"
+   }
+  ]
+ }
+}

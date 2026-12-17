@@ -351,3 +351,24 @@
 {"ts": "2026-12-17T13:35:24+00:00", "event": "facebook_published", "content_id": "AS2-20261217-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/1458652396350787"}
 {"ts": "2026-12-17T13:35:24+00:00", "event": "status_published", "content_id": "AS2-20261217-003", "agent": "11-publishing", "detail": null}
 {"ts": "2026-12-17T15:12:29+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 2 video artifacts, 169 MB"}
+{"ts": "2026-12-17T22:44:56+00:00", "event": "news_discovered", "content_id": "AS2-20261218-001", "agent": "02-news-scout", "detail": "Adobe adds a single 'Enable generative AI features' off switch to Photoshop and Lightroom"}
+{"ts": "2026-12-17T22:44:56+00:00", "event": "status_researching", "content_id": "AS2-20261218-001", "agent": "03-research", "detail": null}
+{"ts": "2026-12-17T22:44:56+00:00", "event": "status_verified", "content_id": "AS2-20261218-001", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-17T22:44:56+00:00", "event": "news_discovered", "content_id": "AS2-20261218-002", "agent": "02-news-scout", "detail": "FTC: Google to pay record $1 billion over turning Gemini on by default for children under 13; parents and schools get AI off controls"}
+{"ts": "2026-12-17T22:44:56+00:00", "event": "status_researching", "content_id": "AS2-20261218-002", "agent": "03-research", "detail": null}
+{"ts": "2026-12-17T22:44:56+00:00", "event": "status_verified", "content_id": "AS2-20261218-002", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-17T22:44:56+00:00", "event": "news_discovered", "content_id": "AS2-20261218-003", "agent": "02-news-scout", "detail": "Allstate tells the SEC that November's outages followed what it believes were AI-driven cyberattacks"}
+{"ts": "2026-12-17T22:44:56+00:00", "event": "status_researching", "content_id": "AS2-20261218-003", "agent": "03-research", "detail": null}
+{"ts": "2026-12-17T22:44:56+00:00", "event": "status_verified", "content_id": "AS2-20261218-003", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-17T22:44:56+00:00", "event": "news_discovered", "content_id": "AS2-20261218-004", "agent": "02-news-scout", "detail": "After a Senate inquiry led by Sen. Hassan, Speechify removes voice cloning from its consumer app and adds consent checks"}
+{"ts": "2026-12-17T22:44:56+00:00", "event": "status_researching", "content_id": "AS2-20261218-004", "agent": "03-research", "detail": null}
+{"ts": "2026-12-17T22:44:56+00:00", "event": "status_on_hold", "content_id": "AS2-20261218-004", "agent": "04-fact-check", "detail": "ON HOLD: only 1 independent outlet with its own reporting (Axios); the others copy Axios. Retry tomorrow for a second independent source."}
+{"ts": "2026-12-17T22:44:56+00:00", "event": "news_discovered", "content_id": "AS2-20261218-005", "agent": "02-news-scout", "detail": "Deepfake videos of BBC journalist Laura Kuenssberg ran as ads on X, linking to a fake Guardian investment article"}
+{"ts": "2026-12-17T22:44:56+00:00", "event": "status_researching", "content_id": "AS2-20261218-005", "agent": "03-research", "detail": null}
+{"ts": "2026-12-17T22:44:56+00:00", "event": "status_on_hold", "content_id": "AS2-20261218-005", "agent": "04-fact-check", "detail": "ON HOLD: no independent outlet confirmed this week's campaign (Full Fact covers an older wave; aggregator copies TechRadar). X did not comment."}
+{"ts": "2026-12-17T22:46:09+00:00", "event": "status_scripting", "content_id": "AS2-20261218-001", "agent": "05-script", "detail": null}
+{"ts": "2026-12-17T22:46:09+00:00", "event": "status_production", "content_id": "AS2-20261218-001", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-17T22:46:09+00:00", "event": "status_scripting", "content_id": "AS2-20261218-002", "agent": "05-script", "detail": null}
+{"ts": "2026-12-17T22:46:09+00:00", "event": "status_production", "content_id": "AS2-20261218-002", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-17T22:46:09+00:00", "event": "status_scripting", "content_id": "AS2-20261218-003", "agent": "05-script", "detail": null}
+{"ts": "2026-12-17T22:46:09+00:00", "event": "status_production", "content_id": "AS2-20261218-003", "agent": "08-editorial-qc", "detail": null}

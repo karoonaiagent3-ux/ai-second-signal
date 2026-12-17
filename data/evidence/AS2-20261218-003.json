@@ -1,0 +1,53 @@
+{
+  "content_id": "AS2-20261218-003",
+  "topic": "Allstate tells the SEC that November's outages followed what it believes were AI-driven cyberattacks",
+  "main_claim": "In a Form 8-K dated 15 Dec 2026, Allstate said it identified periods of suspicious activity in its technology environment beginning 18 Nov 2026, which it now believes were artificial intelligence-driven cyberattacks; it took applications offline, temporarily disrupting customer service, agent support and new business sales.",
+  "supporting_claims": [
+    "8-K: \"the full scope, nature and impact of the incident are not yet known\"",
+    "8-K: affected customers would not lose coverage or incur late fees; Allstate will remediate further losses; law enforcement notified (SEC 8-K; Forbes; Help Net Security)",
+    "8-K does not say customer data was accessed; Allstate has not said whether sensitive data was taken (SEC 8-K; Forbes)",
+    "CEO Tom Wilson's letter to customers: company was \"attacked almost continuously by artificial intelligence tools designed to break into or disable technology systems\" (Forbes)",
+    "Allstate does not expect a material financial impact (SEC 8-K; Insurance Journal; Forbes)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Allstate Corp, SEC Form 8-K Item 8.01, dated 15 Dec 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/0000899051/000089905126000166/all-20261215.htm",
+      "quotes_verbatim": [
+        "artificial intelligence-driven cyberattacks",
+        "periods of suspicious activity in its technology environment",
+        "the full scope, nature and impact of the incident are not yet known",
+        "temporarily disrupted customer service, agent support and new business sales functions"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Insurance Journal (Chad Hemenway), 15 Dec 2026",
+      "url": "https://www.insurancejournal.com/news/national/2026/12/15/895995.htm",
+      "headline_verbatim": "Allstate Says It Suffered AI-Driven Cyberattack in November"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Forbes (Siladitya Ray), 16 Dec 2026",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/allstate-reports-suspected-ai-driven-cyberattacks-were-behind-major-service-disruptions/",
+      "headline_verbatim": "Allstate Reports Suspected AI-Driven Cyberattacks Were Behind Major Service Disruptions",
+      "quotes_verbatim": [
+        "attacked almost continuously by artificial intelligence tools"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 3",
+      "label": "Help Net Security (Sinisa Markovic), 16 Dec 2026",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/",
+      "headline_verbatim": "Allstate blames AI-driven cyberattacks for widespread system outages"
+    }
+  ],
+  "event_date": "2026-12-15",
+  "verification_date": "2026-12-18",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "The AI attribution is Allstate's own belief ('now believes'); no independent forensic confirmation published. Script says 'Allstate says' / 'believes'. No technical detail of the attack (no how-to). Consumer tips are general defensive advice, not claims from the filing.",
+  "analyst_notes": "Caution slot (Pillar A threats). Primary 8-K + 3 independent opened 2026-12-18 (Allstate held 17 Dec because primary not yet opened). Event: filing 15 Dec, within 7 days.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

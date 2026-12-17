@@ -1,0 +1,205 @@
+{
+ "content_id": "AS2-20261218-002",
+ "design": "B",
+ "line1": "Gemini was on for kids, FTC says",
+ "line2": "Google agrees to pay $1 billion",
+ "hud": [
+  [
+   "CASE",
+   "FTC v. GOOGLE"
+  ],
+  [
+   "ANNOUNCED",
+   "DEC 16, 2026"
+  ]
+ ],
+ "keywords": [
+  "billion",
+  "Gemini",
+  "kids",
+  "thirteen",
+  "consent",
+  "record",
+  "delete",
+  "Family",
+  "school"
+ ],
+ "source_label": "SOURCES: FTC · TECHCRUNCH · CYBERINSIDER · DEC 16-17, 2026",
+ "lines": [
+  "Google agreed to pay one billion dollars over Gemini and kids.",
+  "Stay to the end for two things parents can do.",
+  "On December sixteenth, the FTC said Google turned on Gemini by default for kids under thirteen, without parents' consent.",
+  "The FTC calls it a record for children's privacy. A judge must still approve the deal.",
+  "The FTC also says parents and schools could not switch off Gemini-powered AI mode in Search.",
+  "The deal says Google must delete kids' Gemini data unless parents agreed, and add a parent on-off control.",
+  "TechCrunch says schools will get Search without AI Overviews or AI Mode in coming months.",
+  "One, check your child's settings in Family Link. Two, ask the school how it handles AI in Search.",
+  "Because next time,"
+ ],
+ "yt_title": "Google to pay $1 billion over Gemini and kids, FTC says - 2 things parents can do #Shorts",
+ "fb_title": "Google to pay $1 billion over Gemini and kids, FTC says",
+ "hashtags": [
+  "#AI",
+  "#Google",
+  "#Gemini",
+  "#OnlineSafety",
+  "#Parenting"
+ ],
+ "sources": [
+  "FTC press release, Dec 16 2026: https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
+  "TechCrunch, Dec 16 2026: https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+  "CyberInsider, Dec 17 2026: https://cyberinsider.com/google-1-billion-settlement-childrens-privacy-gemini/"
+ ],
+ "cover_hook": "Was Gemini on for your kids?",
+ "yt_description": "Google agreed to pay $1 billion over Gemini and kids. On December 16, the FTC said Google turned on its Gemini chatbot by default for children under 13 without parents' consent. A judge still has to approve the deal.\n\nPresenter and narration are AI-generated.\n\n#AI #Google #Gemini #OnlineSafety #Parenting",
+ "fb_caption": "Google to pay $1 billion over Gemini and kids, FTC says\n\nTwo things parents can do: check your child's settings in Family Link, and ask the school how it handles AI in Search.\n\nAI-generated presenter and narration.\n\n#AI #Google #Gemini #OnlineSafety #Parenting",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "billion": "bad",
+    "kids": "acc"
+   },
+   "glitch_at": "billion",
+   "scan_at": "gemini",
+   "tag": "FTC SETTLEMENT"
+  },
+  "teaser": {
+   "value": "2",
+   "label": "THINGS TO DO ↓ END",
+   "from_line": 1,
+   "from_key": "two",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "kids"
+   ],
+   3,
+   [
+    3,
+    "judge"
+   ],
+   4,
+   5,
+   6,
+   7,
+   [
+    7,
+    "two"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "2",
+    "label": "THINGS",
+    "key": "two",
+    "label_key": "things",
+    "sub": "PARENTS CAN DO",
+    "sub_key": "parents"
+   },
+   {
+    "type": "notice",
+    "line": 2,
+    "outlet": "FEDERAL TRADE COMMISSION",
+    "date": "DECEMBER 16, 2026",
+    "title": "FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law",
+    "quote": "Parents, not technology companies, get to decide when and how their children interact with powerful new technologies.",
+    "highlight": "Parents, not technology companies",
+    "key": "ftc",
+    "stamp": "FTC"
+   },
+   {
+    "type": "counter",
+    "line": 3,
+    "at": "record",
+    "to": 1,
+    "prefix": "$",
+    "suffix": " BILLION",
+    "label": "RECORD FOR COPPA (FTC)",
+    "key": "record"
+   },
+   {
+    "type": "ticker",
+    "line": 3,
+    "label": "FTC",
+    "text": "PROPOSED ORDER STILL NEEDS A JUDGE'S APPROVAL"
+   },
+   {
+    "type": "quote",
+    "line": 4,
+    "who": "FTC",
+    "text": "its Gemini-powered Search AI mode cannot be disabled by parents or schools",
+    "highlight": "cannot be disabled",
+    "at": "ftc"
+   },
+   {
+    "type": "iconcards",
+    "line": 5,
+    "title": "THE DEAL",
+    "tag": "FTC",
+    "color": "good",
+    "items": [
+     {
+      "icon": "lock",
+      "text": "DELETE KIDS' GEMINI DATA",
+      "key": "delete"
+     },
+     {
+      "icon": "key",
+      "text": "PARENTS' ON-OFF CONTROL",
+      "key": "on-off"
+     }
+    ]
+   },
+   {
+    "type": "headlines",
+    "line": 6,
+    "items": [
+     {
+      "outlet": "TECHCRUNCH",
+      "date": "DECEMBER 16, 2026",
+      "headline": "Google will let schools switch off AI in Search after $1B FTC settlement",
+      "hl": "switch off AI in Search",
+      "key": "techcrunch"
+     },
+     {
+      "outlet": "CYBERINSIDER",
+      "date": "DECEMBER 17, 2026",
+      "headline": "Google to pay record $1 billion over Gemini privacy violations",
+      "hl": "record $1 billion",
+      "key": "search"
+     }
+    ]
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "two",
+    "kicker": "STEP 1",
+    "title": "CHECK FAMILY LINK",
+    "visual": "lock",
+    "key": "check"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "two",
+    "kicker": "STEP 2",
+    "title": "ASK THE SCHOOL",
+    "visual": "call",
+    "key": "ask",
+    "from_right": true
+   }
+  ]
+ }
+}
