@@ -385,3 +385,6 @@
 {"ts": "2026-12-17T22:57:56+00:00", "event": "fields_updated", "content_id": "AS2-20261218-003", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
 {"ts": "2026-12-17T22:57:56+00:00", "event": "youtube_private", "content_id": "AS2-20261218-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/erlaz-wGHNw"}
 {"ts": "2026-12-18T08:20:27+00:00", "event": "approval_requested", "content_id": "-", "agent": "owner-email", "detail": "3 clips"}
+{"ts": "2026-12-18T09:28:27+00:00", "event": "fields_updated", "content_id": "AS2-20261218-001", "agent": "owner-email", "detail": "approval_status"}
+{"ts": "2026-12-18T09:28:27+00:00", "event": "fields_updated", "content_id": "AS2-20261218-002", "agent": "owner-email", "detail": "approval_status"}
+{"ts": "2026-12-18T09:28:27+00:00", "event": "fields_updated", "content_id": "AS2-20261218-003", "agent": "owner-email", "detail": "approval_status"}
