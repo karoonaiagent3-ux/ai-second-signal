@@ -427,3 +427,4 @@
 {"ts": "2026-12-18T13:29:49+00:00", "event": "fields_updated", "content_id": "AS2-20261218-003", "agent": "11-publishing", "detail": "facebook_status,published_urls,error_message,facebook_post_id"}
 {"ts": "2026-12-18T13:29:49+00:00", "event": "facebook_published", "content_id": "AS2-20261218-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/1026753893261747"}
 {"ts": "2026-12-18T13:29:49+00:00", "event": "status_published", "content_id": "AS2-20261218-003", "agent": "11-publishing", "detail": null}
+{"ts": "2026-12-18T15:09:54+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 2 video artifacts, 179 MB"}
