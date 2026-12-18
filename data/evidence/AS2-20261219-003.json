@@ -1,0 +1,55 @@
+{
+  "content_id": "AS2-20261219-003",
+  "topic": "Anthropic launches Claude Quick Write (dictate into almost any app) and Live Translation in beta; dictation goes from 23 to 60 languages",
+  "main_claim": "On 17 Dec 2026 Anthropic launched Quick Write in beta in the Claude desktop app (Mac, Windows, Linux) on Free, Pro, Max and Ultra plans: hold a shortcut, speak, and Claude writes or tidies the text where you are typing.",
+  "supporting_claims": [
+    "Dictation now 60 languages, up from 23, on all plans; voice mode 50, up from 15 (Anthropic; MacObserver; MacRumors)",
+    "Live translation beta on iPhone and Android for Pro, Max and Ultra (Anthropic; MacRumors; MacObserver)",
+    "Anthropic: \"Quick write only listens while you hold the shortcut and it doesn't take screenshots.\"",
+    "Anthropic: \"Your audio isn't stored, but your requests and cleaned-up dictations are saved as text.\"",
+    "Not on Team or Enterprise yet; doesn't work in terminals or password fields (Anthropic; MacRumors)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Anthropic / claude.com article, 17 Dec 2026",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "headline_verbatim": "Talk instead of type with Claude in more apps and languages",
+      "quotes_verbatim": [
+        "Quick write only listens while you hold the shortcut and it doesn't take screenshots.",
+        "Your audio isn't stored, but your requests and cleaned-up dictations are saved as text.",
+        "Let the other person know Claude is translating, and double-check anything important, since it can make mistakes."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "MacRumors (Juli Clover), 17 Dec 2026",
+      "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+      "headline_verbatim": "Anthropic's Claude Gains Quick Write Dictation and Live Translation",
+      "quotes_verbatim": [
+        "Quick write is available on Free, Pro, Max, and Ultra plans."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "The Mac Observer (Shane Watson), 18 Dec 2026",
+      "url": "https://www.macobserver.com/news/claude-adds-quick-write-and-live-translation-in-beta/",
+      "headline_verbatim": "Claude Adds Quick Write and Live Translation in Beta",
+      "quotes_verbatim": [
+        "expands dictation from 23 to 60 languages"
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Unite.AI, 17 Dec 2026 (bylined to an AI research agent, not counted)",
+      "url": "https://www.unite.ai/anthropic-launches-claude-quick-write-and-live-translation-in-beta/"
+    }
+  ],
+  "event_date": "2026-12-17",
+  "verification_date": "2026-12-19",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Beta features; non-English languages in beta. Live translation is paid plans only; script says so.",
+  "analyst_notes": "Positive slot 2 (Pillar F). Primary fetched directly and checked by script; independents via reader tool. Note: the narration engine is not Claude; the channel covers it as news only.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

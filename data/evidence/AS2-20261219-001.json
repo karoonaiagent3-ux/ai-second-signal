@@ -1,0 +1,57 @@
+{
+  "content_id": "AS2-20261219-001",
+  "topic": "Google launches the Gemini agent: one Agent tab that runs errands across apps, free for eligible users in the US, Canada, Australia and South Korea",
+  "main_claim": "On 14 Dec 2026 Google launched a new Gemini agent in an 'Agent' tab, at no cost to eligible users in the U.S., Canada, Australia and South Korea, on Android, iOS, web, macOS and Windows.",
+  "supporting_claims": [
+    "Google: flags urgent emails and schedule clashes, drafts Gmail replies, pulls deadlines onto Google Calendar, researches prices, finishes errands in the background (Google; TechCrunch)",
+    "Google: \"Gemini can call businesses under your direction and drop a crisp summary right in chat.\" Calling only in the U.S., CA, AU and NZ per Google footnote; 9to5Google says calls are US only (Google; TechCrunch; 9to5Google)",
+    "Google: \"Lock your phone or head into a meeting, and Gemini keeps finishing what you kicked off\" (Google; TechCrunch says it keeps working when the phone is locked)",
+    "Google: users \"confirm important actions like sending messages or completing purchases with a quick voice or 1-tap approval\" (Google; 9to5Google)",
+    "Checkout with Google Pay is U.S. only; more countries planned early next year (Google; 9to5Google; TechCrunch)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Google blog (Josh Woodward), 14 Dec 2026",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "headline_verbatim": "Meet the new Gemini agent, built to stay steps ahead",
+      "quotes_verbatim": [
+        "Gemini can call businesses under your direction and drop a crisp summary right in chat.",
+        "Lock your phone or head into a meeting, and Gemini keeps finishing what you kicked off",
+        "confirm important actions like sending messages or completing purchases with a quick voice or 1-tap approval",
+        "at no cost to eligible users in the U.S., Canada, Australia, and South Korea",
+        "Calling capabilities are only available in the U.S., CA, AU and NZ."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "TechCrunch (Ivan Mehta), 14 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "headline_verbatim": "Google's new Gemini agent takes on Muse and Instinct",
+      "quotes_verbatim": [
+        "The new Gemini agent is rolling out to all users in the U.S., Canada, Australia, and South Korea across Android,"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "9to5Google (Abner Li), 16 Dec 2026",
+      "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+      "headline_verbatim": "Gemini agent is widely rolling out in 4 countries for free",
+      "quotes_verbatim": [
+        "On the safety front, you have to approve important actions like sending messages or completing purchases."
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Digital Applied explainer, 14 Dec 2026 (updated 18 Dec): 18+, personal accounts only",
+      "url": "https://www.digitalapplied.com/blog/gemini-agent-free-personal-accounts-four-countries"
+    }
+  ],
+  "event_date": "2026-12-14",
+  "verification_date": "2026-12-19",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Calling countries differ between Google's footnote (US, CA, AU, NZ) and 9to5Google/release notes (US only); script says 'in some countries'. 'Free' = Google's 'at no cost to eligible users'; usage limits apply.",
+  "analyst_notes": "Positive slot 1 (Pillar F). Primary + 2 independent opened 2026-12-19 via reader tool; headlines/quotes confirmed word for word.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

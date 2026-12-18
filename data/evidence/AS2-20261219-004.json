@@ -1,0 +1,43 @@
+{
+  "content_id": "AS2-20261219-004",
+  "topic": "Viral test claims GPT-6.3 Astra guessed hidden iPhone passcodes from video of thumb movements; The Verge could not reproduce it",
+  "main_claim": "Intelligence (Design Arena) said GPT-6.3 Astra guessed the passcode within 10 tries in 4 of 5 webcam videos with the screen hidden.",
+  "supporting_claims": [
+    "The Verge (18 Dec) got refusals, then random guesses at ~5% confidence",
+    "9to5Mac calls it a proof of concept, not a practical attack"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY (not opened)",
+      "label": "Intelligence on X, 16 Dec 2026 (x.com blocked to fetcher)",
+      "url": "https://x.com/Intelligence_ai/status/2132995321836052915"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "9to5Mac (Ben Lovejoy), 16 Dec 2026",
+      "url": "https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements/"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Android Authority (Adamya Sharma), 16-17 Dec 2026",
+      "url": "https://androidauthority.com/viral-gpt-6-3-astra-type-guess-phone-password-3747103"
+    },
+    {
+      "role": "INDEPENDENT 3",
+      "label": "Cybernews, 16 Dec 2026 (could not verify)",
+      "url": "https://cybernews.com/ai-news/astra-guess-phone-password/"
+    },
+    {
+      "role": "COUNTER",
+      "label": "The Verge via AI Weekly summary, 18 Dec 2026",
+      "url": "https://aiweekly.co/alerts/openais-gpt-63-astra-viral-surveillance-clips-mostly-hype"
+    }
+  ],
+  "event_date": "2026-12-16",
+  "verification_date": "2026-12-19",
+  "fact_check_status": "DISPUTED",
+  "disputed_or_allegation": "5-video test, methodology unpublished; The Verge could not reproduce it.",
+  "analyst_notes": "ON HOLD: primary not openable and the claim is disputed. Not suitable without a clear verified finding.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

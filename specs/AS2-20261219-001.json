@@ -1,0 +1,189 @@
+{
+ "content_id": "AS2-20261219-001",
+ "design": "D",
+ "line1": "Gemini now runs errands for you",
+ "line2": "Free in 4 countries, Google says",
+ "keywords": [
+  "errands",
+  "free",
+  "Agent",
+  "emails",
+  "Gmail",
+  "call",
+  "locked",
+  "approve",
+  "tap"
+ ],
+ "source_label": "SOURCES: GOOGLE · TECHCRUNCH · 9TO5GOOGLE · DEC 14-16, 2026",
+ "lines": [
+  "Google's new Gemini agent can run your errands, for free.",
+  "Stay to the end for the one step it still leaves to you.",
+  "On December fourteenth, Google launched the Gemini agent, in a new Agent tab.",
+  "Google says it's free for eligible users in the US, Canada, Australia and South Korea.",
+  "It can flag urgent emails, draft Gmail replies, and pull deadlines onto your calendar.",
+  "Google says it can even call local businesses for quotes or appointments, in some countries.",
+  "And it keeps working in the background, even when your phone is locked.",
+  "The step it leaves to you: Google says you approve important actions, like sending messages or purchases, with one tap.",
+  "And remember,"
+ ],
+ "yt_title": "Google's free Gemini agent runs your errands - the one step it leaves to you #Shorts",
+ "fb_title": "Google's new Gemini agent runs errands for you, free in 4 countries",
+ "hashtags": [
+  "#AI",
+  "#Gemini",
+  "#Google",
+  "#AINews",
+  "#TechNews"
+ ],
+ "sources": [
+  "Google blog, Dec 14 2026: https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+  "TechCrunch, Dec 14 2026: https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+  "9to5Google, Dec 16 2026: https://9to5google.com/2026/12/16/gemini-agent-rollout/"
+ ],
+ "cover_hook": "Would you let AI run errands?",
+ "yt_description": "Google's new Gemini agent can run your errands. On December 14, Google launched it in a new Agent tab, free for eligible users in the US, Canada, Australia and South Korea. Google says you still approve important actions like sending messages or purchases.\n\nPresenter and narration are AI-generated.\n\n#AI #Gemini #Google #AINews #TechNews",
+ "fb_caption": "Google's new Gemini agent runs errands for you, free in 4 countries\n\nIt can flag urgent emails, draft Gmail replies and keep working while your phone is locked. Google says you approve important actions, like messages or purchases, with one tap.\n\nAI-generated presenter and narration.\n\n#AI #Gemini #Google #AINews #TechNews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "errands": "acc",
+    "free": "bad"
+   },
+   "glitch_at": "free",
+   "scan_at": "gemini",
+   "tag": "NEW AGENT"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "STEP ↓ END",
+   "from_line": 1,
+   "from_key": "step",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "agent"
+   ],
+   3,
+   4,
+   [
+    4,
+    "pull"
+   ],
+   5,
+   6,
+   7,
+   [
+    7,
+    "google"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "STEP",
+    "key": "one",
+    "label_key": "step",
+    "sub": "IT LEAVES TO YOU",
+    "sub_key": "leaves"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "TECHCRUNCH",
+      "date": "DECEMBER 14, 2026",
+      "headline": "Google's new Gemini agent takes on Muse and Instinct",
+      "hl": "new Gemini agent",
+      "key": "december"
+     },
+     {
+      "outlet": "9TO5GOOGLE",
+      "date": "DECEMBER 16, 2026",
+      "headline": "Gemini agent is widely rolling out in 4 countries for free",
+      "hl": "4 countries for free",
+      "key": "agent"
+     }
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 3,
+    "at": "free",
+    "to": 4,
+    "prefix": "",
+    "suffix": " COUNTRIES",
+    "label": "FREE FOR ELIGIBLE USERS (GOOGLE)",
+    "key": "us"
+   },
+   {
+    "type": "ticker",
+    "line": 3,
+    "label": "GOOGLE",
+    "text": "MORE COUNTRIES PLANNED FOR EARLY NEXT YEAR"
+   },
+   {
+    "type": "iconcards",
+    "line": 4,
+    "title": "ERRANDS",
+    "tag": "GOOGLE",
+    "color": "acc",
+    "items": [
+     {
+      "icon": "warn",
+      "text": "FLAG URGENT EMAILS",
+      "key": "flag"
+     },
+     {
+      "icon": "mail",
+      "text": "DRAFT GMAIL REPLIES",
+      "key": "draft"
+     },
+     {
+      "icon": "app",
+      "text": "DEADLINES TO CALENDAR",
+      "key": "pull"
+     }
+    ]
+   },
+   {
+    "type": "notice",
+    "line": 5,
+    "outlet": "GOOGLE",
+    "date": "DECEMBER 14, 2026",
+    "title": "Meet the new Gemini agent, built to stay steps ahead",
+    "quote": "Gemini can call businesses under your direction and drop a crisp summary right in chat.",
+    "highlight": "call businesses",
+    "key": "call",
+    "stamp": "LAUNCH"
+   },
+   {
+    "type": "quote",
+    "line": 6,
+    "who": "GOOGLE",
+    "text": "Lock your phone or head into a meeting, and Gemini keeps finishing what you kicked off",
+    "highlight": "keeps finishing",
+    "at": "keeps"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "kicker": "YOUR STEP",
+    "title": "APPROVE WITH 1 TAP",
+    "visual": "shield",
+    "key": "approve"
+   }
+  ]
+ }
+}

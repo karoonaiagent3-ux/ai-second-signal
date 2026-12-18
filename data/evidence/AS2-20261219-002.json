@@ -1,0 +1,57 @@
+{
+  "content_id": "AS2-20261219-002",
+  "topic": "Researchers: fake IndianOil fuel gift card app (RatHat) takes over Android phones, steals SMS one-time codes, can fall back on Gemini AI",
+  "main_claim": "On 12 Dec 2026 security firm CyberXTron reported an Android campaign that impersonates IndianOil with a fake fuel gift card (Rs 1,500 welcome reward), installs the RatHat remote-access trojan and can steal SMS including OTPs; the malware can fall back on Google's Gemini to find Settings controls.",
+  "supporting_claims": [
+    "Lookalike site, APK outside Google Play, fake Google Play update screen (CyberXTron; Cybersecurity News; Cyber Press)",
+    "VPN permission requested during the fake update; Cyber Press: \"This prevented Play Protect from checking the payload at that point.\" (CyberXTron; Cyber Press; Cybersecurity News)",
+    "Then requests Accessibility access; in testing uploaded text messages including one-time passwords, contacts and app list within 90 seconds (Cyber Press; Cybersecurity News; CyberXTron)",
+    "Gemini 2.5 Flash-Lite fallback for unfamiliar Settings screens; CyberXTron: \"In our lab the built-in map and direct code-reading were enough to pair, so the Gemini fallback was not needed.\" (CyberXTron; Cybersecurity News; Cyber Press; The Hacker News)",
+    "Advice, CyberXTron: \"Install apps only from the Google Play Store or official brand websites.\" Cyber Press: \"A VPN request during a supposed Google Play update is a warning sign.\""
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "CyberXTron research blog, 12 Dec 2026",
+      "url": "https://cyberxtron.com/resources/blogs/cyberxtron-uncovers-emerging-ai-assisted-rathat-campaign-using-gemini-to-target-indian-oil-consumers--8482",
+      "headline_verbatim": "CyberXTron Uncovers Emerging AI-Assisted RatHat Campaign Using Gemini to Target Indian Oil Consumers",
+      "quotes_verbatim": [
+        "Install apps only from the Google Play Store or official brand websites.",
+        "In our lab the built-in map and direct code-reading were enough to pair, so the Gemini fallback was not needed."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Cyber Press (Varshini), 14 Dec 2026",
+      "url": "https://cyberpress.org/rathat-exploits-indianoil-lure/",
+      "headline_verbatim": "RatHat Android Malware Targets Indian Users With Fake IndianOil Gift Cards and Bypasses Play Protect",
+      "quotes_verbatim": [
+        "A VPN request during a supposed Google Play update is a warning sign.",
+        "This prevented Play Protect from checking the payload at that point.",
+        "In testing, the malware uploaded text messages, including one-time passwords"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Cybersecurity News (Tushar Subhra Dutta), 14 Dec 2026, adds Meta-pixel and victim-count caveats",
+      "url": "https://cybersecuritynews.com/fake-indianoil/",
+      "headline_verbatim": "Fake IndianOil ₹1,500 Gift Card App Lets Hackers Hijack Android Phones and Steal Banking OTPs",
+      "quotes_verbatim": [
+        "The researchers did not need to trigger the AI fallback to demonstrate the takeover.",
+        "Once the separate program is running, uninstalling the fake gift card app may not end remote access."
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "The Hacker News ThreatsDay roundup, 17 Dec 2026",
+      "url": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+    }
+  ],
+  "event_date": "2026-12-12",
+  "verification_date": "2026-12-19",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Lab findings by one research firm; the independent outlets analyse the same report (no victim count, operator unknown). Script attributes to 'researchers'/'CyberXTron' and says the Gemini fallback was not needed in lab tests.",
+  "analyst_notes": "Caution slot (Pillar A). Event 12 Dec = day 7 of the freshness window. Primary + 2 independent opened 2026-12-19 via reader tool; headlines/quotes confirmed.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

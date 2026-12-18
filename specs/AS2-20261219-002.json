@@ -1,0 +1,186 @@
+{
+ "content_id": "AS2-20261219-002",
+ "design": "A",
+ "line1": "Fake fuel gift card app",
+ "line2": "Researchers say it hijacks Android phones",
+ "keywords": [
+  "fake",
+  "gift",
+  "card",
+  "VPN",
+  "Accessibility",
+  "codes",
+  "Gemini",
+  "official",
+  "stores"
+ ],
+ "source_label": "SOURCES: CYBERXTRON · CYBER PRESS · CYBERSECURITY NEWS · DEC 12-14, 2026",
+ "lines": [
+  "Researchers say a fake fuel gift card app takes over Android phones.",
+  "Stay to the end for the two warning signs to spot.",
+  "On December twelfth, security firm CyberXTron said the app copies IndianOil and offers a fifteen hundred rupee reward.",
+  "It comes from a lookalike site, not Google Play, and shows a fake Play Store update.",
+  "Then it asks for VPN access, which stopped Play Protect from checking it.",
+  "Next, Accessibility access. In tests, it uploaded text messages, including one-time codes.",
+  "CyberXTron says it can use Gemini AI to find buttons, but its lab tests didn't need it.",
+  "One, a VPN request during an update. Two, an Accessibility request from an unknown app. Use official stores only.",
+  "Because next time,"
+ ],
+ "yt_title": "Fake fuel gift card app hijacks Android phones, researchers say - 2 warning signs #Shorts",
+ "fb_title": "Fake fuel gift card app hijacks Android phones, researchers say",
+ "hashtags": [
+  "#CyberSecurity",
+  "#Android",
+  "#ScamAlert",
+  "#OnlineSafety",
+  "#AI"
+ ],
+ "sources": [
+  "CyberXTron, Dec 12 2026: https://cyberxtron.com/resources/blogs/cyberxtron-uncovers-emerging-ai-assisted-rathat-campaign-using-gemini-to-target-indian-oil-consumers--8482",
+  "Cyber Press, Dec 14 2026: https://cyberpress.org/rathat-exploits-indianoil-lure/",
+  "Cybersecurity News, Dec 14 2026: https://cybersecuritynews.com/fake-indianoil/"
+ ],
+ "cover_hook": "Is that gift card app real?",
+ "yt_description": "Researchers say a fake fuel gift card app takes over Android phones. Security firm CyberXTron says it copies IndianOil, shows a fake Google Play update, and asks for VPN and Accessibility access.\n\nPresenter and narration are AI-generated.\n\n#CyberSecurity #Android #ScamAlert #OnlineSafety #AI",
+ "fb_caption": "Fake fuel gift card app hijacks Android phones, researchers say\n\nTwo warning signs: a VPN request during an app update, and an Accessibility request from an app you don't know. Install apps only from official stores.\n\nAI-generated presenter and narration.\n\n#CyberSecurity #Android #ScamAlert #OnlineSafety #AI",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "fake": "bad",
+    "android": "acc"
+   },
+   "glitch_at": "fake",
+   "scan_at": "android",
+   "tag": "MALWARE ALERT"
+  },
+  "teaser": {
+   "value": "2",
+   "label": "WARNING SIGNS ↓ END",
+   "from_line": 1,
+   "from_key": "two",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "copies"
+   ],
+   3,
+   4,
+   5,
+   [
+    5,
+    "uploaded"
+   ],
+   6,
+   7,
+   [
+    7,
+    "two"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "2",
+    "label": "WARNING SIGNS",
+    "key": "two",
+    "label_key": "warning",
+    "sub": "TO SPOT",
+    "sub_key": "spot"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "CYBERXTRON",
+      "date": "DECEMBER 12, 2026",
+      "headline": "CyberXTron Uncovers Emerging AI-Assisted RatHat Campaign Using Gemini to Target Indian Oil Consumers",
+      "hl": "AI-Assisted",
+      "key": "security"
+     },
+     {
+      "outlet": "CYBER PRESS",
+      "date": "DECEMBER 14, 2026",
+      "headline": "RatHat Android Malware Targets Indian Users With Fake IndianOil Gift Cards and Bypasses Play Protect",
+      "hl": "Bypasses Play Protect",
+      "key": "copies"
+     }
+    ]
+   },
+   {
+    "type": "check",
+    "line": 3,
+    "label": "GOOGLE PLAY UPDATE",
+    "key": "fake",
+    "fail_text": "FAKE",
+    "at": "comes"
+   },
+   {
+    "type": "quote",
+    "line": 4,
+    "who": "CYBER PRESS",
+    "text": "A VPN request during a supposed Google Play update is a warning sign.",
+    "highlight": "warning sign",
+    "at": "vpn"
+   },
+   {
+    "type": "idcard",
+    "line": 5,
+    "title": "YOUR TEXTS",
+    "field_label": "ONE-TIME CODES",
+    "field": "••••••",
+    "ok": "PRIVATE",
+    "bad": "UPLOADED",
+    "key": "uploaded",
+    "stamp": "STOLEN",
+    "stamp_key": "codes"
+   },
+   {
+    "type": "iconpop",
+    "line": 6,
+    "icon": "robot",
+    "label": "GEMINI FALLBACK",
+    "sub": "NOT NEEDED IN LAB TESTS",
+    "key": "gemini",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "two",
+    "kicker": "SIGN 1",
+    "title": "VPN REQUEST IN AN UPDATE",
+    "visual": "update",
+    "key": "one"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "two",
+    "until": "use",
+    "kicker": "SIGN 2",
+    "title": "ACCESSIBILITY REQUEST",
+    "visual": "lock",
+    "key": "two",
+    "from_right": true
+   },
+   {
+    "type": "ticker",
+    "line": 7,
+    "label": "CYBERXTRON",
+    "text": "INSTALL APPS ONLY FROM GOOGLE PLAY OR OFFICIAL BRAND SITES"
+   }
+  ]
+ }
+}

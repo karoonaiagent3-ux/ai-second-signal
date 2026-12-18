@@ -428,3 +428,21 @@
 {"ts": "2026-12-18T13:29:49+00:00", "event": "facebook_published", "content_id": "AS2-20261218-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/1026753893261747"}
 {"ts": "2026-12-18T13:29:49+00:00", "event": "status_published", "content_id": "AS2-20261218-003", "agent": "11-publishing", "detail": null}
 {"ts": "2026-12-18T15:09:54+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 2 video artifacts, 179 MB"}
+{"ts": "2026-12-18T22:45:54+00:00", "event": "news_discovered", "content_id": "AS2-20261219-001", "agent": "02-scout", "detail": "Google launches the Gemini agent: one Agent tab that runs errands across apps, free for eligible users in the US, Canada, Australia and South Korea"}
+{"ts": "2026-12-18T22:45:54+00:00", "event": "status_researching", "content_id": "AS2-20261219-001", "agent": "03-research", "detail": null}
+{"ts": "2026-12-18T22:45:54+00:00", "event": "status_verified", "content_id": "AS2-20261219-001", "agent": "04-factcheck", "detail": null}
+{"ts": "2026-12-18T22:45:54+00:00", "event": "news_discovered", "content_id": "AS2-20261219-002", "agent": "02-scout", "detail": "Researchers: fake IndianOil fuel gift card app (RatHat) takes over Android phones, steals SMS one-time codes, can fall back on Gemini AI"}
+{"ts": "2026-12-18T22:45:54+00:00", "event": "status_researching", "content_id": "AS2-20261219-002", "agent": "03-research", "detail": null}
+{"ts": "2026-12-18T22:45:54+00:00", "event": "status_verified", "content_id": "AS2-20261219-002", "agent": "04-factcheck", "detail": null}
+{"ts": "2026-12-18T22:45:54+00:00", "event": "news_discovered", "content_id": "AS2-20261219-003", "agent": "02-scout", "detail": "Anthropic launches Claude Quick Write (dictate into almost any app) and Live Translation in beta; dictation goes from 23 to 60 languages"}
+{"ts": "2026-12-18T22:45:54+00:00", "event": "status_researching", "content_id": "AS2-20261219-003", "agent": "03-research", "detail": null}
+{"ts": "2026-12-18T22:45:54+00:00", "event": "status_verified", "content_id": "AS2-20261219-003", "agent": "04-factcheck", "detail": null}
+{"ts": "2026-12-18T22:45:54+00:00", "event": "news_discovered", "content_id": "AS2-20261219-004", "agent": "02-scout", "detail": "Viral test claims GPT-6.3 Astra guessed hidden iPhone passcodes from video of thumb movements; The Verge could not reproduce it"}
+{"ts": "2026-12-18T22:45:54+00:00", "event": "status_researching", "content_id": "AS2-20261219-004", "agent": "03-research", "detail": null}
+{"ts": "2026-12-18T22:45:54+00:00", "event": "status_on_hold", "content_id": "AS2-20261219-004", "agent": "04-factcheck", "detail": "primary not openable; claim disputed by The Verge"}
+{"ts": "2026-12-18T22:47:04+00:00", "event": "status_scripting", "content_id": "AS2-20261219-001", "agent": "05-script", "detail": null}
+{"ts": "2026-12-18T22:47:04+00:00", "event": "status_production", "content_id": "AS2-20261219-001", "agent": "06-editorial", "detail": null}
+{"ts": "2026-12-18T22:47:04+00:00", "event": "status_scripting", "content_id": "AS2-20261219-002", "agent": "05-script", "detail": null}
+{"ts": "2026-12-18T22:47:04+00:00", "event": "status_production", "content_id": "AS2-20261219-002", "agent": "06-editorial", "detail": null}
+{"ts": "2026-12-18T22:47:04+00:00", "event": "status_scripting", "content_id": "AS2-20261219-003", "agent": "05-script", "detail": null}
+{"ts": "2026-12-18T22:47:04+00:00", "event": "status_production", "content_id": "AS2-20261219-003", "agent": "06-editorial", "detail": null}

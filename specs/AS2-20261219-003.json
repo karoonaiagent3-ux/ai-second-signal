@@ -1,0 +1,216 @@
+{
+ "content_id": "AS2-20261219-003",
+ "design": "B",
+ "line1": "Talk instead of type, in any app",
+ "line2": "Claude Quick Write is in beta",
+ "keywords": [
+  "type",
+  "Quick",
+  "Write",
+  "shortcut",
+  "sixty",
+  "languages",
+  "translation",
+  "audio",
+  "stored"
+ ],
+ "hud": [
+  [
+   "LAUNCH",
+   "DEC 17, 2026"
+  ],
+  [
+   "STATUS",
+   "BETA"
+  ]
+ ],
+ "source_label": "SOURCES: ANTHROPIC · MACRUMORS · THE MAC OBSERVER · DEC 17-18, 2026",
+ "lines": [
+  "Claude can now type what you say, in almost any app.",
+  "Stay to the end for the two privacy facts to know.",
+  "On December seventeenth, Anthropic launched Quick Write in beta, in the Claude desktop app.",
+  "Hold a shortcut and speak, and Anthropic says Claude writes and tidies your words where you're typing.",
+  "Anthropic says it's on Free, Pro, Max and Ultra plans, on Mac, Windows and Linux.",
+  "Dictation now covers sixty languages, up from twenty-three.",
+  "Paid plans also get Live Translation on phones, out loud between two people. Anthropic says double-check anything important.",
+  "One, it only listens while you hold the shortcut. Two, Anthropic says your audio isn't stored, but text is saved.",
+  "And remember,"
+ ],
+ "yt_title": "Claude now types what you say in almost any app - 2 privacy facts to know #Shorts",
+ "fb_title": "Claude Quick Write: talk instead of type in almost any app",
+ "hashtags": [
+  "#AI",
+  "#Claude",
+  "#Anthropic",
+  "#AITools",
+  "#TechNews"
+ ],
+ "sources": [
+  "Anthropic, Dec 17 2026: https://claude.com/resources/articles/talk-instead-of-type",
+  "MacRumors, Dec 17 2026: https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+  "The Mac Observer, Dec 18 2026: https://www.macobserver.com/news/claude-adds-quick-write-and-live-translation-in-beta/"
+ ],
+ "cover_hook": "Talk instead of type, anywhere?",
+ "yt_description": "Claude can now type what you say in almost any app. On December 17, Anthropic launched Quick Write in beta in the Claude desktop app, and dictation now covers 60 languages, up from 23.\n\nPresenter and narration are AI-generated.\n\n#AI #Claude #Anthropic #AITools #TechNews",
+ "fb_caption": "Claude Quick Write: talk instead of type in almost any app\n\nTwo privacy facts: it only listens while you hold the shortcut, and Anthropic says your audio isn't stored, but text is saved.\n\nAI-generated presenter and narration.\n\n#AI #Claude #Anthropic #AITools #TechNews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "type": "acc",
+    "any": "acc"
+   },
+   "glitch_at": "type",
+   "scan_at": "claude",
+   "tag": "NEW FEATURE"
+  },
+  "teaser": {
+   "value": "2",
+   "label": "PRIVACY FACTS ↓ END",
+   "from_line": 1,
+   "from_key": "two",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "quick"
+   ],
+   3,
+   [
+    3,
+    "anthropic"
+   ],
+   4,
+   5,
+   6,
+   [
+    6,
+    "anthropic"
+   ],
+   7,
+   [
+    7,
+    "two"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "2",
+    "label": "PRIVACY FACTS",
+    "key": "two",
+    "label_key": "privacy",
+    "sub": "TO KNOW",
+    "sub_key": "know"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "MACRUMORS",
+      "date": "DECEMBER 17, 2026",
+      "headline": "Anthropic's Claude Gains Quick Write Dictation and Live Translation",
+      "hl": "Quick Write Dictation",
+      "key": "anthropic"
+     },
+     {
+      "outlet": "THE MAC OBSERVER",
+      "date": "DECEMBER 18, 2026",
+      "headline": "Claude Adds Quick Write and Live Translation in Beta",
+      "hl": "in Beta",
+      "key": "beta"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "icon": "key",
+    "label": "HOLD · SPEAK",
+    "sub": "TEXT APPEARS WHERE YOU TYPE",
+    "key": "hold",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "iconcards",
+    "line": 4,
+    "title": "PLANS",
+    "tag": "BETA",
+    "color": "good",
+    "items": [
+     {
+      "icon": "user",
+      "text": "FREE",
+      "key": "free"
+     },
+     {
+      "icon": "user",
+      "text": "PRO · MAX · ULTRA",
+      "key": "pro"
+     },
+     {
+      "icon": "screen",
+      "text": "MAC · WINDOWS · LINUX",
+      "key": "mac"
+     }
+    ]
+   },
+   {
+    "type": "ticker",
+    "line": 4,
+    "label": "ANTHROPIC",
+    "text": "NOT ON TEAM OR ENTERPRISE PLANS YET"
+   },
+   {
+    "type": "counter",
+    "line": 5,
+    "at": "dictation",
+    "to": 60,
+    "prefix": "",
+    "suffix": " LANGUAGES",
+    "label": "DICTATION, UP FROM 23",
+    "key": "sixty"
+   },
+   {
+    "type": "notice",
+    "line": 6,
+    "outlet": "ANTHROPIC",
+    "date": "DECEMBER 17, 2026",
+    "title": "Talk instead of type with Claude in more apps and languages",
+    "quote": "Let the other person know Claude is translating, and double-check anything important, since it can make mistakes.",
+    "highlight": "double-check anything important",
+    "key": "double",
+    "stamp": "BETA"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "two",
+    "kicker": "FACT 1",
+    "title": "LISTENS ONLY WHILE HELD",
+    "visual": "lock",
+    "key": "one"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "two",
+    "kicker": "FACT 2",
+    "title": "AUDIO NOT STORED",
+    "visual": "shield",
+    "key": "two",
+    "from_right": true
+   }
+  ]
+ }
+}
