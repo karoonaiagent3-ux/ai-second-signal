@@ -515,3 +515,15 @@
 {"ts": "2026-12-19T22:47:23+00:00", "event": "status_production", "content_id": "AS2-20261220-002", "agent": "06-editorial", "detail": null}
 {"ts": "2026-12-19T22:47:23+00:00", "event": "status_scripting", "content_id": "AS2-20261220-003", "agent": "05-script", "detail": null}
 {"ts": "2026-12-19T22:47:23+00:00", "event": "status_production", "content_id": "AS2-20261220-003", "agent": "06-editorial", "detail": null}
+{"ts": "2026-12-19T22:50:40+00:00", "event": "status_qc", "content_id": "AS2-20261220-001", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-19T22:52:55+00:00", "event": "status_qc", "content_id": "AS2-20261220-002", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-19T22:55:08+00:00", "event": "status_qc", "content_id": "AS2-20261220-003", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-19T22:55:14+00:00", "event": "fields_updated", "content_id": "AS2-20261220-001", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-19T22:55:14+00:00", "event": "fields_updated", "content_id": "AS2-20261220-001", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-19T22:55:14+00:00", "event": "youtube_private", "content_id": "AS2-20261220-001", "agent": "11-publishing", "detail": "https://youtube.com/shorts/NQGqUeOwGZQ"}
+{"ts": "2026-12-19T22:55:16+00:00", "event": "fields_updated", "content_id": "AS2-20261220-002", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-19T22:55:17+00:00", "event": "fields_updated", "content_id": "AS2-20261220-002", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-19T22:55:17+00:00", "event": "youtube_private", "content_id": "AS2-20261220-002", "agent": "11-publishing", "detail": "https://youtube.com/shorts/euH2nPByV7E"}
+{"ts": "2026-12-19T22:55:18+00:00", "event": "fields_updated", "content_id": "AS2-20261220-003", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-19T22:55:19+00:00", "event": "fields_updated", "content_id": "AS2-20261220-003", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-19T22:55:19+00:00", "event": "youtube_private", "content_id": "AS2-20261220-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/5bDkehERJEE"}
