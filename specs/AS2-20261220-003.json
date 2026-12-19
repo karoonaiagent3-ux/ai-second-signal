@@ -1,0 +1,200 @@
+{
+ "content_id": "AS2-20261220-003",
+ "design": "A",
+ "line1": "Fake Muse AI apps hit the App Store",
+ "line2": "Researcher: they grab Facebook sessions",
+ "keywords": [
+  "fake",
+  "muse",
+  "check",
+  "five",
+  "harmless",
+  "login",
+  "two-factor",
+  "pages",
+  "removed",
+  "delete",
+  "developer"
+ ],
+ "source_label": "SOURCES: HUSSEIN SALEH · THE HACKER NEWS · TALK WITH TECH · DEC 17-19, 2026",
+ "lines": [
+  "Fake Meta Muse AI apps slipped into Apple's App Store.",
+  "Stay to the end for the one check before you log in.",
+  "On December seventeenth, researcher Hussein Saleh reported five fake apps posing as Meta's new Muse AI.",
+  "He says each one passed Apple's review looking like a harmless AI tool.",
+  "Later, it switches to a Facebook login. He says signing in hands your session to scammers, even with two-factor.",
+  "The Hacker News reports they can then reach Pages, ad accounts, and linked Instagram and WhatsApp.",
+  "The apps are gone now. Installed one? Delete it, log out of other sessions, and change your password.",
+  "The check: before any Meta-branded login, look at the developer name on the App Store listing.",
+  "Because next time,"
+ ],
+ "yt_title": "Fake Meta Muse AI apps passed Apple's review - the 1 check before you log in #Shorts",
+ "fb_title": "Fake Meta Muse AI apps on the App Store took Facebook sessions, a researcher says",
+ "hashtags": [
+  "#AI",
+  "#CyberSecurity",
+  "#Facebook",
+  "#ScamAlert",
+  "#AINews"
+ ],
+ "sources": [
+  "Hussein Saleh, Dec 17 2026: https://husseinsaleh.com/2026/12/17/fake-meta-muse-ai-apps-steal-facebook-accounts/",
+  "The Hacker News, Dec 19 2026: https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+  "Talk With Tech, Dec 19 2026: https://talkwithtech.com/fake-muse-apps-iphone-facebook-accounts/"
+ ],
+ "cover_hook": "Is that Muse app even real?",
+ "yt_description": "A security researcher says five fake Meta Muse AI apps passed Apple's App Store review, then showed a Facebook login that handed the session to scammers, even with two-factor on. The apps have been removed. Before you log in to anything with Meta branding, check the developer name on the listing.\n\nPresenter and narration are AI-generated.\n\n#AI #CyberSecurity #Facebook #ScamAlert #AINews",
+ "fb_caption": "Fake Meta Muse AI apps on the App Store took Facebook sessions, a researcher says\n\nA security researcher says five fake Meta Muse AI apps passed App Store review, then took Facebook sessions through a fake login, even with two-factor on. Installed one? Delete it, log out of other sessions and change your password.\n\nAI-generated presenter and narration.\n\n#AI #CyberSecurity #Facebook #ScamAlert #AINews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "fake": "bad",
+    "muse": "acc"
+   },
+   "glitch_at": "fake",
+   "scan_at": "store",
+   "tag": "FAKE APPS"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "CHECK ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "five"
+   ],
+   3,
+   4,
+   [
+    4,
+    "signing"
+   ],
+   5,
+   6,
+   [
+    6,
+    "installed"
+   ],
+   7,
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "CHECK",
+    "key": "one",
+    "label_key": "check",
+    "sub": "BEFORE YOU LOG IN",
+    "sub_key": "before"
+   },
+   {
+    "type": "notice",
+    "line": 2,
+    "outlet": "HUSSEIN SALEH · SECURITY RESEARCHER",
+    "date": "DECEMBER 17, 2026",
+    "title": "Fake Meta Muse AI Apps Are Stealing Facebook Accounts on the App Store",
+    "quote": "Fake apps on Apple's App Store are impersonating Meta Muse, Meta's brand-new AI agent, to steal people's Facebook accounts.",
+    "highlight": "impersonating",
+    "key": "researcher",
+    "stamp": "REPORT"
+   },
+   {
+    "type": "quote",
+    "line": 3,
+    "who": "HUSSEIN SALEH",
+    "text": "Each app passes Apple's review looking like a harmless AI tool",
+    "highlight": "harmless",
+    "at": "each"
+   },
+   {
+    "type": "check",
+    "line": 4,
+    "label": "TWO-FACTOR",
+    "key": "two",
+    "fail_text": "NOT ENOUGH",
+    "at": "signing"
+   },
+   {
+    "type": "headlines",
+    "line": 5,
+    "items": [
+     {
+      "outlet": "THE HACKER NEWS",
+      "date": "DECEMBER 19, 2026",
+      "headline": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "hl": "Despite 2FA",
+      "key": "hacker"
+     },
+     {
+      "outlet": "TALK WITH TECH",
+      "date": "DECEMBER 19, 2026",
+      "headline": "Fake Muse apps took Facebook accounts past 2FA: what to do now",
+      "hl": "what to do now",
+      "key": "reports"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 5,
+    "at": "pages",
+    "title": "AT RISK",
+    "tag": "THE HACKER NEWS",
+    "color": "bad",
+    "items": [
+     {
+      "icon": "app",
+      "text": "PAGES",
+      "key": "pages"
+     },
+     {
+      "icon": "money",
+      "text": "AD ACCOUNTS",
+      "key": "ad"
+     },
+     {
+      "icon": "user",
+      "text": "INSTAGRAM + WHATSAPP",
+      "key": "linked"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 6,
+    "icon": "app",
+    "label": "APPS REMOVED",
+    "sub": "FROM THE APP STORE",
+    "key": "gone",
+    "effect": "break",
+    "color": "bad"
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "IF YOU INSTALLED ONE",
+    "text": "DELETE IT · LOG OUT OF OTHER SESSIONS · CHANGE PASSWORD"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "kicker": "THE CHECK",
+    "title": "DEVELOPER NAME",
+    "visual": "shield",
+    "key": "developer"
+   }
+  ]
+ }
+}

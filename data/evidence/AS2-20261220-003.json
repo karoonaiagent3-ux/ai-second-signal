@@ -1,0 +1,57 @@
+{
+  "content_id": "AS2-20261220-003",
+  "topic": "Researcher: five fake 'Meta Muse' AI apps passed Apple's App Store review, then showed a Facebook login that hands the session to scammers, even with two-factor on; Apple removed them",
+  "main_claim": "On 17 Dec 2026 security researcher Hussein Saleh reported five App Store apps posing as Meta's new Muse AI agent that pass review as harmless AI tools and later switch to a Facebook login that lets the operator take over the account session.",
+  "supporting_claims": [
+    "Saleh: \"Each app passes Apple's review looking like a harmless AI tool\" (Saleh; The Hacker News)",
+    "A remote server switches the app to a Facebook login in an in-app browser; the session is captured after login, so two-factor does not stop it (Saleh; The Hacker News; Talk With Tech)",
+    "Attacker can reach Pages, ad accounts and linked Instagram/WhatsApp via Accounts Center (The Hacker News)",
+    "App names include 'Muse Agent - Advertisers' and 'Muse: AI Agent - AI Assistant' (The Hacker News)",
+    "The apps had been removed from the App Store (The Hacker News; Let's Data Science); Saleh: \"Apple removes each app after it is reported\"",
+    "Advice: delete the app, log out of all other Facebook sessions from a trusted device, change password; check the developer name before logging in to anything with Meta or Facebook branding (Saleh; The Hacker News; Talk With Tech)",
+    "Same scheme earlier cloned Meta Ads Manager: Apple pulled 19 fake Meta Ads Manager apps (9to5Mac, 2 Dec 2026)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Hussein Saleh (security researcher), 17 Dec 2026",
+      "url": "https://husseinsaleh.com/2026/12/17/fake-meta-muse-ai-apps-steal-facebook-accounts/",
+      "headline_verbatim": "Fake Meta Muse AI Apps Are Stealing Facebook Accounts on the App Store",
+      "quotes_verbatim": [
+        "Fake apps on Apple's App Store are impersonating Meta Muse, Meta's brand-new AI agent, to steal people's Facebook accounts.",
+        "Each app passes Apple's review looking like a harmless AI tool",
+        "Apple removes each app after it is reported",
+        "Before you log in to anything carrying Meta or Facebook branding, check the developer name on the App Store listing."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "The Hacker News (Ravie Lakshmanan), 19 Dec 2026",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "headline_verbatim": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "quotes_verbatim": [
+        "Each app passes Apple's review looking like a harmless AI tool"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Talk With Tech Newsroom, 19 Dec 2026",
+      "url": "https://talkwithtech.com/fake-muse-apps-iphone-facebook-accounts/",
+      "headline_verbatim": "Fake Muse apps took Facebook accounts past 2FA: what to do now"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Let's Data Science, 19 Dec 2026 (all five removed); 9to5Mac, 2 Dec 2026 (19 fake Meta Ads Manager apps pulled, same researcher)",
+      "url": "https://letsdatascience.com/news/fake-meta-muse-apps-on-app-store-hijack-facebook-sessions-53982336",
+      "headline_verbatim": "Fake Meta Muse Apps on App Store Hijack Facebook Sessions",
+      "also": "https://9to5mac.com/2026/12/02/apple-pulls-19-fake-meta-ads-manager-apps-from-the-app-store-following-security-investigation/"
+    }
+  ],
+  "event_date": "2026-12-17",
+  "verification_date": "2026-12-20",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "All coverage traces to one researcher's findings; The Hacker News and Talk With Tech report it independently but did not run their own tests. No download or victim numbers published; no Apple or Meta statement. Script attributes every claim ('a security researcher says') and gives no technical detail beyond 'fake login'. The 2FA quote differs between THN ('Two-factor does not stop this...') and the current primary page wording, so no 2FA quote is shown on screen.",
+  "analyst_notes": "Caution slot (Pillar A/C). Primary + THN + Talk With Tech + LDS opened 2026-12-20 via reader tool. No attack how-to: only what users see and what to do.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

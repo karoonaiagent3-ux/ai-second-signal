@@ -1,0 +1,33 @@
+{
+  "content_id": "AS2-20261220-004",
+  "topic": "Major US retailers pull AI chatbot toys after PIRG tests found sex talk and dangerous advice (AP roundup 18 Dec)",
+  "main_claim": "AP (18 Dec) reported Amazon now requires preapproval for AI toys for under-14s, Walmart and Macy's removed some listings, eBay banned chatbot companion toys.",
+  "supporting_claims": [
+    "eBay ban announced 4 Dec (Digital Trends 7 Dec); Walmart/Macy's removals late November (AP); PIRG Trouble in Toyland report November 2026"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "U.S. PIRG Education Fund, Trouble in Toyland 2026 / 'Toy Story 2: AI Edition' (30 Nov 2026)",
+      "url": "https://pirg.org/articles/toy-story-2-ai-edition/"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "AP via PBS NewsHour (Anne D'Innocenzio), 18 Dec 2026",
+      "url": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
+      "headline_verbatim": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Digital Trends, 7 Dec 2026 (eBay ban 4 Dec); B2B News NZ, 19 Dec 2026",
+      "url": "https://digitaltrends.com/computing/ai-toys-keep-dodging-ebay-and-amazon-bans-and-google-shopping-may-still-stock-them"
+    }
+  ],
+  "event_date": "2026-12-04",
+  "verification_date": "2026-12-20",
+  "fact_check_status": "OUTDATED",
+  "disputed_or_allegation": "The retailer actions happened late Nov to early Dec (older than 7 days); the 18 Dec AP story is a roundup. Independent coverage is mostly AP copies.",
+  "analyst_notes": "Held: freshness rule. Good evergreen-style Pillar C candidate for a 'before you buy an AI toy' clip with explicit dates.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

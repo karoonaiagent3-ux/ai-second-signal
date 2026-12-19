@@ -1,0 +1,221 @@
+{
+ "content_id": "AS2-20261220-001",
+ "design": "C",
+ "line1": "Canada: get ready for digital outages",
+ "line2": "AI speeds up attacks, Cyber Centre says",
+ "keywords": [
+  "canada",
+  "outages",
+  "three",
+  "offline",
+  "ai",
+  "faster",
+  "bulletin",
+  "safe",
+  "seventy",
+  "cash",
+  "paper",
+  "maps"
+ ],
+ "source_label": "SOURCES: CANADIAN CENTRE FOR CYBER SECURITY · THE CANADIAN PRESS · BUSINESS STANDARD · DEC 15-16, 2026",
+ "terminal": [
+  "> guidance: ITSAP.10.009 · DEC 15, 2026",
+  "[!] AI: FASTER, MORE SCALABLE, MORE CONVINCING"
+ ],
+ "lines": [
+  "Canada is asking families to get ready for digital outages.",
+  "Stay to the end for the three things to keep offline.",
+  "On December fifteenth, Canada's Cyber Centre said disruptions could hit communications, banking, healthcare and power.",
+  "It says AI is making cyber attacks faster, more scalable and more convincing.",
+  "A federal bulletin says digital disruptions will probably become more frequent, and harder to manage.",
+  "The checklist also warns AI can make scams more convincing, so agree on a family safe word.",
+  "And it says to keep supplies for at least seventy-two hours.",
+  "The three: some cash in small bills, phone numbers written on paper, and offline maps you have tested.",
+  "And remember,"
+ ],
+ "yt_title": "Canada asks families to prepare for digital outages - the 3 things to keep offline #Shorts",
+ "fb_title": "Canada asks families to get ready for digital outages, as AI speeds up cyberattacks",
+ "hashtags": [
+  "#AI",
+  "#CyberSecurity",
+  "#Canada",
+  "#StaySafe",
+  "#AINews"
+ ],
+ "sources": [
+  "Canadian Centre for Cyber Security, Dec 15 2026: https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009",
+  "The Canadian Press (via Castanet), Dec 15 2026: https://www.castanet.net/edition/news-story-641258-4-.htm",
+  "Business Standard, Dec 16 2026: https://www.business-standard.com/technology/tech-news/canada-issues-ai-cyberattack-advisory-urges-citizens-to-plan-for-outages-126121600851_1.html"
+ ],
+ "cover_hook": "Ready if your banking app goes down?",
+ "yt_description": "Canada's Cyber Centre is asking households to prepare for digital disruptions to communications, banking, healthcare and power. It says AI is making cyberattacks faster, more scalable and more convincing. Its checklist: some cash in small bills, phone numbers on paper, tested offline maps and a family safe word.\n\nPresenter and narration are AI-generated.\n\n#AI #CyberSecurity #Canada #StaySafe #AINews",
+ "fb_caption": "Canada asks families to get ready for digital outages, as AI speeds up cyberattacks\n\nCanada's Cyber Centre says AI is making cyberattacks faster and more convincing. Its checklist: some cash in small bills, phone numbers on paper, tested offline maps, and a family safe word against scams.\n\nAI-generated presenter and narration.\n\n#AI #CyberSecurity #Canada #StaySafe #AINews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "canada": "acc",
+    "outages": "bad"
+   },
+   "glitch_at": "outages",
+   "scan_at": "digital",
+   "tag": "GOV GUIDANCE"
+  },
+  "teaser": {
+   "value": "3",
+   "label": "THINGS ↓ END",
+   "from_line": 1,
+   "from_key": "three",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "communications"
+   ],
+   3,
+   4,
+   5,
+   [
+    5,
+    "safe"
+   ],
+   6,
+   7,
+   [
+    7,
+    "phone"
+   ],
+   [
+    7,
+    "offline"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "3",
+    "label": "THINGS",
+    "key": "three",
+    "label_key": "things",
+    "sub": "TO KEEP OFFLINE",
+    "sub_key": "offline"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "THE CANADIAN PRESS",
+      "date": "DECEMBER 15, 2026",
+      "headline": "Feds offer analog advice to prepare for digital disruption as cyberthreats grow",
+      "hl": "analog advice",
+      "key": "december"
+     },
+     {
+      "outlet": "BUSINESS STANDARD",
+      "date": "DECEMBER 16, 2026",
+      "headline": "Canada issues AI cyberattack advisory, urges citizens to plan for outages",
+      "hl": "plan for outages",
+      "key": "communications"
+     }
+    ]
+   },
+   {
+    "type": "notice",
+    "line": 3,
+    "outlet": "CANADIAN CENTRE FOR CYBER SECURITY",
+    "date": "DECEMBER 15, 2026",
+    "title": "Preparing for a digital disruption",
+    "quote": "AI is making cyber attacks faster, more scalable and more convincing.",
+    "highlight": "faster",
+    "key": "ai",
+    "stamp": "GUIDANCE"
+   },
+   {
+    "type": "quote",
+    "line": 4,
+    "who": "FEDERAL BULLETIN (VIA THE CANADIAN PRESS)",
+    "text": "digital disruptions will probably become more frequent, more widespread, and more difficult to manage",
+    "highlight": "more frequent",
+    "at": "federal"
+   },
+   {
+    "type": "iconcards",
+    "line": 5,
+    "title": "SCAM CHECK",
+    "tag": "CYBER CENTRE",
+    "color": "acc",
+    "items": [
+     {
+      "icon": "robot",
+      "text": "AI MAKES SCAMS CONVINCING",
+      "key": "ai"
+     },
+     {
+      "icon": "key",
+      "text": "FAMILY SAFE WORD",
+      "key": "safe"
+     },
+     {
+      "icon": "lock",
+      "text": "NEVER SHARE MFA CODES",
+      "key": "word"
+     }
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 6,
+    "at": "supplies",
+    "to": 72,
+    "prefix": "",
+    "suffix": " HOURS",
+    "label": "EMERGENCY SUPPLIES (CYBER CENTRE)",
+    "key": "seventy"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "phone",
+    "kicker": "THING 1",
+    "title": "CASH IN SMALL BILLS",
+    "visual": "bank",
+    "key": "cash"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "phone",
+    "until": "offline",
+    "kicker": "THING 2",
+    "title": "NUMBERS ON PAPER",
+    "visual": "call",
+    "key": "phone",
+    "from_right": true
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "offline",
+    "kicker": "THING 3",
+    "title": "OFFLINE MAPS, TESTED",
+    "visual": "shield",
+    "key": "offline"
+   },
+   {
+    "type": "ticker",
+    "line": 7,
+    "label": "CYBER CENTRE",
+    "text": "KEEP MORE THAN ONE WAY TO PAY: DEBIT, CREDIT AND CASH"
+   }
+  ]
+ }
+}

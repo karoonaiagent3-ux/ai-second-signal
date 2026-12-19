@@ -497,3 +497,21 @@
 {"ts": "2026-12-19T14:25:01+00:00", "event": "facebook_published", "content_id": "AS2-20261219-002", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/1601855675295459"}
 {"ts": "2026-12-19T14:25:01+00:00", "event": "status_published", "content_id": "AS2-20261219-002", "agent": "11-publishing", "detail": null}
 {"ts": "2026-12-19T16:16:16+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 2 video artifacts, 175 MB"}
+{"ts": "2026-12-19T22:45:12+00:00", "event": "news_discovered", "content_id": "AS2-20261220-001", "agent": "02-scout", "detail": "Canada's Cyber Centre tells households to prepare for digital disruptions (banking, phones, power) as AI speeds up cyberattacks: keep cash, paper contacts, offline maps"}
+{"ts": "2026-12-19T22:45:12+00:00", "event": "status_researching", "content_id": "AS2-20261220-001", "agent": "03-research", "detail": null}
+{"ts": "2026-12-19T22:45:12+00:00", "event": "status_verified", "content_id": "AS2-20261220-001", "agent": "04-factcheck", "detail": null}
+{"ts": "2026-12-19T22:45:12+00:00", "event": "news_discovered", "content_id": "AS2-20261220-002", "agent": "02-scout", "detail": "Sarvam Empower: Indian AI company Sarvam gives people with disabilities free lifetime access to its AI models (read-aloud, captions, text-to-speech), sparked by a man who lost his voice to oral cancer"}
+{"ts": "2026-12-19T22:45:12+00:00", "event": "status_researching", "content_id": "AS2-20261220-002", "agent": "03-research", "detail": null}
+{"ts": "2026-12-19T22:45:12+00:00", "event": "status_verified", "content_id": "AS2-20261220-002", "agent": "04-factcheck", "detail": null}
+{"ts": "2026-12-19T22:45:12+00:00", "event": "news_discovered", "content_id": "AS2-20261220-003", "agent": "02-scout", "detail": "Researcher: five fake 'Meta Muse' AI apps passed Apple's App Store review, then showed a Facebook login that hands the session to scammers, even with two-factor on; Apple removed them"}
+{"ts": "2026-12-19T22:45:12+00:00", "event": "status_researching", "content_id": "AS2-20261220-003", "agent": "03-research", "detail": null}
+{"ts": "2026-12-19T22:45:12+00:00", "event": "status_verified", "content_id": "AS2-20261220-003", "agent": "04-factcheck", "detail": null}
+{"ts": "2026-12-19T22:45:12+00:00", "event": "news_discovered", "content_id": "AS2-20261220-004", "agent": "02-scout", "detail": "Major US retailers pull AI chatbot toys after PIRG tests found sex talk and dangerous advice (AP roundup 18 Dec)"}
+{"ts": "2026-12-19T22:45:12+00:00", "event": "status_researching", "content_id": "AS2-20261220-004", "agent": "03-research", "detail": null}
+{"ts": "2026-12-19T22:45:12+00:00", "event": "status_on_hold", "content_id": "AS2-20261220-004", "agent": "04-factcheck", "detail": "Held: retailer actions late Nov-4 Dec, older than 7-day freshness window"}
+{"ts": "2026-12-19T22:47:23+00:00", "event": "status_scripting", "content_id": "AS2-20261220-001", "agent": "05-script", "detail": null}
+{"ts": "2026-12-19T22:47:23+00:00", "event": "status_production", "content_id": "AS2-20261220-001", "agent": "06-editorial", "detail": null}
+{"ts": "2026-12-19T22:47:23+00:00", "event": "status_scripting", "content_id": "AS2-20261220-002", "agent": "05-script", "detail": null}
+{"ts": "2026-12-19T22:47:23+00:00", "event": "status_production", "content_id": "AS2-20261220-002", "agent": "06-editorial", "detail": null}
+{"ts": "2026-12-19T22:47:23+00:00", "event": "status_scripting", "content_id": "AS2-20261220-003", "agent": "05-script", "detail": null}
+{"ts": "2026-12-19T22:47:23+00:00", "event": "status_production", "content_id": "AS2-20261220-003", "agent": "06-editorial", "detail": null}

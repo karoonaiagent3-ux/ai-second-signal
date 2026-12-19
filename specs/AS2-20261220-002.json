@@ -1,0 +1,197 @@
+{
+ "content_id": "AS2-20261220-002",
+ "design": "D",
+ "line1": "AI tools free for life",
+ "line2": "For people with disabilities, Sarvam says",
+ "keywords": [
+  "sarvam",
+  "free",
+  "life",
+  "post",
+  "empower",
+  "aloud",
+  "caption",
+  "lakh",
+  "caregivers",
+  "eleven",
+  "cancer",
+  "top"
+ ],
+ "source_label": "SOURCES: SARVAM · DIGIT · ALPHASIGNAL · DEC 18, 2026",
+ "lines": [
+  "Sarvam made its AI tools free for life for disabled users.",
+  "Stay to the end for the one post that started it.",
+  "Indian AI company Sarvam launched Sarvam Empower: free lifetime access to its models for people with disabilities.",
+  "Sarvam says it reads letters aloud, captions calls and videos, and speaks what you type.",
+  "Approved users get one lakh free credits, with no card and no charges.",
+  "Caregivers, disability groups and para athletes can apply too.",
+  "Translation works in twenty-two Indian languages, Sarvam says.",
+  "The post: a man who lost his voice to cancer said per-character pricing cost too much. Sarvam says his post moved it to the top of its list.",
+  "And remember,"
+ ],
+ "yt_title": "One post made these AI tools free for life for people with disabilities #Shorts",
+ "fb_title": "Sarvam makes its AI tools free for life for people with disabilities in India",
+ "hashtags": [
+  "#AI",
+  "#Accessibility",
+  "#India",
+  "#AINews",
+  "#TechForGood"
+ ],
+ "sources": [
+  "Sarvam AI, Sarvam Empower: https://www.sarvam.ai/empower",
+  "Digit, Dec 18 2026: https://www.digit.in/news/general/sarvam-al-is-offering-free-lifetime-al-access-to-physically-challenged-users-check-eligibility-and-how-to-apply.html",
+  "AlphaSignal, Dec 18 2026: https://alphasignal.ai/news/sarvam-empower-gives-26-8-million-indians-with-disabilities-free-lifetime-ai"
+ ],
+ "cover_hook": "One post made AI free for them",
+ "yt_description": "Indian AI company Sarvam launched Sarvam Empower: free lifetime access to its AI models for people with disabilities in India. Sarvam says the tools read letters aloud, caption calls and videos, and speak what you type. It started with one post from a man who lost his voice to oral cancer.\n\nPresenter and narration are AI-generated.\n\n#AI #Accessibility #India #AINews #TechForGood",
+ "fb_caption": "Sarvam makes its AI tools free for life for people with disabilities in India\n\nSarvam says its tools read printed letters aloud, caption calls and videos, and speak what you type, free for life for people with disabilities in India. It started with one man's post about per-character pricing.\n\nAI-generated presenter and narration.\n\n#AI #Accessibility #India #AINews #TechForGood",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "free": "acc",
+    "life": "acc"
+   },
+   "glitch_at": "free",
+   "scan_at": "sarvam",
+   "tag": "FREE FOR LIFE"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "POST ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "free"
+   ],
+   3,
+   [
+    3,
+    "caption"
+   ],
+   4,
+   5,
+   6,
+   7,
+   [
+    7,
+    "sarvam"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "POST",
+    "key": "one",
+    "label_key": "post",
+    "sub": "THAT STARTED IT",
+    "sub_key": "started"
+   },
+   {
+    "type": "notice",
+    "line": 2,
+    "outlet": "SARVAM",
+    "date": "DECEMBER 2026",
+    "title": "Sarvam Empower",
+    "quote": "Free, lifetime access to Indus and all of Sarvam's models for persons with disabilities.",
+    "highlight": "lifetime access",
+    "key": "sarvam",
+    "stamp": "LAUNCH"
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "title": "WHAT IT DOES",
+    "tag": "SARVAM",
+    "color": "acc",
+    "items": [
+     {
+      "icon": "eye",
+      "text": "READS LETTERS ALOUD",
+      "key": "read"
+     },
+     {
+      "icon": "screen",
+      "text": "CAPTIONS CALLS + VIDEOS",
+      "key": "caption"
+     },
+     {
+      "icon": "user",
+      "text": "SPEAKS WHAT YOU TYPE",
+      "key": "speak"
+     }
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 4,
+    "at": "one",
+    "to": 100000,
+    "prefix": "",
+    "suffix": " CREDITS",
+    "label": "FREE · ₹0 · NO CARD (SARVAM)",
+    "key": "lakh"
+   },
+   {
+    "type": "headlines",
+    "line": 5,
+    "items": [
+     {
+      "outlet": "ALPHASIGNAL",
+      "date": "DECEMBER 18, 2026",
+      "headline": "Sarvam Empower Gives 26.8 Million Indians With Disabilities Free Lifetime AI Access",
+      "hl": "Free Lifetime AI Access",
+      "key": "caregivers"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 6,
+    "icon": "globe",
+    "label": "22 LANGUAGES",
+    "sub": "TRANSLATION (SARVAM)",
+    "key": "twenty",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "clipping",
+    "line": 7,
+    "outlet": "SAHYADRI STARTUPS",
+    "date": "NOVEMBER 7, 2026",
+    "headline": "A Simple Post on X Changed Everything for This Cancer Survivor. Here's What Sarvam AI Did",
+    "quote": "We agree that you shouldn't have to count characters to be empowered by AI.",
+    "highlight": "count characters",
+    "key": "post"
+   },
+   {
+    "type": "quote",
+    "line": 7,
+    "who": "SARVAM",
+    "text": "His post moved it to the top of our list.",
+    "highlight": "top",
+    "at": "sarvam"
+   },
+   {
+    "type": "ticker",
+    "line": 7,
+    "label": "SARVAM EMPOWER",
+    "text": "INDIA ONLY · APPLY WITH A UDID OR DISABILITY CERTIFICATE"
+   }
+  ]
+ }
+}

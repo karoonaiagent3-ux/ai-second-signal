@@ -1,0 +1,66 @@
+{
+  "content_id": "AS2-20261220-001",
+  "topic": "Canada's Cyber Centre tells households to prepare for digital disruptions (banking, phones, power) as AI speeds up cyberattacks: keep cash, paper contacts, offline maps",
+  "main_claim": "On 15 Dec 2026 the Government of Canada published guidance from the Canadian Centre for Cyber Security, 'Preparing for a digital disruption' (ITSAP.10.009) and a Digital Disruption Checklist, asking households to prepare for disruptions to communications, banking, healthcare, transportation and electricity.",
+  "supporting_claims": [
+    "Cyber Centre: \"Emerging technologies such as artificial intelligence (AI) accelerate this threat.\" and \"AI is making cyber attacks faster, more scalable and more convincing.\" (Cyber Centre ITSAP.10.009; Business Standard quotes the same line)",
+    "Checklist: \"Keep a small amount of emergency cash in small bills.\"; \"Write down important phone numbers.\"; \"Download and test offline maps.\"; \"Maintain more than one payment option, such as debit, credit and cash.\" (Cyber Centre checklist; CP; Daily Hive/MobileSyrup)",
+    "Checklist: create a family safe word to verify urgent requests for money or personal information; \"Never share passwords, banking information or MFA codes in response to unexpected requests.\" (Cyber Centre checklist)",
+    "Checklist: \"Maintain an emergency kit and supplies to support your household for at least 72 hours if essential services are disrupted.\" (Cyber Centre checklist)",
+    "Federal bulletin: \"digital disruptions will probably become more frequent, more widespread, and more difficult to manage\" (The Canadian Press, Jim Bronskill, 15 Dec)",
+    "Issued 15 Dec alongside a new cyber defence plan and the National Cyber Threat Assessment 2027-2028 (CP; Business Standard)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Canadian Centre for Cyber Security, 'Preparing for a digital disruption (ITSAP.10.009)', last modified 15 Dec 2026, + Digital Disruption Checklist PDF",
+      "url": "https://www.cyber.gc.ca/en/guidance/preparing-digital-disruption-itsap10009",
+      "headline_verbatim": "Preparing for a digital disruption",
+      "quotes_verbatim": [
+        "Digital disruptions can have real-world consequences.",
+        "Emerging technologies such as artificial intelligence (AI) accelerate this threat.",
+        "AI is making cyber attacks faster, more scalable and more convincing.",
+        "Keep a small amount of emergency cash in small bills.",
+        "Write down important phone numbers.",
+        "Download and test offline maps.",
+        "Maintain more than one payment option, such as debit, credit and cash.",
+        "Never share passwords, banking information or MFA codes in response to unexpected requests.",
+        "Maintain an emergency kit and supplies to support your household for at least 72 hours if essential services are disrupted."
+      ],
+      "extra_url": "https://www.cyber.gc.ca/sites/default/files/digital-disruption-checklist.pdf"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "The Canadian Press (Jim Bronskill), 15 Dec 2026, via Castanet / CTV News / CP24",
+      "url": "https://www.castanet.net/edition/news-story-641258-4-.htm",
+      "headline_verbatim": "Feds offer analog advice to prepare for digital disruption as cyberthreats grow",
+      "quotes_verbatim": [
+        "digital disruptions will probably become more frequent, more widespread, and more difficult to manage",
+        "Emerging technologies such as artificial intelligence are accelerating the threat."
+      ],
+      "also": "https://www.ctvnews.ca/sci-tech/article/ottawa-wants-canadians-to-prepare-for-digital-disruptions-heres-a-checklist/ (headline: 'Ottawa wants Canadians to prepare for digital disruptions — here's a checklist')"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Business Standard (Sweta Kumari), 16 Dec 2026",
+      "url": "https://www.business-standard.com/technology/tech-news/canada-issues-ai-cyberattack-advisory-urges-citizens-to-plan-for-outages-126121600851_1.html",
+      "headline_verbatim": "Canada issues AI cyberattack advisory, urges citizens to plan for outages",
+      "quotes_verbatim": [
+        "AI is making cyberattacks faster, more scalable and more convincing."
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Daily Hive via MobileSyrup (Irish Mae Silvestre), 16 Dec 2026",
+      "url": "https://mobilesyrup.com/2026/12/16/ottawa-canada-prepare-digital-disruptions/",
+      "headline_verbatim": "Ottawa wants Canadians to prepare for digital disruptions"
+    }
+  ],
+  "event_date": "2026-12-15",
+  "verification_date": "2026-12-20",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Guidance is precautionary: no specific outage is predicted. Script says the government 'asks' households to prepare and attributes the AI line to the Cyber Centre. Primary page metadata: issued 19 Nov, last modified 15 Dec; public release and media coverage 15 Dec.",
+  "analyst_notes": "Caution slot (Pillar C, protect yourself). Primary page + checklist PDF + CP + Business Standard opened 2026-12-20 via reader tool. All on-screen quotes copied from the primary or the named outlet. Advice is defensive and non-alarmist.",
+  "editorial_approval": null,
+  "corrections_history": []
+}
