@@ -182,6 +182,7 @@
     "slot": "20:00"
    }
   ],
-  "scheduled": false
+  "scheduled": false,
+  "confirmed": true
  }
 ]
