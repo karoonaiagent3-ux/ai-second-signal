@@ -1,0 +1,47 @@
+{
+  "content_id": "AS2-20261221-003",
+  "topic": "Anthropic publishes Claude Conjectures: several hundred biology ideas Claude found in public genomic data, with up to $100M in grants for labs to test them",
+  "main_claim": "Anthropic introduced Claude Conjectures on 17 Dec 2026: an open catalog of several hundred conjectures, 'statements that are supported by strong evidence, but that haven't been confirmed by experiment', plus up to $100 million in grants.",
+  "supporting_claims": [
+    "Claude generated tens of thousands of candidate discoveries; several hundred curated into the catalog (Anthropic; AIM; ForkLog)",
+    "Each accepted project: $120,000 cash (incl. up to $20,000 indirect) + $100,000 in Claude credits; one grant per conjecture (Anthropic; AIM; ForkLog)",
+    "'Labs design and run their own experiments, and all results belong to them.' (Anthropic, quoted by AIM)",
+    "Anthropic: 'Some will undoubtedly prove false; others may already be known to scientists.' Findings not peer reviewed (AIM)",
+    "Example: Claude flagged an overlooked gene group in sharks that may encode another family of odor receptors (ForkLog; AIM: 'a shark smell-receptor gene group')",
+    "Eligibility: researchers at academic or nonprofit institutions with institutional approval and Claude Enterprise or Team access (Anthropic; ForkLog)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Anthropic, 17 Dec 2026 (updated 18 Dec)",
+      "url": "https://www.anthropic.com/conjectures",
+      "headline_verbatim": "Introducing Claude Conjectures",
+      "quotes_verbatim": [
+        "statements that are supported by strong evidence, but that haven't been confirmed by experiment.",
+        "Labs design and run their own experiments, and all results belong to them."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "AIM Media House (Amit Raja Naik), 18 Dec 2026",
+      "url": "https://aimmediahouse.com/pharma/anthropic-offers-100-million-to-prove-claude-wrong",
+      "headline_verbatim": "Anthropic Offers $100 Million to Prove Claude Wrong",
+      "quotes_verbatim": [
+        "Some will undoubtedly prove false; others may already be known to scientists."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "ForkLog, 18 Dec 2026 (cites WIRED interviews)",
+      "url": "https://forklog.com/hub/en/ai/anthropic-offers-up-to-100-million-to-test-claudes-biology-hypotheses/",
+      "headline_verbatim": "Anthropic offers up to $100 million to test Claude's biology hypotheses"
+    }
+  ],
+  "event_date": "2026-12-17",
+  "verification_date": "2026-12-21",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Conjectures are unconfirmed; script says some will prove false and none is peer reviewed. Critic (Seth Shipman, via WIRED/ForkLog) questions AI-selected research agendas: not used for time. Anthropic lab's preliminary support for 4 conjectures not used.",
+  "analyst_notes": "Positive slot (Pillar G, real use case: science). Primary + 2 independent opened 2026-12-21 via reader tool.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

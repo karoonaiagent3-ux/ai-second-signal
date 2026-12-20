@@ -1,0 +1,49 @@
+{
+  "content_id": "AS2-20261221-001",
+  "topic": "OpenAI launches GPT-Live-1.2: ChatGPT voice can listen, speak and see at the same time (live video + screen sharing)",
+  "main_claim": "OpenAI launched GPT-Live-1.2 on 18 Dec 2026, 'A new voice model that can listen, speak, and see—all at the same time', with full-duplex live video and screen sharing in ChatGPT.",
+  "supporting_claims": [
+    "Default voice model for ChatGPT Plus, Pro, Business and Enterprise, with live video and screen sharing on iOS and Android (OpenAI; Neowin; Android Headlines)",
+    "Free and Go users get 'GPT-Live-1.2 Quip' as default (OpenAI; Neowin); Android Headlines says Quip skips the video features (OpenAI page does not say)",
+    "Live video for step-by-step troubleshooting, e.g. a dishwasher or replacing a tire (Neowin); screen sharing from the + menu during a voice conversation (OpenAI; Android Headlines)",
+    "15 new voices in ChatGPT (OpenAI; Neowin; Android Headlines)",
+    "Limitation stated by OpenAI: can 'miss fast movements, misread tiny text, or claim you finished a step you skipped' (Android Headlines quoting OpenAI; OpenAI page)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "OpenAI, 18 Dec 2026",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "headline_verbatim": "Introducing GPT-Live-1.2 with full-duplex video",
+      "quotes_verbatim": [
+        "A new voice model that can listen, speak, and see—all at the same time",
+        "You’re always in control of what ChatGPT sees"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Neowin (Aditya Tiwari), 18 Dec 2026",
+      "url": "https://www.neowin.net/news/openai-ups-chatgpts-voice-model-game-with-gptlive12/",
+      "headline_verbatim": "OpenAI ups ChatGPT's voice model game with GPT-Live-1.2",
+      "quotes_verbatim": [
+        "smartest and most natural-sounding voice model yet"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Android Headlines (Jean Leon), 18 Dec 2026",
+      "url": "https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html",
+      "headline_verbatim": "OpenAI Launches GPT-Live-1.2 to Bring Live Video and Screen Sharing to ChatGPT Voice",
+      "quotes_verbatim": [
+        "miss fast movements, misread tiny text, or claim you finished a step you skipped"
+      ]
+    }
+  ],
+  "event_date": "2026-12-18",
+  "verification_date": "2026-12-21",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Benchmark claims not used (Neowin: on par with rivals in 4 of 5 video benchmarks). Whether Free/Go get live video: OpenAI page silent, Android Headlines says no; script attributes that to Android Headlines. Voice counts differ between outlets (not used). Non-breaking hyphens in the OpenAI headline rendered as plain hyphens.",
+  "analyst_notes": "Positive slot (Pillar F, cool new AI feature). Primary + 2 independent opened 2026-12-21 via reader tool.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

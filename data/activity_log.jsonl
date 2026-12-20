@@ -576,3 +576,24 @@
 {"ts": "2026-12-20T13:05:15+00:00", "event": "facebook_published", "content_id": "AS2-20261220-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/2127039791307486"}
 {"ts": "2026-12-20T13:05:15+00:00", "event": "status_published", "content_id": "AS2-20261220-003", "agent": "11-publishing", "detail": null}
 {"ts": "2026-12-20T15:09:34+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 2 video artifacts, 175 MB"}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "news_discovered", "content_id": "AS2-20261221-001", "agent": "02-scout", "detail": "OpenAI launches GPT-Live-1.2: ChatGPT voice can listen, speak and see at the same time (live video + screen sharing)"}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_researching", "content_id": "AS2-20261221-001", "agent": "03-research", "detail": null}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_verified", "content_id": "AS2-20261221-001", "agent": "04-factcheck", "detail": null}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_scripting", "content_id": "AS2-20261221-001", "agent": "05-script", "detail": null}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_production", "content_id": "AS2-20261221-001", "agent": "06-editorial", "detail": null}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "news_discovered", "content_id": "AS2-20261221-002", "agent": "02-scout", "detail": "PNC Bank's new digital services agreement (effective 19 Dec 2026): customers may not let third-party AI agents make payments or transfers unless PNC permits; PNC not responsible if an agent misunderstands instructions"}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_researching", "content_id": "AS2-20261221-002", "agent": "03-research", "detail": null}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_verified", "content_id": "AS2-20261221-002", "agent": "04-factcheck", "detail": null}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_scripting", "content_id": "AS2-20261221-002", "agent": "05-script", "detail": null}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_production", "content_id": "AS2-20261221-002", "agent": "06-editorial", "detail": null}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "news_discovered", "content_id": "AS2-20261221-003", "agent": "02-scout", "detail": "Anthropic publishes Claude Conjectures: several hundred biology ideas Claude found in public genomic data, with up to $100M in grants for labs to test them"}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_researching", "content_id": "AS2-20261221-003", "agent": "03-research", "detail": null}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_verified", "content_id": "AS2-20261221-003", "agent": "04-factcheck", "detail": null}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_scripting", "content_id": "AS2-20261221-003", "agent": "05-script", "detail": null}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_production", "content_id": "AS2-20261221-003", "agent": "06-editorial", "detail": null}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "news_discovered", "content_id": "AS2-20261221-004", "agent": "02-scout", "detail": "Tomah (Wisconsin) police warn fake-kidnapping callers sometimes use AI-cloned voices after two high school reports"}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_researching", "content_id": "AS2-20261221-004", "agent": "03-research", "detail": null}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_on_hold", "content_id": "AS2-20261221-004", "agent": "04-factcheck", "detail": "Held: Held: single source, near-duplicate theme."}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "news_discovered", "content_id": "AS2-20261221-005", "agent": "02-scout", "detail": "Stony Brook study: half of 42 AI chat platforms leaked conversation titles to third-party trackers (IEEE S&P 2027)"}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_researching", "content_id": "AS2-20261221-005", "agent": "03-research", "detail": null}
+{"ts": "2026-12-20T22:45:53+00:00", "event": "status_on_hold", "content_id": "AS2-20261221-005", "agent": "04-factcheck", "detail": "Held: Held: freshness. Good evergreen-style Pillar C candidate ('what your chatbot leaks to trackers') with the date on screen."}

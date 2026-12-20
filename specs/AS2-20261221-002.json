@@ -1,0 +1,196 @@
+{
+ "content_id": "AS2-20261221-002",
+ "design": "C",
+ "line1": "AI agent in your bank?",
+ "line2": "New PNC terms took effect Dec. 19",
+ "keywords": [
+  "agent",
+  "bank",
+  "rules",
+  "pnc",
+  "payments",
+  "responsible",
+  "reuters",
+  "concerned",
+  "password",
+  "apps",
+  "never",
+  "remove"
+ ],
+ "terminal": [
+  "> pnc_digital_services_agreement: 12/19/2026",
+  "[!] AI AGENT PAYMENTS: ONLY IF PNC PERMITS"
+ ],
+ "source_label": "SOURCES: PNC · PITTSBURGH BUSINESS TIMES · REUTERS · DEC 2026",
+ "lines": [
+  "Letting an AI agent into your bank account? Read this first.",
+  "Stay to the end for the two rules before you connect one.",
+  "On December nineteenth, a new PNC Bank agreement took effect, with a section on third-party AI agents.",
+  "Unless PNC allows it, customers may not let an AI agent make payments or transfers.",
+  "And PNC says it is not responsible if an agent misunderstands your instructions.",
+  "Reuters reports Wells Fargo and Citi have also shifted AI agent risk onto customers.",
+  "California's consumer agency secretary told Reuters he is concerned about that.",
+  "Rule one: never give an AI tool your bank username or password. Rule two: check which apps can reach your account, and remove ones you don't use.",
+  "Because next time,"
+ ],
+ "yt_title": "Letting an AI agent into your bank account? Read this first #Shorts",
+ "fb_title": "New bank rules for AI agents: what PNC's December 19 terms say",
+ "hashtags": [
+  "#AI",
+  "#AIAgents",
+  "#Banking",
+  "#OnlineSafety",
+  "#ProtectYourself"
+ ],
+ "sources": [
+  "PNC Digital Services Agreement, effective 12/19/2026: https://www.pnc.com/content/dam/digital-assets/en/documents/digital_services_agreement_UPDATE.pdf",
+  "PNC Insights, Dec 14 2026: https://www.pnc.com/insights/personal-finance/protect/ai-agents-what-to-know-before-connecting-your-bank-account.html",
+  "Pittsburgh Business Times via WPXI, Dec 4 2026: https://www.wpxi.com/news/local/pnc-moves-bar-third-party-ai-agents-transacting-customer-accounts/BHYF3QBF3NE2NI63USTQUO4Y3M/",
+  "Reuters via The Star, Dec 7 2026: https://www.thestar.com.my/tech/tech-news/2026/12/07/us-banks-face-pushback-on-efforts-to-shift-liability-for-ai-agents-to-consumers"
+ ],
+ "cover_hook": "AI agent in your bank? Read this",
+ "yt_description": "PNC Bank's new digital services agreement took effect on December 19: unless PNC allows it, customers may not let a third-party AI agent make payments or transfers, and PNC says it is not responsible if an agent misunderstands instructions. Two rules: never give an AI tool your bank password, and remove apps you don't use from your account.\n\nPresenter and narration are AI-generated.\n\n#AI #AIAgents #Banking #OnlineSafety #ProtectYourself",
+ "fb_caption": "New bank rules for AI agents: what PNC's December 19 terms say\n\nPNC's new terms limit what third-party AI agents can do in customer accounts, and Reuters reports other big US banks have shifted AI agent risk onto customers too. Never give an AI tool your bank password, and check which apps can reach your account.\n\nAI-generated presenter and narration.\n\n#AI #AIAgents #Banking #OnlineSafety #ProtectYourself",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "agent": "acc",
+    "bank": "bad"
+   },
+   "glitch_at": "bank",
+   "scan_at": "agent",
+   "tag": "BANK TERMS"
+  },
+  "teaser": {
+   "value": "2",
+   "label": "RULES ↓ END",
+   "from_line": 1,
+   "from_key": "two",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "section"
+   ],
+   3,
+   4,
+   5,
+   [
+    5,
+    "wells"
+   ],
+   6,
+   7,
+   [
+    7,
+    "two"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "2",
+    "label": "RULES",
+    "key": "two",
+    "label_key": "rules",
+    "sub": "BEFORE YOU CONNECT",
+    "sub_key": "connect"
+   },
+   {
+    "type": "terminal",
+    "line": 2,
+    "cmds": [
+     "> agreement: PNC DIGITAL SERVICES",
+     "> effective: 12/19/2026",
+     "> section: Third-Party AI Agents"
+    ],
+    "keys": [
+     "new",
+     "took",
+     "section"
+    ]
+   },
+   {
+    "type": "check",
+    "line": 3,
+    "label": "AI AGENT PAYMENT",
+    "key": "payments",
+    "fail_text": "NOT PERMITTED",
+    "at": "unless"
+   },
+   {
+    "type": "notice",
+    "line": 4,
+    "outlet": "PNC BANK",
+    "date": "EFFECTIVE 12/19/2026",
+    "title": "Digital Services Agreement",
+    "quote": "PNC is not responsible if a Third-Party AI Agent misunderstands or incorrectly follows your instructions",
+    "highlight": "not responsible",
+    "key": "pnc",
+    "stamp": "NEW TERMS"
+   },
+   {
+    "type": "headlines",
+    "line": 5,
+    "items": [
+     {
+      "outlet": "PITTSBURGH BUSINESS TIMES",
+      "date": "DECEMBER 4, 2026",
+      "headline": "PNC moves to bar third-party AI agents from transacting on customer accounts",
+      "hl": "bar third-party AI agents",
+      "key": "reuters"
+     },
+     {
+      "outlet": "REUTERS",
+      "date": "DECEMBER 7, 2026",
+      "headline": "US banks face pushback on efforts to shift liability for AI agents to consumers",
+      "hl": "shift liability",
+      "key": "wells"
+     }
+    ]
+   },
+   {
+    "type": "quote",
+    "line": 6,
+    "who": "ROHIT CHOPRA, CALIFORNIA (TO REUTERS)",
+    "text": "I am concerned the banks are trying to pass off on consumers a liability that should be the banks' or the AI provider's.",
+    "highlight": "pass off on consumers",
+    "at": "california"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "two",
+    "kicker": "RULE 1",
+    "title": "NO PASSWORDS TO AI TOOLS",
+    "visual": "lock",
+    "key": "one"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "two",
+    "kicker": "RULE 2",
+    "title": "REMOVE APPS YOU DON'T USE",
+    "visual": "shield",
+    "key": "two",
+    "from_right": true
+   },
+   {
+    "type": "ticker",
+    "line": 7,
+    "label": "PNC",
+    "text": "YOUR FINANCIAL INFORMATION BELONGS TO YOU"
+   }
+  ]
+ }
+}

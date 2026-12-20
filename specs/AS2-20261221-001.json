@@ -1,0 +1,203 @@
+{
+ "content_id": "AS2-20261221-001",
+ "design": "B",
+ "line1": "ChatGPT can now see",
+ "line2": "Live video while you talk, OpenAI says",
+ "keywords": [
+  "see",
+  "limit",
+  "openai",
+  "listen",
+  "camera",
+  "step",
+  "screen",
+  "plus",
+  "quip",
+  "fast",
+  "tiny",
+  "check"
+ ],
+ "hud": [
+  [
+   "LAUNCH",
+   "DEC 18, 2026"
+  ],
+  [
+   "MODE",
+   "FULL-DUPLEX"
+  ]
+ ],
+ "source_label": "SOURCES: OPENAI · NEOWIN · ANDROID HEADLINES · DEC 18, 2026",
+ "lines": [
+  "ChatGPT can now see what you see while you talk.",
+  "Stay to the end for the one limit OpenAI admits.",
+  "On December eighteenth, OpenAI launched GPT Live one point two, a voice model that can listen, speak and see at once.",
+  "Point your camera, and it can walk you through a fix, like a dishwasher or changing a tire.",
+  "You can also share your screen during a voice chat.",
+  "OpenAI says it's the default on paid plans, with live video on iOS and Android.",
+  "Free and Go users get a lighter version called Quip, without the video, Android Headlines reports.",
+  "The limit: OpenAI says it can miss fast movements, misread tiny text, or claim you finished a step you skipped. So check its work.",
+  "And remember,"
+ ],
+ "yt_title": "ChatGPT can now see what you see while you talk #Shorts",
+ "fb_title": "ChatGPT's new voice model can see through your camera while you talk",
+ "hashtags": [
+  "#AI",
+  "#ChatGPT",
+  "#OpenAI",
+  "#AINews",
+  "#TechNews"
+ ],
+ "sources": [
+  "OpenAI, Dec 18 2026: https://openai.com/index/introducing-gpt-live-1-2/",
+  "Neowin, Dec 18 2026: https://www.neowin.net/news/openai-ups-chatgpts-voice-model-game-with-gptlive12/",
+  "Android Headlines, Dec 18 2026: https://www.androidheadlines.com/2026/12/openai-gpt-live-1-2-chatgpt-live-video-voice.html"
+ ],
+ "cover_hook": "ChatGPT can see now. One catch.",
+ "yt_description": "OpenAI launched GPT-Live-1.2, a ChatGPT voice model that can listen, speak and see at the same time, with live video and screen sharing on iOS and Android for paid plans. OpenAI also says it can miss fast movements or misread tiny text, so check its work.\n\nPresenter and narration are AI-generated.\n\n#AI #ChatGPT #OpenAI #AINews #TechNews",
+ "fb_caption": "ChatGPT's new voice model can see through your camera while you talk\n\nOpenAI's GPT-Live-1.2 adds live video and screen sharing to ChatGPT voice on paid plans. OpenAI's own warning: it can miss fast movements, misread tiny text, or say you finished a step you skipped.\n\nAI-generated presenter and narration.\n\n#AI #ChatGPT #OpenAI #AINews #TechNews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "see": "acc",
+    "talk": "acc"
+   },
+   "glitch_at": "see",
+   "scan_at": "chatgpt",
+   "tag": "LIVE VIDEO"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "LIMIT ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "voice"
+   ],
+   3,
+   [
+    3,
+    "dishwasher"
+   ],
+   4,
+   5,
+   6,
+   7,
+   [
+    7,
+    "check"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "LIMIT",
+    "key": "one",
+    "label_key": "limit",
+    "sub": "OPENAI ADMITS",
+    "sub_key": "openai"
+   },
+   {
+    "type": "notice",
+    "line": 2,
+    "outlet": "OPENAI",
+    "date": "DECEMBER 18, 2026",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "quote": "A new voice model that can listen, speak, and see—all at the same time",
+    "highlight": "listen, speak, and see",
+    "key": "voice",
+    "stamp": "LAUNCH"
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "icon": "eye",
+    "label": "LIVE VIDEO",
+    "sub": "STEP-BY-STEP HELP",
+    "key": "point",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "ticker",
+    "line": 4,
+    "label": "NEW",
+    "text": "SCREEN SHARING FROM THE + MENU DURING A VOICE CHAT"
+   },
+   {
+    "type": "iconcards",
+    "line": 5,
+    "title": "WHO GETS IT",
+    "tag": "OPENAI",
+    "color": "acc",
+    "items": [
+     {
+      "icon": "user",
+      "text": "PLUS · PRO",
+      "key": "default"
+     },
+     {
+      "icon": "screen",
+      "text": "BUSINESS · ENTERPRISE",
+      "key": "paid"
+     },
+     {
+      "icon": "phone",
+      "text": "LIVE VIDEO: iOS + ANDROID",
+      "key": "live"
+     }
+    ]
+   },
+   {
+    "type": "headlines",
+    "line": 6,
+    "items": [
+     {
+      "outlet": "NEOWIN",
+      "date": "DECEMBER 18, 2026",
+      "headline": "OpenAI ups ChatGPT's voice model game with GPT-Live-1.2",
+      "hl": "voice model",
+      "key": "free"
+     },
+     {
+      "outlet": "ANDROID HEADLINES",
+      "date": "DECEMBER 18, 2026",
+      "headline": "OpenAI Launches GPT-Live-1.2 to Bring Live Video and Screen Sharing to ChatGPT Voice",
+      "hl": "Live Video",
+      "key": "quip"
+     }
+    ]
+   },
+   {
+    "type": "check",
+    "line": 7,
+    "label": "TINY TEXT",
+    "key": "misread",
+    "fail_text": "MAY MISREAD",
+    "at": "openai"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "check",
+    "kicker": "OPENAI'S WARNING",
+    "title": "CHECK ITS WORK",
+    "visual": "shield",
+    "key": "check"
+   }
+  ]
+ }
+}

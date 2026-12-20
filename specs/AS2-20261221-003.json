@@ -1,0 +1,194 @@
+{
+ "content_id": "AS2-20261221-003",
+ "design": "D",
+ "line1": "AI found hundreds of science ideas",
+ "line2": "Now labs can get grants to test them",
+ "keywords": [
+  "ideas",
+  "sharks",
+  "anthropic",
+  "catalog",
+  "thousands",
+  "hundred",
+  "million",
+  "lab",
+  "results",
+  "false",
+  "peer",
+  "smell"
+ ],
+ "source_label": "SOURCES: ANTHROPIC · AIM MEDIA HOUSE · FORKLOG · DEC 17-18, 2026",
+ "lines": [
+  "AI found hundreds of science ideas no one has tested yet.",
+  "Stay to the end for the strangest one, about sharks.",
+  "On December seventeenth, Anthropic published Claude Conjectures, an open catalog of biology ideas found in public genetic data.",
+  "Anthropic says Claude proposed tens of thousands, and several hundred made the list.",
+  "It's offering up to one hundred million dollars in grants to test them.",
+  "Each approved lab gets one hundred twenty thousand dollars in cash, plus Claude credits, and the results belong to the lab.",
+  "Anthropic admits some will prove false, and none of it is peer reviewed yet.",
+  "The shark one: Claude flagged an overlooked group of genes that may be another family of smell receptors.",
+  "And remember,"
+ ],
+ "yt_title": "AI found hundreds of science ideas. Now labs get paid to test them #Shorts",
+ "fb_title": "Anthropic offers up to $100 million to test biology ideas found by Claude",
+ "hashtags": [
+  "#AI",
+  "#Science",
+  "#Biology",
+  "#AINews",
+  "#Claude"
+ ],
+ "sources": [
+  "Anthropic, Dec 17 2026: https://www.anthropic.com/conjectures",
+  "AIM Media House, Dec 18 2026: https://aimmediahouse.com/pharma/anthropic-offers-100-million-to-prove-claude-wrong",
+  "ForkLog, Dec 18 2026: https://forklog.com/hub/en/ai/anthropic-offers-up-to-100-million-to-test-claudes-biology-hypotheses/"
+ ],
+ "cover_hook": "AI's science ideas, now tested",
+ "yt_description": "Anthropic published Claude Conjectures, an open catalog of several hundred biology ideas Claude found in public genetic data, with up to $100 million in grants for labs to test them. Anthropic says some will prove false, and none is peer reviewed yet.\n\nPresenter and narration are AI-generated.\n\n#AI #Science #Biology #AINews #Claude",
+ "fb_caption": "Anthropic offers up to $100 million to test biology ideas found by Claude\n\nClaude proposed tens of thousands of biology ideas from public genetic data; several hundred made Anthropic's open catalog. Labs can apply for grants to test them and keep their results. Anthropic says some will prove false.\n\nAI-generated presenter and narration.\n\n#AI #Science #Biology #AINews #Claude",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "hundreds": "acc",
+    "tested": "acc"
+   },
+   "glitch_at": "tested",
+   "scan_at": "science",
+   "tag": "OPEN CATALOG"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "SHARK IDEA ↓ END",
+   "from_line": 1,
+   "from_key": "strangest",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "claude"
+   ],
+   3,
+   4,
+   5,
+   [
+    5,
+    "results"
+   ],
+   6,
+   7,
+   [
+    7,
+    "claude"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "SHARK IDEA",
+    "key": "strangest",
+    "label_key": "sharks",
+    "sub": "STRANGEST ONE",
+    "sub_key": "about"
+   },
+   {
+    "type": "notice",
+    "line": 2,
+    "outlet": "ANTHROPIC",
+    "date": "DECEMBER 17, 2026",
+    "title": "Introducing Claude Conjectures",
+    "quote": "statements that are supported by strong evidence, but that haven't been confirmed by experiment.",
+    "highlight": "haven't been confirmed",
+    "key": "anthropic",
+    "stamp": "OPEN CATALOG"
+   },
+   {
+    "type": "counter",
+    "line": 4,
+    "at": "one",
+    "to": 100,
+    "prefix": "$",
+    "suffix": " MILLION",
+    "label": "GRANTS, UP TO (ANTHROPIC)",
+    "key": "million"
+   },
+   {
+    "type": "iconcards",
+    "line": 5,
+    "title": "PER APPROVED LAB",
+    "tag": "ANTHROPIC",
+    "color": "acc",
+    "items": [
+     {
+      "icon": "money",
+      "text": "$120,000 CASH",
+      "key": "hundred"
+     },
+     {
+      "icon": "code",
+      "text": "$100,000 CLAUDE CREDITS",
+      "key": "credits"
+     },
+     {
+      "icon": "key",
+      "text": "RESULTS BELONG TO THE LAB",
+      "key": "results"
+     }
+    ]
+   },
+   {
+    "type": "quote",
+    "line": 5,
+    "who": "ANTHROPIC",
+    "text": "Labs design and run their own experiments, and all results belong to them.",
+    "highlight": "all results belong to them",
+    "at": "results"
+   },
+   {
+    "type": "headlines",
+    "line": 6,
+    "items": [
+     {
+      "outlet": "AIM MEDIA HOUSE",
+      "date": "DECEMBER 18, 2026",
+      "headline": "Anthropic Offers $100 Million to Prove Claude Wrong",
+      "hl": "Prove Claude Wrong",
+      "key": "anthropic"
+     },
+     {
+      "outlet": "FORKLOG",
+      "date": "DECEMBER 18, 2026",
+      "headline": "Anthropic offers up to $100 million to test Claude's biology hypotheses",
+      "hl": "biology hypotheses",
+      "key": "peer"
+     }
+    ]
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "ANTHROPIC",
+    "text": "SOME WILL PROVE FALSE · NOT PEER REVIEWED YET"
+   },
+   {
+    "type": "iconpop",
+    "line": 7,
+    "icon": "eye",
+    "label": "SMELL RECEPTORS?",
+    "sub": "SHARKS · AN IDEA, NOT PROOF",
+    "key": "smell",
+    "effect": "pulse",
+    "color": "acc"
+   }
+  ]
+ }
+}

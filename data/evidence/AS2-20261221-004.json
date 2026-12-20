@@ -1,0 +1,21 @@
+{
+  "content_id": "AS2-20261221-004",
+  "topic": "Tomah (Wisconsin) police warn fake-kidnapping callers sometimes use AI-cloned voices after two high school reports",
+  "main_claim": "Tech Times UK (18 Dec) reports Tomah police warned on 16 Dec that fake kidnapping callers sometimes use AI-cloned voices.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "SECONDARY",
+      "label": "Tech Times UK, 18 Dec 2026",
+      "url": "https://www.techtimes.co.uk/tomah-police-warn-ai-voice-kidnapping-scam-1811267",
+      "headline_verbatim": "Tomah Police Warn Fake Kidnapping Callers Sometimes Use AI Cloned Voices After Two High School Reports"
+    }
+  ],
+  "event_date": "2026-12-16",
+  "verification_date": "2026-12-21",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "Only one source opened; police have not said AI was used in either local call. Theme overlaps the family code word clip (EG-002) and held Wyoming item AS2-20261216-004.",
+  "analyst_notes": "Held: single source, near-duplicate theme.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

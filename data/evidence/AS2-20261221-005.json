@@ -1,0 +1,21 @@
+{
+  "content_id": "AS2-20261221-005",
+  "topic": "Stony Brook study: half of 42 AI chat platforms leaked conversation titles to third-party trackers (IEEE S&P 2027)",
+  "main_claim": "Stony Brook University (10 Dec): 21 of 42 AI chat platforms sent conversation titles to trackers; 9 sent verbatim prompts.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Stony Brook University News, 10 Dec 2026",
+      "url": "https://news.stonybrook.edu/computer-science/study-finds-half-of-42-ai-chat-platforms-leak-conversation-titles-to-third-party-trackers/",
+      "headline_verbatim": "Study Finds Half of 42 AI Chat Platforms Leak Conversation Titles to Third-Party Trackers"
+    }
+  ],
+  "event_date": "2026-12-10",
+  "verification_date": "2026-12-21",
+  "fact_check_status": "OUTDATED",
+  "disputed_or_allegation": "Published 10 Dec: 11 days old, outside the 7-day window.",
+  "analyst_notes": "Held: freshness. Good evergreen-style Pillar C candidate ('what your chatbot leaks to trackers') with the date on screen.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

@@ -1,0 +1,62 @@
+{
+  "content_id": "AS2-20261221-002",
+  "topic": "PNC Bank's new digital services agreement (effective 19 Dec 2026): customers may not let third-party AI agents make payments or transfers unless PNC permits; PNC not responsible if an agent misunderstands instructions",
+  "main_claim": "PNC's Digital Services Agreement 'Version Effective 12/19/2026' adds a Third-Party AI Agents section: unless PNC expressly permits otherwise, 'you may not authorize or permit a Third-Party AI Agent to initiate, request, submit, or complete a payment' or transfer.",
+  "supporting_claims": [
+    "'PNC is not responsible if a Third-Party AI Agent misunderstands or incorrectly follows your instructions' (PNC agreement)",
+    "Customers must not share their User ID or password with an agent (PNC agreement); PNC guidance 14 Dec: 'Never share usernames and passwords with anyone, including AI tools.'",
+    "PNC guidance: 'PNC does not currently allow third-party AI tools to take actions inside customer accounts'; review or remove linked apps in the PNC Mobile app under Profile > Security > Apps with Access (PNC page, 14 Dec)",
+    "Pittsburgh Business Times / WPXI (4 Dec): PNC moves to bar third-party AI agents from transacting on customer accounts; takes effect Dec. 19",
+    "Reuters (7 Dec): Citi, Wells Fargo, Bank of America and JPMorgan changed terms to put AI-agent risk on customers; Wells Fargo: 'solely responsible', 'AT YOUR OWN RISK'",
+    "Rohit Chopra, secretary of California's Business and Consumer Services Agency, to Reuters: 'I am concerned the banks are trying to pass off on consumers a liability that should be the banks' or the AI provider's.'"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "PNC Bank, Digital Services Agreement, Version Effective 12/19/2026",
+      "url": "https://www.pnc.com/content/dam/digital-assets/en/documents/digital_services_agreement_UPDATE.pdf",
+      "headline_verbatim": "Digital Services Agreement",
+      "quotes_verbatim": [
+        "you may not authorize or permit a Third-Party AI Agent to initiate, request, submit, or complete a payment",
+        "PNC is not responsible if a Third-Party AI Agent misunderstands or incorrectly follows your instructions"
+      ]
+    },
+    {
+      "role": "PRIMARY (guidance)",
+      "label": "PNC Insights, 14 Dec 2026",
+      "url": "https://www.pnc.com/insights/personal-finance/protect/ai-agents-what-to-know-before-connecting-your-bank-account.html",
+      "headline_verbatim": "AI Agents: What to Know Before Connecting Your Bank Account",
+      "quotes_verbatim": [
+        "Never share usernames and passwords with anyone, including AI tools.",
+        "Your financial information belongs to you."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Pittsburgh Business Times (Patty Tascarella) via WPXI, 4 Dec 2026",
+      "url": "https://www.wpxi.com/news/local/pnc-moves-bar-third-party-ai-agents-transacting-customer-accounts/BHYF3QBF3NE2NI63USTQUO4Y3M/",
+      "headline_verbatim": "PNC moves to bar third-party AI agents from transacting on customer accounts"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Reuters (Stephen Gandel, Nupur Anand) via The Star, 7 Dec 2026",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/07/us-banks-face-pushback-on-efforts-to-shift-liability-for-ai-agents-to-consumers",
+      "headline_verbatim": "US banks face pushback on efforts to shift liability for AI agents to consumers",
+      "quotes_verbatim": [
+        "I am concerned the banks are trying to pass off on consumers a liability that should be the banks' or the AI provider's."
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "AI.info (17 Dec) and explainx (17 Dec) summarising The Verge report on PNC customer notice (The Verge page blocked from cloud)",
+      "url": "https://ai.info/news/banks-ai-agent-losses-customer-liability"
+    }
+  ],
+  "event_date": "2026-12-19",
+  "verification_date": "2026-12-21",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "The Verge (blocked) quotes a PNC notice 'you're responsible for the activity of any agent you authorize'; not used because we could not open it. Reuters does not mention PNC; it is used only for the other banks and the Chopra quote. Reg E applicability to agents is unsettled (Reuters): script makes no legal claim.",
+  "analyst_notes": "Caution slot (Pillar C, protect yourself). Primary (agreement + guidance page) + 2 independent opened 2026-12-21 via reader tool. Event = terms took effect 19 Dec.",
+  "editorial_approval": null,
+  "corrections_history": []
+}
