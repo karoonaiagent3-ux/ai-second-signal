@@ -609,3 +609,5 @@
 {"ts": "2026-12-20T22:57:10+00:00", "event": "fields_updated", "content_id": "AS2-20261221-003", "agent": "11-publishing", "detail": "youtube_status"}
 {"ts": "2026-12-20T22:57:11+00:00", "event": "fields_updated", "content_id": "AS2-20261221-003", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
 {"ts": "2026-12-20T22:57:11+00:00", "event": "youtube_private", "content_id": "AS2-20261221-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/zYzNUFqNgK4"}
+{"ts": "2026-12-20T22:58:10+00:00", "event": "fields_updated", "content_id": "AS2-20261221-004", "agent": "04-factcheck", "detail": "error_message"}
+{"ts": "2026-12-20T22:58:10+00:00", "event": "fields_updated", "content_id": "AS2-20261221-005", "agent": "04-factcheck", "detail": "error_message"}

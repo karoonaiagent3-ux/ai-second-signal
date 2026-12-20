@@ -1933,13 +1933,13 @@
       "facebook_post_id": null,
       "published_urls": [],
       "performance_metrics": {},
-      "error_message": "Held: Held: single source, near-duplicate theme.",
+      "error_message": "Held: single source, near-duplicate theme.",
       "retry_count": 0,
       "evidence_file": "data/evidence/AS2-20261221-004.json",
       "event_date": "2026-12-16",
       "discovered_at": "2026-12-20T22:45:53+00:00",
-      "last_updated": "2026-12-20T22:45:53+00:00",
-      "rev": 2
+      "last_updated": "2026-12-20T22:58:10+00:00",
+      "rev": 3
     },
     {
       "content_id": "AS2-20261221-005",
@@ -1975,13 +1975,13 @@
       "facebook_post_id": null,
       "published_urls": [],
       "performance_metrics": {},
-      "error_message": "Held: Held: freshness. Good evergreen-style Pillar C candidate ('what your chatbot leaks to trackers') with the date on screen.",
+      "error_message": "Held: freshness. Good evergreen-style Pillar C candidate ('what your chatbot leaks to trackers') with the date on screen.",
       "retry_count": 0,
       "evidence_file": "data/evidence/AS2-20261221-005.json",
       "event_date": "2026-12-10",
       "discovered_at": "2026-12-20T22:45:53+00:00",
-      "last_updated": "2026-12-20T22:45:53+00:00",
-      "rev": 2
+      "last_updated": "2026-12-20T22:58:10+00:00",
+      "rev": 3
     }
   ]
 }
