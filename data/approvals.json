@@ -184,5 +184,29 @@
   ],
   "scheduled": false,
   "confirmed": true
+ },
+ {
+  "date": "2026-12-20",
+  "subject": "[AI Second Signal] ขออนุมัติคลิป 2026-12-20",
+  "message_id": "<179775394523.2323.12038785542637422489@ai-second-signal.local>",
+  "sent_at": "2026-12-20T15:05:45+07:00",
+  "clips": [
+   {
+    "n": 1,
+    "content_id": "AS2-20261220-001",
+    "slot": "18:30"
+   },
+   {
+    "n": 2,
+    "content_id": "AS2-20261220-002",
+    "slot": "19:15"
+   },
+   {
+    "n": 3,
+    "content_id": "AS2-20261220-003",
+    "slot": "20:00"
+   }
+  ],
+  "scheduled": false
  }
 ]
