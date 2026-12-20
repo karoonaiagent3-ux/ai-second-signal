@@ -533,3 +533,6 @@
 {"ts": "2026-12-19T22:56:51+00:00", "event": "facebook_published", "content_id": "AS2-20261219-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/1544605105397300"}
 {"ts": "2026-12-19T22:56:51+00:00", "event": "status_published", "content_id": "AS2-20261219-003", "agent": "11-publishing", "detail": null}
 {"ts": "2026-12-20T08:05:45+00:00", "event": "approval_requested", "content_id": "-", "agent": "owner-email", "detail": "3 clips"}
+{"ts": "2026-12-20T08:35:02+00:00", "event": "fields_updated", "content_id": "AS2-20261220-001", "agent": "owner-email", "detail": "approval_status"}
+{"ts": "2026-12-20T08:35:02+00:00", "event": "fields_updated", "content_id": "AS2-20261220-002", "agent": "owner-email", "detail": "approval_status"}
+{"ts": "2026-12-20T08:35:02+00:00", "event": "fields_updated", "content_id": "AS2-20261220-003", "agent": "owner-email", "detail": "approval_status"}
