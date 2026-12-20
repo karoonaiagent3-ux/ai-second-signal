@@ -565,3 +565,13 @@
 {"ts": "2026-12-20T12:02:03+00:00", "event": "fields_updated", "content_id": "AS2-20261220-001", "agent": "11-publishing", "detail": "facebook_status,published_urls,error_message,facebook_post_id"}
 {"ts": "2026-12-20T12:02:03+00:00", "event": "facebook_published", "content_id": "AS2-20261220-001", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/4576478902612298"}
 {"ts": "2026-12-20T12:02:03+00:00", "event": "status_published", "content_id": "AS2-20261220-001", "agent": "11-publishing", "detail": null}
+{"ts": "2026-12-20T13:05:13+00:00", "event": "fields_updated", "content_id": "AS2-20261220-002", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-20T13:05:13+00:00", "event": "youtube_published", "content_id": "AS2-20261220-002", "agent": "11-publishing", "detail": "https://youtube.com/shorts/euH2nPByV7E"}
+{"ts": "2026-12-20T13:05:14+00:00", "event": "fields_updated", "content_id": "AS2-20261220-002", "agent": "11-publishing", "detail": "facebook_status,published_urls,error_message,facebook_post_id"}
+{"ts": "2026-12-20T13:05:14+00:00", "event": "facebook_published", "content_id": "AS2-20261220-002", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/2346163426253297"}
+{"ts": "2026-12-20T13:05:14+00:00", "event": "status_published", "content_id": "AS2-20261220-002", "agent": "11-publishing", "detail": null}
+{"ts": "2026-12-20T13:05:14+00:00", "event": "fields_updated", "content_id": "AS2-20261220-003", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-20T13:05:14+00:00", "event": "youtube_published", "content_id": "AS2-20261220-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/5bDkehERJEE"}
+{"ts": "2026-12-20T13:05:15+00:00", "event": "fields_updated", "content_id": "AS2-20261220-003", "agent": "11-publishing", "detail": "facebook_status,published_urls,error_message,facebook_post_id"}
+{"ts": "2026-12-20T13:05:15+00:00", "event": "facebook_published", "content_id": "AS2-20261220-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/2127039791307486"}
+{"ts": "2026-12-20T13:05:15+00:00", "event": "status_published", "content_id": "AS2-20261220-003", "agent": "11-publishing", "detail": null}
