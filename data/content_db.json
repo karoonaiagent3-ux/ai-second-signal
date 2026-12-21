@@ -2012,7 +2012,7 @@
         "storytelling": 8,
         "actionable": 10
       },
-      "workflow_status": "PRODUCTION",
+      "workflow_status": "QC",
       "research_status": "DONE",
       "fact_check_status": "VERIFIED",
       "script_status": "DONE",
@@ -2020,25 +2020,31 @@
       "presenter_version": null,
       "voice_version": null,
       "asset_license_status": "CLEARED",
-      "render_status": "NOT_STARTED",
+      "render_status": "DONE",
       "editorial_qc_status": "PASSED (every claim matched to evidence; attributed; headlines/quotes verbatim; no URLs in captions)",
-      "technical_qc_status": "NOT_STARTED",
+      "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
       "approval_status": "NOT_STARTED",
-      "youtube_status": "NOT_STARTED",
+      "youtube_status": "PRIVATE",
       "facebook_status": "NOT_STARTED",
       "scheduled_at": null,
-      "youtube_video_id": null,
+      "youtube_video_id": "JLOatHiN-Do",
       "facebook_post_id": null,
-      "published_urls": [],
+      "published_urls": [
+        {
+          "platform": "youtube",
+          "url": "https://youtube.com/shorts/JLOatHiN-Do",
+          "status": "PRIVATE"
+        }
+      ],
       "performance_metrics": {},
       "error_message": null,
       "retry_count": 0,
       "evidence_file": "data/evidence/AS2-20261222-001.json",
       "event_date": "2026-12-18",
       "discovered_at": "2026-12-21T22:44:53+00:00",
-      "last_updated": "2026-12-21T22:44:53+00:00",
-      "rev": 4
+      "last_updated": "2026-12-21T22:55:42+00:00",
+      "rev": 7
     },
     {
       "content_id": "AS2-20261222-002",
@@ -2054,7 +2060,7 @@
         "storytelling": 9,
         "actionable": 3
       },
-      "workflow_status": "PRODUCTION",
+      "workflow_status": "QC",
       "research_status": "DONE",
       "fact_check_status": "VERIFIED",
       "script_status": "DONE",
@@ -2062,25 +2068,31 @@
       "presenter_version": null,
       "voice_version": null,
       "asset_license_status": "CLEARED",
-      "render_status": "NOT_STARTED",
+      "render_status": "DONE",
       "editorial_qc_status": "PASSED (every claim matched to evidence; attributed; headlines/quotes verbatim; no URLs in captions)",
-      "technical_qc_status": "NOT_STARTED",
+      "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
       "approval_status": "NOT_STARTED",
-      "youtube_status": "NOT_STARTED",
+      "youtube_status": "PRIVATE",
       "facebook_status": "NOT_STARTED",
       "scheduled_at": null,
-      "youtube_video_id": null,
+      "youtube_video_id": "VMZtLFzTE-E",
       "facebook_post_id": null,
-      "published_urls": [],
+      "published_urls": [
+        {
+          "platform": "youtube",
+          "url": "https://youtube.com/shorts/VMZtLFzTE-E",
+          "status": "PRIVATE"
+        }
+      ],
       "performance_metrics": {},
       "error_message": null,
       "retry_count": 0,
       "evidence_file": "data/evidence/AS2-20261222-002.json",
       "event_date": "2026-12-17",
       "discovered_at": "2026-12-21T22:44:53+00:00",
-      "last_updated": "2026-12-21T22:44:53+00:00",
-      "rev": 4
+      "last_updated": "2026-12-21T22:55:44+00:00",
+      "rev": 7
     },
     {
       "content_id": "AS2-20261222-003",
@@ -2096,7 +2108,7 @@
         "storytelling": 8,
         "actionable": 8
       },
-      "workflow_status": "PRODUCTION",
+      "workflow_status": "QC",
       "research_status": "DONE",
       "fact_check_status": "VERIFIED",
       "script_status": "DONE",
@@ -2104,25 +2116,31 @@
       "presenter_version": null,
       "voice_version": null,
       "asset_license_status": "CLEARED",
-      "render_status": "NOT_STARTED",
+      "render_status": "DONE",
       "editorial_qc_status": "PASSED (every claim matched to evidence; attributed; headlines/quotes verbatim; no URLs in captions)",
-      "technical_qc_status": "NOT_STARTED",
+      "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
       "approval_status": "NOT_STARTED",
-      "youtube_status": "NOT_STARTED",
+      "youtube_status": "PRIVATE",
       "facebook_status": "NOT_STARTED",
       "scheduled_at": null,
-      "youtube_video_id": null,
+      "youtube_video_id": "QtWvZqn576A",
       "facebook_post_id": null,
-      "published_urls": [],
+      "published_urls": [
+        {
+          "platform": "youtube",
+          "url": "https://youtube.com/shorts/QtWvZqn576A",
+          "status": "PRIVATE"
+        }
+      ],
       "performance_metrics": {},
       "error_message": null,
       "retry_count": 0,
       "evidence_file": "data/evidence/AS2-20261222-003.json",
       "event_date": "2026-12-15",
       "discovered_at": "2026-12-21T22:44:53+00:00",
-      "last_updated": "2026-12-21T22:44:53+00:00",
-      "rev": 4
+      "last_updated": "2026-12-21T22:55:46+00:00",
+      "rev": 7
     },
     {
       "content_id": "AS2-20261222-004",
