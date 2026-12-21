@@ -1875,7 +1875,7 @@
         "storytelling": 9,
         "actionable": 5
       },
-      "workflow_status": "QC",
+      "workflow_status": "PUBLISHED",
       "research_status": "DONE",
       "fact_check_status": "VERIFIED",
       "script_status": "DONE",
@@ -1888,8 +1888,8 @@
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
       "approval_status": "APPROVED email 15:43",
-      "youtube_status": "SCHEDULED",
-      "facebook_status": "SCHEDULED",
+      "youtube_status": "PUBLISHED",
+      "facebook_status": "PUBLISHED",
       "scheduled_at": "2026-12-21T20:00:00+07:00",
       "youtube_video_id": "zYzNUFqNgK4",
       "facebook_post_id": "4006628459479312",
@@ -1897,12 +1897,12 @@
         {
           "platform": "youtube",
           "url": "https://youtube.com/shorts/zYzNUFqNgK4",
-          "status": "SCHEDULED"
+          "status": "PUBLISHED"
         },
         {
           "platform": "facebook",
           "url": "https://www.facebook.com/reel/4006628459479312",
-          "status": "SCHEDULED"
+          "status": "PUBLISHED"
         }
       ],
       "performance_metrics": {},
@@ -1911,8 +1911,8 @@
       "evidence_file": "data/evidence/AS2-20261221-003.json",
       "event_date": "2026-12-17",
       "discovered_at": "2026-12-20T22:45:53+00:00",
-      "last_updated": "2026-12-21T09:01:28+00:00",
-      "rev": 14
+      "last_updated": "2026-12-21T13:46:17+00:00",
+      "rev": 17
     },
     {
       "content_id": "AS2-20261221-004",
