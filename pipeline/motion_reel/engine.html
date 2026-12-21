@@ -241,7 +241,7 @@ SCN.clipping = p => {
 };
 SCN.iconpop = p => {
   const el = add(`<div class="abs" style="inset:0"></div>`);
-  const col = p.color === 'bad' ? SK.bad : p.color === 'good' ? SK.good : p.color || SK.c1;
+  const col = p.color === 'bad' ? SK.bad : p.color === 'good' ? SK.good : p.color === 'acc' ? SK.c1 : p.color || SK.c1;
   const L_ = add(`<div class="abs" style="left:340px;top:470px;width:400px;height:400px;clip-path:inset(0 50% 0 0)">${icon(p.icon, 400, col, 1.8)}</div>`, el);
   const R_ = add(`<div class="abs" style="left:340px;top:470px;width:400px;height:400px;clip-path:inset(0 0 0 50%)">${icon(p.icon, 400, col, 1.8)}</div>`, el);
   const lab = add(`<div class="abs word center" style="top:920px;font-size:${p.label && p.label.length > 16 ? 80 : 100}px;color:${col}">${p.label || ''}</div>`, el);

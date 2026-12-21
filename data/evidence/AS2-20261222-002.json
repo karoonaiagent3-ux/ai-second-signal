@@ -1,0 +1,43 @@
+{
+  "content_id": "AS2-20261222-002",
+  "topic": "Science names AI's impact on mathematics its 2026 Breakthrough of the Year, citing a reported AI proof of the Riemann hypothesis",
+  "main_claim": "On 17 Dec 2026 AAAS/Science named AI's impact on mathematics its 2026 Breakthrough of the Year.",
+  "supporting_claims": [
+    "AAAS: 'AI systems generated hundreds of mathematical manuscripts'; AI 'reportedly solved the 167-year-old Riemann hypothesis'",
+    "AAAS: AI-generated proofs 'have not yet undergone rigorous independent verification'; results accumulate faster than humans can understand them",
+    "Xinhua / Interesting Engineering: Levent Alpöge, mathematician at Anthropic, announced the proof on 20 Nov using the company's AI",
+    "Interesting Engineering: about 17 million lines of Lean code, certified by the Lean checker; no human-readable version yet"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "AAAS/Science news release via EurekAlert, 17 Dec 2026",
+      "url": "https://www.eurekalert.org/news-releases/1155717",
+      "headline_verbatim": "Breakthrough of the Year: AI's transformation of mathematics",
+      "quotes_verbatim": [
+        "AI is fundamentally changing the nature of mathematical research",
+        "have not yet undergone rigorous independent verification",
+        "breakthroughs mean little without humans that can convert the lines of code to knowledge"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Xinhua, 18 Dec 2026",
+      "url": "https://english.news.cn/20261218/13f80b5fb0f14446bbf7dac4b94cf4a5/c.html",
+      "headline_verbatim": "Science magazine names AI's revolution in math 2026 Breakthrough of the Year"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Interesting Engineering (Daniel Kamberski), 20 Dec 2026",
+      "url": "https://interestingengineering.com/ai-robotics/science-breakthrough-ai-mathematics-riemann-hypothesis",
+      "headline_verbatim": "Science names AI's impact on math its 2026 Breakthrough of the Year"
+    }
+  ],
+  "event_date": "2026-12-17",
+  "verification_date": "2026-12-22",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "The proof is called 'reported' in the script: software certified the code, but AAAS says AI proofs lack rigorous independent verification. science.org and Nature pages could not be opened.",
+  "analyst_notes": "Positive slot (Pillar G, real use case). Script and presenter are AI; Anthropic makes the model used in this newsroom, so its claim is attributed and the caveat is the payoff.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

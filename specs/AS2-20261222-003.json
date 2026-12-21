@@ -1,0 +1,187 @@
+{
+ "content_id": "AS2-20261222-003",
+ "design": "C",
+ "line1": "Homework AI and teen test scores",
+ "line2": "A link, not proof, researchers say",
+ "keywords": [
+  "lower",
+  "question",
+  "bmc",
+  "phones",
+  "nine",
+  "companion",
+  "forty",
+  "cause",
+  "struggling",
+  "ask",
+  "work",
+  "answer"
+ ],
+ "terminal": [
+  "> study: BMC MEDICINE, 12/15/2026",
+  "[!] LINK FOUND. CAUSE NOT PROVEN"
+ ],
+ "source_label": "SOURCES: BMC MEDICINE (UCSF) · PSYPOST · IFLSCIENCE · DEC 15-21, 2026",
+ "lines": [
+  "Teens with homework AI apps scored lower on thinking tests.",
+  "Stay to the end for the one question parents should ask.",
+  "The study, published December fifteenth in BMC Medicine, tracked the Android phones of seven hundred eighty American teens.",
+  "Those using educational chatbots scored almost nine points lower overall than teens who didn't.",
+  "General and companion chatbots showed no significant link.",
+  "But only about forty teens used the educational apps, and the data stops in 2024.",
+  "It also can't prove cause. Struggling students may be the ones reaching for help.",
+  "So ask: does this app help you work through the problem, or just hand you the answer?",
+  "Because right now,"
+ ],
+ "yt_title": "Teens with homework AI apps scored lower. What the study really says #Shorts",
+ "fb_title": "Homework AI and teen test scores: what a new study does and doesn't show",
+ "hashtags": [
+  "#AI",
+  "#Parenting",
+  "#Education",
+  "#Teens",
+  "#AINews"
+ ],
+ "sources": [
+  "BMC Medicine (Nagata et al.), Dec 15 2026: https://pmc.ncbi.nlm.nih.gov/articles/PMC13871849",
+  "PsyPost, Dec 15 2026: https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
+  "IFLScience, Dec 21 2026: https://www.iflscience.com/as-feared-study-links-teenagers-use-of-educational-chatbots-to-lower-cognition-85507"
+ ],
+ "cover_hook": "Is homework AI helping your teen?",
+ "yt_description": "A BMC Medicine study of 780 US teens found those with educational AI chatbot apps scored almost nine points lower on a thinking test. It does not prove the apps caused it, and only about 40 teens used them. One question to ask: does the app help you work through the problem, or just hand you the answer?\n\nPresenter and narration are AI-generated.\n\n#AI #Parenting #Education #Teens #AINews",
+ "fb_caption": "Homework AI and teen test scores: what a new study does and doesn't show\n\nA study of 780 US teens found a link between educational chatbot apps and lower thinking scores, but it can't prove cause, and only about 40 teens used those apps. Ask your teen: does it help you work through the problem, or just hand you the answer?\n\nAI-generated presenter and narration.\n\n#AI #Parenting #Education #Teens #AINews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "homework": "acc",
+    "lower": "bad"
+   },
+   "glitch_at": "lower",
+   "scan_at": "teens",
+   "tag": "NEW STUDY"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "ASK ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "tracked"
+   ],
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "struggling"
+   ],
+   7,
+   [
+    7,
+    "just"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "QUESTION",
+    "key": "one",
+    "label_key": "question",
+    "sub": "FOR PARENTS",
+    "sub_key": "parents"
+   },
+   {
+    "type": "terminal",
+    "line": 2,
+    "cmds": [
+     "> journal: BMC MEDICINE",
+     "> published: 12/15/2026",
+     "> teens tracked: 780"
+    ],
+    "keys": [
+     "study",
+     "published",
+     "tracked"
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 3,
+    "to": 9,
+    "prefix": "~",
+    "label": "POINTS LOWER (100.3 VS 109.1)",
+    "key": "nine",
+    "at": "almost"
+   },
+   {
+    "type": "headlines",
+    "line": 4,
+    "items": [
+     {
+      "outlet": "IFLSCIENCE",
+      "date": "DECEMBER 21, 2026",
+      "headline": "As Feared, Study Links Teenagers' Use of “Educational” Chatbots To Lower Cognition",
+      "hl": "Study Links",
+      "key": "general"
+     },
+     {
+      "outlet": "PSYPOST",
+      "date": "DECEMBER 15, 2026",
+      "headline": "Teens using educational AI trail peers by nearly 9 cognitive points, and two specific thinking skills stand out, researchers find",
+      "hl": "nearly 9 cognitive points",
+      "key": "significant"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 5,
+    "icon": "user",
+    "label": "ONLY ~40 TEENS",
+    "sub": "OF 780 USED EDUCATIONAL AI APPS",
+    "key": "forty",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "notice",
+    "line": 6,
+    "outlet": "JASON NAGATA, UCSF",
+    "date": "PSYPOST, DECEMBER 15, 2026",
+    "title": "Lead author's caution",
+    "quote": "does not show that AI makes teenagers less intelligent",
+    "highlight": "does not show",
+    "key": "prove",
+    "stamp": "NOT PROOF"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "kicker": "ASK YOUR TEEN",
+    "title": "DOES IT HELP YOU THINK?",
+    "visual": "shield",
+    "key": "work"
+   },
+   {
+    "type": "ticker",
+    "line": 7,
+    "label": "STUDY AUTHOR",
+    "text": "THE STUDY SHOWS A LINK, NOT A CAUSE"
+   }
+  ]
+ }
+}

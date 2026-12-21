@@ -1,0 +1,52 @@
+{
+  "content_id": "AS2-20261222-001",
+  "topic": "FBI El Paso: AI makes it easier for scammers to sell items that aren't real this holiday season (fake listings, puppy ads, cloned voices)",
+  "main_claim": "KVIA (18 Dec 2026) reported FBI El Paso's warning that AI makes it easier for scammers to get people to buy items that aren't real; pay by credit card, not debit.",
+  "supporting_claims": [
+    "KVIA: fake listings, fake puppy ads, phone calls using AI voice cloning; check sellers with the BBB or FTC; credit card charges are easier to dispute (Jeannette Harper, FBI El Paso)",
+    "FBI Philadelphia (2 Dec): schemes more sophisticated 'with the use of super intelligence'; scammers create communications and websites that look legitimate; type links manually; use a credit card; report at ic3.gov",
+    "WCJB (1 Dec): Jason Carley, FBI Jacksonville: 'if it sounds too good to be true, it probably is'"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "FBI Philadelphia, 2 Dec 2026",
+      "url": "https://www.fbi.gov/contact-us/field-offices/philadelphia/news/fbi-philadelphia-warns-consumers-to-be-alert-for-holiday-scams",
+      "headline_verbatim": "FBI Philadelphia Warns Consumers to be Alert for Holiday Scams",
+      "quotes_verbatim": [
+        "These schemes are becoming increasingly sophisticated with the use of super intelligence"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "KVIA ABC-7 (Nicole Ardila), on-record interview with FBI El Paso, 18 Dec 2026",
+      "url": "https://kvia.com/news/top-stories/2026/12/18/fbi-el-paso-explains-how-ai-is-helping-create-scams-during-holidays/",
+      "headline_verbatim": "FBI El Paso explains how AI is helping create scams during holidays",
+      "quotes_verbatim": [
+        "do not use your debit card to make any purchases this holiday season, use a credit card"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "WCJB (Radaysha Robinson), FBI Jacksonville and US attorney, 1 Dec 2026",
+      "url": "https://www.wcjb.com/2026/12/02/fbi-us-attorney-warn-holiday-shopping-scams/",
+      "headline_verbatim": "FBI, U.S. attorney warn of holiday shopping scams",
+      "quotes_verbatim": [
+        "if it sounds too good to be true, it probably is"
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "96.3 KKOB, 18 Dec 2026 (same facts as KVIA; not counted as independent)",
+      "url": "https://www.newsradiokkob.com/2026/12/18/66774/",
+      "headline_verbatim": "FBI warns AI making it easier for scammers to steal your money this holiday season"
+    }
+  ],
+  "event_date": "2026-12-18",
+  "verification_date": "2026-12-22",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "The FBI Philadelphia page says 'super intelligence', not 'AI'; shown verbatim on screen. That primary page (2 Dec) and WCJB (1 Dec) are older than 7 days: the fresh event is the FBI El Paso warning of 18 Dec, reported by KVIA; no fbi.gov page for it was found.",
+  "analyst_notes": "Caution slot. Different angle from AS2-20261216-002 (fake FBI agents).",
+  "editorial_approval": null,
+  "corrections_history": []
+}

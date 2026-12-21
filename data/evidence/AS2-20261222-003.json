@@ -1,0 +1,45 @@
+{
+  "content_id": "AS2-20261222-003",
+  "topic": "BMC Medicine study: US teens with educational AI chatbot apps scored almost 9 points lower on a cognitive index; cause not proven",
+  "main_claim": "Nagata et al., BMC Medicine, 15 Dec 2026: educational AI chatbot use associated with lower composite cognition (B = -8.83) among 780 US adolescents; direction cannot be determined.",
+  "supporting_claims": [
+    "780 adolescents, ABCD Study, Android phones passively tracked for up to three weeks, 2022-2024",
+    "5.1% (about 40) used educational chatbot apps; composite 100.3 vs 109.1 (PsyPost)",
+    "General-purpose and companion chatbots: no significant association",
+    "Reverse causation possible: struggling students may seek the apps",
+    "Nagata to PsyPost: the study 'does not show that AI makes teenagers less intelligent'; 'We want tools that help students work through a problem, not just hand them the answer.'"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "BMC Medicine 24:736 (open access, PMC), 15 Dec 2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13871849",
+      "headline_verbatim": "Artificial intelligence chatbot use and cognitive outcomes among adolescents: findings from the Adolescent Brain Cognitive Development Study",
+      "quotes_verbatim": [
+        "Educational AI chatbot use was associated with lower performance across several cognitive measures."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "PsyPost (Eric W. Dolan, interviewed the lead author), 15 Dec 2026",
+      "url": "https://www.psypost.org/teens-using-homework-ai-trail-peers-by-nearly-9-cognitive-points-and-two-specific-thinking-skills-stand-out-researchers-find/",
+      "headline_verbatim": "Teens using educational AI trail peers by nearly 9 cognitive points, and two specific thinking skills stand out, researchers find",
+      "quotes_verbatim": [
+        "does not show that AI makes teenagers less intelligent"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "IFLScience (Stephen Luntz), 21 Dec 2026",
+      "url": "https://www.iflscience.com/as-feared-study-links-teenagers-use-of-educational-chatbots-to-lower-cognition-85507",
+      "headline_verbatim": "As Feared, Study Links Teenagers' Use of “Educational” Chatbots To Lower Cognition"
+    }
+  ],
+  "event_date": "2026-12-15",
+  "verification_date": "2026-12-22",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Correlation only; about 40 users in the key group; Android only; data 2022-2024. All stated or implied in the script.",
+  "analyst_notes": "Caution slot. Exactly 7 days old on 22 Dec: inside the window.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

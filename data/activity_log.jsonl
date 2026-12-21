@@ -655,3 +655,24 @@
 {"ts": "2026-12-21T13:46:17+00:00", "event": "facebook_published", "content_id": "AS2-20261221-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/4006628459479312"}
 {"ts": "2026-12-21T13:46:17+00:00", "event": "status_published", "content_id": "AS2-20261221-003", "agent": "11-publishing", "detail": null}
 {"ts": "2026-12-21T15:15:13+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 2 video artifacts, 170 MB"}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "news_discovered", "content_id": "AS2-20261222-001", "agent": "scout", "detail": "FBI El Paso: AI makes it easier for scammers to sell items that aren't real this holiday season (fake listings, puppy ads, cloned voices)"}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_researching", "content_id": "AS2-20261222-001", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_verified", "content_id": "AS2-20261222-001", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_scripting", "content_id": "AS2-20261222-001", "agent": "05-scriptwriter", "detail": null}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_production", "content_id": "AS2-20261222-001", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "news_discovered", "content_id": "AS2-20261222-002", "agent": "scout", "detail": "Science names AI's impact on mathematics its 2026 Breakthrough of the Year, citing a reported AI proof of the Riemann hypothesis"}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_researching", "content_id": "AS2-20261222-002", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_verified", "content_id": "AS2-20261222-002", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_scripting", "content_id": "AS2-20261222-002", "agent": "05-scriptwriter", "detail": null}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_production", "content_id": "AS2-20261222-002", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "news_discovered", "content_id": "AS2-20261222-003", "agent": "scout", "detail": "BMC Medicine study: US teens with educational AI chatbot apps scored almost 9 points lower on a cognitive index; cause not proven"}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_researching", "content_id": "AS2-20261222-003", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_verified", "content_id": "AS2-20261222-003", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_scripting", "content_id": "AS2-20261222-003", "agent": "05-scriptwriter", "detail": null}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_production", "content_id": "AS2-20261222-003", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "news_discovered", "content_id": "AS2-20261222-004", "agent": "scout", "detail": "Delhi Police arrest three over 11 digital loans taken with AI-manipulated selfie videos and forged Aadhaar cards"}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_researching", "content_id": "AS2-20261222-004", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_on_hold", "content_id": "AS2-20261222-004", "agent": "04-fact-check", "detail": "Held: No primary police document could be opened; allegations, not convictions."}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "news_discovered", "content_id": "AS2-20261222-005", "agent": "scout", "detail": "WhatsApp rolls out Scam Alert, an optional on-device warning for suspicious messages from unknown senders"}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_researching", "content_id": "AS2-20261222-005", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-21T22:44:53+00:00", "event": "status_on_hold", "content_id": "AS2-20261222-005", "agent": "04-fact-check", "detail": "Held: Launched 8 Dec: 14 days old, outside the 7-day window. Meta's own post was not opened."}

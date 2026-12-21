@@ -1,0 +1,200 @@
+{
+ "content_id": "AS2-20261222-001",
+ "design": "A",
+ "line1": "That holiday deal may be fake",
+ "line2": "FBI: AI makes fake items look real",
+ "keywords": [
+  "fake",
+  "card",
+  "fbi",
+  "ai",
+  "real",
+  "puppy",
+  "cloned",
+  "legitimate",
+  "voices",
+  "look",
+  "address",
+  "credit",
+  "debit"
+ ],
+ "source_label": "SOURCES: FBI PHILADELPHIA · KVIA · WCJB · DEC 2026",
+ "lines": [
+  "That holiday deal may be for something that doesn't exist.",
+  "Stay to the end for the FBI's one card rule.",
+  "On December eighteenth, KVIA reported a warning from FBI El Paso: AI makes it easier to sell items that aren't real.",
+  "The report flags fake listings, fake puppy ads, and phone calls with cloned voices.",
+  "FBI Philadelphia says scammers can also create messages and websites that look legitimate.",
+  "And an FBI agent in Florida says if it sounds too good to be true, it probably is.",
+  "So look up any new shop with the Better Business Bureau or the FTC, and type the web address yourself.",
+  "The card rule: use a credit card, not debit. It's easier to dispute a charge.",
+  "Because next time,"
+ ],
+ "yt_title": "That holiday deal may not exist: the FBI's one card rule #Shorts",
+ "fb_title": "FBI El Paso: AI is making fake holiday deals look real",
+ "hashtags": [
+  "#AI",
+  "#HolidayShopping",
+  "#ScamAlert",
+  "#OnlineSafety",
+  "#ProtectYourself"
+ ],
+ "sources": [
+  "FBI Philadelphia, Dec 2 2026: https://www.fbi.gov/contact-us/field-offices/philadelphia/news/fbi-philadelphia-warns-consumers-to-be-alert-for-holiday-scams",
+  "KVIA ABC-7 (FBI El Paso interview), Dec 18 2026: https://kvia.com/news/top-stories/2026/12/18/fbi-el-paso-explains-how-ai-is-helping-create-scams-during-holidays/",
+  "WCJB (FBI Jacksonville, US attorney), Dec 1 2026: https://www.wcjb.com/2026/12/02/fbi-us-attorney-warn-holiday-shopping-scams/",
+  "96.3 KKOB, Dec 18 2026: https://www.newsradiokkob.com/2026/12/18/66774/"
+ ],
+ "cover_hook": "Is that holiday deal even real?",
+ "yt_description": "FBI El Paso says AI is making it easier for scammers to sell items that aren't real, from fake listings to fake puppy ads. Before you buy from a new shop, look it up, type the web address yourself, and pay with a credit card instead of debit.\n\nPresenter and narration are AI-generated.\n\n#AI #HolidayShopping #ScamAlert #OnlineSafety #ProtectYourself",
+ "fb_caption": "FBI El Paso: AI is making fake holiday deals look real\n\nFake listings, fake puppy ads, cloned voices: FBI El Paso says AI is helping holiday scammers. Look up any new shop with the BBB or the FTC, type the web address yourself, and use a credit card, not debit.\n\nAI-generated presenter and narration.\n\n#AI #HolidayShopping #ScamAlert #OnlineSafety #ProtectYourself",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "deal": "acc",
+    "exist": "bad"
+   },
+   "glitch_at": "exist",
+   "scan_at": "deal",
+   "tag": "FAKE DEAL"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "RULE ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "ai"
+   ],
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "type"
+   ],
+   7,
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "CARD RULE",
+    "key": "one",
+    "label_key": "card",
+    "sub": "FROM THE FBI",
+    "sub_key": "rule"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "KVIA ABC-7",
+      "date": "DECEMBER 18, 2026",
+      "headline": "FBI El Paso explains how AI is helping create scams during holidays",
+      "hl": "AI is helping create scams",
+      "key": "kvia"
+     },
+     {
+      "outlet": "96.3 KKOB",
+      "date": "DECEMBER 18, 2026",
+      "headline": "FBI warns AI making it easier for scammers to steal your money this holiday season",
+      "hl": "easier for scammers",
+      "key": "easier"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "title": "WATCH FOR",
+    "tag": "FBI EL PASO VIA KVIA",
+    "color": "bad",
+    "items": [
+     {
+      "icon": "app",
+      "text": "FAKE LISTINGS",
+      "key": "listings"
+     },
+     {
+      "icon": "heart",
+      "text": "FAKE PUPPY ADS",
+      "key": "puppy"
+     },
+     {
+      "icon": "phone",
+      "text": "CLONED VOICES",
+      "key": "phone"
+     }
+    ]
+   },
+   {
+    "type": "notice",
+    "line": 4,
+    "outlet": "FBI PHILADELPHIA",
+    "date": "DECEMBER 2, 2026",
+    "title": "FBI Philadelphia Warns Consumers to be Alert for Holiday Scams",
+    "quote": "These schemes are becoming increasingly sophisticated with the use of super intelligence",
+    "highlight": "increasingly sophisticated",
+    "key": "philadelphia",
+    "stamp": "WARNING"
+   },
+   {
+    "type": "quote",
+    "line": 5,
+    "who": "JASON CARLEY, FBI JACKSONVILLE (WCJB)",
+    "text": "if it sounds too good to be true, it probably is",
+    "highlight": "too good to be true",
+    "at": "agent"
+   },
+   {
+    "type": "check",
+    "line": 6,
+    "until": "type",
+    "label": "NEW SHOP",
+    "key": "shop",
+    "fail_text": "LOOK IT UP FIRST",
+    "at": "look"
+   },
+   {
+    "type": "iconpop",
+    "line": 6,
+    "at": "type",
+    "icon": "link",
+    "label": "TYPE THE ADDRESS",
+    "sub": "DON'T TAP THE LINK",
+    "key": "address",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "FBI",
+    "text": "REPORT HOLIDAY SCAMS AT IC3.GOV"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "kicker": "THE CARD RULE",
+    "title": "CREDIT, NOT DEBIT",
+    "visual": "bank",
+    "key": "credit"
+   }
+  ]
+ }
+}

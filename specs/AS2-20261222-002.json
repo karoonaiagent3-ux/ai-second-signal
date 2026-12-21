@@ -1,0 +1,211 @@
+{
+ "content_id": "AS2-20261222-002",
+ "design": "B",
+ "line1": "AI doing math: breakthrough of 2026",
+ "line2": "Science magazine's top pick, with a catch",
+ "keywords": [
+  "breakthrough",
+  "math",
+  "catch",
+  "science",
+  "hundreds",
+  "riemann",
+  "prime",
+  "anthropic",
+  "proof",
+  "code",
+  "version",
+  "verification"
+ ],
+ "hud": [
+  [
+   "AWARD",
+   "DEC 17, 2026"
+  ],
+  [
+   "FIELD",
+   "MATHEMATICS"
+  ]
+ ],
+ "source_label": "SOURCES: AAAS/SCIENCE · XINHUA · INTERESTING ENGINEERING · DEC 17-20, 2026",
+ "lines": [
+  "Science magazine's breakthrough of the year? AI doing math.",
+  "Stay to the end for the one catch.",
+  "On December seventeenth, the journal picked AI's impact on mathematics as its top breakthrough of 2026.",
+  "Its publisher says AI systems generated hundreds of math manuscripts.",
+  "The big one: a reported proof of the Riemann hypothesis, a prime number puzzle open for one hundred sixty-seven years.",
+  "A mathematician at Anthropic announced it in November, using the company's AI.",
+  "It runs about seventeen million lines of code. Software checked it, but there's no human-readable version yet, Interesting Engineering reports.",
+  "The catch: the publisher says AI proofs still lack rigorous independent verification, and arrive faster than people can understand them.",
+  "And remember,"
+ ],
+ "yt_title": "Science's 2026 Breakthrough of the Year is AI doing math. One catch #Shorts",
+ "fb_title": "Science names AI's impact on math its 2026 Breakthrough of the Year",
+ "hashtags": [
+  "#AI",
+  "#Math",
+  "#Science",
+  "#AINews",
+  "#Breakthrough"
+ ],
+ "sources": [
+  "AAAS/Science via EurekAlert, Dec 17 2026: https://www.eurekalert.org/news-releases/1155717",
+  "Xinhua, Dec 18 2026: https://english.news.cn/20261218/13f80b5fb0f14446bbf7dac4b94cf4a5/c.html",
+  "Interesting Engineering, Dec 20 2026: https://interestingengineering.com/ai-robotics/science-breakthrough-ai-mathematics-riemann-hypothesis"
+ ],
+ "cover_hook": "AI cracked math? Here's the catch",
+ "yt_description": "Science named AI's impact on mathematics its 2026 Breakthrough of the Year, including a reported AI-assisted proof of the 167-year-old Riemann hypothesis. The catch: its publisher says AI-generated proofs still lack rigorous independent verification.\n\nPresenter and narration are AI-generated.\n\n#AI #Math #Science #AINews #Breakthrough",
+ "fb_caption": "Science names AI's impact on math its 2026 Breakthrough of the Year\n\nAI systems generated hundreds of math manuscripts this year, including a reported proof of the 167-year-old Riemann hypothesis. The catch: the journal's publisher says these proofs still need rigorous independent verification.\n\nAI-generated presenter and narration.\n\n#AI #Math #Science #AINews #Breakthrough",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "breakthrough": "acc",
+    "math": "acc"
+   },
+   "glitch_at": "math",
+   "scan_at": "breakthrough",
+   "tag": "TOP PICK 2026"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "CATCH ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   [
+    4,
+    "prime"
+   ],
+   5,
+   6,
+   [
+    6,
+    "software"
+   ],
+   7,
+   [
+    7,
+    "arrive"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "CATCH",
+    "key": "one",
+    "label_key": "catch",
+    "sub": "BEFORE YOU CELEBRATE",
+    "sub_key": "catch"
+   },
+   {
+    "type": "notice",
+    "line": 2,
+    "outlet": "AAAS / SCIENCE",
+    "date": "DECEMBER 17, 2026",
+    "title": "Breakthrough of the Year: AI's transformation of mathematics",
+    "quote": "AI is fundamentally changing the nature of mathematical research",
+    "highlight": "fundamentally changing",
+    "key": "journal",
+    "stamp": "2026 PICK"
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "icon": "code",
+    "label": "HUNDREDS OF PAPERS",
+    "sub": "AI-GENERATED MATH MANUSCRIPTS",
+    "key": "hundreds",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "counter",
+    "line": 4,
+    "at": "prime",
+    "to": 167,
+    "label": "YEARS OPEN: RIEMANN HYPOTHESIS",
+    "key": "hundred"
+   },
+   {
+    "type": "headlines",
+    "line": 5,
+    "items": [
+     {
+      "outlet": "XINHUA",
+      "date": "DECEMBER 18, 2026",
+      "headline": "Science magazine names AI's revolution in math 2026 Breakthrough of the Year",
+      "hl": "AI's revolution in math",
+      "key": "mathematician"
+     },
+     {
+      "outlet": "INTERESTING ENGINEERING",
+      "date": "DECEMBER 20, 2026",
+      "headline": "Science names AI's impact on math its 2026 Breakthrough of the Year",
+      "hl": "Breakthrough of the Year",
+      "key": "november"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 6,
+    "title": "THE PROOF",
+    "tag": "INTERESTING ENGINEERING",
+    "color": "good",
+    "items": [
+     {
+      "icon": "code",
+      "text": "~17 MILLION LINES",
+      "key": "seventeen"
+     },
+     {
+      "icon": "shield",
+      "text": "SOFTWARE-CHECKED",
+      "key": "software"
+     },
+     {
+      "icon": "user",
+      "text": "NO HUMAN-READABLE VERSION",
+      "key": "version"
+     }
+    ]
+   },
+   {
+    "type": "check",
+    "line": 7,
+    "until": "arrive",
+    "label": "INDEPENDENT CHECK",
+    "key": "independent",
+    "fail_text": "NOT YET",
+    "at": "publisher"
+   },
+   {
+    "type": "quote",
+    "line": 7,
+    "at": "arrive",
+    "who": "HOLDEN THORP, EDITOR-IN-CHIEF, SCIENCE",
+    "text": "breakthroughs mean little without humans that can convert the lines of code to knowledge",
+    "highlight": "mean little without humans"
+   },
+   {
+    "type": "ticker",
+    "line": 7,
+    "label": "THE CATCH",
+    "text": "AI PROOFS NEED INDEPENDENT VERIFICATION"
+   }
+  ]
+ }
+}
