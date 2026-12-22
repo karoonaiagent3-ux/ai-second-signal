@@ -732,3 +732,27 @@
 {"ts": "2026-12-22T13:36:51+00:00", "event": "facebook_published", "content_id": "AS2-20261222-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/1752397133256489"}
 {"ts": "2026-12-22T13:36:51+00:00", "event": "status_published", "content_id": "AS2-20261222-003", "agent": "11-publishing", "detail": null}
 {"ts": "2026-12-22T15:15:18+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 2 video artifacts, 172 MB"}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261223-001", "agent": "scout", "detail": "Meta's Muse AI agent will share a summary of users' interests with Instagram and Facebook, on by default for new users; ads can use it from March 31, 2027 at the earliest"}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261223-001", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_verified", "content_id": "AS2-20261223-001", "agent": "03-fact-check", "detail": null}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_scripting", "content_id": "AS2-20261223-001", "agent": "05-script", "detail": null}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_production", "content_id": "AS2-20261223-001", "agent": "06-editorial", "detail": null}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261223-002", "agent": "scout", "detail": "Lovable adds native iPhone and Android app building from a chat prompt; store accounts and Apple/Google approval still apply"}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261223-002", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_verified", "content_id": "AS2-20261223-002", "agent": "03-fact-check", "detail": null}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_scripting", "content_id": "AS2-20261223-002", "agent": "05-script", "detail": null}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_production", "content_id": "AS2-20261223-002", "agent": "06-editorial", "detail": null}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261223-003", "agent": "scout", "detail": "OpenAI says GPT-Ada helped small teams build two 3D games in two weeks; CRITTERZ demo is downloadable, the model is invitation-only"}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261223-003", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_verified", "content_id": "AS2-20261223-003", "agent": "03-fact-check", "detail": null}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_scripting", "content_id": "AS2-20261223-003", "agent": "05-script", "detail": null}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_production", "content_id": "AS2-20261223-003", "agent": "06-editorial", "detail": null}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261223-004", "agent": "scout", "detail": "Calgary police: scammers use AI-made voices of officers, including Chief Katie McLellan, to push victims into sending money"}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261223-004", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_on_hold", "content_id": "AS2-20261223-004", "agent": "03-fact-check", "detail": "Held: No primary police release could be opened; CTV body did not load."}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261223-005", "agent": "scout", "detail": "Copenhagen study: AI model reads ER face photos to flag patients at risk of early death"}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261223-005", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_on_hold", "content_id": "AS2-20261223-005", "agent": "03-fact-check", "detail": "Held: December post appears to be a republication of a November release."}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261223-006", "agent": "scout", "detail": "Nigerian high school team AgroLens wins JA Africa Company of the Year with a free AI crop-disease app"}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261223-006", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-22T22:46:02+00:00", "event": "status_on_hold", "content_id": "AS2-20261223-006", "agent": "03-fact-check", "detail": "Held: Event ended 4 Dec, outside the 7-day window."}

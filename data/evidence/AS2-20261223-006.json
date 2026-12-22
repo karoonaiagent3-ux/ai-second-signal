@@ -1,0 +1,35 @@
+{
+  "content_id": "AS2-20261223-006",
+  "topic": "Nigerian high school team AgroLens wins JA Africa Company of the Year with a free AI crop-disease app",
+  "main_claim": "AgroLens Technologies (Sunflower Schools, Kano) won the 16th JA Africa Company of the Year; the competition ended in Cape Town on 4 Dec 2026.",
+  "supporting_claims": [
+    "$3,000 grand prize; app supports English, Hausa, Yoruba, Igbo and Nigerian Pidgin"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "JA Worldwide, 4 Dec 2026",
+      "url": "https://www.jaworldwide.org/news/ja-africa-coy-2026",
+      "headline_verbatim": "Student Entrepreneurs Bring Innovations to Cape Town for JA Africa's 16th Company of the Year Competition"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Techeconomy, 7 Dec 2026",
+      "url": "https://techeconomy.ng/nigerian-students-win-ja-africa-company-of-the-year-2026",
+      "headline_verbatim": "Nigerian Student Startup Wins JA Africa's 2026 Company of the Year with Multilingual AI Farming Tool"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Galaxy TV, 7 Dec 2026",
+      "url": "https://www.galaxytvonline.com/news/education/nigerian-students-win-african-startup-competition",
+      "headline_verbatim": "Nigerian students win African startup competition"
+    }
+  ],
+  "event_date": "2026-12-04",
+  "verification_date": "2026-12-23",
+  "fact_check_status": "OUTDATED",
+  "disputed_or_allegation": "Facts are sourced, but the event is 19 days old.",
+  "analyst_notes": "Held: outside the 7-day window. iAfrica ran it on 18 Dec, two weeks after the event.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

@@ -1,0 +1,21 @@
+{
+  "content_id": "AS2-20261223-005",
+  "topic": "Copenhagen study: AI model reads ER face photos to flag patients at risk of early death",
+  "main_claim": "Nature Communications study trained on 27,660 emergency department photos.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "INDEPENDENT 1",
+      "label": "ScienceDaily (University of Copenhagen release), 19 Dec 2026",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
+      "headline_verbatim": "AI can predict your risk of death from just one photo of your face"
+    }
+  ],
+  "event_date": "2026-11",
+  "verification_date": "2026-12-23",
+  "fact_check_status": "OUTDATED",
+  "disputed_or_allegation": "Search results show a Medical Xpress article on the same study filed under November 2026, so the December ScienceDaily post appears to be a republication.",
+  "analyst_notes": "Held: older than the 7-day window. Exact original date not confirmed; the Nature page could not be opened.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

@@ -1,0 +1,202 @@
+{
+ "content_id": "AS2-20261223-002",
+ "design": "A",
+ "line1": "Describe an app. AI builds it.",
+ "line2": "For iPhone and Android, with one limit",
+ "keywords": [
+  "app",
+  "lovable",
+  "iphone",
+  "android",
+  "database",
+  "phone",
+  "free",
+  "apple",
+  "google",
+  "approval",
+  "four",
+  "promise"
+ ],
+ "source_label": "SOURCES: LOVABLE · TECHCRUNCH · TECHBOOKY · DEC 17-18, 2026",
+ "lines": [
+  "You can now build a phone app just by describing it.",
+  "Stay to the end for the one thing AI can't promise.",
+  "On December seventeenth, Lovable added native iPhone and Android apps to its AI app builder.",
+  "You type what you want, and it builds the screens, the user accounts, and the database.",
+  "Then you test it on your own phone.",
+  "The first app prompt is free, up to twenty credits, until December thirty-first.",
+  "Publishing costs extra. Apple charges ninety-nine dollars a year. Google charges twenty-five dollars once.",
+  "What AI can't promise is approval. Lovable says Apple sent back about one in four submissions in 2025.",
+  "And remember,"
+ ],
+ "yt_title": "Build a phone app just by describing it. The one catch #Shorts",
+ "fb_title": "Lovable's AI now builds iPhone and Android apps from a description",
+ "hashtags": [
+  "#AI",
+  "#AppDevelopment",
+  "#NoCode",
+  "#AITools",
+  "#TechNews"
+ ],
+ "sources": [
+  "Lovable, Dec 17 2026: https://lovable.dev/blog/native-mobile-apps-in-lovable",
+  "Lovable docs: https://docs.lovable.dev/features/mobile-apps",
+  "TechCrunch, Dec 17 2026: https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+  "TechBooky, Dec 18 2026: https://www.techbooky.com/lovable-now-builds-native-iphone-and-android-apps-from-prompts/"
+ ],
+ "cover_hook": "Can AI build your phone app?",
+ "yt_description": "Lovable's AI app builder can now make native iPhone and Android apps from a plain description. Publishing still needs an Apple account ($99 a year) or a Google Play account ($25 once), and the stores can say no. Other tools, such as Replit, offer similar app building. Not sponsored.\n\nPresenter and narration are AI-generated.\n\n#AI #AppDevelopment #NoCode #AITools #TechNews",
+ "fb_caption": "Lovable's AI now builds iPhone and Android apps from a description\n\nDescribe an app in plain words and Lovable's AI builds it for iPhone and Android. You still pay the store fees (Apple $99 a year, Google $25 once), and approval isn't guaranteed. Not sponsored. What app would you build?\n\nAI-generated presenter and narration.\n\n#AI #AppDevelopment #NoCode #AITools #TechNews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "app": "acc",
+    "describing": "acc"
+   },
+   "glitch_at": "phone",
+   "scan_at": "build",
+   "tag": "NEW TOOL"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "LIMIT ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "google"
+   ],
+   7,
+   [
+    7,
+    "lovable"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "LIMIT",
+    "key": "one",
+    "label_key": "thing",
+    "sub": "AI CAN'T PROMISE THIS",
+    "sub_key": "one"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "TECHCRUNCH",
+      "date": "DECEMBER 17, 2026",
+      "headline": "Lovable now lets you vibe-code native iOS and Android apps",
+      "hl": "native iOS and Android apps",
+      "key": "lovable"
+     },
+     {
+      "outlet": "TECHBOOKY",
+      "date": "DECEMBER 18, 2026",
+      "headline": "Lovable Now Builds Native iPhone and Android Apps From Prompts",
+      "hl": "From Prompts",
+      "key": "android"
+     }
+    ]
+   },
+   {
+    "type": "terminal",
+    "line": 3,
+    "cmds": [
+     "> describe your app",
+     "> screens: built",
+     "> accounts: built",
+     "> database: built"
+    ],
+    "keys": [
+     "type",
+     "builds",
+     "screens",
+     "accounts"
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 4,
+    "icon": "phone",
+    "label": "TEST IT YOURSELF",
+    "sub": "ON YOUR OWN PHONE",
+    "key": "own",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "counter",
+    "line": 5,
+    "to": 20,
+    "label": "FREE CREDITS, FIRST APP PROMPT",
+    "key": "twenty",
+    "at": "first"
+   },
+   {
+    "type": "ticker",
+    "line": 5,
+    "label": "OFFER",
+    "text": "UNTIL DECEMBER 31, 2026"
+   },
+   {
+    "type": "iconcards",
+    "line": 6,
+    "title": "STORE FEES",
+    "tag": "FEE",
+    "color": "good",
+    "items": [
+     {
+      "icon": "phone",
+      "text": "APPLE: $99 A YEAR",
+      "key": "apple"
+     },
+     {
+      "icon": "app",
+      "text": "GOOGLE: $25 ONCE",
+      "key": "google"
+     }
+    ]
+   },
+   {
+    "type": "check",
+    "line": 7,
+    "until": "lovable",
+    "label": "STORE APPROVAL",
+    "at": "what",
+    "key": "approval",
+    "fail_text": "NOT GUARANTEED"
+   },
+   {
+    "type": "notice",
+    "line": 7,
+    "at": "lovable",
+    "outlet": "LOVABLE BLOG",
+    "date": "DECEMBER 17, 2026",
+    "title": "Create native mobile apps with Lovable",
+    "quote": "In 2025, Apple reviewed 9.1 million app submissions and sent about 1 in 4 back",
+    "highlight": "about 1 in 4 back",
+    "key": "four",
+    "stamp": "1 IN 4"
+   }
+  ]
+ }
+}

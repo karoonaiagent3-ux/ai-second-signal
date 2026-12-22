@@ -1,0 +1,208 @@
+{
+ "content_id": "AS2-20261223-003",
+ "design": "B",
+ "line1": "AI helped build 2 games in 2 weeks",
+ "line2": "OpenAI's GPT-Ada, and what you can try",
+ "keywords": [
+  "games",
+  "weeks",
+  "openai",
+  "gpt-ada",
+  "critterz",
+  "stapler",
+  "duck",
+  "hours",
+  "people",
+  "developers",
+  "demo",
+  "selected"
+ ],
+ "hud": [
+  [
+   "MODEL",
+   "GPT-ADA"
+  ],
+  [
+   "ACCESS",
+   "INVITE ONLY"
+  ]
+ ],
+ "source_label": "SOURCES: OPENAI · VENTUREBEAT · WCCFTECH · DEC 21, 2026",
+ "lines": [
+  "An AI just helped build two video games in two weeks.",
+  "Stay to the end for the one you can try.",
+  "On December twenty-first, OpenAI showed games made by small teams using its new model, GPT-Ada.",
+  "In one, you start as a stapler, and grow until a house fits in your jaws.",
+  "OpenAI says a breakable wooden duck took four hours. An artist might need a week.",
+  "People still gave the references and refined the results.",
+  "And not everyone is cheering. In a GDC survey, fifty-five percent of developers said generative AI hurts the industry.",
+  "The one you can try is Critterz, a test version for Mac and Windows. GPT-Ada itself is invitation only.",
+  "And remember,"
+ ],
+ "yt_title": "AI helped build two video games in two weeks. One you can try #Shorts",
+ "fb_title": "OpenAI says GPT-Ada helped build two video games in two weeks",
+ "hashtags": [
+  "#AI",
+  "#Gaming",
+  "#GameDev",
+  "#OpenAI",
+  "#AINews"
+ ],
+ "sources": [
+  "OpenAI, Dec 21 2026: https://openai.com/index/next-generation-game-development/",
+  "VentureBeat, Dec 21 2026: https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+  "Wccftech, Dec 21 2026: https://wccftech.com/epic-games-coo-says-game-development-will-never-be-the-same-as-openai-gpt-ada-builds-a-3d-platformer-in-2-weeks/",
+  "theGeek.games, Dec 22 2026: https://thegeek.games/2026/12/22/openai-gpt-ada-will-game-development-never-be-the-same-again/"
+ ],
+ "cover_hook": "Two games, two weeks, one AI?",
+ "yt_description": "OpenAI says small teams used its GPT-Ada model to build two 3D games in two weeks. People still supplied the references and refined the results. The Critterz test version is out for Mac and Windows, but the model itself is invitation only. In a GDC survey, 55% of developers said generative AI hurts the industry.\n\nPresenter and narration are AI-generated.\n\n#AI #Gaming #GameDev #OpenAI #AINews",
+ "fb_caption": "OpenAI says GPT-Ada helped build two video games in two weeks\n\nOpenAI says small teams used its GPT-Ada model to build two 3D games in two weeks. Critterz has a test version for Mac and Windows; the model itself is invitation only. Would you play a game built this way?\n\nAI-generated presenter and narration.\n\n#AI #Gaming #GameDev #OpenAI #AINews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "games": "acc",
+    "weeks": "acc"
+   },
+   "glitch_at": "video",
+   "scan_at": "helped",
+   "tag": "2 WEEKS"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "TRY ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "in"
+   ],
+   7,
+   [
+    7,
+    "gpt-ada"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "YOU CAN TRY",
+    "key": "one",
+    "label_key": "one",
+    "sub": "OUT OF TWO GAMES",
+    "sub_key": "one"
+   },
+   {
+    "type": "notice",
+    "line": 2,
+    "outlet": "OPENAI",
+    "date": "DECEMBER 21, 2026",
+    "title": "The next generation of game development",
+    "quote": "Here's what we learned while building two games in two weeks.",
+    "highlight": "two games in two weeks",
+    "key": "games",
+    "stamp": "GPT-ADA"
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "icon": "app",
+    "label": "BITE SIZE TOWN",
+    "sub": "START AS A STAPLER. EAT A HOUSE.",
+    "key": "stapler",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "iconcards",
+    "line": 4,
+    "title": "ONE WOODEN DUCK",
+    "tag": "OPENAI SAYS",
+    "color": "good",
+    "items": [
+     {
+      "icon": "robot",
+      "text": "WITH AI: 4 HOURS",
+      "key": "four"
+     },
+     {
+      "icon": "user",
+      "text": "ARTIST: ABOUT A WEEK",
+      "key": "artist"
+     }
+    ]
+   },
+   {
+    "type": "rule",
+    "line": 5,
+    "kicker": "STILL NEEDED",
+    "title": "PEOPLE",
+    "visual": "user",
+    "key": "people"
+   },
+   {
+    "type": "headlines",
+    "line": 6,
+    "until": "in",
+    "items": [
+     {
+      "outlet": "THEGEEK.GAMES",
+      "date": "DECEMBER 22, 2026",
+      "headline": "OpenAI GPT-Ada: Will Game Development Never Be the Same Again?",
+      "hl": "Never Be the Same",
+      "key": "not"
+     }
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 6,
+    "at": "in",
+    "to": 55,
+    "suffix": "%",
+    "label": "OF DEVELOPERS SEE HARM (GDC)",
+    "key": "fifty-five"
+   },
+   {
+    "type": "iconpop",
+    "line": 7,
+    "until": "gpt-ada",
+    "icon": "globe",
+    "label": "CRITTERZ",
+    "sub": "TEST VERSION: MAC + WINDOWS",
+    "key": "critterz",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "check",
+    "line": 7,
+    "at": "gpt-ada",
+    "label": "GPT-ADA ACCESS",
+    "key": "invitation",
+    "fail_text": "INVITATION ONLY"
+   },
+   {
+    "type": "ticker",
+    "line": 7,
+    "label": "OPENAI",
+    "text": "RESEARCH PREVIEW: MAY NOT RUN ON ALL DEVICES"
+   }
+  ]
+ }
+}

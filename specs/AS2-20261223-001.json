@@ -1,0 +1,212 @@
+{
+ "content_id": "AS2-20261223-001",
+ "design": "D",
+ "line1": "Your AI chats and your ads",
+ "line2": "One Muse setting worth checking",
+ "keywords": [
+  "ads",
+  "meta",
+  "interests",
+  "muse",
+  "summary",
+  "shopping",
+  "instagram",
+  "facebook",
+  "default",
+  "settings",
+  "disconnect",
+  "march"
+ ],
+ "source_label": "SOURCES: META · AXIOS · THE NEXT WEB · THE DECODER · DEC 18-20, 2026",
+ "lines": [
+  "Your Meta AI chats could soon shape the ads you see.",
+  "Stay to the end for the one setting to check.",
+  "On December eighteenth, Meta announced Interests, a feature for its AI agent, Muse.",
+  "Muse writes a summary of your tastes and shopping preferences, and shares it with Instagram and Facebook.",
+  "Meta says it shares only the summary, not your whole conversation, and leaves out highly personal information.",
+  "Ads won't use it before March thirty-first. But for new users with other Meta profiles, it's on by default.",
+  "Axios reports that turning it off stops new sharing, but Meta could keep using what it already has.",
+  "So open Settings in Muse, find Interests, and edit the summary, or disconnect it.",
+  "Because right now,"
+ ],
+ "yt_title": "Your Meta AI chats could shape your ads. Check this setting #Shorts",
+ "fb_title": "Meta's Muse AI can share your interests with Instagram and Facebook",
+ "hashtags": [
+  "#AI",
+  "#Privacy",
+  "#Meta",
+  "#Instagram",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "Meta (Muse blog), Dec 18 2026: https://muse.ai/blog/muse-interests-connector",
+  "Axios, Dec 19 2026: https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+  "The Next Web, Dec 20 2026: https://thenextweb.com/news/meta-muse-interests-facebook-instagram-ads",
+  "The Decoder, Dec 20 2026: https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/"
+ ],
+ "cover_hook": "Are your AI chats shaping ads?",
+ "yt_description": "Meta's AI agent, Muse, can now share a summary of your tastes and shopping preferences with Instagram and Facebook. Meta says it won't use it for ads before March 31, but it's on by default for new Muse users with other Meta profiles. To change it, open Interests in Muse settings, then edit the summary or disconnect.\n\nPresenter and narration are AI-generated.\n\n#AI #Privacy #Meta #Instagram #OnlineSafety",
+ "fb_caption": "Meta's Muse AI can share your interests with Instagram and Facebook\n\nMuse can write a summary of your tastes and shopping preferences and share it with Instagram and Facebook. It's on by default for new users with other Meta profiles, and ads could use it from March 31. Open Interests in Muse settings to edit the summary or disconnect.\n\nAI-generated presenter and narration.\n\n#AI #Privacy #Meta #Instagram #OnlineSafety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "chats": "acc",
+    "ads": "bad"
+   },
+   "glitch_at": "shape",
+   "scan_at": "chats",
+   "tag": "CHECK THIS"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "CHECK ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   [
+    5,
+    "but"
+   ],
+   6,
+   7,
+   [
+    7,
+    "disconnect"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "SETTING",
+    "key": "one",
+    "label_key": "setting",
+    "sub": "CHECK IT TODAY",
+    "sub_key": "one"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "THE NEXT WEB",
+      "date": "DECEMBER 20, 2026",
+      "headline": "Meta's Muse will share your interests with Facebook and Instagram for ads",
+      "hl": "share your interests",
+      "key": "meta"
+     },
+     {
+      "outlet": "THE DECODER",
+      "date": "DECEMBER 20, 2026",
+      "headline": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+      "hl": "personalized",
+      "key": "feature"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "title": "WHAT MUSE SHARES",
+    "tag": "META",
+    "color": "good",
+    "items": [
+     {
+      "icon": "heart",
+      "text": "YOUR TASTES",
+      "key": "tastes"
+     },
+     {
+      "icon": "money",
+      "text": "SHOPPING PREFERENCES",
+      "key": "shopping"
+     },
+     {
+      "icon": "app",
+      "text": "TO INSTAGRAM + FACEBOOK",
+      "key": "instagram"
+     }
+    ]
+   },
+   {
+    "type": "notice",
+    "line": 4,
+    "outlet": "META · MUSE BLOG",
+    "date": "DECEMBER 18, 2026",
+    "title": "Introducing the Muse Interests Connector",
+    "quote": "Only that summary, not your entire conversation, is shared through the Interests connector",
+    "highlight": "not your entire conversation",
+    "key": "only",
+    "stamp": "META SAYS"
+   },
+   {
+    "type": "counter",
+    "line": 5,
+    "until": "but",
+    "to": 31,
+    "prefix": "MARCH ",
+    "size": 190,
+    "label": "EARLIEST DATE FOR ADS",
+    "key": "march",
+    "at": "ads"
+   },
+   {
+    "type": "iconpop",
+    "line": 5,
+    "at": "but",
+    "icon": "user",
+    "label": "ON BY DEFAULT",
+    "sub": "FOR NEW MUSE USERS",
+    "key": "default",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "check",
+    "line": 6,
+    "label": "TURNED OFF",
+    "at": "turning",
+    "key": "keep",
+    "fail_text": "OLD DATA MAY STILL BE USED"
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "AXIOS",
+    "text": "TURNING IT OFF STOPS NEW SHARING ONLY"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "disconnect",
+    "kicker": "MUSE > SETTINGS",
+    "title": "FIND INTERESTS",
+    "visual": "lock",
+    "key": "interests"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "disconnect",
+    "kicker": "YOUR CHOICE",
+    "title": "EDIT OR DISCONNECT",
+    "visual": "shield",
+    "key": "disconnect",
+    "from_right": true
+   }
+  ]
+ }
+}

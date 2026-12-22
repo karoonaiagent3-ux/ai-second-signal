@@ -1,0 +1,51 @@
+{
+  "content_id": "AS2-20261223-003",
+  "topic": "OpenAI says GPT-Ada helped small teams build two 3D games in two weeks; CRITTERZ demo is downloadable, the model is invitation-only",
+  "main_claim": "On 21 Dec 2026 OpenAI published two games built in two weeks with its GPT-Ada model: CRITTERZ and Bite Size Town.",
+  "supporting_claims": [
+    "OpenAI: CRITTERZ is a research preview for Mac and Windows, about 1.8 GB; Bite Size Town is 'coming soon'",
+    "OpenAI: a breakable wooden duck took about four hours; an artist would ordinarily need about a week",
+    "OpenAI: artists and developers supplied references and refined the results",
+    "VentureBeat: GPT-Ada is invitation-only through Voyager, not in ChatGPT or the public API",
+    "Wccftech / theGeek: a GDC report says 55% of developers think generative AI is hurting the industry"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "OpenAI, 21 Dec 2026",
+      "url": "https://openai.com/index/next-generation-game-development/",
+      "headline_verbatim": "The next generation of game development",
+      "quotes_verbatim": [
+        "Here's what we learned while building two games in two weeks.",
+        "The CRITTERZ game is a research preview. Performance may vary, and the game may not run on all devices."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "VentureBeat (Carl Franzen), 21 Dec 2026",
+      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Wccftech (Francesco De Meo), 21 Dec 2026",
+      "url": "https://wccftech.com/epic-games-coo-says-game-development-will-never-be-the-same-as-openai-gpt-ada-builds-a-3d-platformer-in-2-weeks/",
+      "headline_verbatim": "Epic Games COO Says \"Game Development Will Never Be The Same\" as OpenAI GPT-Ada Builds a 3D Platformer in 2 Weeks",
+      "quotes_verbatim": [
+        "55% of developers who believe generative AI is having a negative impact on the industry."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 3",
+      "label": "theGeek.games, 22 Dec 2026",
+      "url": "https://thegeek.games/2026/12/22/openai-gpt-ada-will-game-development-never-be-the-same-again/",
+      "headline_verbatim": "OpenAI GPT-Ada: Will Game Development Never Be the Same Again?"
+    }
+  ],
+  "event_date": "2026-12-21",
+  "verification_date": "2026-12-23",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Speed claims come from OpenAI and are not independently verified; the script attributes them.",
+  "analyst_notes": "Positive slot (Pillar G, real use case). Counterpoint from the GDC survey is included. OpenAI states no price for the demo, so the script does not call it free.",
+  "editorial_approval": null,
+  "corrections_history": []
+}
