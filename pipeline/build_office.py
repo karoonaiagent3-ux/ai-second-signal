@@ -23,7 +23,7 @@ now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
 today = now.astimezone(dt.timezone(dt.timedelta(hours=7))).strftime("%Y%m%d")
 
 # --- map log agent tags to the 13 roles
-TAG = {"02": ["02-news-scout"], "04": ["04-fact-checker"], "05": ["05-scriptwriter"], "07": ["07-production"],
+TAG = {"02": ["02-news-scout", "02-scout"], "04": ["04-fact-checker", "03-fact-check"], "05": ["05-scriptwriter", "05-script"], "07": ["07-production"],
        "08": ["08-editorial-qc"], "09": ["09-technical-qc"], "11": ["11-publishing"], "12": ["12-growth"],
        "01": ["01-executive-director"], "03": ["03-threat-analyst"], "06": ["06-art-director"],
        "10": ["10-compliance"], "13": ["13-learning"]}
@@ -40,9 +40,9 @@ def agent_state(a):
     mine = [e for e in log if e.get("agent") in tags]
     # roles whose work is recorded on another agent's log line (editorial approval is logged with the transition)
     if a["id"] == "08":
-        mine = [e for e in log if e["event"] == "status_production" and e["agent"] == "08-editorial-qc"] or mine
+        mine = [e for e in log if e["event"] == "status_production" and e["agent"] in ("08-editorial-qc", "06-editorial")] or mine
     if a["id"] == "10":
-        mine = [e for e in log if e["event"] == "status_production" and e["agent"] == "08-editorial-qc"]
+        mine = [e for e in log if e["event"] == "status_production" and e["agent"] in ("08-editorial-qc", "06-editorial")]
     if a["id"] == "06":
         mine = [e for e in log if e["event"] == "status_scripting"]
     if a["id"] == "03":
