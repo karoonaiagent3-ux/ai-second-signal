@@ -756,3 +756,15 @@
 {"ts": "2026-12-22T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261223-006", "agent": "scout", "detail": "Nigerian high school team AgroLens wins JA Africa Company of the Year with a free AI crop-disease app"}
 {"ts": "2026-12-22T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261223-006", "agent": "02-scout", "detail": null}
 {"ts": "2026-12-22T22:46:02+00:00", "event": "status_on_hold", "content_id": "AS2-20261223-006", "agent": "03-fact-check", "detail": "Held: Event ended 4 Dec, outside the 7-day window."}
+{"ts": "2026-12-22T22:50:41+00:00", "event": "status_qc", "content_id": "AS2-20261223-001", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-22T22:53:44+00:00", "event": "status_qc", "content_id": "AS2-20261223-002", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-22T22:56:59+00:00", "event": "status_qc", "content_id": "AS2-20261223-003", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-22T22:57:06+00:00", "event": "fields_updated", "content_id": "AS2-20261223-001", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-22T22:57:07+00:00", "event": "fields_updated", "content_id": "AS2-20261223-001", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-22T22:57:07+00:00", "event": "youtube_private", "content_id": "AS2-20261223-001", "agent": "11-publishing", "detail": "https://youtube.com/shorts/3LpaM--wJhk"}
+{"ts": "2026-12-22T22:57:08+00:00", "event": "fields_updated", "content_id": "AS2-20261223-002", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-22T22:57:09+00:00", "event": "fields_updated", "content_id": "AS2-20261223-002", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-22T22:57:09+00:00", "event": "youtube_private", "content_id": "AS2-20261223-002", "agent": "11-publishing", "detail": "https://youtube.com/shorts/vmKxGRqOOAA"}
+{"ts": "2026-12-22T22:57:10+00:00", "event": "fields_updated", "content_id": "AS2-20261223-003", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-22T22:57:11+00:00", "event": "fields_updated", "content_id": "AS2-20261223-003", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-22T22:57:11+00:00", "event": "youtube_private", "content_id": "AS2-20261223-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/-g4sMK3G97w"}
