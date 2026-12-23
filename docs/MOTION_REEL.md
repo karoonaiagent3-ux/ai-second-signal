@@ -10,6 +10,7 @@ renders any spec that has a `"reel"` block. Specs without it still use `render_v
   ("Because next time," / "And remember,"). `loop` defaults to true. Keep every fact from the verified evidence; restructure only.
 - `reel.hook`: `accent` {word: "bad"|"acc"} (1–2 words), `glitch_at`, `scan_at` (words of line 0), `tag` (short label on the presenter at the end of the hook).
 - `reel.teaser`: badge kept on screen until the payoff, e.g. `{"value":"2","label":"RULES ↓ END","from_line":1,"from_key":"scam","until_line":5}`.
+- `reel.kick`: optional small header text; replaces the skin default (use it when "AI THREAT ..." does not fit a positive clip).
 - `reel.cuts`: transitions, line indexes or `[line, word, nth]`.
 - `reel.scenes`: list; each has `type`, `line`, optional `at` / `until` (word keys inside the line, `at_nth` / `until_nth` for repeats).
 

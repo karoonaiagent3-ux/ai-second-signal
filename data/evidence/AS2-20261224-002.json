@@ -1,0 +1,67 @@
+{
+  "content_id": "AS2-20261224-002",
+  "topic": "NORAD tracks Santa on 24 Dec 2026 for the 71st year; its site offers three ChatGPT family activities (elf, toy, story)",
+  "main_claim": "NORAD tracks Santa on 24 Dec 2026 (71st year), and NORADSanta.org offers three activities that use ChatGPT.",
+  "supporting_claims": [
+    "OpenAI (14 Dec): Dress Your Elf, Toy Workshop, Story Creator, reached through the NORAD Holiday Workshop",
+    "OpenTools: the activities are free; free accounts may hit image limits; keep full names, schools and addresses out",
+    "Sulat (hands-on): each button opens a draft in ChatGPT and the user presses Send",
+    "OpenAI Help Center: ChatGPT is not meant for children under 13; ages 13 to 18 need parental consent",
+    "Military.com: NORAD is a binational U.S.-Canadian command"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "OpenAI, 14 Dec 2026",
+      "url": "https://openai.com/index/norad-tracks-santa-2026/",
+      "headline_verbatim": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "quotes_verbatim": [
+        "Families can design their very own North Pole elf by choosing outfits, hairstyles, festive colors, and accessories."
+      ]
+    },
+    {
+      "role": "PRIMARY 2",
+      "label": "OpenAI Help Center, undated",
+      "url": "https://help.openai.com/en/articles/8313401-is-chatgpt-safe-for-all-ages",
+      "headline_verbatim": "Is ChatGPT safe for all ages?",
+      "quotes_verbatim": [
+        "ChatGPT is not meant for children under 13.",
+        "we require that children ages 13 to 18 obtain parental consent before using ChatGPT."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Stars and Stripes, 1 Dec 2026 (tracking only, no AI mention)",
+      "url": "https://www.stripes.com/branches/air_force/2026-12-01/norad-tracks-santa-journey-website-23632046.html",
+      "headline_verbatim": "NORAD is ready to track Santa's Christmas Eve journey for 71st year"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Military.com (Katherine Plummer), 9 Dec 2026 (tracking only, no AI mention)",
+      "url": "https://www.military.com/norads-santa-tracker-returns-using-fighter-jets-infrared-satellites-and-1000-volunteers",
+      "headline_verbatim": "NORAD's Santa Tracker Returns Using Fighter Jets, Infrared Satellites and 1,000 Volunteers"
+    },
+    {
+      "role": "INDEPENDENT 3",
+      "label": "OpenTools guide, Dec 2026 (AI activities)",
+      "url": "https://opentools.ai/news/norad-tracks-santa-2026-chatgpt-holiday-workshop-elf-toy-story-how-to-use-guide",
+      "headline_verbatim": "ChatGPT and NORAD Tracks Santa 2026: how to use the new elf, toy and story activities"
+    },
+    {
+      "role": "INDEPENDENT 4",
+      "label": "Sulat (JP Caparas), hands-on test, 15 Dec 2026. Author discloses he is an OpenAI ambassador",
+      "url": "https://news.sulat.com/2026/12/15/norad-tracks-santa-openai/",
+      "headline_verbatim": "OpenAI and NORAD open a Holiday Workshop",
+      "quotes_verbatim": [
+        "Opens a draft. Press Send in ChatGPT."
+      ]
+    }
+  ],
+  "event_date": "2026-12-24",
+  "verification_date": "2026-12-24",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "None. The word 'free' rests on OpenTools; OpenAI's page does not state a price.",
+  "analyst_notes": "Positive slot (Pillar F). The event is the 24 Dec tracking; the AI activities were announced 14 Dec, which is 10 days ago, so the clip does not call them new today. norad.mil could not be opened, and noradsanta.org returned only its title. AI details rest on OpenAI plus two smaller outlets.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

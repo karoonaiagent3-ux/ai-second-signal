@@ -47,7 +47,7 @@ def main(spec_path, out, stills=None):
     mix = audio + music(len(audio)); mix = mix / max(1.0, np.abs(mix).max() / 0.89)
     sf.write(os.path.join(wd, "vo.wav"), mix, SR)
     data = {"design": k, "loop": loop, "timing": {"dur": dur, "fps": FPS, "env": [round(float(e), 3) for e in env], "lines": timing(sp["lines"], segs)},
-            "hook": rl.get("hook", {}), "teaser": rl.get("teaser"), "cuts": rl.get("cuts", list(range(1, len(sp["lines"])))), "scenes": rl.get("scenes", [])}
+            "hook": rl.get("hook", {}), "teaser": rl.get("teaser"), "cuts": rl.get("cuts", list(range(1, len(sp["lines"])))), "scenes": rl.get("scenes", []), "kick": rl.get("kick")}
     json.dump(data, open(os.path.join(wd, "data.json"), "w"))
     sprites(k, wd)
     shutil.copy(os.path.join(HERE, "engine.html"), wd)

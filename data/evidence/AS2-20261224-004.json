@@ -1,0 +1,27 @@
+{
+  "content_id": "AS2-20261224-004",
+  "topic": "Tennessee officials warn scammers use AI to pose as licensed professionals on freelance platforms",
+  "main_claim": "TDCI and the Tennessee Attorney General warned of AI-assisted impersonation of accountants, engineers and architects.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "INDEPENDENT 1",
+      "label": "WSMV (Jaxon Steward), 23 Dec 2026",
+      "url": "https://www.wsmv.com/2026/12/23/tennessee-officials-warn-scammers-are-using-ai-impersonate-licensed-professionals-heres-what-know/",
+      "headline_verbatim": "Tennessee officials warn scammers are using AI to impersonate licensed professionals. Here's what to know"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Clarksville Online, 22 Dec 2026",
+      "url": "https://www.clarksvilleonline.com/2026/12/22/tennessee-officials-warn-of-ai-scammers-impersonating-licensed-professionals/",
+      "headline_verbatim": "Tennessee Officials Warn of AI Scammers Impersonating Licensed Professionals"
+    }
+  ],
+  "event_date": "2026-12-22",
+  "verification_date": "2026-12-24",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "The state's own release was not found on tn.gov.",
+  "analyst_notes": "Held: also close to today's Calgary impersonation clip.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

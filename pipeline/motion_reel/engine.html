@@ -89,7 +89,7 @@ const SK = {
 }[K];
 document.body.classList.add('sk' + K);
 document.documentElement.style.setProperty('--ink', SK.ink);
-const kick = document.getElementById('kick'); kick.textContent = SK.kick; kick.style.color = SK.kickc;
+const kick = document.getElementById('kick'); kick.textContent = D.kick || SK.kick; kick.style.color = SK.kickc;
 if (K === 'C') Object.assign(kick.style, {background: 'repeating-linear-gradient(-45deg,#b3121c 0 26px,#d8222c 26px 52px)', padding: '14px 0', top: '172px'});
 
 /* ------------------------------------------------------------------ backgrounds */

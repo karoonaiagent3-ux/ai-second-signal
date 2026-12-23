@@ -1,0 +1,201 @@
+{
+ "content_id": "AS2-20261224-003",
+ "design": "A",
+ "line1": "AI copied a police chief's voice",
+ "line2": "The call looked real. One move to make.",
+ "keywords": [
+  "police",
+  "chief's",
+  "voice",
+  "calgary",
+  "number",
+  "crypto",
+  "sixty-one",
+  "faked",
+  "never",
+  "hang",
+  "call"
+ ],
+ "source_label": "SOURCES: CALGARY POLICE · CALGARY HERALD · THE CANADIAN PRESS · DEC 22-23, 2026",
+ "lines": [
+  "Scammers used AI to copy a police chief's voice.",
+  "Stay to the end for the one move to make.",
+  "Police in Calgary, Canada, say someone got calls in early December that seemed to come from the real police number.",
+  "They heard a voice impersonating Chief Katie McLellan, and were persuaded to send money to a crypto account.",
+  "Police count sixty-one police impersonation reports there this year, with about one point one million dollars lost.",
+  "Their warning: caller ID can be faked, and their officers will never ask for money or crypto.",
+  "So ask for a name, badge number, and case number. Then hang up, and call the police yourself, on their official number.",
+  "And remember,"
+ ],
+ "yt_title": "Scammers used AI to copy a police chief's voice, police say #Shorts",
+ "fb_title": "Calgary police say scammers used AI to copy their chief's voice",
+ "hashtags": [
+  "#AI",
+  "#ScamAlert",
+  "#VoiceCloning",
+  "#Deepfake",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "Calgary Police Service, Dec 22 2026: https://newsroom.calgary.ca/police-warn-of-evolving-impersonation-scams-using-ai-generated-voices-of-cps-members/",
+  "Calgary Herald via Yahoo News Canada, Dec 22 2026: https://ca.news.yahoo.com/ai-generated-voice-impersonations-calgary-215414818.html",
+  "The Canadian Press via Calgary Journal, Dec 23 2026: https://calgaryjournal.ca/2026/12/23/calgary-police-are-warning-of-ai-scam-that-imitates-officers-chiefs-voices/",
+  "LiveWire Calgary, Dec 22 2026: https://livewirecalgary.com/2026/12/22/scammers-alleged-to-be-using-calgary-police-chiefs-voice-in-ai-telephone-fraud/"
+ ],
+ "cover_hook": "Is that really the police calling?",
+ "yt_description": "Calgary police say scammers used an AI-generated voice of their chief, and a faked caller ID, to get someone to send money to a crypto account. Police say their officers will never ask for money or crypto. If you get a call like this, hang up and call the police yourself on their official number.\n\nPresenter and narration are AI-generated.\n\n#AI #ScamAlert #VoiceCloning #Deepfake #OnlineSafety",
+ "fb_caption": "Calgary police say scammers used AI to copy their chief's voice\n\nThe call seemed to come from the real police number, and the voice sounded like the chief. Police say their officers will never ask for money or crypto. Hang up, then call back on the official number. Who should you share this with?\n\nAI-generated presenter and narration.\n\n#AI #ScamAlert #VoiceCloning #Deepfake #OnlineSafety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "ai": "acc",
+    "voice": "bad"
+   },
+   "glitch_at": "copy",
+   "scan_at": "chief's",
+   "tag": "FAKE VOICE"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "MOVE ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "then"
+   ],
+   7
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "MOVE",
+    "key": "one",
+    "label_key": "move",
+    "sub": "WHEN “POLICE” CALL",
+    "sub_key": "one"
+   },
+   {
+    "type": "idcard",
+    "line": 2,
+    "title": "INCOMING CALL",
+    "field": "POLICE LINE",
+    "field_label": "CALLER ID",
+    "ok": "LOOKS REAL",
+    "bad": "SPOOFED",
+    "key": "seemed",
+    "stamp": "FAKE NUMBER",
+    "stamp_key": "real"
+   },
+   {
+    "type": "wave",
+    "line": 3,
+    "until": "persuaded",
+    "at": "heard",
+    "label": "AI-GENERATED VOICE"
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "at": "persuaded",
+    "icon": "money",
+    "label": "MONEY SENT",
+    "sub": "TO A CRYPTO ACCOUNT",
+    "key": "crypto",
+    "effect": "shake",
+    "color": "bad"
+   },
+   {
+    "type": "headlines",
+    "line": 4,
+    "until": "about",
+    "items": [
+     {
+      "outlet": "CALGARY JOURNAL · THE CANADIAN PRESS",
+      "date": "DECEMBER 23, 2026",
+      "headline": "Calgary police are warning of AI scam that imitates officers, chief's voices",
+      "hl": "imitates officers, chief's voices",
+      "key": "sixty-one"
+     }
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 4,
+    "at": "about",
+    "to": 1100000,
+    "prefix": "~$",
+    "size": 150,
+    "label": "REPORTED LOST THIS YEAR",
+    "key": "one"
+   },
+   {
+    "type": "ticker",
+    "line": 4,
+    "label": "POLICE",
+    "text": "61 POLICE IMPERSONATION REPORTS SINCE JANUARY"
+   },
+   {
+    "type": "notice",
+    "line": 5,
+    "outlet": "CALGARY POLICE SERVICE",
+    "date": "DECEMBER 22, 2026",
+    "title": "Police warn of evolving impersonation scams using AI-generated voices of CPS members",
+    "quote": "CPS members will never ask for money or request cryptocurrency transfers.",
+    "highlight": "will never ask for money",
+    "key": "never",
+    "stamp": "OFFICIAL"
+   },
+   {
+    "type": "iconcards",
+    "line": 6,
+    "until": "then",
+    "title": "ASK FOR",
+    "tag": "ASK",
+    "color": "good",
+    "items": [
+     {
+      "icon": "user",
+      "text": "FULL NAME",
+      "key": "name"
+     },
+     {
+      "icon": "shield",
+      "text": "BADGE NUMBER",
+      "key": "badge"
+     },
+     {
+      "icon": "key",
+      "text": "CASE NUMBER",
+      "key": "case"
+     }
+    ]
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "at": "then",
+    "kicker": "THEN",
+    "title": "HANG UP. CALL BACK.",
+    "visual": "hangup",
+    "key": "hang",
+    "from_right": true
+   }
+  ]
+ }
+}

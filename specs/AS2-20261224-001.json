@@ -1,0 +1,204 @@
+{
+ "content_id": "AS2-20261224-001",
+ "design": "C",
+ "line1": "Fake AI add-ons steal passwords",
+ "line2": "One check before you install",
+ "keywords": [
+  "thousands",
+  "passwords",
+  "skills",
+  "fakes",
+  "windows",
+  "cookies",
+  "crypto",
+  "artificial",
+  "removed",
+  "immediately",
+  "stop"
+ ],
+ "terminal": [
+  "> skills_found: thousands",
+  "[!] PASSWORD STEALER"
+ ],
+ "source_label": "SOURCES: JFROG · BLEEPINGCOMPUTER · THE DECODER · STEPSECURITY · DEC 21-22, 2026",
+ "lines": [
+  "Thousands of AI add-ons were built to steal your passwords.",
+  "Stay to the end for the one check to make.",
+  "They're called skills: small instruction files that teach AI coding assistants new tricks.",
+  "On December twenty-first, security firm JFrog said thousands of fakes had flooded a popular directory run by Vercel.",
+  "On Windows, JFrog says, they steal browser passwords and cookies, crypto wallet data, and game logins.",
+  "Some showed huge install counts, but researchers say those look artificial.",
+  "Vercel has removed one large batch, and is still investigating others.",
+  "So before you install a skill, open its file and read it. If it says run this immediately, stop.",
+  "And remember,"
+ ],
+ "yt_title": "Thousands of fake AI add-ons were built to steal passwords #Shorts",
+ "fb_title": "Thousands of fake AI add-ons were built to steal passwords",
+ "hashtags": [
+  "#AI",
+  "#CyberSecurity",
+  "#Malware",
+  "#OnlineSafety",
+  "#AITools"
+ ],
+ "sources": [
+  "JFrog Security Research, Dec 21 2026 (updated Dec 22): https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+  "BleepingComputer, Dec 22 2026: https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+  "The Decoder, Dec 22 2026: https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+  "StepSecurity, Dec 22 2026: https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer"
+ ],
+ "cover_hook": "Is your AI add-on stealing passwords?",
+ "yt_description": "Security firm JFrog found thousands of fake skills, small add-ons for AI coding assistants, that install password-stealing malware on Windows. Vercel has removed one large batch and is investigating others. Read a skill's file before you install it. If you already ran a fake one, disconnect that computer and change your passwords from a clean device.\n\nPresenter and narration are AI-generated.\n\n#AI #CyberSecurity #Malware #OnlineSafety #AITools",
+ "fb_caption": "Thousands of fake AI add-ons were built to steal passwords\n\nSkills are small add-ons for AI coding assistants. JFrog found thousands of fakes that steal passwords, cookies and crypto wallet data on Windows. Popular doesn't mean safe: read the file first. If you already ran one, change your passwords from a clean device.\n\nAI-generated presenter and narration.\n\n#AI #CyberSecurity #Malware #OnlineSafety #AITools",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "thousands": "acc",
+    "passwords": "bad"
+   },
+   "glitch_at": "steal",
+   "scan_at": "thousands",
+   "tag": "FAKE SKILLS"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "CHECK ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   [
+    7,
+    "if"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "CHECK",
+    "key": "one",
+    "label_key": "check",
+    "sub": "BEFORE YOU INSTALL",
+    "sub_key": "one"
+   },
+   {
+    "type": "terminal",
+    "line": 2,
+    "cmds": [
+     "> what is a skill?",
+     "> an instruction file",
+     "> for an AI assistant"
+    ],
+    "keys": [
+     "skills",
+     "instruction",
+     "assistants"
+    ]
+   },
+   {
+    "type": "headlines",
+    "line": 3,
+    "items": [
+     {
+      "outlet": "BLEEPINGCOMPUTER",
+      "date": "DECEMBER 22, 2026",
+      "headline": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "hl": "9,100 malicious AI skills",
+      "key": "security"
+     },
+     {
+      "outlet": "THE DECODER",
+      "date": "DECEMBER 22, 2026",
+      "headline": "Around 9,100 malicious skills trick AI agents into installing malware",
+      "hl": "installing malware",
+      "key": "flooded"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 4,
+    "title": "WHAT IT STEALS",
+    "tag": "TARGET",
+    "items": [
+     {
+      "icon": "key",
+      "text": "PASSWORDS + COOKIES",
+      "key": "passwords"
+     },
+     {
+      "icon": "money",
+      "text": "CRYPTO WALLET DATA",
+      "key": "crypto"
+     },
+     {
+      "icon": "user",
+      "text": "GAME LOGINS",
+      "key": "game"
+     }
+    ]
+   },
+   {
+    "type": "check",
+    "line": 5,
+    "label": "HUGE INSTALL COUNT",
+    "at": "some",
+    "key": "artificial",
+    "fail_text": "LOOKS ARTIFICIAL"
+   },
+   {
+    "type": "iconpop",
+    "line": 6,
+    "icon": "update",
+    "label": "ONE BATCH REMOVED",
+    "sub": "OTHERS UNDER INVESTIGATION",
+    "key": "investigating",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "UPDATE",
+    "text": "JFROG NOW COUNTS ABOUT 10,000 FAKE SKILLS"
+   },
+   {
+    "type": "notice",
+    "line": 7,
+    "until": "if",
+    "outlet": "JFROG SECURITY RESEARCH",
+    "date": "DECEMBER 21, 2026",
+    "title": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ 'top rated' malicious skills to deliver a Windows infostealer",
+    "quote": "A Safe rating on a skill page is not evidence that a skill is safe.",
+    "highlight": "not evidence",
+    "key": "read",
+    "stamp": "RESEARCH"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "if",
+    "kicker": "“RUN THIS IMMEDIATELY”?",
+    "title": "STOP",
+    "visual": "hangup",
+    "key": "stop",
+    "from_right": true
+   }
+  ]
+ }
+}

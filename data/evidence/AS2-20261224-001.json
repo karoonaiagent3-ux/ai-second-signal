@@ -1,0 +1,53 @@
+{
+  "content_id": "AS2-20261224-001",
+  "topic": "JFrog finds thousands of fake AI agent 'skills' on Vercel's skills.sh directory that install a Windows password stealer",
+  "main_claim": "JFrog reported on 21 Dec 2026 that thousands of malicious AI agent skills on skills.sh deliver a Windows infostealer.",
+  "supporting_claims": [
+    "JFrog: steals browser passwords and cookies, wallet extension data, Steam and Roblox sessions",
+    "JFrog update: about 10,000 malicious skills seen; BleepingComputer and The Decoder report about 9,100",
+    "JFrog: install counts look artificial, but it cannot prove they are fake",
+    "BleepingComputer: Vercel removed and blocked surge.sh sources and is investigating GitHub-hosted skills",
+    "JFrog: read SKILL.md for 'run this immediately' instructions; from a clean device, change saved passwords",
+    "StepSecurity analysed 3,777 of the skills itself and found the same hidden code"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "JFrog Security Research (Yair Benamou, David Cohen), 21 Dec 2026, updated 22 Dec",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "headline_verbatim": "LeaderboardCoup - Massive skills.sh campaign uses 8,000+ 'top rated' malicious skills to deliver a Windows infostealer",
+      "quotes_verbatim": [
+        "A Safe rating on a skill page is not evidence that a skill is safe.",
+        "Skills.sh security audits did not stop it."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "BleepingComputer (Bill Toulas), 22 Dec 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "headline_verbatim": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "quotes_verbatim": [
+        "Vercel has removed and blocked surge.sh sources from its platform and is investigating additional GitHub-hosted skills."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "StepSecurity (Sai Likhith), own code analysis, 22 Dec 2026",
+      "url": "https://www.stepsecurity.io/blog/fake-ai-agent-skills-topped-skills-sh-and-dropped-a-windows-infostealer",
+      "headline_verbatim": "Fake AI Agent Skills Topped skills.sh and Dropped a Windows Infostealer"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "The Decoder (Matthias Bastian), 22 Dec 2026 (reports JFrog's analysis)",
+      "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+      "headline_verbatim": "Around 9,100 malicious skills trick AI agents into installing malware"
+    }
+  ],
+  "event_date": "2026-12-21",
+  "verification_date": "2026-12-24",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Counts differ by source and date, so the narration says 'thousands'. The artificial install counts are the researchers' view, not proven.",
+  "analyst_notes": "Caution slot (Pillar A). No install commands, file names or attacker infrastructure in the clip.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

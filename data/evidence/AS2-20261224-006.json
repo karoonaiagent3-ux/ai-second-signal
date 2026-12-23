@@ -1,0 +1,30 @@
+{
+  "content_id": "AS2-20261224-006",
+  "topic": "UC Berkeley physicist says Claude helped design a dark-matter detector at about half the cost",
+  "main_claim": "Ben Safdi says Claude helped his team model a detector at roughly half the cost of the leading design.",
+  "supporting_claims": [
+    "The full experiment is unfunded",
+    "Safdi will work with Anthropic as a contractor from January 2027"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Anthropic guest post (Ben Safdi), 22 Dec 2026",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "headline_verbatim": "Will Claude discover dark matter? No, but it can help (a lot)"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Unite.AI, 22 Dec 2026 (written by an AI research agent; repeats the post)",
+      "url": "https://www.unite.ai/claude-helped-physicists-design-a-lower-cost-axion-detector/",
+      "headline_verbatim": "Claude Helped Physicists Design a Lower-Cost Axion Detector"
+    }
+  ],
+  "event_date": "2026-12-22",
+  "verification_date": "2026-12-24",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "No independent reporting found; the author has a financial tie to Anthropic.",
+  "analyst_notes": "Held.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

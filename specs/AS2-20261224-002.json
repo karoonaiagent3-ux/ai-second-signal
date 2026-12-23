@@ -1,0 +1,202 @@
+{
+ "content_id": "AS2-20261224-002",
+ "design": "D",
+ "line1": "Track Santa. Make a story with AI.",
+ "line2": "NORAD's Christmas Eve tradition, year 71",
+ "keywords": [
+  "santa",
+  "tracker",
+  "free",
+  "norad",
+  "seventy-one",
+  "chatgpt",
+  "elf",
+  "toy",
+  "story",
+  "draft",
+  "thirteen",
+  "grown-up"
+ ],
+ "source_label": "SOURCES: OPENAI · STARS AND STRIPES · MILITARY.COM · OPENTOOLS · DEC 2026",
+ "lines": [
+  "This Christmas Eve, Santa's tracker comes with free AI activities.",
+  "Stay to the end for the one rule for parents.",
+  "NORAD, the US and Canadian air defense command, tracks Santa every December twenty-fourth. This is year seventy-one.",
+  "And this season, its Santa website has three activities that use ChatGPT.",
+  "Dress an elf, and print it as a coloring page. Design a dream toy. Or finish a Christmas story to read aloud.",
+  "Each one opens a draft in ChatGPT, and you press send.",
+  "Now, the rule. OpenAI says ChatGPT is not meant for children under thirteen.",
+  "So let a grown-up do the typing, and leave out full names, schools, and addresses.",
+  "And remember,"
+ ],
+ "yt_title": "Track Santa tonight, and make an AI Christmas story with the kids #Shorts",
+ "fb_title": "NORAD's Santa tracker has three free AI activities for families",
+ "hashtags": [
+  "#AI",
+  "#Christmas",
+  "#SantaTracker",
+  "#NORAD",
+  "#Family"
+ ],
+ "sources": [
+  "OpenAI, Dec 14 2026: https://openai.com/index/norad-tracks-santa-2026/",
+  "OpenAI Help Center (age rules): https://help.openai.com/en/articles/8313401-is-chatgpt-safe-for-all-ages",
+  "Stars and Stripes, Dec 1 2026: https://www.stripes.com/branches/air_force/2026-12-01/norad-tracks-santa-journey-website-23632046.html",
+  "Military.com, Dec 9 2026: https://www.military.com/norads-santa-tracker-returns-using-fighter-jets-infrared-satellites-and-1000-volunteers",
+  "OpenTools, Dec 2026: https://opentools.ai/news/norad-tracks-santa-2026-chatgpt-holiday-workshop-elf-toy-story-how-to-use-guide",
+  "Sulat, Dec 15 2026: https://news.sulat.com/2026/12/15/norad-tracks-santa-openai/"
+ ],
+ "cover_hook": "Making a Santa story with AI?",
+ "yt_description": "NORAD is tracking Santa for the 71st year. Its Santa website also has three free activities that use ChatGPT: dress an elf, design a toy, and finish a Christmas story. OpenAI says ChatGPT is not meant for children under 13, so a grown-up should do the typing. Not sponsored.\n\nPresenter and narration are AI-generated.\n\n#AI #Christmas #SantaTracker #NORAD #Family",
+ "fb_caption": "NORAD's Santa tracker has three free AI activities for families\n\nDress an elf, design a toy, or finish a Christmas story to read aloud tonight. OpenAI says ChatGPT is not meant for children under 13, so let a grown-up do the typing. Not sponsored. Which one would your family try first?\n\nAI-generated presenter and narration.\n\n#AI #Christmas #SantaTracker #NORAD #Family",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "santas": "acc",
+    "ai": "acc"
+   },
+   "glitch_at": "tracker",
+   "scan_at": "santa's",
+   "tag": "CHRISTMAS EVE"
+  },
+  "kick": "AI + CHRISTMAS EVE · 2026",
+  "teaser": {
+   "value": "1",
+   "label": "RULE ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   [
+    7,
+    "leave"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "RULE",
+    "key": "one",
+    "label_key": "rule",
+    "sub": "FOR PARENTS",
+    "sub_key": "parents"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "until": "this",
+    "items": [
+     {
+      "outlet": "STARS AND STRIPES",
+      "date": "DECEMBER 1, 2026",
+      "headline": "NORAD is ready to track Santa's Christmas Eve journey for 71st year",
+      "hl": "track Santa's Christmas Eve journey",
+      "key": "norad"
+     }
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 2,
+    "at": "this",
+    "to": 71,
+    "suffix": "ST",
+    "label": "YEAR OF TRACKING SANTA",
+    "key": "year"
+   },
+   {
+    "type": "clipping",
+    "line": 3,
+    "outlet": "OPENAI",
+    "date": "DECEMBER 14, 2026",
+    "headline": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "quote": "Families can design their very own North Pole elf",
+    "highlight": "North Pole elf",
+    "key": "three",
+    "stamp": "3 TO TRY"
+   },
+   {
+    "type": "iconcards",
+    "line": 4,
+    "title": "PICK ONE",
+    "tag": "ACTIVITY",
+    "color": "good",
+    "items": [
+     {
+      "icon": "user",
+      "text": "DRESS YOUR ELF",
+      "key": "elf"
+     },
+     {
+      "icon": "heart",
+      "text": "TOY WORKSHOP",
+      "key": "toy"
+     },
+     {
+      "icon": "app",
+      "text": "STORY CREATOR",
+      "key": "story"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 5,
+    "icon": "screen",
+    "label": "YOU PRESS SEND",
+    "sub": "IT OPENS AS A DRAFT",
+    "key": "send",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "quote",
+    "line": 6,
+    "at": "openai",
+    "who": "OPENAI HELP CENTER",
+    "text": "ChatGPT is not meant for children under 13.",
+    "highlight": "under 13"
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "AGES 13-18",
+    "text": "OPENAI REQUIRES A PARENT'S CONSENT"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "leave",
+    "kicker": "WITH KIDS",
+    "title": "A GROWN-UP TYPES",
+    "visual": "user",
+    "key": "typing"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "leave",
+    "kicker": "LEAVE OUT",
+    "title": "NAMES, SCHOOLS, ADDRESSES",
+    "visual": "lock",
+    "key": "names",
+    "from_right": true
+   }
+  ]
+ }
+}

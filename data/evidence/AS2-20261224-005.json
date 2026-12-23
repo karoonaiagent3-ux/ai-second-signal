@@ -1,0 +1,35 @@
+{
+  "content_id": "AS2-20261224-005",
+  "topic": "Meta launches Muse Network: users' personal AI agents can plan together",
+  "main_claim": "Meta launched Muse Network on 21 Dec 2026, letting connected users' Muse agents coordinate plans.",
+  "supporting_claims": [
+    "Engadget: Meta disabled a Muse chat-sharing feature in October after a vulnerability exposed private information"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Meta Newsroom, 21 Dec 2026",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+      "headline_verbatim": "Muse Network: Connect Your Muses and Get More Done Together"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Engadget (Anna Washenko), 21 Dec 2026",
+      "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/",
+      "headline_verbatim": "Meta launches Muse Network, letting users' personal AI agents work together"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "TechCrunch (Sarah Perez), 22 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "headline_verbatim": "Have your Muse talk to my Muse, and we'll get something on the calendar"
+    }
+  ],
+  "event_date": "2026-12-21",
+  "verification_date": "2026-12-24",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "None.",
+  "analyst_notes": "Held for variety: two Meta Muse clips already ran on 20 and 23 Dec.",
+  "editorial_approval": null,
+  "corrections_history": []
+}
