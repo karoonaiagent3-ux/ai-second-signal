@@ -916,3 +916,15 @@
 {"ts": "2026-12-24T22:45:44+00:00", "event": "news_discovered", "content_id": "AS2-20261225-008", "agent": "scout", "detail": "Viral video says Claude Opus 5.6 'completely recovered' a shattered Pompeii ceiling"}
 {"ts": "2026-12-24T22:45:44+00:00", "event": "status_researching", "content_id": "AS2-20261225-008", "agent": "03-research", "detail": null}
 {"ts": "2026-12-24T22:45:44+00:00", "event": "status_on_hold", "content_id": "AS2-20261225-008", "agent": "04-fact-check", "detail": "Held: no primary record of the work."}
+{"ts": "2026-12-24T22:49:57+00:00", "event": "status_qc", "content_id": "AS2-20261225-001", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-24T22:52:29+00:00", "event": "status_qc", "content_id": "AS2-20261225-002", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-24T22:55:07+00:00", "event": "status_qc", "content_id": "AS2-20261225-003", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-24T22:55:13+00:00", "event": "fields_updated", "content_id": "AS2-20261225-001", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-24T22:55:14+00:00", "event": "fields_updated", "content_id": "AS2-20261225-001", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-24T22:55:14+00:00", "event": "youtube_private", "content_id": "AS2-20261225-001", "agent": "11-publishing", "detail": "https://youtube.com/shorts/QAhKfejFdWc"}
+{"ts": "2026-12-24T22:55:16+00:00", "event": "fields_updated", "content_id": "AS2-20261225-002", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-24T22:55:16+00:00", "event": "fields_updated", "content_id": "AS2-20261225-002", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-24T22:55:16+00:00", "event": "youtube_private", "content_id": "AS2-20261225-002", "agent": "11-publishing", "detail": "https://youtube.com/shorts/0qJPudvNqcs"}
+{"ts": "2026-12-24T22:55:18+00:00", "event": "fields_updated", "content_id": "AS2-20261225-003", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-24T22:55:19+00:00", "event": "fields_updated", "content_id": "AS2-20261225-003", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-24T22:55:19+00:00", "event": "youtube_private", "content_id": "AS2-20261225-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/XUA8luq-ssk"}
