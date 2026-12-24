@@ -1,0 +1,57 @@
+{
+  "content_id": "AS2-20261225-002",
+  "topic": "Fortnite Status warns that using AI agents such as Skydive on published islands can lead to a suspension or ban",
+  "main_claim": "On 22 Dec 2026 the official Fortnite Status account warned that using AI agents like Skydive on published islands can lead to a suspension or ban.",
+  "supporting_claims": [
+    "Dexerto, eTeknix: the post followed a 21 Dec Creative 1v1 in which streamers Lacy and StableRonaldo let AI agents control their characters",
+    "Epic says AI agents can be useful for playtesting your own unpublished islands",
+    "Epic Terms of Service, section 4: bans bot software or services that automate use of its products",
+    "eTeknix: Skydive is a ChatGPT desktop feature that controls the mouse and keyboard"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Epic Games Terms of Service (copy last updated 10 Sep 2026)",
+      "url": "https://legal.epicgames.com/epicgames/tos",
+      "headline_verbatim": "Epic Games Terms of Service",
+      "quotes_verbatim": [
+        "Use bot software or services to automate your use of Licensed Products;"
+      ]
+    },
+    {
+      "role": "PRIMARY (NOT OPENED: site blocks automated reading; wording matched across Dexerto, eTeknix, Kotaku and Hotspawn)",
+      "label": "Fortnite Status on X, 22 Dec 2026",
+      "url": "https://x.com/FortniteStatus/status/2135394123771203767",
+      "quotes_verbatim": [
+        "AI agents can be useful for playtesting your own unpublished islands.",
+        "Matches against real players on published islands are a different story.",
+        "Using tools like Skydive on published islands can lead to a suspension or ban."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Dexerto (Zackerie Fairfax), 22 Dec 2026",
+      "url": "https://www.dexerto.com/fortnite/fortnite-threatens-to-ban-players-who-use-ai-to-play-the-game-following-skydive-1v1s-on-twitch-3438849/",
+      "headline_verbatim": "Fortnite threatens to ban players who use AI to play the game following Skydive 1v1s on Twitch"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Kotaku (Ethan Gach), 23 Dec 2026",
+      "url": "https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
+      "headline_verbatim": "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite"
+    },
+    {
+      "role": "INDEPENDENT 3",
+      "label": "eTeknix, 24 Dec 2026",
+      "url": "https://www.eteknix.com/fortnite-could-ban-players-who-use-ai-agents-in-matches/",
+      "headline_verbatim": "Fortnite Could Ban Players Who Use AI Agents in Matches"
+    }
+  ],
+  "event_date": "2026-12-22",
+  "verification_date": "2026-12-25",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Lacy says Epic allowed him to train an AI to build; Epic has not confirmed this, and it is not in the clip. No report says either streamer was punished.",
+  "analyst_notes": "Caution slot (Pillar C, protect your account). The original X post could not be opened directly; the terms page was opened. A newer revision of the terms may exist, so the clip shows the version date.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

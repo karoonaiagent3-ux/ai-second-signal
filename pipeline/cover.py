@@ -27,7 +27,7 @@ def cover(sp, out, t=2.4):
     img = Image.fromarray(fr.astype(np.uint8)).convert("RGBA")
     if k == "C" and sp.get("terminal"): M.terminal_C(img, sp["terminal"], 9.0)
     if k == "B" and sp.get("hud"): M.hud_B(img, sp["hud"], 9.0)
-    M.Header(k, sp["line1"], sp["line2"]).draw(img, 3.0)
+    M.Header(k, sp["line1"], sp["line2"], sp.get("reel", {}).get("kick")).draw(img, 3.0)
     hook = sp.get("cover_hook") or sp.get("fb_title") or ""
     img.alpha_composite(T.caption_layer(k, hook.upper(), sp.get("source_label", "")))
     logo = Image.open(os.path.join(ROOT, "assets/brand/logo_badge.png")).convert("RGBA").resize((120, 120), Image.LANCZOS)

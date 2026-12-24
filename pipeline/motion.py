@@ -111,8 +111,8 @@ def baked(text, fpath, size, color, glow, maxw=990, minsize=46):
 
 
 class Header:
-    def __init__(self, design, line1, line2):
-        p = T.PAL[design]
+    def __init__(self, design, line1, line2, kick=None):  # kick: optional header text (spec reel.kick)
+        p = dict(T.PAL[design], **({"kick": kick.strip("◢◣⚠ ")} if kick else {}))
         self.k = design
         ky = 192 if design == "C" else 250
         if design == "C":

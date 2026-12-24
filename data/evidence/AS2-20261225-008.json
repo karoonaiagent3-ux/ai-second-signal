@@ -1,0 +1,22 @@
+{
+  "content_id": "AS2-20261225-008",
+  "topic": "Viral video says Claude Opus 5.6 'completely recovered' a shattered Pompeii ceiling",
+  "main_claim": "A viral X video credits an AI model with reconstructing a Pompeii ceiling from 3D-scanned fragments.",
+  "supporting_claims": [
+    "roman-empire.net: about 63% of the painted field is missing and the video itself labels the smooth areas as conjecture"
+  ],
+  "sources": [
+    {
+      "role": "INDEPENDENT 1",
+      "label": "roman-empire.net, 23 Dec 2026",
+      "url": "https://roman-empire.net/discoveries/pompeii-ceiling-ai-reconstruction-opus"
+    }
+  ],
+  "event_date": "2026-12-22",
+  "verification_date": "2026-12-25",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "The video does not say who made the reconstruction or how the model was used.",
+  "analyst_notes": "Held: no primary record of the work.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

@@ -1,0 +1,193 @@
+{
+ "content_id": "AS2-20261225-003",
+ "design": "D",
+ "line1": "Students built apps with AI",
+ "line2": "One rule they had to follow",
+ "keywords": [
+  "nine",
+  "ai",
+  "rule",
+  "students",
+  "apps",
+  "volunteer",
+  "virginia",
+  "texas",
+  "pollution",
+  "disclose",
+  "understand",
+  "themselves"
+ ],
+ "source_label": "SOURCES: CONGRESSIONAL APP CHALLENGE · SAN ANGELO LIVE · IANS · NOV-DEC 2026",
+ "lines": [
+  "Almost nine in ten apps in this student contest used AI.",
+  "Stay to the end for the one rule they had to follow.",
+  "It's the Congressional App Challenge, for US middle and high school students.",
+  "This year they sent in more than six thousand apps, up almost forty percent.",
+  "One winner, a tenth grader in Virginia, built an AI search that finds volunteer work, and screens out unreliable results.",
+  "Another, in Texas, uses AI and weather data to forecast air pollution a day ahead.",
+  "The rule? AI is allowed, if students disclose it, understand it, and do meaningful work themselves.",
+  "A good rule for all of us.",
+  "And remember,"
+ ],
+ "yt_title": "Almost 9 in 10 apps in this student contest used AI #Shorts",
+ "fb_title": "Almost 9 in 10 apps in this US student contest used AI",
+ "hashtags": [
+  "#AI",
+  "#Students",
+  "#Coding",
+  "#AppChallenge",
+  "#Education"
+ ],
+ "sources": [
+  "Congressional App Challenge, Nov 2 2026: https://www.congressionalappchallenge.us/2026-app-challenge-sees-a-40-submission-increase-with-ai-at-the-forefront/",
+  "Rep. Jennifer McClellan, Dec 23 2026: https://mcclellan.house.gov/2026/12/23/mcclellan-announces-2026-congressional-app-challenge-winner/",
+  "Rep. August Pfluger, Dec 22 2026: https://pfluger.house.gov/news/documentsingle.aspx?DocumentID=3074",
+  "San Angelo LIVE!, Dec 22 2026: https://sanangelolive.com/news/education/2026-12-22/midland-student-wins-2026-congressional-app-challenge-texas-11th-district",
+  "First Alert 7, Dec 22 2026: https://www.firstalert7.com/2026/12/22/midland-student-wins-congressional-app-challenge-with-air-quality-app/",
+  "The Hans India (IANS), Dec 23 2026: https://www.thehansindia.com/news/international/10th-grade-student-wins-us-app-challenge-with-ai-tool-1154924"
+ ],
+ "cover_hook": "What are students building with AI?",
+ "yt_description": "Nearly 87% of the apps sent to the 2026 Congressional App Challenge reported using AI. Winners named this week include an app that finds volunteer work and one that forecasts air pollution. Students may use AI if they disclose it, understand it, and make meaningful contributions of their own.\n\nPresenter and narration are AI-generated.\n\n#AI #Students #Coding #AppChallenge #Education",
+ "fb_caption": "Almost 9 in 10 apps in this US student contest used AI\n\nWinners named this week include an app that finds volunteer work and one that forecasts air pollution a day ahead. The rule: disclose the AI, understand it, and do meaningful work yourself. Should every school use that rule?\n\nAI-generated presenter and narration.\n\n#AI #Students #Coding #AppChallenge #Education",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "nine": "acc",
+    "ai": "acc"
+   },
+   "glitch_at": "used",
+   "scan_at": "student",
+   "tag": "BUILT BY TEENS"
+  },
+  "kick": "AI SUCCESS STORY · 2026",
+  "teaser": {
+   "value": "1",
+   "label": "RULE ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 5
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "disclose"
+   ],
+   7,
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "RULE",
+    "key": "one",
+    "label_key": "rule",
+    "sub": "FOR USING AI",
+    "sub_key": "rule"
+   },
+   {
+    "type": "clipping",
+    "line": 2,
+    "outlet": "CONGRESSIONAL APP CHALLENGE",
+    "date": "NOVEMBER 2, 2026",
+    "headline": "2026 App Challenge Sees a 40% Submission Increase With AI at the Forefront",
+    "quote": "Nearly 87% of applications [...] reported using artificial intelligence",
+    "highlight": "Nearly 87%",
+    "key": "challenge",
+    "stamp": "87%"
+   },
+   {
+    "type": "counter",
+    "line": 3,
+    "to": 6449,
+    "label": "APPS SENT IN",
+    "key": "six"
+   },
+   {
+    "type": "notice",
+    "line": 4,
+    "outlet": "REP. JENNIFER McCLELLAN",
+    "date": "DECEMBER 23, 2026",
+    "title": "McClellan Announces 2026 Congressional App Challenge Winner",
+    "quote": "encourages students to give back to their communities",
+    "highlight": "give back",
+    "key": "volunteer",
+    "stamp": "WINNER"
+   },
+   {
+    "type": "headlines",
+    "line": 5,
+    "items": [
+     {
+      "outlet": "FIRST ALERT 7",
+      "date": "DECEMBER 22, 2026",
+      "headline": "Midland student wins Congressional App Challenge with air quality app",
+      "hl": "air quality app",
+      "key": "texas"
+     }
+    ]
+   },
+   {
+    "type": "ticker",
+    "line": 5,
+    "label": "TEXAS",
+    "text": "24-HOUR FORECAST OF FINE PARTICLE POLLUTION"
+   },
+   {
+    "type": "iconpop",
+    "line": 6,
+    "until": "disclose",
+    "icon": "robot",
+    "label": "AI IS ALLOWED",
+    "sub": "WITH ONE RULE",
+    "key": "allowed",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "iconcards",
+    "line": 6,
+    "at": "disclose",
+    "title": "THE RULE",
+    "tag": "STEP",
+    "color": "good",
+    "items": [
+     {
+      "icon": "eye",
+      "text": "DISCLOSE THE AI",
+      "key": "disclose"
+     },
+     {
+      "icon": "code",
+      "text": "UNDERSTAND IT",
+      "key": "understand"
+     },
+     {
+      "icon": "user",
+      "text": "DO REAL WORK",
+      "key": "meaningful"
+     }
+    ]
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "kicker": "FOR ALL OF US",
+    "title": "SAY WHEN YOU USE AI",
+    "visual": "heart",
+    "key": "good"
+   }
+  ]
+ }
+}

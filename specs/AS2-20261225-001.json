@@ -1,0 +1,203 @@
+{
+ "content_id": "AS2-20261225-001",
+ "design": "B",
+ "line1": "Describe it. AI designs it.",
+ "line2": "Then you can 3D print it",
+ "keywords": [
+  "describe",
+  "3d",
+  "test",
+  "photo",
+  "sketch",
+  "simulate",
+  "bend",
+  "break",
+  "paid",
+  "real",
+  "weight"
+ ],
+ "hud": [
+  [
+   "STATUS",
+   "BETA"
+  ],
+  [
+   "PLAN",
+   "PAID"
+  ]
+ ],
+ "source_label": "SOURCES: ANTHROPIC · ALL3DP · VENTUREBEAT · MACRUMORS · DEC 21-22, 2026",
+ "lines": [
+  "Describe an object, and AI designs it for 3D printing.",
+  "Stay to the end for the one test you shouldn't skip.",
+  "On December twenty-first, Anthropic launched Claude 3D Builds, in beta.",
+  "Start with words, a photo, or a sketch. Then ask for changes in chat.",
+  "It can simulate how parts move, and estimate where one might bend or break.",
+  "Then you download a file for your 3D printer. No printer? It can make printable templates.",
+  "The catch: it needs a paid plan, and each design uses more of your limit than a normal chat.",
+  "And that test? A real one. Anthropic says a design that passes can still fail. So check anything that holds weight.",
+  "And remember,"
+ ],
+ "yt_title": "Describe an object, and this AI designs it for 3D printing #Shorts",
+ "fb_title": "Describe an object, and this AI designs it for 3D printing",
+ "hashtags": [
+  "#AI",
+  "#3DPrinting",
+  "#Claude",
+  "#AITools",
+  "#Maker"
+ ],
+ "sources": [
+  "Anthropic changelog, Dec 21 2026: https://claude.com/changelog/design-3d-parts-in-claude",
+  "Claude Help Center: https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+  "All3DP, Dec 22 2026: https://all3dp.com/4/anthropics-new-claude-3d-builds-lets-you-design-simulate-3d-print-via-chat/",
+  "VentureBeat, Dec 21 2026: https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+  "MacRumors, Dec 21 2026: https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/"
+ ],
+ "cover_hook": "Can AI design your next 3D print?",
+ "yt_description": "Anthropic launched Claude 3D Builds in beta on December 21, 2026. You describe an object, or start from a photo or sketch, and it makes a 3D model you can change, test in a simulation, and export for printing. It needs a paid plan. The stress tests are only estimates, so test anything that holds weight in real life. Not sponsored.\n\nPresenter and narration are AI-generated.\n\n#AI #3DPrinting #Claude #AITools #Maker",
+ "fb_caption": "Describe an object, and this AI designs it for 3D printing\n\nStart from words, a photo or a sketch, then ask for changes in chat. It needs a paid plan, and its stress tests are only estimates, so test the real part too. Not sponsored. What would you make first?\n\nAI-generated presenter and narration.\n\n#AI #3DPrinting #Claude #AITools #Maker",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "describe": "acc",
+    "3d": "acc"
+   },
+   "glitch_at": "designs",
+   "scan_at": "object",
+   "tag": "3D BUILDS"
+  },
+  "kick": "◢ NEW AI TOOL · 2026 ◣",
+  "teaser": {
+   "value": "1",
+   "label": "TEST ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   [
+    7,
+    "so"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "REAL TEST",
+    "key": "one",
+    "label_key": "test",
+    "sub": "DO NOT SKIP IT",
+    "sub_key": "test"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "MACRUMORS",
+      "date": "DECEMBER 21, 2026",
+      "headline": "Anthropic's New Claude Models Can Design 3D Objects",
+      "hl": "Design 3D Objects",
+      "key": "december"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "title": "START WITH",
+    "tag": "OPTION",
+    "color": "good",
+    "items": [
+     {
+      "icon": "mail",
+      "text": "YOUR WORDS",
+      "key": "words"
+     },
+     {
+      "icon": "screen",
+      "text": "A PHOTO",
+      "key": "photo"
+     },
+     {
+      "icon": "app",
+      "text": "A SKETCH",
+      "key": "sketch"
+     }
+    ]
+   },
+   {
+    "type": "clipping",
+    "line": 4,
+    "outlet": "ALL3DP",
+    "date": "DECEMBER 22, 2026",
+    "headline": "Anthropic's New \"Claude 3D Builds\" Lets You Design, Simulate & 3D Print via Chat",
+    "quote": "stress analysis evaluates individual components rather than entire assemblies",
+    "highlight": "individual components",
+    "key": "estimate",
+    "stamp": "ESTIMATE"
+   },
+   {
+    "type": "iconpop",
+    "line": 5,
+    "icon": "code",
+    "label": "FILE FOR YOUR PRINTER",
+    "sub": "OR PRINTABLE TEMPLATES",
+    "key": "templates",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "check",
+    "line": 6,
+    "at": "it",
+    "label": "FREE PLAN",
+    "key": "paid",
+    "fail_text": "PAID PLANS ONLY"
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "PLANS",
+    "text": "BETA ON PRO, MAX AND ULTRA"
+   },
+   {
+    "type": "notice",
+    "line": 7,
+    "until": "so",
+    "outlet": "CLAUDE HELP CENTER",
+    "date": "READ DECEMBER 25, 2026",
+    "title": "Get started with Claude 3D Builds",
+    "quote": "Simulations and stress tests are estimates, and a design that passes can still fail.",
+    "highlight": "can still fail",
+    "key": "passes",
+    "stamp": "MAKER SAYS"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "so",
+    "kicker": "HOLDS WEIGHT?",
+    "title": "TEST THE REAL PART",
+    "visual": "shield",
+    "key": "check",
+    "from_right": true
+   }
+  ]
+ }
+}

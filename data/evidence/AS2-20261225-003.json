@@ -1,0 +1,62 @@
+{
+  "content_id": "AS2-20261225-003",
+  "topic": "Congressional App Challenge 2026: nearly 87% of student apps reported using AI; December winners include a volunteer finder and an air pollution forecaster",
+  "main_claim": "Nearly 87% of the 6,449 apps submitted to the 2026 Congressional App Challenge reported using AI, and winners named on 22-23 Dec 2026 include two AI-powered student apps.",
+  "supporting_claims": [
+    "Organiser: 6,449 apps, nearly 40% more than the 4,650 in 2025",
+    "Organiser: students may use AI if they disclose it, understand it and make meaningful contributions of their own",
+    "Rep. McClellan: a tenth grader in Richmond, Virginia, won VA-04 with an app whose AI search finds volunteer openings and screens out unreliable results",
+    "Rep. Pfluger, San Angelo LIVE!, First Alert 7: the TX-11 winner's app uses AI and weather data to forecast PM2.5 24 hours ahead"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Congressional App Challenge, 2 Nov 2026",
+      "url": "https://www.congressionalappchallenge.us/2026-app-challenge-sees-a-40-submission-increase-with-ai-at-the-forefront/",
+      "headline_verbatim": "2026 App Challenge Sees a 40% Submission Increase With AI at the Forefront",
+      "quotes_verbatim": [
+        "Nearly 87% of applications submitted to the 2026 Congressional App Challenge reported using artificial intelligence"
+      ]
+    },
+    {
+      "role": "PRIMARY 2",
+      "label": "Rep. Jennifer McClellan, 23 Dec 2026",
+      "url": "https://mcclellan.house.gov/2026/12/23/mcclellan-announces-2026-congressional-app-challenge-winner/",
+      "headline_verbatim": "McClellan Announces 2026 Congressional App Challenge Winner",
+      "quotes_verbatim": [
+        "His app, Kindred AI, encourages students to give back to their communities by streamlining the research and sign-up process."
+      ]
+    },
+    {
+      "role": "PRIMARY 3",
+      "label": "Rep. August Pfluger, 22 Dec 2026",
+      "url": "https://pfluger.house.gov/news/documentsingle.aspx?DocumentID=3074",
+      "headline_verbatim": "Rep. Pfluger Announces 2026 Congressional App Challenge Winners"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "San Angelo LIVE! (Joe Hyde), 22 Dec 2026",
+      "url": "https://sanangelolive.com/news/education/2026-12-22/midland-student-wins-2026-congressional-app-challenge-texas-11th-district",
+      "headline_verbatim": "Midland Student Wins 2026 Congressional App Challenge for Texas 11th District"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "First Alert 7 (Tamlyn Price), 22 Dec 2026",
+      "url": "https://www.firstalert7.com/2026/12/22/midland-student-wins-congressional-app-challenge-with-air-quality-app/",
+      "headline_verbatim": "Midland student wins Congressional App Challenge with air quality app"
+    },
+    {
+      "role": "INDEPENDENT 3",
+      "label": "The Hans India (IANS), 23 Dec 2026",
+      "url": "https://www.thehansindia.com/news/international/10th-grade-student-wins-us-app-challenge-with-ai-tool-1154924",
+      "headline_verbatim": "10th-grade student wins US app challenge with AI tool"
+    }
+  ],
+  "event_date": "2026-12-23",
+  "verification_date": "2026-12-25",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "The 87% figure is self-reported by entrants and was published on 2 Nov; the December event is the winner announcements.",
+  "analyst_notes": "Positive slot (Pillar G). The winners are minors, so the clip does not name them.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

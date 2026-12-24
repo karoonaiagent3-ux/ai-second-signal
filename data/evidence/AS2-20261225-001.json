@@ -1,0 +1,55 @@
+{
+  "content_id": "AS2-20261225-001",
+  "topic": "Anthropic launches Claude 3D Builds in beta: describe an object, simulate it, export a file for 3D printing (paid plans)",
+  "main_claim": "Anthropic launched Claude 3D Builds in beta on 21 Dec 2026; it turns a description, photo or sketch into a 3D model that can be tested in simulation and exported for printing.",
+  "supporting_claims": [
+    "Anthropic: available in beta on Pro, Max and Ultra plans",
+    "Help Center: simulations and stress tests are estimates, and a design uses more of the plan limit than a typical chat",
+    "VentureBeat: makers without printers get printable templates and assembly guides",
+    "All3DP: stress analysis covers single components, not whole assemblies"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Anthropic changelog, 21 Dec 2026",
+      "url": "https://claude.com/changelog/design-3d-parts-in-claude",
+      "headline_verbatim": "Introducing Claude 3D Builds, now in beta"
+    },
+    {
+      "role": "PRIMARY 2",
+      "label": "Claude Help Center, read 25 Dec 2026",
+      "url": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+      "headline_verbatim": "Get started with Claude 3D Builds",
+      "quotes_verbatim": [
+        "Simulations and stress tests are estimates, and a design that passes can still fail."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "All3DP (Carolyn Schwaar), 22 Dec 2026",
+      "url": "https://all3dp.com/4/anthropics-new-claude-3d-builds-lets-you-design-simulate-3d-print-via-chat/",
+      "headline_verbatim": "Anthropic's New \"Claude 3D Builds\" Lets You Design, Simulate & 3D Print via Chat",
+      "quotes_verbatim": [
+        "stress analysis evaluates individual components rather than entire assemblies"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "VentureBeat (Carl Franzen), 21 Dec 2026",
+      "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"
+    },
+    {
+      "role": "INDEPENDENT 3",
+      "label": "MacRumors (Juli Clover), 21 Dec 2026",
+      "url": "https://www.macrumors.com/2026/12/21/anthropic-claude-opus-5-6/",
+      "headline_verbatim": "Anthropic's New Claude Models Can Design 3D Objects"
+    }
+  ],
+  "event_date": "2026-12-21",
+  "verification_date": "2026-12-25",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "No independent hands-on print test was found, so the clip makes no quality claim.",
+  "analyst_notes": "Positive slot (Pillar F). Disclosure for the owner: this newsroom's scripts are written with Claude, made by the same company. The clip is not sponsored and states the paid-plan limit and the estimate caveat.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

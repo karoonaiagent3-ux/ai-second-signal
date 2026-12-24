@@ -886,3 +886,33 @@
 {"ts": "2026-12-24T13:38:03+00:00", "event": "facebook_published", "content_id": "AS2-20261224-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/2440506133148884"}
 {"ts": "2026-12-24T13:38:03+00:00", "event": "status_published", "content_id": "AS2-20261224-003", "agent": "11-publishing", "detail": null}
 {"ts": "2026-12-24T15:16:29+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 2 video artifacts, 160 MB"}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "news_discovered", "content_id": "AS2-20261225-001", "agent": "scout", "detail": "Anthropic launches Claude 3D Builds in beta: describe an object, simulate it, export a file for 3D printing (paid plans)"}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_researching", "content_id": "AS2-20261225-001", "agent": "03-research", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_verified", "content_id": "AS2-20261225-001", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_scripting", "content_id": "AS2-20261225-001", "agent": "05-script", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_production", "content_id": "AS2-20261225-001", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "news_discovered", "content_id": "AS2-20261225-002", "agent": "scout", "detail": "Fortnite Status warns that using AI agents such as Skydive on published islands can lead to a suspension or ban"}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_researching", "content_id": "AS2-20261225-002", "agent": "03-research", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_verified", "content_id": "AS2-20261225-002", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_scripting", "content_id": "AS2-20261225-002", "agent": "05-script", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_production", "content_id": "AS2-20261225-002", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "news_discovered", "content_id": "AS2-20261225-003", "agent": "scout", "detail": "Congressional App Challenge 2026: nearly 87% of student apps reported using AI; December winners include a volunteer finder and an air pollution forecaster"}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_researching", "content_id": "AS2-20261225-003", "agent": "03-research", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_verified", "content_id": "AS2-20261225-003", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_scripting", "content_id": "AS2-20261225-003", "agent": "05-script", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_production", "content_id": "AS2-20261225-003", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "news_discovered", "content_id": "AS2-20261225-004", "agent": "scout", "detail": "Philippine police and DSWD warn of deepfake video calls after a scammer wore an elderly woman's face to ask her friend for money"}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_researching", "content_id": "AS2-20261225-004", "agent": "03-research", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_on_hold", "content_id": "AS2-20261225-004", "agent": "04-fact-check", "detail": "Held: close to the Calgary police voice-clone clip posted on 24 Dec. First choice for the 26 Dec caution slot."}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "news_discovered", "content_id": "AS2-20261225-005", "agent": "scout", "detail": "Massachusetts arcade owner runs a side business on software he built with Lovable, about $268,000 net sales in 11 months"}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_researching", "content_id": "AS2-20261225-005", "agent": "03-research", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_on_hold", "content_id": "AS2-20261225-005", "agent": "04-fact-check", "detail": "Held: no second independent source or primary record for the AI and sales claims."}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "news_discovered", "content_id": "AS2-20261225-006", "agent": "scout", "detail": "AI helped find a possible dwarf planet in public telescope data (CNN feature 24 Dec)"}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_researching", "content_id": "AS2-20261225-006", "agent": "03-research", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_on_hold", "content_id": "AS2-20261225-006", "agent": "04-fact-check", "detail": "Held: the discovery was reported around 9 Dec, over 7 days ago; the 24 Dec CNN feature is a follow-up."}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "news_discovered", "content_id": "AS2-20261225-007", "agent": "scout", "detail": "Google expands sign-to-text in Gboard to more Android phones (December Android Drop)"}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_researching", "content_id": "AS2-20261225-007", "agent": "03-research", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_on_hold", "content_id": "AS2-20261225-007", "agent": "04-fact-check", "detail": "Held: over 7 days old. Good positive evergreen candidate."}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "news_discovered", "content_id": "AS2-20261225-008", "agent": "scout", "detail": "Viral video says Claude Opus 5.6 'completely recovered' a shattered Pompeii ceiling"}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_researching", "content_id": "AS2-20261225-008", "agent": "03-research", "detail": null}
+{"ts": "2026-12-24T22:45:44+00:00", "event": "status_on_hold", "content_id": "AS2-20261225-008", "agent": "04-fact-check", "detail": "Held: no primary record of the work."}

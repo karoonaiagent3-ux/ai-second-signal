@@ -1,0 +1,25 @@
+{
+  "content_id": "AS2-20261225-006",
+  "topic": "AI helped find a possible dwarf planet in public telescope data (CNN feature 24 Dec)",
+  "main_claim": "A PhD student used Claude to find a dwarf planet candidate in public data.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "LEAD (search listing, not opened)",
+      "label": "Anthropic research post",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+    },
+    {
+      "role": "LEAD (search listing, not opened)",
+      "label": "Business Standard, about 9 Dec 2026",
+      "url": "https://www.business-standard.com/technology/tech-news/phd-student-claude-ai-planet-nine-dwarf-planet-discovery-126120900403_1.html"
+    }
+  ],
+  "event_date": "2026-12-08",
+  "verification_date": "2026-12-25",
+  "fact_check_status": "OUTDATED",
+  "disputed_or_allegation": "Event date is approximate, taken from the article URL.",
+  "analyst_notes": "Held: the discovery was reported around 9 Dec, over 7 days ago; the 24 Dec CNN feature is a follow-up.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

@@ -1,0 +1,26 @@
+{
+  "content_id": "AS2-20261225-005",
+  "topic": "Massachusetts arcade owner runs a side business on software he built with Lovable, about $268,000 net sales in 11 months",
+  "main_claim": "Inc. reports that Retro Knights Arcade made over $268,000 in net sales in the first 11 months of 2026, with operations software its owner built with Lovable.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Inc. (Brian Contreras), 23 Dec 2026",
+      "url": "https://www.inc.com/brian-contreras/video-game-arcade-side-hustle-revenue-first-year-ai-infrastructure/91458561",
+      "headline_verbatim": "An Arcade Side Hustle Made Nearly $300,000 in Its First Year. Behind the Scenes, AI Kept Things Running"
+    },
+    {
+      "role": "SUPPORTING (arcade exists; no AI or sales information)",
+      "label": "Retro Knights Arcade website",
+      "url": "https://retroknightsarcade.com/"
+    }
+  ],
+  "event_date": "2026-12-23",
+  "verification_date": "2026-12-25",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "Sales figures come from one interview only.",
+  "analyst_notes": "Held: no second independent source or primary record for the AI and sales claims.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

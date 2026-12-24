@@ -1,0 +1,191 @@
+{
+ "content_id": "AS2-20261225-002",
+ "design": "C",
+ "line1": "AI playing for you? Ban risk.",
+ "line2": "Fortnite just warned players",
+ "keywords": [
+  "ban",
+  "banned",
+  "fortnite",
+  "ai",
+  "streamers",
+  "warning",
+  "skydive",
+  "suspension",
+  "bot",
+  "unpublished",
+  "allowed"
+ ],
+ "terminal": [
+  "> agent: AI playing",
+  "[!] BAN RISK"
+ ],
+ "source_label": "SOURCES: EPIC GAMES TERMS · DEXERTO · KOTAKU · ETEKNIX · DEC 22-24, 2026",
+ "lines": [
+  "Letting an AI play Fortnite for you could get you banned.",
+  "Stay to the end for the one place it's okay.",
+  "On December twenty-first, two streamers let AI agents control their characters in a one-on-one match.",
+  "The next day, Fortnite's official status account posted a warning.",
+  "It said using tools like Skydive on published islands can lead to a suspension or ban.",
+  "Skydive is a ChatGPT feature that can control your computer.",
+  "And Epic's terms already ban bot software that automates play.",
+  "So where is it okay? Epic says AI agents can be useful for testing your own unpublished islands. Against real players, play it yourself.",
+  "And remember,"
+ ],
+ "yt_title": "Letting an AI play Fortnite for you could get you banned #Shorts",
+ "fb_title": "Fortnite warns: letting an AI play for you could get you banned",
+ "hashtags": [
+  "#AI",
+  "#Fortnite",
+  "#Gaming",
+  "#AIAgents",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "Epic Games Terms of Service: https://legal.epicgames.com/epicgames/tos",
+  "Fortnite Status post, Dec 22 2026 (read through the outlets below): https://x.com/FortniteStatus/status/2135394123771203767",
+  "Dexerto, Dec 22 2026: https://www.dexerto.com/fortnite/fortnite-threatens-to-ban-players-who-use-ai-to-play-the-game-following-skydive-1v1s-on-twitch-3438849/",
+  "Kotaku, Dec 23 2026: https://kotaku.com/epic-is-using-ai-to-make-games-but-will-ban-players-who-use-ai-to-play-fortnite-2001013050",
+  "eTeknix, Dec 24 2026: https://www.eteknix.com/fortnite-could-ban-players-who-use-ai-agents-in-matches/"
+ ],
+ "cover_hook": "Is an AI playing Fortnite for you?",
+ "yt_description": "Fortnite's official status account warned that using AI agents like Skydive on published islands can lead to a suspension or ban. Epic says AI agents can still be useful for testing your own unpublished islands. If someone in your family got the game this Christmas, share this with them.\n\nPresenter and narration are AI-generated.\n\n#AI #Fortnite #Gaming #AIAgents #OnlineSafety",
+ "fb_caption": "Fortnite warns: letting an AI play for you could get you banned\n\nUsing AI agents like Skydive on published islands can lead to a suspension or ban. Testing your own unpublished islands is a different story. Do you know a player who should see this?\n\nAI-generated presenter and narration.\n\n#AI #Fortnite #Gaming #AIAgents #OnlineSafety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "ai": "acc",
+    "banned": "bad"
+   },
+   "glitch_at": "banned",
+   "scan_at": "fortnite",
+   "tag": "BAN RISK"
+  },
+  "kick": "⚠ ACCOUNT WARNING ⚠",
+  "teaser": {
+   "value": "1",
+   "label": "PLACE ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   [
+    7,
+    "against"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "PLACE IT IS OK",
+    "key": "one",
+    "label_key": "place",
+    "sub": "ACCORDING TO EPIC",
+    "sub_key": "place"
+   },
+   {
+    "type": "terminal",
+    "line": 2,
+    "cmds": [
+     "> date: 12/21/2026",
+     "> match: 1 vs 1",
+     "> players: AI agents"
+    ],
+    "keys": [
+     "december",
+     "streamers",
+     "agents"
+    ]
+   },
+   {
+    "type": "headlines",
+    "line": 3,
+    "items": [
+     {
+      "outlet": "DEXERTO",
+      "date": "DECEMBER 22, 2026",
+      "headline": "Fortnite threatens to ban players who use AI to play the game following Skydive 1v1s on Twitch",
+      "hl": "ban players who use AI",
+      "key": "next"
+     },
+     {
+      "outlet": "KOTAKU",
+      "date": "DECEMBER 23, 2026",
+      "headline": "Epic Is Using AI To Make Games But Will Ban Players Who Use AI To Play Fortnite",
+      "hl": "Will Ban Players",
+      "key": "official"
+     }
+    ]
+   },
+   {
+    "type": "quote",
+    "line": 4,
+    "at": "using",
+    "who": "FORTNITE STATUS",
+    "text": "Using tools like Skydive on published islands can lead to a suspension or ban.",
+    "highlight": "suspension ban"
+   },
+   {
+    "type": "iconpop",
+    "line": 5,
+    "icon": "robot",
+    "label": "SKYDIVE",
+    "sub": "CONTROLS YOUR COMPUTER",
+    "key": "control",
+    "effect": "shake",
+    "color": "bad"
+   },
+   {
+    "type": "notice",
+    "line": 6,
+    "outlet": "EPIC GAMES",
+    "date": "VERSION DATED SEPTEMBER 10, 2026",
+    "title": "Epic Games Terms of Service",
+    "quote": "Use bot software or services to automate your use of Licensed Products",
+    "highlight": "bot software",
+    "key": "bot",
+    "stamp": "NOT ALLOWED"
+   },
+   {
+    "type": "check",
+    "line": 7,
+    "until": "against",
+    "at": "where",
+    "label": "LIVE MATCHES",
+    "key": "useful",
+    "fail_text": "ONLY YOUR OWN TEST ISLAND"
+   },
+   {
+    "type": "ticker",
+    "line": 7,
+    "label": "EPIC",
+    "text": "OK FOR TESTING YOUR OWN UNPUBLISHED ISLANDS"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "against",
+    "kicker": "REAL PLAYERS?",
+    "title": "PLAY IT YOURSELF",
+    "visual": "user",
+    "key": "yourself",
+    "from_right": true
+   }
+  ]
+ }
+}
