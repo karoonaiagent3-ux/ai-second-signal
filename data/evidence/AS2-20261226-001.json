@@ -1,0 +1,56 @@
+{
+  "content_id": "AS2-20261226-001",
+  "topic": "Deepfake video call used a woman's face to ask the friend sitting beside her for PHP17,000; Philippine police and DSWD issue warnings",
+  "main_claim": "A woman in the Philippines got a video call showing her friend's face and asking for PHP17,000 while the real friend was sitting beside her; police and the DSWD then stepped up warnings.",
+  "supporting_claims": [
+    "Voice messages imitating the woman were sent, and friends and neighbours were asked for personal details for a supposed DSWD aid list (Daily Tribune, Manila Bulletin, PhilNews)",
+    "The account used for the call had been hacked, according to the woman (PhilNews)",
+    "The PNP chief ordered the Anti-Cybercrime Group to widen its awareness drive (PNA, Manila Bulletin)",
+    "DSWD: verify a familiar face independently first, by visiting or contacting the person another way (Daily Tribune)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Philippine News Agency (state agency, reporting PNP orders), 23 Dec 2026",
+      "url": "https://www.pna.gov.ph/article/pnp-seeks-intensified-info-drive-after-viral-deepfake-scam",
+      "headline_verbatim": "PNP seeks intensified info drive after viral deepfake scam",
+      "quotes_verbatim": [
+        "Scammers are now using technology to make deception look and sound real."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Daily Tribune (Jing Villamente), 23 Dec 2026",
+      "url": "https://tribune.net.ph/2026/12/23/woman-receives-deepfake-call-from-friend-sitting-right-beside-her",
+      "headline_verbatim": "Woman receives deepfake call from friend sitting right beside her"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Manila Bulletin (Aaron Recuenco), 23 Dec 2026",
+      "url": "https://mb.com.ph/2026/12/23/pnp-pushes-stronger-anti-deepfake-drive-after-viral-ai-generated-video-call-scam",
+      "headline_verbatim": "PNP pushes stronger anti-deepfake drive after viral AI-generated video call scam"
+    },
+    {
+      "role": "INDEPENDENT 3",
+      "label": "Daily Tribune, 24 Dec 2026 (DSWD advice)",
+      "url": "https://tribune.net.ph/2026/12/24/dswd-cautions-against-financial-scams-using-ai",
+      "headline_verbatim": "DSWD cautions against financial scams using AI",
+      "quotes_verbatim": [
+        "we should independently verify the person's identity first"
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "PhilNews, 22 Dec 2026",
+      "url": "https://philnews.ph/2026/12/22/woman-says-hacker-used-her-face-to-ask-friend-sitting-beside-her-for-p17000-cicc-logs-300-ai-video-call-scam-reports",
+      "headline_verbatim": "Woman Says Hacker Used Her Face To Ask Friend Sitting Beside Her For P17,000; CICC Logs 300+ AI Video-Call Scam Reports"
+    }
+  ],
+  "event_date": "2026-12-23",
+  "verification_date": "2026-12-26",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "The exact day of the call is not given; first broadcast report cited is dated 19 Dec. No report says money was sent. The 300+ CICC figure comes from one outlet and is not in the clip.",
+  "analyst_notes": "Pillar A caution. Re-entry of AS2-20261225-004 (held to keep distance from the 24 Dec Calgary clip). Event date used = police order, 23 Dec. The woman is not named in the clip.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

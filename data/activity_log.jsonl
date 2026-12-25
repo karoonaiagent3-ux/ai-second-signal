@@ -972,3 +972,31 @@
 {"ts": "2026-12-25T13:28:05+00:00", "event": "facebook_published", "content_id": "AS2-20261225-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/1551758857110521"}
 {"ts": "2026-12-25T13:28:05+00:00", "event": "status_published", "content_id": "AS2-20261225-003", "agent": "11-publishing", "detail": null}
 {"ts": "2026-12-25T15:08:48+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 2 video artifacts, 147 MB"}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "news_discovered", "content_id": "AS2-20261226-001", "agent": "scout", "detail": "Deepfake video call used a woman's face to ask the friend sitting beside her for PHP17,000; Philippine police and DSWD issue warnings"}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_researching", "content_id": "AS2-20261226-001", "agent": "03-research", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_verified", "content_id": "AS2-20261226-001", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_scripting", "content_id": "AS2-20261226-001", "agent": "05-script", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_production", "content_id": "AS2-20261226-001", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "news_discovered", "content_id": "AS2-20261226-002", "agent": "scout", "detail": "OpenAI adds sound generation to ChatGPT and Codex: effects, ambience, instrumental music and speech from a text prompt (paid plans)"}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_researching", "content_id": "AS2-20261226-002", "agent": "03-research", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_verified", "content_id": "AS2-20261226-002", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_scripting", "content_id": "AS2-20261226-002", "agent": "05-script", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_production", "content_id": "AS2-20261226-002", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "news_discovered", "content_id": "AS2-20261226-003", "agent": "scout", "detail": "Censys: operator used an AI hacking agent to swap downloads for Windows malware on five gaming and software sites"}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_researching", "content_id": "AS2-20261226-003", "agent": "03-research", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_verified", "content_id": "AS2-20261226-003", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_scripting", "content_id": "AS2-20261226-003", "agent": "05-script", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_production", "content_id": "AS2-20261226-003", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "news_discovered", "content_id": "AS2-20261226-004", "agent": "scout", "detail": "Google Gemini imports ChatGPT and Claude chat history (articles dated 21 Dec 2026)"}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_researching", "content_id": "AS2-20261226-004", "agent": "03-research", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_on_hold", "content_id": "AS2-20261226-004", "agent": "04-fact-check", "detail": "Held: recycled story. Search results show the same import tool was reported in late March 2026."}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "news_discovered", "content_id": "AS2-20261226-005", "agent": "scout", "detail": "OpenAI OpenWorks: free hands-on AI help for independent US small businesses"}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_researching", "content_id": "AS2-20261226-005", "agent": "03-research", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_on_hold", "content_id": "AS2-20261226-005", "agent": "04-fact-check", "detail": "Held: launched 23 Nov, over 7 days old, and only one source opened. Possible evergreen for the small-business audience."}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "news_discovered", "content_id": "AS2-20261226-006", "agent": "scout", "detail": "Microsoft: an AI-run attack on 25 financial targets cost about $30"}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_researching", "content_id": "AS2-20261226-006", "agent": "03-research", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_on_hold", "content_id": "AS2-20261226-006", "agent": "04-fact-check", "detail": "Held: article and Microsoft's own report not opened yet; also close to today's download-site clip. Lead for 27-28 Dec."}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "news_discovered", "content_id": "AS2-20261226-007", "agent": "scout", "detail": "Mind charity: public warning needed as vulnerable people turn to AI chatbots"}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_researching", "content_id": "AS2-20261226-007", "agent": "03-research", "detail": null}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "status_on_hold", "content_id": "AS2-20261226-007", "agent": "04-fact-check", "detail": "Held: not opened or cross-checked yet. Sensitive topic; needs careful wording and support information."}
+{"ts": "2026-12-25T22:42:23+00:00", "event": "fields_updated", "content_id": "AS2-20261225-004", "agent": "04-fact-check", "detail": "error_message"}

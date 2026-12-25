@@ -1,0 +1,178 @@
+{
+ "content_id": "AS2-20261226-001",
+ "design": "A",
+ "line1": "Her friend was right beside her",
+ "line2": "So who was on the video call?",
+ "keywords": [
+  "friend",
+  "video",
+  "money",
+  "beside",
+  "face",
+  "pesos",
+  "voice",
+  "verify",
+  "hang",
+  "number"
+ ],
+ "source_label": "SOURCES: PNA · DAILY TRIBUNE · MANILA BULLETIN · DEC 23-24, 2026",
+ "lines": [
+  "Her friend video-called asking for money. Her real friend was sitting beside her.",
+  "Stay to the end for the one habit that helps here.",
+  "It happened in the Philippines. Reports say scammers used AI to copy the friend's face on a video call.",
+  "The fake caller wanted seventeen thousand pesos, for an emergency.",
+  "The scammers also sent voice messages copying her voice, and asked neighbors for personal details.",
+  "National police have now stepped up their deepfake warnings.",
+  "And the welfare department says a familiar face is not enough. Verify first, another way. So hang up, and call the number you already know.",
+  "Because that day,"
+ ],
+ "yt_title": "Her friend video-called for money. Her real friend was right there. #Shorts",
+ "fb_title": "A deepfake video call asked for money while the real friend sat beside her",
+ "hashtags": [
+  "#Deepfake",
+  "#ScamAlert",
+  "#AI",
+  "#VideoCall",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "Philippine News Agency (state agency, reporting PNP orders), 23 Dec 2026: https://www.pna.gov.ph/article/pnp-seeks-intensified-info-drive-after-viral-deepfake-scam",
+  "Daily Tribune (Jing Villamente), 23 Dec 2026: https://tribune.net.ph/2026/12/23/woman-receives-deepfake-call-from-friend-sitting-right-beside-her",
+  "Manila Bulletin (Aaron Recuenco), 23 Dec 2026: https://mb.com.ph/2026/12/23/pnp-pushes-stronger-anti-deepfake-drive-after-viral-ai-generated-video-call-scam",
+  "Daily Tribune, 24 Dec 2026 (DSWD advice): https://tribune.net.ph/2026/12/24/dswd-cautions-against-financial-scams-using-ai",
+  "PhilNews, 22 Dec 2026: https://philnews.ph/2026/12/22/woman-says-hacker-used-her-face-to-ask-friend-sitting-beside-her-for-p17000-cicc-logs-300-ai-video-call-scam-reports"
+ ],
+ "cover_hook": "Is that really your friend calling?",
+ "yt_description": "In the Philippines, a woman got a video call showing her friend's face and asking for 17,000 pesos. The real friend was sitting beside her. Officials say to verify a familiar face another way before you send money or share details.\n\nPresenter and narration are AI-generated.\n\n#Deepfake #ScamAlert #AI #VideoCall #OnlineSafety",
+ "fb_caption": "A deepfake video call asked for money while the real friend sat beside her\n\nThe caller had her friend's face and wanted 17,000 pesos. Officials say to verify another way first: hang up, then call the number you already know. Who in your family should see this?\n\nAI-generated presenter and narration.\n\n#Deepfake #ScamAlert #AI #VideoCall #OnlineSafety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "hook": {
+   "accent": {
+    "money": "bad",
+    "beside": "acc"
+   },
+   "glitch_at": "money",
+   "scan_at": "real",
+   "tag": "FAKE FRIEND"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "HABIT ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "hang"
+   ],
+   7
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "HABIT",
+    "key": "one",
+    "label_key": "habit",
+    "sub": "WHEN A FRIEND ASKS FOR MONEY",
+    "sub_key": "helps"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "until": "scammers",
+    "items": [
+     {
+      "outlet": "DAILY TRIBUNE",
+      "date": "DECEMBER 23, 2026",
+      "headline": "Woman receives deepfake call from friend sitting right beside her",
+      "hl": "sitting right beside her",
+      "key": "philippines"
+     }
+    ]
+   },
+   {
+    "type": "faceswap",
+    "line": 2,
+    "at": "scammers",
+    "label": "AI-COPIED FACE"
+   },
+   {
+    "type": "counter",
+    "line": 3,
+    "to": 17000,
+    "prefix": "₱",
+    "size": 170,
+    "label": "ASKED FOR",
+    "key": "seventeen"
+   },
+   {
+    "type": "wave",
+    "line": 4,
+    "until": "asked",
+    "at": "voice",
+    "label": "COPIED VOICE"
+   },
+   {
+    "type": "iconpop",
+    "line": 4,
+    "at": "asked",
+    "icon": "user",
+    "label": "PERSONAL DETAILS",
+    "sub": "ASKED FROM NEIGHBORS",
+    "key": "personal",
+    "effect": "shake",
+    "color": "bad"
+   },
+   {
+    "type": "notice",
+    "line": 5,
+    "outlet": "PHILIPPINE NEWS AGENCY",
+    "date": "DECEMBER 23, 2026",
+    "title": "PNP seeks intensified info drive after viral deepfake scam",
+    "quote": "Scammers are now using technology to make deception look and sound real.",
+    "highlight": "look and sound real",
+    "key": "police",
+    "stamp": "POLICE CHIEF"
+   },
+   {
+    "type": "check",
+    "line": 6,
+    "until": "hang",
+    "label": "FAMILIAR FACE",
+    "key": "familiar",
+    "fail_text": "NOT ENOUGH PROOF",
+    "at": "welfare"
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "ADVICE",
+    "text": "VERIFY THE PERSON ANOTHER WAY FIRST"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "at": "hang",
+    "kicker": "THE HABIT",
+    "title": "HANG UP. CALL BACK.",
+    "visual": "hangup",
+    "key": "hang",
+    "from_right": true
+   }
+  ]
+ }
+}

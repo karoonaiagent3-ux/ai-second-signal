@@ -1,0 +1,21 @@
+{
+  "content_id": "AS2-20261226-005",
+  "topic": "OpenAI OpenWorks: free hands-on AI help for independent US small businesses",
+  "main_claim": "OpenAI launched a pilot offering small businesses free AI help in 20 US communities.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "INDEPENDENT 1",
+      "label": "AImpactful, 11 Dec 2026",
+      "url": "https://aimpactful.com/openai-offers-small-businesses-free-ai-consulting-and-three-months-of-chatgpt-business/",
+      "headline_verbatim": "OpenAI Offers Small Businesses Free AI Consulting and Three Months of ChatGPT Business"
+    }
+  ],
+  "event_date": "2026-11-23",
+  "verification_date": "2026-12-26",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: launched 23 Nov, over 7 days old, and only one source opened. Possible evergreen for the small-business audience.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

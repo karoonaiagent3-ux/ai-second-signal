@@ -1,0 +1,33 @@
+{
+  "content_id": "AS2-20261226-004",
+  "topic": "Google Gemini imports ChatGPT and Claude chat history (articles dated 21 Dec 2026)",
+  "main_claim": "Gemini can import memories and chats from ChatGPT and Claude.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Gemini Apps Help",
+      "url": "https://support.google.com/gemini/answer/16868299",
+      "headline_verbatim": "Import from other AI platforms to Gemini Apps"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Digital Trends, 21 Dec 2026",
+      "url": "https://www.digitaltrends.com/computing/you-can-easily-move-to-gemini-ai-from-chatgpt-and-claude-ai/",
+      "headline_verbatim": "Google wants your ChatGPT loyalty, and its new Gemini import tool accepts 5GB of old chats"
+    },
+    {
+      "role": "DATE CHECK (search result only)",
+      "label": "AI for Automation, 28 Mar 2026",
+      "url": "https://aiforautomation.io/news/2026-03-28-google-gemini-chatgpt-claude-history-import-free",
+      "headline_verbatim": "Google just let you move your ChatGPT history to Gemini"
+    }
+  ],
+  "event_date": "2026-03-27",
+  "verification_date": "2026-12-26",
+  "fact_check_status": "OUTDATED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: recycled story. Search results show the same import tool was reported in late March 2026.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

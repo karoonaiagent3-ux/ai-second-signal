@@ -1,0 +1,200 @@
+{
+ "content_id": "AS2-20261226-003",
+ "design": "C",
+ "line1": "Game downloads became malware",
+ "line2": "A hacker used an AI agent",
+ "keywords": [
+  "ai",
+  "hacker",
+  "malware",
+  "five",
+  "fiftynine",
+  "fifty-nine",
+  "installer",
+  "stop",
+  "disconnect",
+  "passwords",
+  "reinstall",
+  "windows"
+ ],
+ "source_label": "SOURCES: CENSYS · THE HACKER NEWS · DEXERTO · DEC 22-24, 2026",
+ "lines": [
+  "A hacker used AI to swap game downloads for malware.",
+  "Stay to the end for what to do if you opened one.",
+  "Security firm Censys says five gaming and software download sites were hit.",
+  "An AI hacking agent, directed by a person, found the way in. Then download links were changed to deliver Windows malware.",
+  "On one retro game site, fifty-nine game files were replaced on December twenty-first.",
+  "The malware can give a stranger remote control of your PC.",
+  "So if you wanted a game, and got an installer you didn't expect, stop.",
+  "Already opened it? Disconnect, change your passwords from another device, and reinstall Windows.",
+  "And remember,"
+ ],
+ "yt_title": "A hacker used AI to swap game downloads for malware #Shorts",
+ "fb_title": "A hacker used AI to swap game downloads for malware",
+ "hashtags": [
+  "#AI",
+  "#CyberSecurity",
+  "#Gaming",
+  "#Malware",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "Censys research (Andrew Northern, Mark Ellzey), 22 Dec 2026: https://censys.com/blog/agentic-offensive-framework-rom-game-mod-malware/",
+  "The Hacker News (Ravie Lakshmanan), 23 Dec 2026: https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+  "Cyber Security News (Tushar Subhra Dutta), 23 Dec 2026: https://cybersecuritynews.com/game-download-sites/",
+  "Dexerto, 22 Dec 2026 (own reporting on the site outage): https://www.dexerto.com/gaming/vimms-lair-downloads-taken-offline-after-hacker-turns-roms-into-malware-3438803/",
+  "BreachNews, 24 Dec 2026: https://breachnews.com/cyber-attacks/vimms-lair-downloads-replaced-with-windows-malware-ai-agent-attack/",
+  "HeyDay, 25 Dec 2026: https://heyday.news/articles/vimms-lair-downloads-back-script-resembling-attackers-remains-19922738"
+ ],
+ "cover_hook": "Is that game download safe?",
+ "yt_description": "Censys says a hacker directed an AI agent to break into five gaming and software download sites, and download links were changed to deliver Windows malware. The report does not say AI wrote the malware. If you opened an unexpected installer, disconnect, change your passwords from another device and reinstall Windows.\n\nPresenter and narration are AI-generated.\n\n#AI #CyberSecurity #Gaming #Malware #OnlineSafety",
+ "fb_caption": "A hacker used AI to swap game downloads for malware\n\nFive gaming and software download sites were hit, says security firm Censys. If you wanted a game and got an unexpected installer, do not open it. Do you know a PC gamer who should see this?\n\nAI-generated presenter and narration.\n\n#AI #CyberSecurity #Gaming #Malware #OnlineSafety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "⚠ DOWNLOAD WARNING ⚠",
+  "hook": {
+   "accent": {
+    "ai": "acc",
+    "malware": "bad"
+   },
+   "glitch_at": "swap",
+   "scan_at": "game",
+   "tag": "FILE SWAPPED"
+  },
+  "teaser": {
+   "value": "3",
+   "label": "STEPS ↓ END",
+   "from_line": 1,
+   "from_key": "what",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   [
+    3,
+    "then"
+   ],
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "3",
+    "label": "STEPS",
+    "key": "what",
+    "label_key": "do",
+    "sub": "IF YOU OPENED ONE",
+    "sub_key": "opened"
+   },
+   {
+    "type": "dots",
+    "line": 2,
+    "total": 5,
+    "lit": 5,
+    "label": "DOWNLOAD SITES HIT",
+    "key": "five"
+   },
+   {
+    "type": "terminal",
+    "line": 3,
+    "until": "then",
+    "cmds": [
+     "> agent: AI",
+     "> directed by: a person",
+     "> status: got in"
+    ],
+    "keys": [
+     "ai",
+     "directed",
+     "found"
+    ]
+   },
+   {
+    "type": "clipping",
+    "line": 3,
+    "at": "then",
+    "outlet": "THE HACKER NEWS",
+    "date": "DECEMBER 23, 2026",
+    "headline": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+    "quote": "Their download links were changed to return the operator's Windows executables",
+    "highlight": "download links were changed",
+    "key": "links",
+    "stamp": "SWAPPED"
+   },
+   {
+    "type": "counter",
+    "line": 4,
+    "to": 59,
+    "label": "GAME FILES REPLACED",
+    "key": "fiftynine"
+   },
+   {
+    "type": "headlines",
+    "line": 5,
+    "items": [
+     {
+      "outlet": "CYBER SECURITY NEWS",
+      "date": "DECEMBER 23, 2026",
+      "headline": "Hackers Hijack Popular Game Download Sites to Spread Windows Malware Using AI",
+      "hl": "Spread Windows Malware",
+      "key": "malware"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 6,
+    "icon": "warn",
+    "label": "STOP",
+    "sub": "UNEXPECTED INSTALLER",
+    "key": "stop",
+    "effect": "shake",
+    "color": "bad"
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "CHECK",
+    "text": "A GAME FILE SHOULD NOT BE A SURPRISE INSTALLER"
+   },
+   {
+    "type": "iconcards",
+    "line": 7,
+    "title": "OPENED IT?",
+    "tag": "STEP",
+    "color": "good",
+    "items": [
+     {
+      "icon": "link",
+      "text": "DISCONNECT",
+      "key": "disconnect"
+     },
+     {
+      "icon": "key",
+      "text": "CHANGE PASSWORDS",
+      "key": "passwords"
+     },
+     {
+      "icon": "update",
+      "text": "REINSTALL WINDOWS",
+      "key": "reinstall"
+     }
+    ]
+   }
+  ]
+ },
+ "terminal": [
+  "> download: game.zip",
+  "[!] FILE SWAPPED"
+ ]
+}

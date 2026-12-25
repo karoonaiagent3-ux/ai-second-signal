@@ -1,0 +1,212 @@
+{
+ "content_id": "AS2-20261226-002",
+ "design": "B",
+ "line1": "ChatGPT can now make sound",
+ "line2": "3 things it won't do",
+ "keywords": [
+  "chatgpt",
+  "sound",
+  "three",
+  "effects",
+  "ambience",
+  "music",
+  "speech",
+  "stereo",
+  "paid",
+  "watermark",
+  "singing",
+  "cloned"
+ ],
+ "source_label": "SOURCES: OPENAI · DIGITAL TRENDS · THE NEXT WEB · DEC 23-24, 2026",
+ "lines": [
+  "ChatGPT can now make the sound for your videos.",
+  "Stay to the end for three things it won't do.",
+  "This week, OpenAI added sound generation to ChatGPT and Codex.",
+  "Describe what you need, and it makes sound effects, ambience, instrumental music, or speech, in stereo.",
+  "OpenAI's own example? Quiet rain, then a clap of thunder when the sky lights up.",
+  "You need a paid plan, on web or desktop.",
+  "Every clip also carries a hidden watermark, so people can check if it came from AI.",
+  "The three limits? No singing, no cloned voices, and no editing your own recordings.",
+  "And remember,"
+ ],
+ "yt_title": "ChatGPT can now make sound effects for your videos #Shorts",
+ "fb_title": "ChatGPT can now make the sound for your videos",
+ "hashtags": [
+  "#AI",
+  "#ChatGPT",
+  "#VideoEditing",
+  "#Creators",
+  "#AITools"
+ ],
+ "sources": [
+  "OpenAI Sound System Card, 23 Dec 2026: https://deploymentsafety.openai.com/sound",
+  "OpenAI Developers on X: https://x.com/OpenAIDevs/status/2135893530501685493",
+  "Digital Trends (Dwayne Cubbins), 24 Dec 2026: https://www.digitaltrends.com/computing/chatgpt-can-now-give-your-homemade-games-and-videos-proper-sound-effects/",
+  "The Next Web (Ana Maria Constantin), 24 Dec 2026: https://thenextweb.com/news/openai-chatgpt-codex-sound-generation-effects",
+  "ProPakistani (Afaq Wajdan Malik), 24 Dec 2026: https://propakistani.pk/2026/12/24/chatgpt-can-now-create-sound-for-your-videos-but-theres-a-catch/"
+ ],
+ "cover_hook": "Need sound for your video?",
+ "yt_description": "OpenAI added sound generation to ChatGPT and Codex. It makes sound effects, ambience, instrumental music and speech from a text prompt. It needs a paid plan, on web or desktop. It does not sing, clone voices or edit your own recordings.\n\nPresenter and narration are AI-generated.\n\n#AI #ChatGPT #VideoEditing #Creators #AITools",
+ "fb_caption": "ChatGPT can now make the sound for your videos\n\nDescribe rain, thunder or background music, and it makes the audio. You need a paid plan, on web or desktop, and every clip has a hidden AI watermark. What sound would you make first?\n\nAI-generated presenter and narration.\n\n#AI #ChatGPT #VideoEditing #Creators #AITools",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "NEW AI TOOL · DEC 2026",
+  "hook": {
+   "accent": {
+    "chatgpt": "acc",
+    "sound": "acc"
+   },
+   "glitch_at": "sound",
+   "scan_at": "videos",
+   "tag": "SOUND ON"
+  },
+  "teaser": {
+   "value": "3",
+   "label": "LIMITS ↓ END",
+   "from_line": 1,
+   "from_key": "three",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "3",
+    "label": "THINGS",
+    "key": "three",
+    "label_key": "things",
+    "sub": "IT WON'T DO",
+    "sub_key": "wont"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "DIGITAL TRENDS",
+      "date": "DECEMBER 24, 2026",
+      "headline": "ChatGPT can now give your homemade games and videos proper sound effects",
+      "hl": "proper sound effects",
+      "key": "openai"
+     },
+     {
+      "outlet": "THE NEXT WEB",
+      "date": "DECEMBER 24, 2026",
+      "headline": "ChatGPT can now generate sound effects for your videos and games",
+      "hl": "generate sound effects",
+      "key": "generation"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "title": "IT CAN MAKE",
+    "tag": "SOUND",
+    "color": "good",
+    "items": [
+     {
+      "icon": "app",
+      "text": "SOUND EFFECTS",
+      "key": "effects"
+     },
+     {
+      "icon": "globe",
+      "text": "AMBIENCE",
+      "key": "ambience"
+     },
+     {
+      "icon": "heart",
+      "text": "INSTRUMENTAL MUSIC",
+      "key": "music"
+     },
+     {
+      "icon": "user",
+      "text": "SPEECH",
+      "key": "speech"
+     }
+    ]
+   },
+   {
+    "type": "wave",
+    "line": 4,
+    "at": "quiet",
+    "label": "RAIN, THEN THUNDER"
+   },
+   {
+    "type": "iconpop",
+    "line": 5,
+    "icon": "screen",
+    "label": "PAID PLAN",
+    "sub": "WEB OR DESKTOP",
+    "key": "paid",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "notice",
+    "line": 6,
+    "outlet": "OPENAI",
+    "date": "DECEMBER 23, 2026",
+    "title": "Sound System Card",
+    "quote": "The watermark can be harder to detect in very short clips",
+    "highlight": "watermark",
+    "key": "watermark",
+    "stamp": "HIDDEN MARK"
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "WATERMARK",
+    "text": "OPENAI HAS A PUBLIC TOOL TO CHECK A CLIP"
+   },
+   {
+    "type": "iconcards",
+    "line": 7,
+    "title": "IT WON'T",
+    "tag": "LIMIT",
+    "color": "bad",
+    "items": [
+     {
+      "icon": "user",
+      "text": "SING",
+      "key": "singing"
+     },
+     {
+      "icon": "call",
+      "text": "CLONE VOICES",
+      "key": "cloned"
+     },
+     {
+      "icon": "code",
+      "text": "EDIT YOUR RECORDINGS",
+      "key": "editing"
+     }
+    ]
+   }
+  ]
+ },
+ "hud": [
+  [
+   "SOUND",
+   "AI-MADE"
+  ],
+  [
+   "WATERMARK",
+   "ON"
+  ]
+ ]
+}
