@@ -402,19 +402,36 @@
    {
     "n": 1,
     "content_id": "AS2-20261225-001",
-    "slot": "18:30"
+    "slot": "18:30",
+    "result": "approved in chat for 18:50"
    },
    {
     "n": 2,
     "content_id": "AS2-20261225-002",
-    "slot": "19:15"
+    "slot": "19:15",
+    "result": "approved in chat for 19:15"
    },
    {
     "n": 3,
     "content_id": "AS2-20261225-003",
-    "slot": "20:00"
+    "slot": "20:00",
+    "result": "approved in chat for 20:00"
    }
   ],
-  "scheduled": false
+  "scheduled": true,
+  "reply_at": "2026-12-25T18:14:32+07:00",
+  "note": "Owner approved all in the project thread at 18:14; 18:30 slot moved to 18:50 because rendering needs about 10 minutes",
+  "dispatch": {
+   "ids": [
+    "AS2-20261225-001",
+    "AS2-20261225-002",
+    "AS2-20261225-003"
+   ],
+   "slots": [
+    "2026-12-25T18:50:00+07:00",
+    "2026-12-25T19:15:00+07:00",
+    "2026-12-25T20:00:00+07:00"
+   ]
+  }
  }
 ]
