@@ -1,0 +1,54 @@
+{
+  "content_id": "AS2-20261227-001",
+  "topic": "Seoul's Yeongdeungpo district: AI camera system flags a collapsed woman, officer calls for help, ambulance there six minutes after the alert",
+  "main_claim": "On 21 Dec 2026 an AI-based camera monitoring system in Yeongdeungpo-gu, Seoul flagged a person lying on a street at 4:18 p.m.; a human officer checked the video, saw a seizure and called emergency services; the ambulance arrived at 4:24 p.m.",
+  "supporting_claims": [
+    "The officer reported it at 4:19 p.m. (Hangang Times)",
+    "The district has 5,550 cameras; watching every screen live is virtually impossible for people (Korea Herald)",
+    "The system flags unusual activity such as a collapse for officers to check (Korea Herald, Seoul Shinmun)",
+    "The woman has epilepsy and has reportedly recovered (Korea Herald)",
+    "The district counts 23 collapse responses this year with the system, including intoxicated people (Hangang Times, Seoul Shinmun)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Yeongdeungpo-gu Office announcement, 23 Dec 2026, as carried by Hangang Times (Baek Jin-a)",
+      "url": "https://www.hg-times.com/news/articleView.html?idxno=308108",
+      "headline_verbatim": "영등포구 CCTV 생명 살렸다...AI 관제로 쓰러진 여성 신속 구조"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "The Korea Herald (Yoon Min-sik), 23 Dec 2026",
+      "url": "https://www.koreaherald.com/article/10978425",
+      "headline_verbatim": "AI detects woman's collapse in Seoul; help arrives in 6 minutes",
+      "quotes_verbatim": [
+        "A monitoring officer who checked the footage saw the woman was having a seizure",
+        "The woman, who has epilepsy, has reportedly recovered."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Seoul Shinmun (Kim So-hee), 24 Dec 2026",
+      "url": "https://go.seoul.co.kr/news/newsView.php?id=20261224021003",
+      "headline_verbatim": "생명 살린 '또 하나의 눈' AI"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Yeongdeungpo Newspaper (Kwak Jae-geun), 23 Dec 2026",
+      "url": "https://www.ybstv.net/news/article.html?no=72745"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "AsiaOne, 24 Dec 2026",
+      "url": "https://www.asiaone.com/asia/ai-surveillance-system-detect-womans-collapse-seoul-help-emergency-6-minutes-south-korea",
+      "headline_verbatim": "AI surveillance in Seoul spots woman having seizure, help arrives in six minutes"
+    }
+  ],
+  "event_date": "2026-12-21",
+  "verification_date": "2026-12-27",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "All reports rest on the district's own account; the district website release itself was not found, so the primary is the announcement as carried by local press. 'Six minutes' is alert (4:18) to ambulance (4:24); some Korean reports count five minutes from the emergency call.",
+  "analyst_notes": "Pillar G positive. The woman is not named. The clip does not claim the AI saved her life; it says a human officer decided. Camera monitoring raises privacy questions, so the caption asks viewers for their view.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

@@ -1,0 +1,180 @@
+{
+ "content_id": "AS2-20261227-001",
+ "design": "D",
+ "line1": "AI saw her fall. A human decided.",
+ "line2": "Six minutes to help, in Seoul",
+ "keywords": [
+  "collapsed",
+  "street",
+  "ai",
+  "seoul",
+  "cameras",
+  "officer",
+  "six",
+  "ambulance",
+  "recovered",
+  "decide",
+  "seizure"
+ ],
+ "source_label": "SOURCES: YEONGDEUNGPO-GU · KOREA HERALD · SEOUL SHINMUN · DEC 23-24, 2026",
+ "lines": [
+  "She collapsed on the street, and AI noticed first.",
+  "Stay to the end for the one job AI didn't do.",
+  "It happened in Seoul, on December twenty-first. At four eighteen p.m., a camera system flagged a person lying on the street.",
+  "This one district has more than five thousand cameras. No team can watch them all live.",
+  "So the AI looks for unusual moments, like a fall, and puts that video in front of an officer.",
+  "The ambulance arrived six minutes after the alert. The woman, who has epilepsy, has reportedly recovered.",
+  "The district says the system helped with twenty-three collapses this year.",
+  "And the job AI didn't do? Decide. A human officer checked the video, saw a seizure, and called for help.",
+  "Because that afternoon,"
+ ],
+ "yt_title": "AI cameras spotted a woman who collapsed. A human made the call. #Shorts",
+ "fb_title": "AI spotted a woman who collapsed in Seoul, and a human officer made the call",
+ "hashtags": [
+  "#AI",
+  "#Seoul",
+  "#AIForGood",
+  "#Technology",
+  "#Safety"
+ ],
+ "sources": [
+  "Yeongdeungpo-gu Office announcement, 23 Dec 2026, as carried by Hangang Times (Baek Jin-a): https://www.hg-times.com/news/articleView.html?idxno=308108",
+  "The Korea Herald (Yoon Min-sik), 23 Dec 2026: https://www.koreaherald.com/article/10978425",
+  "Seoul Shinmun (Kim So-hee), 24 Dec 2026: https://go.seoul.co.kr/news/newsView.php?id=20261224021003",
+  "Yeongdeungpo Newspaper (Kwak Jae-geun), 23 Dec 2026: https://www.ybstv.net/news/article.html?no=72745",
+  "AsiaOne, 24 Dec 2026: https://www.asiaone.com/asia/ai-surveillance-system-detect-womans-collapse-seoul-help-emergency-6-minutes-south-korea"
+ ],
+ "cover_hook": "Who noticed when she collapsed?",
+ "yt_description": "In Seoul, an AI camera system flagged a person lying on a street. An officer checked the video, saw a seizure and called for help. The ambulance arrived six minutes after the alert, and the woman has reportedly recovered. The account comes from the district office.\n\nPresenter and narration are AI-generated.\n\n#AI #Seoul #AIForGood #Technology #Safety",
+ "fb_caption": "AI spotted a woman who collapsed in Seoul, and a human officer made the call\n\nThe system flagged the video, an officer checked it, and an ambulance arrived six minutes after the alert. She has reportedly recovered. Cameras like these also raise privacy questions. Would you want this on your street?\n\nAI-generated presenter and narration.\n\n#AI #Seoul #AIForGood #Technology #Safety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "AI IN REAL LIFE · DEC 2026",
+  "hook": {
+   "accent": {
+    "collapsed": "bad",
+    "ai": "acc"
+   },
+   "glitch_at": "collapsed",
+   "scan_at": "noticed",
+   "tag": "AI ALERT"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "JOB ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   [
+    7,
+    "checked"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "JOB",
+    "key": "one",
+    "label_key": "job",
+    "sub": "AI DIDN'T DO",
+    "sub_key": "didnt"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "THE KOREA HERALD",
+      "date": "DECEMBER 23, 2026",
+      "headline": "AI detects woman's collapse in Seoul; help arrives in 6 minutes",
+      "hl": "help arrives in 6 minutes",
+      "key": "seoul"
+     }
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 3,
+    "to": 5550,
+    "size": 280,
+    "label": "CAMERAS IN ONE DISTRICT",
+    "key": "five"
+   },
+   {
+    "type": "iconpop",
+    "line": 4,
+    "icon": "eye",
+    "label": "AI FLAGS IT",
+    "sub": "AN OFFICER CHECKS IT",
+    "key": "officer",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "counter",
+    "line": 5,
+    "to": 6,
+    "size": 420,
+    "label": "MINUTES, ALERT TO AMBULANCE",
+    "key": "six",
+    "dur": 0.9
+   },
+   {
+    "type": "iconcards",
+    "line": 6,
+    "title": "THIS YEAR",
+    "tag": "DISTRICT COUNT",
+    "color": "good",
+    "items": [
+     {
+      "icon": "heart",
+      "text": "23 COLLAPSES",
+      "key": "twenty"
+     }
+    ]
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "SOURCE",
+    "text": "FIGURES FROM THE DISTRICT OFFICE"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "checked",
+    "kicker": "THE JOB",
+    "title": "A HUMAN DECIDES",
+    "visual": "user",
+    "key": "decide"
+   },
+   {
+    "type": "clipping",
+    "line": 7,
+    "at": "checked",
+    "outlet": "THE KOREA HERALD",
+    "date": "DECEMBER 23, 2026",
+    "headline": "AI detects woman's collapse in Seoul; help arrives in 6 minutes",
+    "quote": "A monitoring officer who checked the footage saw the woman was having a seizure",
+    "highlight": "monitoring officer who checked",
+    "key": "video",
+    "stamp": "HUMAN CHECK"
+   }
+  ]
+ }
+}

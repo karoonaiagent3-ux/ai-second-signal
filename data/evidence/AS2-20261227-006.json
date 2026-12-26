@@ -1,0 +1,25 @@
+{
+  "content_id": "AS2-20261227-006",
+  "topic": "YouTube Effect Maker lets creators build Shorts effects by describing them to AI",
+  "main_claim": "YouTube added a prompt-based way to build Shorts effects.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Social Media Today, 20 Dec 2026",
+      "url": "https://www.socialmediatoday.com/news/youtube-adds-ai-assisted-effects-creation-for-shorts/886395/"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Social Samosa, 21 Dec 2026",
+      "url": "https://www.socialsamosa.com/news-2/youtube-prompt-based-ai-tool-creating-shorts-effects-12932158"
+    }
+  ],
+  "event_date": "2026-12-20",
+  "verification_date": "2026-12-27",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "Launch date not confirmed.",
+  "analyst_notes": "Held: YouTube's help page already described AI effects on 7 Dec, so the launch may be older than 7 days.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

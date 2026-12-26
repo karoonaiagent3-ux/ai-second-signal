@@ -1014,3 +1014,33 @@
 {"ts": "2026-12-25T22:50:08+00:00", "event": "youtube_private", "content_id": "AS2-20261226-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/M0niPZhD0aY"}
 {"ts": "2026-12-26T08:09:28+00:00", "event": "approval_requested", "content_id": "-", "agent": "owner-email", "detail": "3 clips"}
 {"ts": "2026-12-26T14:58:32+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 1 video artifacts, 73 MB"}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "news_discovered", "content_id": "AS2-20261227-001", "agent": "02-scout", "detail": "Seoul's Yeongdeungpo district: AI camera system flags a collapsed woman, officer calls for help, ambulance there six minutes after the alert"}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_researching", "content_id": "AS2-20261227-001", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_verified", "content_id": "AS2-20261227-001", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "news_discovered", "content_id": "AS2-20261227-002", "agent": "02-scout", "detail": "Science study: AI chatbots gave safe medical advice first, then dropped it in about 83% of chats when simulated patients pushed back"}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_researching", "content_id": "AS2-20261227-002", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_verified", "content_id": "AS2-20261227-002", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "news_discovered", "content_id": "AS2-20261227-003", "agent": "02-scout", "detail": "To-do app Things adds a public-beta link to AI apps such as ChatGPT and Claude: sort the inbox and build projects by asking"}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_researching", "content_id": "AS2-20261227-003", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_verified", "content_id": "AS2-20261227-003", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "news_discovered", "content_id": "AS2-20261227-004", "agent": "02-scout", "detail": "Unitree puts its G1-D humanoid robot to work loading parts at a car-interior parts factory"}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_researching", "content_id": "AS2-20261227-004", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_on_hold", "content_id": "AS2-20261227-004", "agent": "04-fact-check", "detail": "Held: Unitree's own announcement could not be opened."}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "news_discovered", "content_id": "AS2-20261227-005", "agent": "02-scout", "detail": "EFF releases Just the Links, a free browser extension that hides AI summaries on Google and Bing"}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_researching", "content_id": "AS2-20261227-005", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_on_hold", "content_id": "AS2-20261227-005", "agent": "04-fact-check", "detail": "Held: facts verified, but the release is 13 days old. Evergreen candidate."}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "news_discovered", "content_id": "AS2-20261227-006", "agent": "02-scout", "detail": "YouTube Effect Maker lets creators build Shorts effects by describing them to AI"}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_researching", "content_id": "AS2-20261227-006", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_on_hold", "content_id": "AS2-20261227-006", "agent": "04-fact-check", "detail": "Held: YouTube's help page already described AI effects on 7 Dec, so the launch may be older than 7 days."}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "news_discovered", "content_id": "AS2-20261227-007", "agent": "02-scout", "detail": "A 77-year-old used AI to build an app for his senior living community in Bellevue"}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_researching", "content_id": "AS2-20261227-007", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_on_hold", "content_id": "AS2-20261227-007", "agent": "04-fact-check", "detail": "Held: one source only."}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "news_discovered", "content_id": "AS2-20261227-008", "agent": "02-scout", "detail": "Google Antigravity coding app arrives on Android and iOS"}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_researching", "content_id": "AS2-20261227-008", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-26T22:45:05+00:00", "event": "status_on_hold", "content_id": "AS2-20261227-008", "agent": "04-fact-check", "detail": "Held: one source opened, and close to the 23 Dec clip on building phone apps with AI."}
+{"ts": "2026-12-26T22:46:32+00:00", "event": "status_scripting", "content_id": "AS2-20261227-001", "agent": "05-scriptwriter", "detail": null}
+{"ts": "2026-12-26T22:46:32+00:00", "event": "status_production", "content_id": "AS2-20261227-001", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-26T22:46:32+00:00", "event": "status_scripting", "content_id": "AS2-20261227-002", "agent": "05-scriptwriter", "detail": null}
+{"ts": "2026-12-26T22:46:32+00:00", "event": "status_production", "content_id": "AS2-20261227-002", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-26T22:46:32+00:00", "event": "status_scripting", "content_id": "AS2-20261227-003", "agent": "05-scriptwriter", "detail": null}
+{"ts": "2026-12-26T22:46:32+00:00", "event": "status_production", "content_id": "AS2-20261227-003", "agent": "08-editorial-qc", "detail": null}

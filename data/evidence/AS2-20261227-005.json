@@ -1,0 +1,30 @@
+{
+  "content_id": "AS2-20261227-005",
+  "topic": "EFF releases Just the Links, a free browser extension that hides AI summaries on Google and Bing",
+  "main_claim": "EFF released the extension on 14 Dec 2026.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "EFF, 14 Dec 2026",
+      "url": "https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "TechRepublic, 21 Dec 2026",
+      "url": "https://www.techrepublic.com/article/news-hide-google-bing-ai-summaries/"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "gHacks, 23 Dec 2026",
+      "url": "https://www.ghacks.net/2026/12/23/just-the-links-eff-ai-overviews-google-bing/"
+    }
+  ],
+  "event_date": "2026-12-14",
+  "verification_date": "2026-12-27",
+  "fact_check_status": "OUTDATED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: facts verified, but the release is 13 days old. Evergreen candidate.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

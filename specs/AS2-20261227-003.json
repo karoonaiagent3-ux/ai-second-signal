@@ -1,0 +1,191 @@
+{
+ "content_id": "AS2-20261227-003",
+ "design": "B",
+ "line1": "Your to-do list, sorted by AI",
+ "line2": "One check before you connect it",
+ "keywords": [
+  "to-do",
+  "ai",
+  "things",
+  "chatgpt",
+  "claude",
+  "mac",
+  "inbox",
+  "phone",
+  "beta",
+  "off",
+  "access",
+  "private"
+ ],
+ "source_label": "SOURCES: CULTURED CODE · TECHCRUNCH · SULAT · DEC 22-24, 2026",
+ "lines": [
+  "This to-do app now lets AI sort your list.",
+  "Stay to the end for one check before you connect it.",
+  "It's called Things, Apple's Mac App of the Year. And it can now link to AI apps like ChatGPT and Claude.",
+  "On a Mac, you can ask the AI to sort your inbox, build a project, or move tasks when plans change.",
+  "On your phone, it can add new tasks, but it can't read the list you already have.",
+  "The link is a public beta, for Apple devices, and it takes a few setup steps.",
+  "Now, the check. The AI link is off by default. Turn it on for Mac, and the AI company gets full access to your Things data.",
+  "So first, take out anything private, like passwords or health notes.",
+  "And remember,"
+ ],
+ "yt_title": "This to-do app now lets ChatGPT or Claude sort your list #Shorts",
+ "fb_title": "The to-do app Things now lets AI sort your list, with one check first",
+ "hashtags": [
+  "#AI",
+  "#Productivity",
+  "#ChatGPT",
+  "#ToDoList",
+  "#AITools"
+ ],
+ "sources": [
+  "Cultured Code, Things Blog, 22 Dec 2026: https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
+  "TechCrunch (Sarah Perez), 24 Dec 2026: https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+  "Sulat News (JP Caparas), 23 Dec 2026: https://news.sulat.com/2026/12/23/things-mcp/"
+ ],
+ "cover_hook": "Would you let AI sort your list?",
+ "yt_description": "The to-do app Things can now link to AI apps like ChatGPT and Claude, in public beta. On a Mac, the AI can sort your inbox and build projects. The link is off by default, and turning it on for Mac gives the AI company full access to your Things data. Not sponsored.\n\nPresenter and narration are AI-generated.\n\n#AI #Productivity #ChatGPT #ToDoList #AITools",
+ "fb_caption": "The to-do app Things now lets AI sort your list, with one check first\n\nOn a Mac, it can sort your inbox and plan a project. The link is off by default, and turning it on shares your Things data with the AI company, so take out anything private first. Would you connect yours? Not sponsored.\n\nAI-generated presenter and narration.\n\n#AI #Productivity #ChatGPT #ToDoList #AITools",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "NEW AI TOOL · DEC 2026",
+  "hook": {
+   "accent": {
+    "todo": "acc",
+    "ai": "acc"
+   },
+   "glitch_at": "sort",
+   "scan_at": "list",
+   "tag": "SORTED"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "CHECK ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "CHECK",
+    "key": "one",
+    "label_key": "check",
+    "sub": "BEFORE YOU CONNECT",
+    "sub_key": "connect"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "TECHCRUNCH",
+      "date": "DECEMBER 24, 2026",
+      "headline": "Popular to-do app Things now works with ChatGPT and Claude",
+      "hl": "works with ChatGPT and Claude",
+      "key": "things"
+     },
+     {
+      "outlet": "SULAT NEWS",
+      "date": "DECEMBER 23, 2026",
+      "headline": "Things can now connect to ChatGPT and Claude",
+      "hl": "connect to ChatGPT",
+      "key": "link"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "title": "ON A MAC, ASK IT TO",
+    "tag": "TASK",
+    "color": "good",
+    "items": [
+     {
+      "icon": "mail",
+      "text": "SORT YOUR INBOX",
+      "key": "sort"
+     },
+     {
+      "icon": "app",
+      "text": "BUILD A PROJECT",
+      "key": "build"
+     },
+     {
+      "icon": "update",
+      "text": "MOVE TASKS",
+      "key": "move"
+     }
+    ]
+   },
+   {
+    "type": "check",
+    "line": 4,
+    "label": "PHONE: ADDS TASKS",
+    "key": "cant",
+    "fail_text": "CAN'T READ YOUR LIST"
+   },
+   {
+    "type": "iconpop",
+    "line": 5,
+    "icon": "screen",
+    "label": "PUBLIC BETA",
+    "sub": "APPLE DEVICES ONLY",
+    "key": "apple",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "notice",
+    "line": 6,
+    "outlet": "CULTURED CODE (MAKER)",
+    "date": "DECEMBER 22, 2026",
+    "title": "Hi There MCP",
+    "quote": "All AI connections are completely disabled unless you choose to enable them.",
+    "highlight": "completely disabled",
+    "key": "off",
+    "stamp": "OFF BY DEFAULT"
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "MAC LINK",
+    "text": "AI COMPANY GETS FULL ACCESS TO THE DATA"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "kicker": "FIRST",
+    "title": "TAKE OUT PRIVATE NOTES",
+    "visual": "lock",
+    "key": "private",
+    "from_right": true
+   }
+  ]
+ },
+ "hud": [
+  [
+   "TO-DO LIST",
+   "AI-SORTED"
+  ],
+  [
+   "LINK",
+   "OFF BY DEFAULT"
+  ]
+ ]
+}

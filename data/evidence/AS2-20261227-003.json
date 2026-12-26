@@ -1,0 +1,41 @@
+{
+  "content_id": "AS2-20261227-003",
+  "topic": "To-do app Things adds a public-beta link to AI apps such as ChatGPT and Claude: sort the inbox and build projects by asking",
+  "main_claim": "On 22 Dec 2026 Cultured Code released Things 3.26 with MCP support in public beta, so AI apps such as ChatGPT and Claude can work with the user's to-dos.",
+  "supporting_claims": [
+    "Mac link: read and process lists such as the Inbox, create projects, reschedule (Cultured Code, Sulat)",
+    "Cloud link for phones: can add to-dos but cannot read the existing list (Cultured Code, TechCrunch)",
+    "Off unless enabled; the Mac link gives the AI app and its company full access to Things data (Cultured Code)",
+    "Things is Apple's 2026 Mac App of the Year (TechCrunch)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Cultured Code, Things Blog, 22 Dec 2026",
+      "url": "https://culturedcode.com/things/blog/2026/12/hi-there-mcp/",
+      "headline_verbatim": "Hi There MCP",
+      "quotes_verbatim": [
+        "All AI connections are completely disabled unless you choose to enable them."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "TechCrunch (Sarah Perez), 24 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "headline_verbatim": "Popular to-do app Things now works with ChatGPT and Claude"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Sulat News (JP Caparas), 23 Dec 2026",
+      "url": "https://news.sulat.com/2026/12/23/things-mcp/",
+      "headline_verbatim": "Things can now connect to ChatGPT and Claude"
+    }
+  ],
+  "event_date": "2026-12-22",
+  "verification_date": "2026-12-27",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Pillar F positive. Apple devices only; we did not test it. Not sponsored. Advice to remove private notes first is ours, based on the maker's data-access warning.",
+  "editorial_approval": null,
+  "corrections_history": []
+}
