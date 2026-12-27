@@ -1,0 +1,57 @@
+{
+  "content_id": "AS2-20261228-001",
+  "topic": "FaceStealer: hackers use hijacked accounts, secretly recorded faces and a fake audio fix on video calls to install malware; WSJ finds US AI chatbots helped at nearly every stage",
+  "main_claim": "The FBI says FaceStealer operators hijack accounts, invite contacts to fake video calls that play secretly recorded webcam video of earlier victims, then fake an audio problem and push a 'fix' that installs malware.",
+  "supporting_claims": [
+    "FBI and DOJ link it to North Korean actors and more than $400 million in stolen crypto; over 900 victim webcam videos seized",
+    "Targets: people in crypto and Web3 and, increasingly, open-source software developers (DOJ, FBI)",
+    "WSJ (26 Dec 2026), from the hackers' own server data: Gemini, Claude, ChatGPT and Grok were used at nearly every stage; more than 1,400 victims; the server stayed online until 12 Dec and added more than 50 victims in its last week",
+    "Anthropic and OpenAI say they closed linked accounts earlier this year (TNW, JPost)",
+    "FBI advice: use the official app, do not run scripts or paste code to update a video client, confirm through a different channel, webcam off until you have verified the inviter"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "FBI FLASH AC-111226-MS, 12 Nov 2026",
+      "url": "https://www.ic3.gov/CSA/2026/261112.pdf",
+      "headline_verbatim": "North Korean Hackers Use Secretly Recorded Webcam Library of 900+ Tech Workers in $400M 'FaceStealer' Crypto Theft Scheme",
+      "quotes_verbatim": [
+        "do not run scripts or copy code into the command line or terminal to update the client"
+      ]
+    },
+    {
+      "role": "PRIMARY",
+      "label": "US Department of Justice, 12 Nov 2026",
+      "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
+      "headline_verbatim": "Justice Department Announces Actions to Disrupt North Korea's Massive Theft of Cryptocurrency"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "The Wall Street Journal (Sam Kessler, Emma Scott), 26 Dec 2026, as carried by To Vima",
+      "url": "https://www.tovima.com/wsj/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto",
+      "headline_verbatim": "North Korea's Hackers Used American AI to Steal Faces, Files and Crypto"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "CryptoSlate (Liam 'Akiba' Wright), 13 Nov 2026",
+      "url": "https://cryptoslate.com/fbi-warns-facestealer-turns-crypto-victims-into-bait-for-the-next-attack/",
+      "headline_verbatim": "FBI warns active $400M crypto scam targets your friends by replacing your face in videos"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "The Next Web, 26 Dec 2026 (reports on the WSJ story)",
+      "url": "https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj",
+      "headline_verbatim": "North Korean hackers used US AI to steal faces and crypto, WSJ reports",
+      "quotes_verbatim": [
+        "The victim is then told to install a fix, which is malware."
+      ]
+    }
+  ],
+  "event_date": "2026-12-26",
+  "verification_date": "2026-12-28",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "The scheme was disclosed on 12 Nov 2026; the new event is the WSJ investigation of 25-26 Dec. AI chatbot use rests on WSJ's review of the hackers' data.",
+  "analyst_notes": "Pillar A caution. The FBI date is shown on screen. Clip says who is targeted, to avoid fear-mongering. Claude, used to produce this channel, is one of the chatbots named. Different method from the unposted 26 Dec deepfake call clip.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

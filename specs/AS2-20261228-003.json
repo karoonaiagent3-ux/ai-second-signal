@@ -1,0 +1,222 @@
+{
+ "content_id": "AS2-20261228-003",
+ "design": "A",
+ "line1": "They know your booking",
+ "line2": "That is not proof",
+ "keywords": [
+  "booking",
+  "real",
+  "twostep",
+  "two-step",
+  "singapore",
+  "ai",
+  "stolen",
+  "million",
+  "police",
+  "official",
+  "website",
+  "password"
+ ],
+ "source_label": "SOURCES: NHG HEALTH · ASIAONE · MS NEWS · GOODY FEED · DEC 24-27, 2026",
+ "lines": [
+  "They know your hotel booking. That doesn't prove they're real.",
+  "Stay to the end for a two-step check.",
+  "On December twenty-seventh, Singapore police said AI tools were used in a recent wave of data breaches.",
+  "These tools connect AI models to hacking software, so criminals can attack faster, and at a bigger scale.",
+  "Separately, a health group there said personal details of about one point one million people were accessed, like names and contact details.",
+  "Police warn that stolen details make scams sound real. Think travel and hotel bookings, or fake government officials.",
+  "And your details can be misused long after a breach.",
+  "So, step one: stop, and don't click the link. Step two: find the official website yourself, and contact them there. And never share a one-time password.",
+  "Because next time,"
+ ],
+ "yt_title": "A caller knows your hotel booking? That's not proof they're real #Shorts",
+ "fb_title": "A caller who knows your booking isn't proof they're real",
+ "hashtags": [
+  "#AI",
+  "#ScamAlert",
+  "#DataBreach",
+  "#TravelTips",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "NHG Health and Synapxe statement, 24 Dec 2026: https://www.nhghealth.com.sg/news/Cybersecurity-Incident-Involving-Customer-Relationship-Management-System",
+  "AsiaOne (Khoo Yi-Hang), 27 Dec 2026: https://www.asiaone.com/singapore/data-breaches-ai-tools-police-csa",
+  "MS News (Jeremy Lee), 27 Dec 2026: https://mustsharenews.com/data-breaches-ai/",
+  "Goody Feed (George Yang), 27 Dec 2026: https://goodyfeed.com/police-identify-possible-suspects-in-recent-singapore-cyberattacks-ai-tools-were-used/"
+ ],
+ "cover_hook": "They know your booking. Is it real?",
+ "yt_description": "Singapore police and the Cyber Security Agency say AI tools were used in a recent wave of data breaches, and stolen details make scams more convincing. A caller who knows your details is not proof. Officials have not confirmed that AI was used in the health group's breach.\n\nPresenter and narration are AI-generated.\n\n#AI #ScamAlert #DataBreach #TravelTips #OnlineSafety",
+ "fb_caption": "A caller who knows your booking isn't proof they're real\n\nSingapore police say stolen details can make travel, hotel and government scams sound real. Don't click the link. Find the official website yourself and contact them there. Has a scammer ever known something true about you?\n\nAI-generated presenter and narration.\n\n#AI #ScamAlert #DataBreach #TravelTips #OnlineSafety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "⚠ SCAM CHECK ⚠",
+  "hook": {
+   "accent": {
+    "booking": "acc",
+    "real": "bad"
+   },
+   "glitch_at": "prove",
+   "scan_at": "hotel",
+   "tag": "NOT PROOF"
+  },
+  "teaser": {
+   "value": "2",
+   "label": "STEPS ↓ END",
+   "from_line": 1,
+   "from_key": "two-step",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   [
+    5,
+    "think"
+   ],
+   6,
+   7,
+   [
+    7,
+    "step",
+    1
+   ],
+   [
+    7,
+    "never"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "2",
+    "label": "STEPS",
+    "key": "two-step",
+    "label_key": "check",
+    "sub": "TO CHECK A CALLER",
+    "sub_key": "check"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "ASIAONE",
+      "date": "DECEMBER 27, 2026",
+      "headline": "AI tools used in recent data breaches; police identify linked suspects",
+      "hl": "AI tools used",
+      "key": "singapore"
+     },
+     {
+      "outlet": "MS NEWS",
+      "date": "DECEMBER 27, 2026",
+      "headline": "Police have identified possible suspects behind recent data breaches in S'pore, AI tools involved",
+      "hl": "AI tools involved",
+      "key": "wave"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "icon": "robot",
+    "label": "FASTER ATTACKS",
+    "sub": "AI + HACKING SOFTWARE",
+    "key": "faster",
+    "effect": "shake",
+    "color": "bad"
+   },
+   {
+    "type": "counter",
+    "line": 4,
+    "to": 1100000,
+    "size": 190,
+    "label": "PEOPLE'S DETAILS ACCESSED",
+    "key": "one"
+   },
+   {
+    "type": "ticker",
+    "line": 4,
+    "label": "NHG HEALTH",
+    "text": "MEDICAL RECORDS AND BANK DETAILS NOT ACCESSED"
+   },
+   {
+    "type": "check",
+    "line": 5,
+    "until": "think",
+    "label": "KNOWS YOUR DETAILS",
+    "key": "stolen",
+    "fail_text": "NOT PROOF"
+   },
+   {
+    "type": "iconcards",
+    "line": 5,
+    "at": "think",
+    "title": "SCAMS TO WATCH",
+    "tag": "SCAM",
+    "color": "bad",
+    "items": [
+     {
+      "icon": "globe",
+      "text": "TRAVEL + HOTEL BOOKINGS",
+      "key": "travel"
+     },
+     {
+      "icon": "user",
+      "text": "FAKE OFFICIALS",
+      "key": "fake"
+     }
+    ]
+   },
+   {
+    "type": "clipping",
+    "line": 6,
+    "outlet": "ASIAONE",
+    "date": "DECEMBER 27, 2026",
+    "headline": "AI tools used in recent data breaches; police identify linked suspects",
+    "quote": "Stolen personal information may continue to be misused long after a data breach has occurred",
+    "highlight": "long after a data breach",
+    "key": "misused",
+    "stamp": "POLICE + CSA"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "find",
+    "kicker": "STEP 1",
+    "title": "DON'T CLICK THE LINK",
+    "visual": "link",
+    "key": "stop"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "find",
+    "until": "never",
+    "kicker": "STEP 2",
+    "title": "FIND THE OFFICIAL SITE",
+    "visual": "shield",
+    "key": "official",
+    "from_right": true
+   },
+   {
+    "type": "iconpop",
+    "line": 7,
+    "at": "never",
+    "icon": "lock",
+    "label": "KEEP CODES PRIVATE",
+    "sub": "NEVER SHARE A ONE-TIME PASSWORD",
+    "key": "password",
+    "effect": "pulse",
+    "color": "acc"
+   }
+  ]
+ }
+}

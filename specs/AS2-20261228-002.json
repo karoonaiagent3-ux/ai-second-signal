@@ -1,0 +1,192 @@
+{
+ "content_id": "AS2-20261228-002",
+ "design": "D",
+ "line1": "A record played with no needle",
+ "line2": "Just an iPhone and AI",
+ "keywords": [
+  "iphone",
+  "ai",
+  "needle",
+  "catch",
+  "vinyl",
+  "grooves",
+  "software",
+  "sound",
+  "code",
+  "library",
+  "ninety",
+  "proof"
+ ],
+ "source_label": "SOURCES: MATT BETON · XDA · THE NEXT WEB · TECHRADAR · DEC 21-26, 2026",
+ "lines": [
+  "An iPhone and AI just played a record. No needle.",
+  "Stay to the end for the catch.",
+  "Developer Matt Beton filmed a spinning vinyl record, up close, with an iPhone camera.",
+  "Its grooves sit only about a tenth of a millimeter apart.",
+  "So Beton turned to an OpenAI model, GPT-6.3 Astra. It wrote software that turns pictures of the grooves into sound.",
+  "Beton shared the images and the code. One person who reportedly tried it said the sound isn't the best.",
+  "The idea isn't new. The Library of Congress has had camera-based record readers since two thousand six.",
+  "So, the catch? It's a proof of concept. The camera gets only about ninety seconds of usable audio, and you still need close-up video and bright light.",
+  "But still,"
+ ],
+ "yt_title": "An iPhone and AI played a vinyl record with no needle #Shorts",
+ "fb_title": "An iPhone and AI played a vinyl record with no needle",
+ "hashtags": [
+  "#AI",
+  "#Vinyl",
+  "#iPhone",
+  "#ChatGPT",
+  "#CoolTech"
+ ],
+ "sources": [
+  "Matt Beton, project write-up: https://mattbeton.com/blog/vinyl-reconstruction.html",
+  "XDA Developers (Patrick O'Rourke), 24 Dec 2026: https://www.xda-developers.com/someone-used-openai-gpt-6-3-astra-play-vinyl-record-without-turntable-using-just-phone-camera/",
+  "The Next Web (Ana Maria Constantin), 26 Dec 2026: https://thenextweb.com/news/gpt-6-3-astra-vinyl-record-iphone-camera",
+  "TechRadar (David Nield), 26 Dec 2026: https://www.techradar.com/ai-platforms-assistants/chatgpt/openai-gpt-6-3-astras-latest-trick-is-playing-a-vinyl-record-just-by-scanning-a-video-of-the-grooves-as-the-lp-spins"
+ ],
+ "cover_hook": "Can a phone play vinyl?",
+ "yt_description": "Developer Matt Beton filmed a spinning vinyl record with an iPhone, and GPT-6.3 Astra wrote software that turned pictures of the grooves into recognizable sound. It is a proof of concept with about 90 seconds of usable audio. This clip does not play the recovered audio. Not sponsored.\n\nPresenter and narration are AI-generated.\n\n#AI #Vinyl #iPhone #ChatGPT #CoolTech",
+ "fb_caption": "An iPhone and AI played a vinyl record with no needle\n\nA close-up iPhone video, bright light, and software written by an AI model. The result is recognizable, not perfect. What old record would you want to hear this way? This clip does not play the recovered audio. Not sponsored.\n\nAI-generated presenter and narration.\n\n#AI #Vinyl #iPhone #ChatGPT #CoolTech",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "COOL AI PROJECT · DEC 2026",
+  "hook": {
+   "accent": {
+    "ai": "acc",
+    "needle": "bad"
+   },
+   "glitch_at": "needle",
+   "scan_at": "record",
+   "tag": "NO NEEDLE"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "CATCH ↓ END",
+   "from_line": 1,
+   "from_key": "catch",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   [
+    4,
+    "it"
+   ],
+   5,
+   6,
+   7,
+   [
+    7,
+    "the"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "CATCH",
+    "key": "end",
+    "label_key": "catch",
+    "sub": "BEFORE YOU TRY IT",
+    "sub_key": "catch"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "XDA DEVELOPERS",
+      "date": "DECEMBER 24, 2026",
+      "headline": "Someone used OpenAI's GPT-6.3 Astra to play a vinyl record without a turntable, using just a phone camera",
+      "hl": "without a turntable",
+      "key": "developer"
+     },
+     {
+      "outlet": "THE NEXT WEB",
+      "date": "DECEMBER 26, 2026",
+      "headline": "Developer plays a vinyl record with an iPhone camera and GPT-6.3 Astra",
+      "hl": "with an iPhone camera",
+      "key": "iphone"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "icon": "eye",
+    "label": "0.12 MM",
+    "sub": "BETWEEN GROOVES",
+    "key": "tenth",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "terminal",
+    "line": 4,
+    "until": "it",
+    "cmds": [
+     "> input: groove video",
+     "> model: GPT-6.3 Astra"
+    ],
+    "keys": [
+     "turned",
+     "astra"
+    ]
+   },
+   {
+    "type": "wave",
+    "line": 4,
+    "at": "it",
+    "label": "PICTURES INTO SOUND"
+   },
+   {
+    "type": "quote",
+    "line": 5,
+    "who": "MATT BETON",
+    "text": "using only the pixels from these images we can reconstruct a recognizable sound",
+    "highlight": "recognizable sound"
+   },
+   {
+    "type": "iconpop",
+    "line": 6,
+    "icon": "globe",
+    "label": "SINCE 2006",
+    "sub": "LIBRARY OF CONGRESS",
+    "key": "library",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "check",
+    "line": 7,
+    "until": "the",
+    "label": "PROOF OF CONCEPT",
+    "key": "proof",
+    "fail_text": "NOT A PRODUCT"
+   },
+   {
+    "type": "counter",
+    "line": 7,
+    "at": "the",
+    "to": 90,
+    "size": 400,
+    "label": "SECONDS OF USABLE AUDIO",
+    "key": "ninety"
+   },
+   {
+    "type": "ticker",
+    "line": 5,
+    "label": "NOTE",
+    "text": "XDA DID NOT TEST IT INDEPENDENTLY"
+   }
+  ]
+ }
+}

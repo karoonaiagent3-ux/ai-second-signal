@@ -1,0 +1,25 @@
+{
+  "content_id": "AS2-20261228-005",
+  "topic": "Ampixa Labs in Nepal fits a talking AI voice into one QR code",
+  "main_claim": "Ampixa Labs in Nepal fits a talking AI voice into one QR code.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Tom's Hardware (Shane Downing), 25 Dec 2026",
+      "url": "https://tomshardware.com/tech-industry/artificial-intelligence/nepal-based-ai-lab-squeezes-a-text-to-speech-model-into-a-single-qr-code-all-2-795-bytes-load-from-the-square-itself-with-no-model-download"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Wccftech (Rohail Saleem), 21 Dec 2026",
+      "url": "https://wccftech.com/insane-ai-compression-developer-fits-an-entire-8979-parameter-neural-tts-model-inside-one-2-8-kb-qr-code-unlocking-real-time-offline-voice-ai-on-3-esp32-microcontrollers/"
+    }
+  ],
+  "event_date": "2026-12-20",
+  "verification_date": "2026-12-28",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: the lab pages that could be opened do not mention the QR version, and the release is 8 days old.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

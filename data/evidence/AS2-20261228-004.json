@@ -1,0 +1,30 @@
+{
+  "content_id": "AS2-20261228-004",
+  "topic": "Korea's KOMCA will let AI-assisted songs earn royalties for human-made parts from 4 January 2027",
+  "main_claim": "Korea's KOMCA will let AI-assisted songs earn royalties for human-made parts from 4 January 2027.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "INDEPENDENT 1",
+      "label": "The Korea Times (Pyo Kyung-min), 23 Dec 2026",
+      "url": "https://www.koreatimes.co.kr/entertainment/music/20261223/ai-assisted-songs-can-now-earn-royalties-in-korea-for-human-made-parts"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Kyunghyang Shinmun (Seo Hyeon-Hui), 23 Dec 2026",
+      "url": "https://www.khan.co.kr/en/article/202612231727027/"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Seoul Economic Daily, 22 Dec 2026",
+      "url": "https://en.sedaily.com/culture/2026/12/22/ai-assisted-music-to-earn-royalties-if-human-creativity-is"
+    }
+  ],
+  "event_date": "2026-12-22",
+  "verification_date": "2026-12-28",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: KOMCA's own notice was not found, so there is no opened primary source. Good earning story to retry before 4 January.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

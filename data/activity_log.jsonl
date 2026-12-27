@@ -1100,3 +1100,33 @@
 {"ts": "2026-12-27T13:25:18+00:00", "event": "facebook_published", "content_id": "AS2-20261227-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/1235592575468758"}
 {"ts": "2026-12-27T13:25:18+00:00", "event": "status_published", "content_id": "AS2-20261227-003", "agent": "11-publishing", "detail": null}
 {"ts": "2026-12-27T14:58:34+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 2 video artifacts, 180 MB"}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261228-001", "agent": "scout", "detail": "FaceStealer: hackers use hijacked accounts, secretly recorded faces and a fake audio fix on video calls to install malware; WSJ finds US AI chatbots helped at nearly every stage"}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261228-001", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_verified", "content_id": "AS2-20261228-001", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_scripting", "content_id": "AS2-20261228-001", "agent": "05-script", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_production", "content_id": "AS2-20261228-001", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261228-002", "agent": "scout", "detail": "Developer Matt Beton plays a vinyl record from iPhone camera footage, with software written by GPT-6.3 Astra"}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261228-002", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_verified", "content_id": "AS2-20261228-002", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_scripting", "content_id": "AS2-20261228-002", "agent": "05-script", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_production", "content_id": "AS2-20261228-002", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261228-003", "agent": "scout", "detail": "Singapore police and CSA: AI hacking tools used in recent data breaches; knowing your personal details does not prove a caller is genuine"}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261228-003", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_verified", "content_id": "AS2-20261228-003", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_scripting", "content_id": "AS2-20261228-003", "agent": "05-script", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_production", "content_id": "AS2-20261228-003", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261228-004", "agent": "scout", "detail": "Korea's KOMCA will let AI-assisted songs earn royalties for human-made parts from 4 January 2027"}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261228-004", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_on_hold", "content_id": "AS2-20261228-004", "agent": "04-fact-check", "detail": "Held: KOMCA's own notice was not found, so there is no opened primary source. Good earning story to retry before 4 January."}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261228-005", "agent": "scout", "detail": "Ampixa Labs in Nepal fits a talking AI voice into one QR code"}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261228-005", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_on_hold", "content_id": "AS2-20261228-005", "agent": "04-fact-check", "detail": "Held: the lab pages that could be opened do not mention the QR version, and the release is 8 days old."}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261228-006", "agent": "scout", "detail": "PlayStation privacy policy lets Sony train AI on personal data, with no dedicated opt-out"}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261228-006", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_on_hold", "content_id": "AS2-20261228-006", "agent": "04-fact-check", "detail": "Held: the policy took effect on 29 September 2026; only the email to users (24 December) is new."}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261228-007", "agent": "scout", "detail": "Claude can store website passwords and sign in for users (US beta, paid plans)"}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261228-007", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_on_hold", "content_id": "AS2-20261228-007", "agent": "04-fact-check", "detail": "Held: only two sources opened so far, and the channel has covered several Claude features recently."}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261228-008", "agent": "scout", "detail": "Russell County (Kentucky) rescuers used AI to help locate a missing man"}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261228-008", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-27T22:46:02+00:00", "event": "status_on_hold", "content_id": "AS2-20261228-008", "agent": "04-fact-check", "detail": "Held: older than 7 days, one source, and a sad outcome that does not fit a positive clip."}

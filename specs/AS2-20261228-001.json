@@ -1,0 +1,254 @@
+{
+ "content_id": "AS2-20261228-001",
+ "design": "C",
+ "line1": "No sound on the call?",
+ "line2": "The \"fix\" can be malware",
+ "keywords": [
+  "sound",
+  "fix",
+  "malware",
+  "three",
+  "fbi",
+  "facestealer",
+  "hijacked",
+  "recording",
+  "webcam",
+  "ai",
+  "confirm",
+  "official",
+  "paste"
+ ],
+ "source_label": "SOURCES: FBI · US JUSTICE DEPT · WSJ · CRYPTOSLATE · NOV 12 - DEC 26, 2026",
+ "lines": [
+  "No sound on your call? The fix may be malware.",
+  "Stay to the end for three checks before you join.",
+  "The FBI calls this scam FaceStealer. A friend's account invites you to a video call, and you see their face.",
+  "But the account was hijacked. And the face can be a secret webcam recording from an earlier victim.",
+  "Next comes a fake audio problem, and a fix to install. That fix is malware. Your own webcam can be recorded for the next target.",
+  "The FBI links it to North Korean hackers. They mostly go after people in crypto and, more and more, software developers.",
+  "The Wall Street Journal reports the hackers used AI chatbots, like Gemini, Claude, and ChatGPT, at nearly every stage.",
+  "So, three checks. Confirm the invite another way. Join from the official app. And never paste code to fix a call.",
+  "Because next time,"
+ ],
+ "yt_title": "No sound on your video call? The \"fix\" may be malware #Shorts",
+ "fb_title": "No sound on your video call? The \"fix\" may be malware",
+ "hashtags": [
+  "#AI",
+  "#CyberSecurity",
+  "#ScamAlert",
+  "#VideoCall",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "FBI FLASH AC-111226-MS, 12 Nov 2026: https://www.ic3.gov/CSA/2026/261112.pdf",
+  "US Department of Justice, 12 Nov 2026: https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
+  "The Wall Street Journal (Sam Kessler, Emma Scott), 26 Dec 2026, via To Vima: https://www.tovima.com/wsj/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto",
+  "CryptoSlate (Liam 'Akiba' Wright), 13 Nov 2026: https://cryptoslate.com/fbi-warns-facestealer-turns-crypto-victims-into-bait-for-the-next-attack/",
+  "The Next Web, 26 Dec 2026: https://thenextweb.com/news/north-korean-hackers-facestealer-us-ai-chatbots-wsj"
+ ],
+ "cover_hook": "Would you install the audio fix?",
+ "yt_description": "The FBI says FaceStealer hackers use hijacked accounts and secretly recorded faces on fake video calls, then push a \"fix\" that installs malware. It mostly targets people in crypto and software. The Wall Street Journal reports the hackers used AI chatbots along the way. OpenAI and Anthropic say they closed linked accounts.\n\nPresenter and narration are AI-generated.\n\n#AI #CyberSecurity #ScamAlert #VideoCall #OnlineSafety",
+ "fb_caption": "No sound on your video call? The \"fix\" may be malware\n\nThe face on the call can be a recording of an earlier victim, says the FBI. Confirm the invite another way, join from the official app, and never paste code to fix a call. Who do you know that takes a lot of video calls?\n\nAI-generated presenter and narration.\n\n#AI #CyberSecurity #ScamAlert #VideoCall #OnlineSafety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "⚠ VIDEO CALL WARNING ⚠",
+  "hook": {
+   "accent": {
+    "sound": "acc",
+    "malware": "bad"
+   },
+   "glitch_at": "malware",
+   "scan_at": "call",
+   "tag": "FAKE FIX"
+  },
+  "teaser": {
+   "value": "3",
+   "label": "CHECKS ↓ END",
+   "from_line": 1,
+   "from_key": "three",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   [
+    3,
+    "and"
+   ],
+   4,
+   [
+    4,
+    "your"
+   ],
+   5,
+   [
+    5,
+    "they"
+   ],
+   6,
+   7,
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "3",
+    "label": "CHECKS",
+    "key": "three",
+    "label_key": "checks",
+    "sub": "BEFORE YOU JOIN",
+    "sub_key": "before"
+   },
+   {
+    "type": "notice",
+    "line": 2,
+    "outlet": "FBI FLASH",
+    "date": "NOVEMBER 12, 2026",
+    "title": "North Korean Hackers Use Secretly Recorded Webcam Library of 900+ Tech Workers in $400M 'FaceStealer' Crypto Theft Scheme",
+    "quote": "do not run scripts or copy code into the command line",
+    "highlight": "do not run scripts",
+    "key": "fbi",
+    "stamp": "FBI ALERT"
+   },
+   {
+    "type": "idcard",
+    "line": 3,
+    "until": "and",
+    "title": "FRIEND'S ACCOUNT",
+    "field": "STATUS",
+    "ok": "TRUSTED",
+    "bad": "HIJACKED",
+    "key": "hijacked",
+    "stamp": "NOT THEM",
+    "stamp_key": "hijacked"
+   },
+   {
+    "type": "faceswap",
+    "line": 3,
+    "at": "and",
+    "label": "OLD WEBCAM RECORDING"
+   },
+   {
+    "type": "terminal",
+    "line": 4,
+    "until": "your",
+    "cmds": [
+     "> audio: not working",
+     "> install fix? y",
+     "[!] MALWARE"
+    ],
+    "keys": [
+     "audio",
+     "install",
+     "malware"
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 4,
+    "at": "your",
+    "icon": "eye",
+    "label": "WEBCAM RECORDED",
+    "sub": "BAIT FOR THE NEXT TARGET",
+    "key": "webcam",
+    "effect": "pulse",
+    "color": "bad"
+   },
+   {
+    "type": "counter",
+    "line": 5,
+    "until": "they",
+    "to": 400,
+    "prefix": "$",
+    "suffix": "M+",
+    "size": 220,
+    "label": "CRYPTO STOLEN, SAYS THE FBI",
+    "key": "links"
+   },
+   {
+    "type": "iconcards",
+    "line": 5,
+    "at": "they",
+    "title": "WHO THEY TARGET",
+    "tag": "TARGET",
+    "color": "bad",
+    "items": [
+     {
+      "icon": "money",
+      "text": "CRYPTO WORKERS",
+      "key": "crypto"
+     },
+     {
+      "icon": "code",
+      "text": "SOFTWARE DEVELOPERS",
+      "key": "software"
+     }
+    ]
+   },
+   {
+    "type": "headlines",
+    "line": 6,
+    "items": [
+     {
+      "outlet": "THE WALL STREET JOURNAL",
+      "date": "DECEMBER 26, 2026",
+      "headline": "North Korea's Hackers Used American AI to Steal Faces, Files and Crypto",
+      "hl": "Used American AI",
+      "key": "wall"
+     },
+     {
+      "outlet": "THE NEXT WEB",
+      "date": "DECEMBER 26, 2026",
+      "headline": "North Korean hackers used US AI to steal faces and crypto, WSJ reports",
+      "hl": "steal faces and crypto",
+      "key": "gemini"
+     }
+    ]
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "join",
+    "kicker": "CHECK 1",
+    "title": "CONFIRM ANOTHER WAY",
+    "visual": "call",
+    "key": "confirm"
+   },
+   {
+    "type": "iconcards",
+    "line": 7,
+    "at": "join",
+    "title": "THEN",
+    "tag": "CHECK",
+    "color": "good",
+    "items": [
+     {
+      "icon": "app",
+      "text": "USE THE OFFICIAL APP",
+      "key": "official"
+     },
+     {
+      "icon": "code",
+      "text": "NEVER PASTE CODE",
+      "key": "paste"
+     }
+    ]
+   },
+   {
+    "type": "ticker",
+    "line": 5,
+    "label": "FBI",
+    "text": "SCHEME FIRST DISCLOSED NOVEMBER 12, 2026"
+   }
+  ]
+ },
+ "terminal": [
+  "> audio: not working",
+  "[!] FAKE FIX"
+ ]
+}
