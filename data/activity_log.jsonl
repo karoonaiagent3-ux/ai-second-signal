@@ -1130,3 +1130,15 @@
 {"ts": "2026-12-27T22:46:02+00:00", "event": "news_discovered", "content_id": "AS2-20261228-008", "agent": "scout", "detail": "Russell County (Kentucky) rescuers used AI to help locate a missing man"}
 {"ts": "2026-12-27T22:46:02+00:00", "event": "status_researching", "content_id": "AS2-20261228-008", "agent": "02-scout", "detail": null}
 {"ts": "2026-12-27T22:46:02+00:00", "event": "status_on_hold", "content_id": "AS2-20261228-008", "agent": "04-fact-check", "detail": "Held: older than 7 days, one source, and a sad outcome that does not fit a positive clip."}
+{"ts": "2026-12-27T22:50:31+00:00", "event": "status_qc", "content_id": "AS2-20261228-001", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-27T22:53:29+00:00", "event": "status_qc", "content_id": "AS2-20261228-002", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-27T22:56:54+00:00", "event": "status_qc", "content_id": "AS2-20261228-003", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-27T22:57:01+00:00", "event": "fields_updated", "content_id": "AS2-20261228-001", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-27T22:57:02+00:00", "event": "fields_updated", "content_id": "AS2-20261228-001", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-27T22:57:02+00:00", "event": "youtube_private", "content_id": "AS2-20261228-001", "agent": "11-publishing", "detail": "https://youtube.com/shorts/FTMxrJJjwsE"}
+{"ts": "2026-12-27T22:57:03+00:00", "event": "fields_updated", "content_id": "AS2-20261228-002", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-27T22:57:04+00:00", "event": "fields_updated", "content_id": "AS2-20261228-002", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-27T22:57:04+00:00", "event": "youtube_private", "content_id": "AS2-20261228-002", "agent": "11-publishing", "detail": "https://youtube.com/shorts/-FSSeET9Az0"}
+{"ts": "2026-12-27T22:57:05+00:00", "event": "fields_updated", "content_id": "AS2-20261228-003", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-27T22:57:06+00:00", "event": "fields_updated", "content_id": "AS2-20261228-003", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-27T22:57:06+00:00", "event": "youtube_private", "content_id": "AS2-20261228-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/Ym6ljsQHZTI"}
