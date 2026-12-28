@@ -1,0 +1,25 @@
+{
+  "content_id": "AS2-20261229-005",
+  "topic": "Texas A&M-Corpus Christi AI model forecasts dangerous cold so rescuers can save sea turtles",
+  "main_claim": "Texas A&M-Corpus Christi AI model forecasts dangerous cold so rescuers can save sea turtles.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Conrad Blucher Institute, 10 Sep 2026",
+      "url": "https://www.conradblucherinstitute.org/news/ai-model-helping-protect-wildlife"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "KRIS 6 News, 22 Dec 2026",
+      "url": "https://www.kristv.com/news/local-news/in-your-neighborhood/corpus-christi/texas-a-m-corpus-christi-researchers-use-ai-to-help-save-cold-stunned-sea-turtles"
+    }
+  ],
+  "event_date": "2026-09-10",
+  "verification_date": "2026-12-29",
+  "fact_check_status": "OUTDATED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: the updated model came out in September; only the feature story is new. Good to revisit if a cold-stunning event happens this winter.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

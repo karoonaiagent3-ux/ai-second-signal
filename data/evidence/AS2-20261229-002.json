@@ -1,0 +1,68 @@
+{
+  "content_id": "AS2-20261229-002",
+  "topic": "Amsterdam court orders Meta to stop selling its camera smart glasses in the Netherlands and bars AI training on recordings of residents",
+  "main_claim": "On 24 December 2026 the Amsterdam District Court banned the sale of Meta's smart glasses in the Netherlands in an interim ruling; Meta says it will appeal.",
+  "supporting_claims": [
+    "Meta may not use recordings of people living in the Netherlands to train AI models (court, Reuters)",
+    "The court found that the glasses make covert recording easy (court, Reuters)",
+    "The court cited evidence that hundreds of women were secretly filmed (TechCrunch)",
+    "Penalty EUR 100,000 per day from 18 January 2027, capped at EUR 10 million (court)",
+    "The Dutch data protection authority tested six AI camera glasses; lights were hard to see or easy to cover on virtually all (Biometric Update, 21 Nov 2026)",
+    "On Ray-Ban Meta glasses a small camera lens sits in a corner of the frame and an LED lights when recording (Tom's Guide)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Rechtbank Amsterdam (court notice, in Dutch), 24 Dec 2026",
+      "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+      "headline_verbatim": "Verkoop Meta-bril in Nederland verboden",
+      "quotes_verbatim": [
+        "De voorzieningenrechter van de rechtbank Amsterdam verbiedt de verkoop van de Meta-bril in Nederland."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Reuters (Toby Sterling, Bart H. Meijer) via Yahoo Finance UK, 24 Dec 2026",
+      "url": "https://uk.finance.yahoo.com/news/dutch-court-orders-meta-halt-111537980.html",
+      "headline_verbatim": "Meta ordered to halt sales of smart glasses in the Netherlands",
+      "quotes_verbatim": [
+        "based on an incorrect assessment of how our products and privacy protections work.",
+        "privacy safeguards that go way beyond what any smartphone offers and comply with applicable regulations."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "TechCrunch (Zack Whittaker), 24 Dec 2026",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "headline_verbatim": "Dutch court bans sale of Meta 'pervert glasses,' citing public privacy risks"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "PetaPixel (Kate Garibaldi), 24 Dec 2026",
+      "url": "https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/",
+      "headline_verbatim": "Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Fears"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Biometric Update (Anthony Kimery), 21 Nov 2026",
+      "url": "https://www.biometricupdate.com/202611/dutch-tests-find-smart-glasses-privacy-safeguards-fail-in-practice",
+      "headline_verbatim": "Dutch tests find smart glasses privacy safeguards fail in practice",
+      "quotes_verbatim": [
+        "on virtually all devices, the lights were hard to see or easy to cover."
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Tom's Guide (Kaycee Hill), updated 13 May 2026",
+      "url": "https://www.tomsguide.com/computing/smart-glasses/smart-glasses-vs-regular-glasses-heres-how-to-tell-if-youre-being-filmed",
+      "headline_verbatim": "How to tell if someone is filming you wearing smart glasses — the signs to watch out for"
+    }
+  ],
+  "event_date": "2026-12-24",
+  "verification_date": "2026-12-29",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Interim ruling. Meta disputes it and says it will appeal. Claims against Luxottica were rejected.",
+  "analyst_notes": "Pillar C caution. Gives Meta's response. The full judgment page could not be opened; the court's own notice was.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

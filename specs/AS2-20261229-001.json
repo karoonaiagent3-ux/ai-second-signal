@@ -1,0 +1,198 @@
+{
+ "content_id": "AS2-20261229-001",
+ "design": "B",
+ "line1": "A sky diary kept for 600 years",
+ "line2": "Now AI is reading it",
+ "keywords": [
+  "ai",
+  "sky",
+  "diary",
+  "centuries",
+  "mistakes",
+  "babylon",
+  "moon",
+  "planets",
+  "clay",
+  "alexander",
+  "chicago",
+  "cubit",
+  "errors",
+  "real"
+ ],
+ "source_label": "SOURCES: UNIVERSITY OF CHICAGO · GREEKREPORTER · THE ARCHAEOLOGIST · DEC 23-27, 2026",
+ "lines": [
+  "AI is reading a sky diary kept for six centuries.",
+  "Stay to the end for how they catch its mistakes.",
+  "In ancient Babylon, astronomers wrote down the moon, the planets, and the stars, on clay tablets.",
+  "They also noted weather, river levels, and prices. One tablet even records the death of Alexander the Great.",
+  "On December twenty-third, the University of Chicago shared how its team uses AI to pull out those observations.",
+  "Early results include an estimate of the cubit, a Babylonian unit for distances in the sky. The system also found known errors in an older date table, on its own.",
+  "So how do they catch AI mistakes? They check the real sky. The team works out where the moon and planets were that night. If the reading doesn't match, they investigate.",
+  "Because right now,"
+ ],
+ "yt_title": "AI is reading a 600-year Babylonian sky diary #Shorts",
+ "fb_title": "AI is reading a sky diary kept for six centuries",
+ "hashtags": [
+  "#AI",
+  "#Astronomy",
+  "#AncientHistory",
+  "#Babylon",
+  "#Science"
+ ],
+ "sources": [
+  "University of Chicago News, 23 Dec 2026: https://news.uchicago.edu/story/looking-stars-researchers-use-ai-decipher-ancient-babylonian-astronomical-diaries",
+  "GreekReporter (Nisha Zahid), 26 Dec 2026: https://greekreporter.com/2026/12/26/ai-ancient-babylonian-astronomical-diaries/",
+  "The Archaeologist, 27 Dec 2026: https://www.thearchaeologist.org/blog/babylonian-astronomical-diaries-ai-ancient-sky",
+  "Separate project by another team (arXiv preprint 2610.34297, Oct 2026): https://arxiv.org/html/2610.34297"
+ ],
+ "cover_hook": "Can AI read a Babylonian diary?",
+ "yt_description": "A University of Chicago team uses AI to pull observations from Babylonian clay tablets, then checks each one against where the moon and planets really were. These are early results, with no accuracy figures published yet.\n\nPresenter and narration are AI-generated.\n\n#AI #Astronomy #AncientHistory #Babylon #Science",
+ "fb_caption": "AI is reading a sky diary kept for six centuries\n\nBabylonian astronomers logged the sky on clay tablets for about 600 years. Now AI pulls out the observations, and the real sky is used to check its work. What ancient record would you want AI to read next?\n\nAI-generated presenter and narration.\n\n#AI #Astronomy #AncientHistory #Babylon #Science",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "AI IN REAL LIFE · DEC 2026",
+  "hook": {
+   "accent": {
+    "ai": "acc",
+    "centuries": "acc"
+   },
+   "glitch_at": "diary",
+   "scan_at": "reading",
+   "tag": "600 YEARS"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "CHECK ↓ END",
+   "from_line": 1,
+   "from_key": "catch",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   [
+    3,
+    "one"
+   ],
+   4,
+   5,
+   [
+    5,
+    "the",
+    3
+   ],
+   6,
+   [
+    6,
+    "if"
+   ],
+   7
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "CLEVER CHECK",
+    "key": "catch",
+    "label_key": "catch",
+    "sub": "FOR AI MISTAKES",
+    "sub_key": "mistakes"
+   },
+   {
+    "type": "iconcards",
+    "line": 2,
+    "title": "WHAT THEY LOGGED",
+    "tag": "SKY LOG",
+    "color": "good",
+    "items": [
+     {
+      "icon": "globe",
+      "text": "MOON + PLANETS",
+      "key": "moon"
+     },
+     {
+      "icon": "eye",
+      "text": "STARS",
+      "key": "stars"
+     }
+    ]
+   },
+   {
+    "type": "clipping",
+    "line": 3,
+    "outlet": "GREEKREPORTER",
+    "date": "DECEMBER 26, 2026",
+    "headline": "AI Unlocks Secrets of Ancient Babylonian Astronomical Diaries",
+    "quote": "how astronomers measured distances in the sky and recorded time thousands of years ago",
+    "highlight": "thousands of years ago",
+    "key": "one",
+    "stamp": "ON CLAY"
+   },
+   {
+    "type": "notice",
+    "line": 4,
+    "outlet": "UCHICAGO NEWS",
+    "date": "DECEMBER 23, 2026",
+    "title": "Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries",
+    "quote": "this loop that allows us to verify the observations",
+    "highlight": "verify the observations",
+    "key": "chicago",
+    "stamp": "RESEARCH"
+   },
+   {
+    "type": "iconpop",
+    "line": 5,
+    "until": "system",
+    "icon": "key",
+    "label": "THE CUBIT",
+    "sub": "A UNIT FOR THE SKY",
+    "key": "cubit",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "check",
+    "line": 5,
+    "at": "system",
+    "label": "OLD DATE TABLE",
+    "key": "errors",
+    "fail_text": "KNOWN ERRORS FOUND"
+   },
+   {
+    "type": "ticker",
+    "line": 5,
+    "label": "NOTE",
+    "text": "EARLY RESULTS · NO ACCURACY FIGURES YET"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "until": "if",
+    "kicker": "THE CHECK",
+    "title": "ASK THE REAL SKY",
+    "visual": "globe",
+    "key": "check"
+   },
+   {
+    "type": "iconpop",
+    "line": 6,
+    "at": "if",
+    "icon": "warn",
+    "label": "NO MATCH?",
+    "sub": "PEOPLE INVESTIGATE",
+    "key": "match",
+    "effect": "shake",
+    "color": "bad"
+   }
+  ]
+ },
+ "hud": [
+  "SKY LOG: 600 YEARS",
+  "AI READING"
+ ]
+}

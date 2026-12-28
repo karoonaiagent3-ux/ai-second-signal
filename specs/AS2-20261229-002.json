@@ -1,0 +1,218 @@
+{
+ "content_id": "AS2-20261229-002",
+ "design": "C",
+ "line1": "Meta's camera glasses",
+ "line2": "Sales banned in one country",
+ "keywords": [
+  "court",
+  "banned",
+  "camera",
+  "glasses",
+  "two",
+  "amsterdam",
+  "netherlands",
+  "secret",
+  "ai",
+  "appeal",
+  "light",
+  "lens",
+  "ask"
+ ],
+ "source_label": "SOURCES: AMSTERDAM DISTRICT COURT · REUTERS · TECHCRUNCH · BIOMETRIC UPDATE · DEC 24, 2026",
+ "lines": [
+  "A court just banned sales of Meta's camera glasses.",
+  "Stay to the end for two signs to look for.",
+  "On December twenty-fourth, an Amsterdam court ordered Meta to stop selling its smart glasses in the Netherlands.",
+  "The court said the glasses make secret filming easy, and cited evidence that hundreds of women were filmed that way.",
+  "Meta also can't train its AI on recordings of people living there.",
+  "Meta disagrees, and says it will appeal. It says its safeguards go way beyond any smartphone.",
+  "But last month, the Dutch privacy regulator reported on six AI camera glasses. On nearly all, the recording light was hard to see, or easy to cover.",
+  "So, two signs. Look for a small camera lens in the corner of the frame. And look for a light beside it. But no light doesn't prove you're not being filmed. You can ask, or step out of view.",
+  "Because in the Netherlands,"
+ ],
+ "yt_title": "A court banned sales of Meta's camera glasses. Know these 2 signs #Shorts",
+ "fb_title": "A court banned sales of Meta's camera glasses",
+ "hashtags": [
+  "#AI",
+  "#Privacy",
+  "#SmartGlasses",
+  "#Meta",
+  "#TechNews"
+ ],
+ "sources": [
+  "Rechtbank Amsterdam (court notice, in Dutch), 24 Dec 2026: https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden",
+  "Reuters (Toby Sterling, Bart H. Meijer) via Yahoo Finance UK, 24 Dec 2026: https://uk.finance.yahoo.com/news/dutch-court-orders-meta-halt-111537980.html",
+  "TechCrunch (Zack Whittaker), 24 Dec 2026: https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+  "PetaPixel (Kate Garibaldi), 24 Dec 2026: https://petapixel.com/2026/12/24/dutch-court-orders-meta-to-halt-smart-glasses-sales-over-privacy-fears/",
+  "Biometric Update (Anthony Kimery), 21 Nov 2026: https://www.biometricupdate.com/202611/dutch-tests-find-smart-glasses-privacy-safeguards-fail-in-practice",
+  "Tom's Guide (Kaycee Hill), updated 13 May 2026: https://www.tomsguide.com/computing/smart-glasses/smart-glasses-vs-regular-glasses-heres-how-to-tell-if-youre-being-filmed"
+ ],
+ "cover_hook": "Are those glasses filming you?",
+ "yt_description": "An Amsterdam court ordered Meta to stop selling its smart glasses in the Netherlands and barred it from training AI on recordings of people living there. It is an interim ruling, and Meta says it will appeal. The clip also shares two signs to look for.\n\nPresenter and narration are AI-generated.\n\n#AI #Privacy #SmartGlasses #Meta #TechNews",
+ "fb_caption": "A court banned sales of Meta's camera glasses\n\nThe interim ruling covers the Netherlands only, and Meta says it will appeal. Two signs to look for: a small camera lens in the corner of the frame, and a light beside it. Would you feel OK talking to someone wearing camera glasses?\n\nAI-generated presenter and narration.\n\n#AI #Privacy #SmartGlasses #Meta #TechNews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "⚠ PRIVACY CHECK ⚠",
+  "hook": {
+   "accent": {
+    "banned": "bad",
+    "camera": "acc"
+   },
+   "glitch_at": "banned",
+   "scan_at": "camera",
+   "tag": "SALES BANNED"
+  },
+  "teaser": {
+   "value": "2",
+   "label": "SIGNS ↓ END",
+   "from_line": 1,
+   "from_key": "two",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "on"
+   ],
+   7,
+   [
+    7,
+    "but"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "2",
+    "label": "SIGNS",
+    "key": "two",
+    "label_key": "signs",
+    "sub": "OF CAMERA GLASSES",
+    "sub_key": "look"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "REUTERS",
+      "date": "DECEMBER 24, 2026",
+      "headline": "Meta ordered to halt sales of smart glasses in the Netherlands",
+      "hl": "halt sales of smart glasses",
+      "key": "amsterdam"
+     },
+     {
+      "outlet": "PETAPIXEL",
+      "date": "DECEMBER 24, 2026",
+      "headline": "Dutch Court Orders Meta to Halt Smart Glasses Sales Over Privacy Fears",
+      "hl": "Over Privacy Fears",
+      "key": "smart"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "icon": "eye",
+    "label": "SECRET FILMING",
+    "sub": "TOO EASY, SAID THE COURT",
+    "key": "secret",
+    "effect": "pulse",
+    "color": "bad"
+   },
+   {
+    "type": "terminal",
+    "line": 4,
+    "cmds": [
+     "> source: recordings",
+     "> use: AI training",
+     "[!] NOT ALLOWED (NL)"
+    ],
+    "keys": [
+     "also",
+     "train",
+     "living"
+    ]
+   },
+   {
+    "type": "quote",
+    "line": 5,
+    "who": "META, VIA REUTERS",
+    "text": "privacy safeguards that go way beyond what any smartphone offers",
+    "highlight": "privacy safeguards"
+   },
+   {
+    "type": "ticker",
+    "line": 5,
+    "label": "STATUS",
+    "text": "INTERIM RULING · META WILL APPEAL"
+   },
+   {
+    "type": "counter",
+    "line": 6,
+    "until": "on",
+    "to": 6,
+    "size": 420,
+    "label": "AI CAMERA GLASSES TESTED",
+    "key": "last",
+    "dur": 0.8
+   },
+   {
+    "type": "clipping",
+    "line": 6,
+    "at": "on",
+    "outlet": "BIOMETRIC UPDATE",
+    "date": "NOVEMBER 21, 2026",
+    "headline": "Dutch tests find smart glasses privacy safeguards fail in practice",
+    "quote": "on virtually all devices, the lights were hard to see or easy to cover.",
+    "highlight": "hard to see or easy to cover",
+    "key": "light",
+    "stamp": "TESTED"
+   },
+   {
+    "type": "iconcards",
+    "line": 7,
+    "until": "but",
+    "title": "LOOK FOR",
+    "tag": "SIGN",
+    "color": "good",
+    "items": [
+     {
+      "icon": "eye",
+      "text": "LENS IN FRAME CORNER",
+      "key": "lens"
+     },
+     {
+      "icon": "warn",
+      "text": "LIGHT BESIDE IT",
+      "key": "light"
+     }
+    ]
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "but",
+    "kicker": "NOT SURE?",
+    "title": "ASK OR STEP AWAY",
+    "visual": "shield",
+    "key": "ask"
+   }
+  ]
+ },
+ "terminal": [
+  "> camera glasses",
+  "[!] SALES BANNED"
+ ]
+}

@@ -1144,3 +1144,33 @@
 {"ts": "2026-12-27T22:57:06+00:00", "event": "youtube_private", "content_id": "AS2-20261228-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/Ym6ljsQHZTI"}
 {"ts": "2026-12-28T08:39:43+00:00", "event": "approval_requested", "content_id": "-", "agent": "owner-email", "detail": "3 clips"}
 {"ts": "2026-12-28T15:14:04+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 1 video artifacts, 95 MB"}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "news_discovered", "content_id": "AS2-20261229-001", "agent": "scout", "detail": "University of Chicago team uses AI to read the Babylonian Astronomical Diaries and checks each reading against the real ancient sky"}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_researching", "content_id": "AS2-20261229-001", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_verified", "content_id": "AS2-20261229-001", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_scripting", "content_id": "AS2-20261229-001", "agent": "05-script", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_production", "content_id": "AS2-20261229-001", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "news_discovered", "content_id": "AS2-20261229-002", "agent": "scout", "detail": "Amsterdam court orders Meta to stop selling its camera smart glasses in the Netherlands and bars AI training on recordings of residents"}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_researching", "content_id": "AS2-20261229-002", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_verified", "content_id": "AS2-20261229-002", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_scripting", "content_id": "AS2-20261229-002", "agent": "05-script", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_production", "content_id": "AS2-20261229-002", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "news_discovered", "content_id": "AS2-20261229-003", "agent": "scout", "detail": "AI model Claude points to a likely 1968 Chinese nuclear test flash in an Apollo 8 photo of Earth"}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_researching", "content_id": "AS2-20261229-003", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_verified", "content_id": "AS2-20261229-003", "agent": "04-fact-check", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_scripting", "content_id": "AS2-20261229-003", "agent": "05-script", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_production", "content_id": "AS2-20261229-003", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "news_discovered", "content_id": "AS2-20261229-004", "agent": "scout", "detail": "UK employment tribunals president publishes free AI prompts for people without lawyers"}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_researching", "content_id": "AS2-20261229-004", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_on_hold", "content_id": "AS2-20261229-004", "agent": "04-fact-check", "detail": "Held: facts check out with three opened sources, but it was published on 21 December, one day past the 7-day limit."}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "news_discovered", "content_id": "AS2-20261229-005", "agent": "scout", "detail": "Texas A&M-Corpus Christi AI model forecasts dangerous cold so rescuers can save sea turtles"}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_researching", "content_id": "AS2-20261229-005", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_on_hold", "content_id": "AS2-20261229-005", "agent": "04-fact-check", "detail": "Held: the updated model came out in September; only the feature story is new. Good to revisit if a cold-stunning event happens this winter."}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "news_discovered", "content_id": "AS2-20261229-006", "agent": "scout", "detail": "Autonomous AI ultrasound robot IS-MAN tested on 301 thyroid patients"}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_researching", "content_id": "AS2-20261229-006", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_on_hold", "content_id": "AS2-20261229-006", "agent": "04-fact-check", "detail": "Held: the Nature Biomedical Engineering paper could not be opened, and only one report was read."}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "news_discovered", "content_id": "AS2-20261229-007", "agent": "scout", "detail": "Audit finds AI text-watermark detectors wrongly flag honest student essays and code"}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_researching", "content_id": "AS2-20261229-007", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_on_hold", "content_id": "AS2-20261229-007", "agent": "04-fact-check", "detail": "Held: preprint posted 18 December, older than 7 days; the paper itself was not opened."}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "news_discovered", "content_id": "AS2-20261229-008", "agent": "scout", "detail": "AI transcription tools help Indian courts with a backlog of more than 50 million cases"}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_researching", "content_id": "AS2-20261229-008", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-28T22:43:29+00:00", "event": "status_on_hold", "content_id": "AS2-20261229-008", "agent": "04-fact-check", "detail": "Held: the BBC report could not be opened, so only a machine-made summary was read. Good use-case story to retry."}

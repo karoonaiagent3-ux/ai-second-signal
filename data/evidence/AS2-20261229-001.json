@@ -1,0 +1,51 @@
+{
+  "content_id": "AS2-20261229-001",
+  "topic": "University of Chicago team uses AI to read the Babylonian Astronomical Diaries and checks each reading against the real ancient sky",
+  "main_claim": "A UChicago-led team uses LLMs to extract observations from the diaries and a statistical model to check them against calculated sky positions.",
+  "supporting_claims": [
+    "The diaries cover roughly six centuries on cuneiform tablets (UChicago)",
+    "They also record weather, river levels and commodity prices; one tablet records the death of Alexander the Great (GreekReporter, The Archaeologist)",
+    "Early results: a precise estimate of the cubit, and known errors in an older date-conversion chronology rediscovered independently (UChicago)",
+    "Mismatches with the calculated sky are investigated (UChicago, GreekReporter)",
+    "No accuracy figures were published with the announcement (The Archaeologist)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "University of Chicago News, 23 Dec 2026",
+      "url": "https://news.uchicago.edu/story/looking-stars-researchers-use-ai-decipher-ancient-babylonian-astronomical-diaries",
+      "headline_verbatim": "Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries",
+      "quotes_verbatim": [
+        "We can use the power of LLMs, but within this loop that allows us to verify the observations"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "GreekReporter (Nisha Zahid), 26 Dec 2026",
+      "url": "https://greekreporter.com/2026/12/26/ai-ancient-babylonian-astronomical-diaries/",
+      "headline_verbatim": "AI Unlocks Secrets of Ancient Babylonian Astronomical Diaries",
+      "quotes_verbatim": [
+        "shedding new light on how astronomers measured distances in the sky and recorded time thousands of years ago."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "The Archaeologist, 27 Dec 2026",
+      "url": "https://www.thearchaeologist.org/blog/babylonian-astronomical-diaries-ai-ancient-sky",
+      "headline_verbatim": "AI Is Checking Babylon's Astronomical Diaries Against the Real Ancient Sky"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Separate project by another team (arXiv preprint 2610.34297, Oct 2026)",
+      "url": "https://arxiv.org/html/2610.34297",
+      "headline_verbatim": "Automated, auditable dating of the Babylonian Astronomical Diaries with language models and astronomical tools"
+    }
+  ],
+  "event_date": "2026-12-23",
+  "verification_date": "2026-12-29",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Early results; no accuracy figures or peer-reviewed paper with the announcement.",
+  "analyst_notes": "Pillar G positive. Both independent outlets build on the UChicago announcement but add their own background. The clip says results are early.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

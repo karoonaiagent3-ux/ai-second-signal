@@ -1,0 +1,20 @@
+{
+  "content_id": "AS2-20261229-007",
+  "topic": "Audit finds AI text-watermark detectors wrongly flag honest student essays and code",
+  "main_claim": "Audit finds AI text-watermark detectors wrongly flag honest student essays and code.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "INDEPENDENT 1",
+      "label": "i10X News, 21 Dec 2026",
+      "url": "https://i10x.ai/news/watermark-detectors-false-positives-student-essays-code-study"
+    }
+  ],
+  "event_date": "2026-12-18",
+  "verification_date": "2026-12-29",
+  "fact_check_status": "OUTDATED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: preprint posted 18 December, older than 7 days; the paper itself was not opened.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

@@ -1,0 +1,200 @@
+{
+ "content_id": "AS2-20261229-003",
+ "design": "D",
+ "line1": "A flash hidden for 58 years",
+ "line2": "AI spotted it in an Apollo 8 photo",
+ "keywords": [
+  "ai",
+  "flash",
+  "apollo",
+  "experts",
+  "moon",
+  "dot",
+  "china",
+  "claude",
+  "nuclear",
+  "needle",
+  "record",
+  "likely"
+ ],
+ "source_label": "SOURCES: ANKIT PANDA · THE NEXT WEB · FSTOPPERS · DEC 23-25, 2026",
+ "lines": [
+  "AI spotted a mystery flash in an Apollo 8 photo.",
+  "Stay to the end for why it's not a sure thing.",
+  "In December nineteen sixty-eight, Apollo 8 was flying home from the Moon, taking pictures of Earth.",
+  "One frame shows a tiny bright dot over western China. In the next, it's weaker. In the third, it's almost gone.",
+  "Last week, an Anthropic researcher said the company's AI model, Claude, found it. It's likely the flash of a nuclear test, set off by China that same day.",
+  "The test was never a secret. But the researcher says the photo went unnoticed for fifty-eight years.",
+  "One expert called it the ultimate needle in a haystack.",
+  "So why not a sure thing? There's no exact record of when the photo was taken. Time estimates differ by minutes, and some of those checks used AI too.",
+  "But still,"
+ ],
+ "yt_title": "AI spotted a mystery flash in a 1968 Apollo 8 photo #Shorts",
+ "fb_title": "AI spotted a mystery flash in an Apollo 8 photo",
+ "hashtags": [
+  "#AI",
+  "#Apollo8",
+  "#Space",
+  "#History",
+  "#Science"
+ ],
+ "sources": [
+  "Ankit Panda, original trajectory analysis (Nukesletter), 23 Dec 2026: https://panda.substack.com/p/verifying-if-apollo-8s-crew-saw-chinas",
+  "The Next Web (Darius Popa), 25 Dec 2026: https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+  "Fstoppers (Alex Cooke), 24 Dec 2026: https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175",
+  "NASA photo record AS08-16-2650 (no date or lens listed): https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=AS08&roll=16&frame=2650"
+ ],
+ "cover_hook": "What did AI see in 1968?",
+ "yt_description": "An Anthropic researcher says Claude found a bright dot in a 1968 Apollo 8 photo of Earth. Experts say it is likely the flash of a nuclear test China carried out that day, but the exact photo time was never recorded. This clip uses drawn graphics, not the original photo. Not sponsored.\n\nPresenter and narration are AI-generated.\n\n#AI #Apollo8 #Space #History #Science",
+ "fb_caption": "AI spotted a mystery flash in an Apollo 8 photo\n\nA tiny dot over western China sat in the Apollo 8 photos for 58 years. Experts say it is likely a 1968 nuclear test, though the exact photo time was never recorded. What else could be hiding in old photos? This clip uses drawn graphics, not the original photo. Not sponsored.\n\nAI-generated presenter and narration.\n\n#AI #Apollo8 #Space #History #Science",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "COOL AI FIND · DEC 2026",
+  "hook": {
+   "accent": {
+    "ai": "acc",
+    "flash": "bad"
+   },
+   "glitch_at": "flash",
+   "scan_at": "apollo",
+   "tag": "1968"
+  },
+  "teaser": {
+   "value": "?",
+   "label": "SURE ↓ END",
+   "from_line": 1,
+   "from_key": "why",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   [
+    3,
+    "in",
+    1
+   ],
+   4,
+   [
+    4,
+    "likely"
+   ],
+   5,
+   6,
+   7,
+   [
+    7,
+    "time"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "?",
+    "label": "NOT 100% SURE",
+    "key": "why",
+    "label_key": "sure",
+    "sub": "HERE IS WHY",
+    "sub_key": "thing"
+   },
+   {
+    "type": "iconpop",
+    "line": 2,
+    "icon": "globe",
+    "label": "DECEMBER 1968",
+    "sub": "APOLLO 8 HEADS HOME",
+    "key": "nineteen",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "title": "THREE FRAMES",
+    "tag": "FRAME",
+    "color": "good",
+    "items": [
+     {
+      "icon": "eye",
+      "text": "BRIGHT DOT",
+      "key": "bright"
+     },
+     {
+      "icon": "eye",
+      "text": "WEAKER",
+      "key": "weaker"
+     },
+     {
+      "icon": "eye",
+      "text": "ALMOST GONE",
+      "key": "gone"
+     }
+    ]
+   },
+   {
+    "type": "headlines",
+    "line": 4,
+    "items": [
+     {
+      "outlet": "THE NEXT WEB",
+      "date": "DECEMBER 25, 2026",
+      "headline": "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
+      "hl": "in an Apollo 8 photo",
+      "key": "researcher"
+     },
+     {
+      "outlet": "FSTOPPERS",
+      "date": "DECEMBER 24, 2026",
+      "headline": "A Flash in a 1968 Apollo 8 Photo Appears to Be a Chinese Hydrogen Bomb Test",
+      "hl": "Appears to Be",
+      "key": "likely"
+     }
+    ]
+   },
+   {
+    "type": "counter",
+    "line": 5,
+    "to": 58,
+    "size": 420,
+    "label": "YEARS UNNOTICED",
+    "key": "test"
+   },
+   {
+    "type": "quote",
+    "line": 6,
+    "who": "JEFFREY LEWIS, STANFORD",
+    "text": "It is the ultimate needle in a haystack",
+    "highlight": "needle haystack"
+   },
+   {
+    "type": "check",
+    "line": 7,
+    "until": "time",
+    "label": "EXACT PHOTO TIME",
+    "key": "record",
+    "fail_text": "NO RECORD"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "time",
+    "kicker": "THE VERDICT",
+    "title": "LIKELY, NOT PROVEN",
+    "visual": "eye",
+    "key": "minutes"
+   },
+   {
+    "type": "ticker",
+    "line": 7,
+    "label": "NOTE",
+    "text": "SOME CRITICS SUGGEST A GLINT"
+   }
+  ]
+ }
+}

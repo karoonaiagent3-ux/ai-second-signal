@@ -1,0 +1,49 @@
+{
+  "content_id": "AS2-20261229-003",
+  "topic": "AI model Claude points to a likely 1968 Chinese nuclear test flash in an Apollo 8 photo of Earth",
+  "main_claim": "An Anthropic researcher said Claude Opus 5.6 found a bright dot over western China in an Apollo 8 photo that likely shows China's nuclear test of 27 December 1968.",
+  "supporting_claims": [
+    "Posted on X on 22 Dec 2026 (Fstoppers)",
+    "The dot is weaker in the next frame and nearly gone in the third (TNW, Panda)",
+    "The test itself was publicly known at the time (TNW)",
+    "Ankit Panda's own analysis says the photo 'almost certainly' shows the flash, with an estimated time of 07:30:17 UTC plus or minus 90 seconds",
+    "Published time estimates run from 07:30 to 07:40 UTC, and several analyses used AI assistance (Fstoppers)",
+    "NASA has no exact record of when the photo was taken (TNW, Panda)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Ankit Panda, original trajectory analysis (Nukesletter), 23 Dec 2026",
+      "url": "https://panda.substack.com/p/verifying-if-apollo-8s-crew-saw-chinas",
+      "headline_verbatim": "Verifying If Apollo 8's Crew Saw China's 8th Nuclear Test From Space"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "The Next Web (Darius Popa), 25 Dec 2026",
+      "url": "https://thenextweb.com/news/apollo-8-photo-chinese-nuclear-test-1968-claude-opus",
+      "headline_verbatim": "Claude finds a likely 1968 Chinese nuclear test in an Apollo 8 photo",
+      "quotes_verbatim": [
+        "It went publicly unnoticed for 58 years,",
+        "It is the ultimate needle in a haystack,"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Fstoppers (Alex Cooke), 24 Dec 2026",
+      "url": "https://fstoppers.com/historical/flash-1968-apollo-8-photo-appears-be-chinese-hydrogen-bomb-test-906175",
+      "headline_verbatim": "A Flash in a 1968 Apollo 8 Photo Appears to Be a Chinese Hydrogen Bomb Test"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "NASA photo record AS08-16-2650 (no date or lens listed)",
+      "url": "https://eol.jsc.nasa.gov/SearchPhotos/photo.pl?mission=AS08&roll=16&frame=2650"
+    }
+  ],
+  "event_date": "2026-12-22",
+  "verification_date": "2026-12-29",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Likely, not proven: some critics suggest a glint or dispute the photo dates; the analyses had no outside review.",
+  "analyst_notes": "Pillar F positive. The New York Times report could not be opened. The researcher works for Anthropic, which makes Claude; Claude also helps produce this channel. The clip names the affiliation.",
+  "editorial_approval": null,
+  "corrections_history": []
+}
