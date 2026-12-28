@@ -1142,3 +1142,4 @@
 {"ts": "2026-12-27T22:57:05+00:00", "event": "fields_updated", "content_id": "AS2-20261228-003", "agent": "11-publishing", "detail": "youtube_status"}
 {"ts": "2026-12-27T22:57:06+00:00", "event": "fields_updated", "content_id": "AS2-20261228-003", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
 {"ts": "2026-12-27T22:57:06+00:00", "event": "youtube_private", "content_id": "AS2-20261228-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/Ym6ljsQHZTI"}
+{"ts": "2026-12-28T08:39:43+00:00", "event": "approval_requested", "content_id": "-", "agent": "owner-email", "detail": "3 clips"}
