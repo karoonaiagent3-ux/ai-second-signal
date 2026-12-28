@@ -1174,3 +1174,15 @@
 {"ts": "2026-12-28T22:43:29+00:00", "event": "news_discovered", "content_id": "AS2-20261229-008", "agent": "scout", "detail": "AI transcription tools help Indian courts with a backlog of more than 50 million cases"}
 {"ts": "2026-12-28T22:43:29+00:00", "event": "status_researching", "content_id": "AS2-20261229-008", "agent": "02-scout", "detail": null}
 {"ts": "2026-12-28T22:43:29+00:00", "event": "status_on_hold", "content_id": "AS2-20261229-008", "agent": "04-fact-check", "detail": "Held: the BBC report could not be opened, so only a machine-made summary was read. Good use-case story to retry."}
+{"ts": "2026-12-28T22:49:58+00:00", "event": "status_qc", "content_id": "AS2-20261229-001", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-28T22:52:57+00:00", "event": "status_qc", "content_id": "AS2-20261229-002", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-28T22:55:54+00:00", "event": "status_qc", "content_id": "AS2-20261229-003", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-28T22:56:01+00:00", "event": "fields_updated", "content_id": "AS2-20261229-001", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-28T22:56:02+00:00", "event": "fields_updated", "content_id": "AS2-20261229-001", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-28T22:56:02+00:00", "event": "youtube_private", "content_id": "AS2-20261229-001", "agent": "11-publishing", "detail": "https://youtube.com/shorts/-EvV404XFAg"}
+{"ts": "2026-12-28T22:56:03+00:00", "event": "fields_updated", "content_id": "AS2-20261229-002", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-28T22:56:04+00:00", "event": "fields_updated", "content_id": "AS2-20261229-002", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-28T22:56:04+00:00", "event": "youtube_private", "content_id": "AS2-20261229-002", "agent": "11-publishing", "detail": "https://youtube.com/shorts/tjdbfxfR4Y0"}
+{"ts": "2026-12-28T22:56:05+00:00", "event": "fields_updated", "content_id": "AS2-20261229-003", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-28T22:56:06+00:00", "event": "fields_updated", "content_id": "AS2-20261229-003", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-28T22:56:06+00:00", "event": "youtube_private", "content_id": "AS2-20261229-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/pWbPRr0K8sk"}
