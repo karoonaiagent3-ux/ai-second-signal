@@ -4238,16 +4238,21 @@
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
       "approval_status": "APPROVED email 16:21",
-      "youtube_status": "PRIVATE",
-      "facebook_status": "NOT_STARTED",
-      "scheduled_at": null,
+      "youtube_status": "SCHEDULED",
+      "facebook_status": "SCHEDULED",
+      "scheduled_at": "2026-12-29T18:30:00+07:00",
       "youtube_video_id": "-EvV404XFAg",
-      "facebook_post_id": null,
+      "facebook_post_id": "1905873860447545",
       "published_urls": [
         {
           "platform": "youtube",
           "url": "https://youtube.com/shorts/-EvV404XFAg",
-          "status": "PRIVATE"
+          "status": "SCHEDULED"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1905873860447545",
+          "status": "SCHEDULED"
         }
       ],
       "performance_metrics": {},
@@ -4256,8 +4261,8 @@
       "evidence_file": "data/evidence/AS2-20261229-001.json",
       "event_date": "2026-12-23",
       "discovered_at": "2026-12-28T22:43:29+00:00",
-      "last_updated": "2026-12-29T09:44:27+00:00",
-      "rev": 8
+      "last_updated": "2026-12-29T09:53:22+00:00",
+      "rev": 14
     },
     {
       "content_id": "AS2-20261229-002",
@@ -4286,16 +4291,21 @@
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
       "approval_status": "APPROVED email 16:21",
-      "youtube_status": "PRIVATE",
-      "facebook_status": "NOT_STARTED",
-      "scheduled_at": null,
+      "youtube_status": "SCHEDULED",
+      "facebook_status": "SCHEDULED",
+      "scheduled_at": "2026-12-29T19:15:00+07:00",
       "youtube_video_id": "tjdbfxfR4Y0",
-      "facebook_post_id": null,
+      "facebook_post_id": "2665626577213667",
       "published_urls": [
         {
           "platform": "youtube",
           "url": "https://youtube.com/shorts/tjdbfxfR4Y0",
-          "status": "PRIVATE"
+          "status": "SCHEDULED"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/2665626577213667",
+          "status": "SCHEDULED"
         }
       ],
       "performance_metrics": {},
@@ -4304,8 +4314,8 @@
       "evidence_file": "data/evidence/AS2-20261229-002.json",
       "event_date": "2026-12-24",
       "discovered_at": "2026-12-28T22:43:29+00:00",
-      "last_updated": "2026-12-29T09:44:27+00:00",
-      "rev": 8
+      "last_updated": "2026-12-29T09:54:04+00:00",
+      "rev": 14
     },
     {
       "content_id": "AS2-20261229-003",
@@ -4334,16 +4344,21 @@
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
       "approval_status": "APPROVED email 16:21",
-      "youtube_status": "PRIVATE",
-      "facebook_status": "NOT_STARTED",
-      "scheduled_at": null,
+      "youtube_status": "SCHEDULED",
+      "facebook_status": "SCHEDULED",
+      "scheduled_at": "2026-12-29T20:00:00+07:00",
       "youtube_video_id": "pWbPRr0K8sk",
-      "facebook_post_id": null,
+      "facebook_post_id": "1554466506580483",
       "published_urls": [
         {
           "platform": "youtube",
           "url": "https://youtube.com/shorts/pWbPRr0K8sk",
-          "status": "PRIVATE"
+          "status": "SCHEDULED"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1554466506580483",
+          "status": "SCHEDULED"
         }
       ],
       "performance_metrics": {},
@@ -4352,8 +4367,8 @@
       "evidence_file": "data/evidence/AS2-20261229-003.json",
       "event_date": "2026-12-22",
       "discovered_at": "2026-12-28T22:43:29+00:00",
-      "last_updated": "2026-12-29T09:44:27+00:00",
-      "rev": 8
+      "last_updated": "2026-12-29T09:54:46+00:00",
+      "rev": 14
     },
     {
       "content_id": "AS2-20261229-004",
