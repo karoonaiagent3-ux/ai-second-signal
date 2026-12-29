@@ -1186,3 +1186,6 @@
 {"ts": "2026-12-28T22:56:05+00:00", "event": "fields_updated", "content_id": "AS2-20261229-003", "agent": "11-publishing", "detail": "youtube_status"}
 {"ts": "2026-12-28T22:56:06+00:00", "event": "fields_updated", "content_id": "AS2-20261229-003", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
 {"ts": "2026-12-28T22:56:06+00:00", "event": "youtube_private", "content_id": "AS2-20261229-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/pWbPRr0K8sk"}
+{"ts": "2026-12-29T03:03:40+00:00", "event": "fields_updated", "content_id": "AS2-20261228-001", "agent": "owner-email", "detail": "approval_status"}
+{"ts": "2026-12-29T03:03:40+00:00", "event": "fields_updated", "content_id": "AS2-20261228-002", "agent": "owner-email", "detail": "approval_status"}
+{"ts": "2026-12-29T03:03:40+00:00", "event": "fields_updated", "content_id": "AS2-20261228-003", "agent": "owner-email", "detail": "approval_status"}
