@@ -1,0 +1,20 @@
+{
+  "content_id": "AS2-20261230-007",
+  "topic": "AI model finds beluga whale calves in drone photos after 34 labelled images",
+  "main_claim": "A semi-supervised model detected belugas with few labelled images.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Earth.com, 28 Dec 2026",
+      "url": "https://www.earth.com/animals/conservationists-are-turning-to-ai-to-count-arctic-beluga-whales-from-the-sky/"
+    }
+  ],
+  "event_date": "2026-11",
+  "verification_date": "2026-12-30",
+  "fact_check_status": "OUTDATED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: search results show the study was already covered in November 2026.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

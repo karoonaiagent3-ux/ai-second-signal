@@ -1,0 +1,202 @@
+{
+ "content_id": "AS2-20261230-001",
+ "design": "A",
+ "line1": "They found your lost pet?",
+ "line2": "The photo could be AI",
+ "keywords": [
+  "cat",
+  "photo",
+  "ai",
+  "police",
+  "moore",
+  "missing",
+  "texts",
+  "pressure",
+  "payment",
+  "microchip",
+  "scan",
+  "animal",
+  "verify",
+  "video",
+  "desperate"
+ ],
+ "source_label": "SOURCES: FTC · KOCO · FOX 25 · NEWS 9 · JUN 24 + DEC 28-29, 2026",
+ "lines": [
+  "They found your lost cat? The photo could be AI.",
+  "Stay to the end for the one check police recommend.",
+  "This week, police in Moore, Oklahoma, warned that scammers are targeting people with missing pets.",
+  "One resident's cat had been missing for months. Then texts arrived, saying, we have your cat, with an AI-made photo as proof.",
+  "Next came the pressure: send money through a payment app first, then you get your pet.",
+  "Police say scammers look for people who are worried, or desperate for answers.",
+  "And video isn't always proof. The US Federal Trade Commission says scammers might even use AI to fake videos of your pet.",
+  "So here's the check: the microchip. Police say, meet at animal control, where it can be scanned. No chip? Meet somewhere safe, like a police lobby, and don't pay before you verify.",
+  "So if a text says,"
+ ],
+ "yt_title": "They found your lost pet? The photo could be AI #Shorts",
+ "fb_title": "They found your lost pet? The photo could be AI",
+ "hashtags": [
+  "#AI",
+  "#ScamAlert",
+  "#LostPet",
+  "#Cats",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "FTC consumer alert, 24 Jun 2026: https://consumer.ftc.gov/consumer-alerts/2026/06/animal-lovers-learn-spot-and-avoid-breed-pet-scams",
+  "KOCO (Cameron Sibert), 29 Dec 2026: https://www.koco.com/article/moore-missing-pet-ai-scam-warning-oklahoma/74810611",
+  "KOKH Fox 25 (Kimberly Querry-Thompson), 28 Dec 2026: https://okcfox.com/news/local/police-scammers-using-missing-pets-to-pull-at-heartstrings-get-cash",
+  "News 9 (Cassidy Mudd), 28 Dec 2026: https://www.news9.com/oklahoma-city-news/moore-police-warn-missing-pets-ai-scammers-photos"
+ ],
+ "cover_hook": "Lost pet found? Check this first",
+ "yt_description": "Police in Moore, Oklahoma, warn that scammers are sending AI-made photos to people with missing pets and asking for money. Their advice: meet at animal control so the microchip can be scanned, and verify before you pay.\n\nPresenter and narration are AI-generated.\n\n#AI #ScamAlert #LostPet #Cats #OnlineSafety",
+ "fb_caption": "They found your lost pet? The photo could be AI\n\nPolice in Oklahoma warn that scammers send AI-made photos to people with missing pets, then ask for money. Meet at animal control so the microchip can be scanned, and verify before you pay. Is your pet's chip up to date?\n\nAI-generated presenter and narration.\n\n#AI #ScamAlert #LostPet #Cats #OnlineSafety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "⚠ LOST PET SCAM ⚠",
+  "hook": {
+   "accent": {
+    "cat": "acc",
+    "ai": "bad"
+   },
+   "glitch_at": "ai",
+   "scan_at": "photo",
+   "tag": "FAKE PHOTO?"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "CHECK ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   [
+    3,
+    "then"
+   ],
+   4,
+   5,
+   6,
+   7,
+   [
+    7,
+    "no"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "CHECK",
+    "key": "one",
+    "label_key": "check",
+    "sub": "POLICE RECOMMEND",
+    "sub_key": "police"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "NEWS 9",
+      "date": "DECEMBER 28, 2026",
+      "headline": "Scammers are using AI to fake photos of missing pets, Moore police warn",
+      "hl": "AI to fake photos",
+      "key": "police"
+     },
+     {
+      "outlet": "KOCO",
+      "date": "DECEMBER 29, 2026",
+      "headline": "Moore police warn of scammers using AI to generate picture of missing pets",
+      "hl": "picture of missing pets",
+      "key": "scammers"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "until": "then",
+    "icon": "heart",
+    "label": "CAT MISSING",
+    "sub": "FOR MONTHS",
+    "key": "missing",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "check",
+    "line": 3,
+    "at": "then",
+    "label": "\"PROOF\" PHOTO",
+    "key": "ai-made",
+    "fail_text": "MADE WITH AI"
+   },
+   {
+    "type": "iconcards",
+    "line": 4,
+    "title": "THE PRESSURE",
+    "tag": "RED FLAG",
+    "color": "bad",
+    "items": [
+     {
+      "icon": "money",
+      "text": "PAY BY APP FIRST",
+      "key": "send"
+     },
+     {
+      "icon": "warn",
+      "text": "PET ONLY AFTER",
+      "key": "then"
+     }
+    ]
+   },
+   {
+    "type": "quote",
+    "line": 5,
+    "who": "MOORE POLICE",
+    "text": "Scammers look for situations where people are emotionally invested, worried, or desperate for answers.",
+    "highlight": "desperate for answers"
+   },
+   {
+    "type": "notice",
+    "line": 6,
+    "outlet": "FEDERAL TRADE COMMISSION",
+    "date": "JUNE 24, 2026",
+    "title": "Animal lovers: learn to spot and avoid this breed of pet scams",
+    "quote": "They might even use AI to create fake photos or videos of your pet in distress.",
+    "highlight": "fake photos or videos",
+    "key": "might",
+    "stamp": "FTC ALERT"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "no",
+    "kicker": "THE CHECK",
+    "title": "SCAN THE MICROCHIP",
+    "visual": "shield",
+    "key": "microchip"
+   },
+   {
+    "type": "iconpop",
+    "line": 7,
+    "at": "no",
+    "icon": "lock",
+    "label": "VERIFY, THEN PAY",
+    "sub": "MEET SOMEWHERE SAFE",
+    "key": "meet",
+    "effect": "pulse",
+    "color": "acc"
+   }
+  ]
+ }
+}

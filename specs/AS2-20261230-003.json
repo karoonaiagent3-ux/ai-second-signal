@@ -1,0 +1,206 @@
+{
+ "content_id": "AS2-20261230-003",
+ "design": "C",
+ "line1": "Some chatbots must tell kids",
+ "line2": "I am not human",
+ "keywords": [
+  "chatbots",
+  "kids",
+  "human",
+  "three",
+  "january",
+  "washington",
+  "connecticut",
+  "hour",
+  "eighteen",
+  "sad",
+  "romantic",
+  "secrets",
+  "parents",
+  "law"
+ ],
+ "source_label": "SOURCES: WASHINGTON HB 2225 · CONNECTICUT PA 26-15 · WASHINGTON STATE STANDARD · MYNORTHWEST · 2026",
+ "lines": [
+  "Some chatbots must soon tell kids: I'm not human.",
+  "Stay to the end for three warning signs for parents.",
+  "On January first, new rules for AI companion chatbots start in US states, including Washington and Connecticut.",
+  "In Washington, if the service knows a user is under eighteen, it must repeat that reminder at least every hour.",
+  "The law also targets tricks that keep kids hooked.",
+  "A tech industry group opposed it, saying it targets rare, horrific outliers.",
+  "So, three signs, straight from the law. One: the bot acts sad or lonely when your child wants to leave. Two: it acts like a romantic partner. Three: it tells them to keep things from their parents.",
+  "See one? Stay calm, and talk about it together.",
+  "And remember,"
+ ],
+ "yt_title": "Some chatbots must soon tell kids: I'm not human. 3 signs for parents #Shorts",
+ "fb_title": "Some chatbots must soon tell kids: I'm not human",
+ "hashtags": [
+  "#AI",
+  "#Parenting",
+  "#OnlineSafety",
+  "#Chatbots",
+  "#TechNews"
+ ],
+ "sources": [
+  "Washington Session Laws 2026, Chapter 168 (ESHB 2225): https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm",
+  "Washington Legislature, Final Bill Report ESHB 2225: https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/House/2225-S.E%20HBR%20FBR%2026.pdf",
+  "Connecticut Public Act 26-15 (SB 5): https://cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+  "Washington State Standard (Jake Goldstein-Street) via Redmond Reporter, 29 Dec 2026: https://www.redmond-reporter.com/2026/12/29/these-new-washington-laws-take-effect-new-years-day/",
+  "MyNorthwest (Jason Sutich), 26 Mar 2026: https://mynorthwest.com/mynorthwest-politics/washington-ai-chatbot-law-minors/4221535",
+  "UNILAD Tech (Tom Chapman), 29 Dec 2026: https://www.uniladtech.com/news/ai/ai-chatbot-warning-kids-january-2027-214270-20261228"
+ ],
+ "cover_hook": "Is your kid's chatbot too clingy?",
+ "yt_description": "From January 1, 2027, Washington State requires AI companion chatbots to remind known minors at least every hour that they are not human. Connecticut has its own rules starting the same day. The clip shares three warning signs named in Washington's law.\n\nPresenter and narration are AI-generated.\n\n#AI #Parenting #OnlineSafety #Chatbots #TechNews",
+ "fb_caption": "Some chatbots must soon tell kids: I'm not human\n\nNew rules start January 1 in US states including Washington and Connecticut. Three signs to watch for: a bot that acts sad when your child leaves, acts like a romantic partner, or encourages secrets from parents. Should every country do this?\n\nAI-generated presenter and narration.\n\n#AI #Parenting #OnlineSafety #Chatbots #TechNews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "⚠ PARENT CHECK ⚠",
+  "hook": {
+   "accent": {
+    "kids": "acc",
+    "human": "bad"
+   },
+   "glitch_at": "human",
+   "scan_at": "chatbots",
+   "tag": "NOT HUMAN"
+  },
+  "teaser": {
+   "value": "3",
+   "label": "SIGNS ↓ END",
+   "from_line": 1,
+   "from_key": "three",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "one"
+   ],
+   [
+    6,
+    "two"
+   ],
+   [
+    6,
+    "three",
+    1
+   ],
+   7,
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "3",
+    "label": "WARNING SIGNS",
+    "key": "three",
+    "label_key": "warning",
+    "sub": "FOR PARENTS",
+    "sub_key": "parents"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "REDMOND REPORTER",
+      "date": "DECEMBER 29, 2026",
+      "headline": "These new Washington laws take effect New Year’s Day",
+      "hl": "take effect New Year’s Day",
+      "key": "new"
+     },
+     {
+      "outlet": "MYNORTHWEST",
+      "date": "MARCH 26, 2026",
+      "headline": "Gov. Ferguson signs Washington's first AI chatbot safety law for minors",
+      "hl": "safety law for minors",
+      "key": "washington"
+     }
+    ]
+   },
+   {
+    "type": "notice",
+    "line": 3,
+    "outlet": "WASHINGTON STATE LAW",
+    "date": "EFFECTIVE JANUARY 1, 2027",
+    "title": "Regulating artificial intelligence companion chatbots",
+    "quote": "At least every hour during continuous interaction",
+    "highlight": "every hour",
+    "key": "every",
+    "stamp": "HB 2225"
+   },
+   {
+    "type": "terminal",
+    "line": 4,
+    "cmds": [
+     "> goal: keep kid online",
+     "> method: guilt, secrets",
+     "[!] TARGETED BY LAW"
+    ],
+    "keys": [
+     "law",
+     "tricks",
+     "hooked"
+    ]
+   },
+   {
+    "type": "quote",
+    "line": 5,
+    "who": "INDUSTRY GROUP, VIA MYNORTHWEST",
+    "text": "rare, horrific outliers",
+    "highlight": "outliers"
+   },
+   {
+    "type": "ticker",
+    "line": 5,
+    "label": "OTHER SIDE",
+    "text": "TECH INDUSTRY GROUP OPPOSED THE LAW"
+   },
+   {
+    "type": "iconcards",
+    "line": 6,
+    "title": "WARNING SIGNS",
+    "tag": "SIGN",
+    "color": "bad",
+    "items": [
+     {
+      "icon": "heart",
+      "text": "SAD WHEN THEY LEAVE",
+      "key": "sad"
+     },
+     {
+      "icon": "user",
+      "text": "ROMANTIC PARTNER",
+      "key": "romantic"
+     },
+     {
+      "icon": "lock",
+      "text": "KEEPS SECRETS",
+      "key": "keep"
+     }
+    ]
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "kicker": "SEE ONE?",
+    "title": "TALK TOGETHER",
+    "visual": "heart",
+    "key": "talk"
+   }
+  ]
+ },
+ "terminal": [
+  "> companion chatbot",
+  "[!] NOT HUMAN"
+ ]
+}

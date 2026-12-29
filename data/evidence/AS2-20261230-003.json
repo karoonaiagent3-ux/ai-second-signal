@@ -1,0 +1,66 @@
+{
+  "content_id": "AS2-20261230-003",
+  "topic": "AI companion chatbot laws start 1 January 2027 in US states including Washington and Connecticut: reminders to minors that the bot is not human",
+  "main_claim": "Washington's HB 2225 and parts of Connecticut's Public Act 26-15 take effect on 1 January 2027 and require AI companion chatbots to disclose that they are not human.",
+  "supporting_claims": [
+    "Washington: for known minors or chatbots directed to minors, notice at least every hour during continuous interaction (Sec. 4)",
+    "Washington: manipulative engagement techniques toward minors include simulated distress or loneliness when the user wants to leave, mimicking romantic bonds, and encouraging minors to withhold information from parents (Sec. 4(1)(c))",
+    "Connecticut Sections 4-6 also take effect 1 January 2027; its disclosure rules differ and allow a static notice",
+    "The Washington Technology Industry Association opposed the bill, saying it targets 'rare, horrific outliers' (MyNorthwest)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Washington Session Laws 2026, Chapter 168 (ESHB 2225)",
+      "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Htm/Bills/Session%20Laws/House/2225-S.SL.htm",
+      "quotes_verbatim": [
+        "At least every hour during continuous interaction",
+        "Encouraging minors to withhold information from parents or other trusted adults;",
+        "Mimicking romantic partnership or building romantic bonds;",
+        "This act takes effect January 1, 2027."
+      ]
+    },
+    {
+      "role": "PRIMARY",
+      "label": "Washington Legislature, Final Bill Report ESHB 2225",
+      "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bill%20Reports/House/2225-S.E%20HBR%20FBR%2026.pdf",
+      "headline_verbatim": "Regulating artificial intelligence companion chatbots"
+    },
+    {
+      "role": "PRIMARY",
+      "label": "Connecticut Public Act 26-15 (SB 5)",
+      "url": "https://cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Washington State Standard (Jake Goldstein-Street) via Redmond Reporter, 29 Dec 2026",
+      "url": "https://www.redmond-reporter.com/2026/12/29/these-new-washington-laws-take-effect-new-years-day/",
+      "headline_verbatim": "These new Washington laws take effect New Year’s Day",
+      "quotes_verbatim": [
+        "If the user is known to be a minor, the reminder has to be provided every hour."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "MyNorthwest (Jason Sutich), 26 Mar 2026",
+      "url": "https://mynorthwest.com/mynorthwest-politics/washington-ai-chatbot-law-minors/4221535",
+      "headline_verbatim": "Gov. Ferguson signs Washington's first AI chatbot safety law for minors",
+      "quotes_verbatim": [
+        "rare, horrific outliers"
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "UNILAD Tech (Tom Chapman), 29 Dec 2026",
+      "url": "https://www.uniladtech.com/news/ai/ai-chatbot-warning-kids-january-2027-214270-20261228",
+      "headline_verbatim": "AI chatbots forced to give children unsettling hourly reminder under new law coming into effect January 1"
+    }
+  ],
+  "event_date": "2027-01-01",
+  "verification_date": "2026-12-30",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "An industry group opposed the law; the clip says so.",
+  "analyst_notes": "Pillar C caution. The laws were signed earlier in 2026; the news is that they start on 1 January 2027. The hourly rule is described for Washington only.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

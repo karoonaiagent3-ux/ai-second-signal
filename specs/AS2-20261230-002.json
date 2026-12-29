@@ -1,0 +1,201 @@
+{
+ "content_id": "AS2-20261230-002",
+ "design": "B",
+ "line1": "AI is reading these trees",
+ "line2": "To help save water",
+ "keywords": [
+  "ai",
+  "trees",
+  "water",
+  "walnuts",
+  "hazelnuts",
+  "sensors",
+  "trunk",
+  "thirst",
+  "agent",
+  "australia",
+  "trial",
+  "lesson",
+  "rubbish",
+  "data"
+ ],
+ "source_label": "SOURCES: WEST GIPPSLAND CMA · ABC RURAL · GIPPSLAND TIMES · WASHINGTON STATE UNIV. · JUN-DEC 2026",
+ "lines": [
+  "AI is reading these nut trees to help save water.",
+  "Stay to the end for the farmer's big lesson.",
+  "On a walnut and hazelnut farm in Victoria, Australia, four trees are wearing sensors.",
+  "They measure changes in the trunk too small to see. Trunks shrink and swell a little every day. And researchers say extra shrinking can be an early sign of thirst.",
+  "An AI agent takes that data, and reports back on how past watering decisions worked out.",
+  "Next, its makers want it to look ahead, and advise on when to water. It's still a trial, backed by public agencies, and we found no published figure for water saved.",
+  "So, the big lesson? Good data comes first. In the farmer's words: if you put rubbish information into the AI, you're going to get a rubbish result.",
+  "And right now,"
+ ],
+ "yt_title": "AI is reading these nut trees to help save water #Shorts",
+ "fb_title": "AI is reading these nut trees to help save water",
+ "hashtags": [
+  "#AI",
+  "#Farming",
+  "#SaveWater",
+  "#AgTech",
+  "#Australia"
+ ],
+ "sources": [
+  "West Gippsland Catchment Management Authority, 10 Jun 2026: https://wgcma.vic.gov.au/testing-the-tech/",
+  "West Gippsland CMA, Irrigation Demonstration Trials page: https://wgcma.vic.gov.au/what-we-do/sustainable-irrigation-in-west-gippsland/irrigation-demonstration-trials/",
+  "ABC Rural (Rio Davis), 29 Dec 2026: https://www.abc.net.au/news/rural/2026-12-29/irrigators-hope-artificial-intelligence-big-water-saver/107434676",
+  "Gippsland Times (Stefan Bradley), 17 Jun 2026: https://www.gippslandtimes.com.au/news/2026/06/17/gippsland-farmers-testing-irrigation-systems-powered-by-ai-tech/",
+  "Washington State University Tree Fruit, Jun 2022: https://treefruit.wsu.edu/?p=30864"
+ ],
+ "cover_hook": "Can AI tell when trees are thirsty?",
+ "yt_description": "On an Australian nut farm, sensors on four trees feed an AI agent that reports on past watering decisions. It is a publicly funded trial, and we found no published water-saving figure yet.\n\nPresenter and narration are AI-generated.\n\n#AI #Farming #SaveWater #AgTech #Australia",
+ "fb_caption": "AI is reading these nut trees to help save water\n\nSensors on four trees track tiny trunk changes, and an AI agent reports on past watering decisions. It is still a trial, with no published water-saving figure that we could find. Where would you like to see AI save water next?\n\nAI-generated presenter and narration.\n\n#AI #Farming #SaveWater #AgTech #Australia",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "AI IN REAL LIFE · DEC 2026",
+  "hook": {
+   "accent": {
+    "ai": "acc",
+    "trees": "acc"
+   },
+   "glitch_at": "trees",
+   "scan_at": "reading",
+   "tag": "TREE DATA"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "LESSON ↓ END",
+   "from_line": 1,
+   "from_key": "big",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   [
+    3,
+    "trunks"
+   ],
+   [
+    3,
+    "and",
+    1
+   ],
+   4,
+   5,
+   [
+    5,
+    "it's"
+   ],
+   6,
+   [
+    6,
+    "in"
+   ],
+   7
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "BIG LESSON",
+    "key": "big",
+    "label_key": "lesson",
+    "sub": "FROM THE FARMER",
+    "sub_key": "lesson"
+   },
+   {
+    "type": "counter",
+    "line": 2,
+    "to": 4,
+    "size": 320,
+    "label": "TREES WEARING SENSORS",
+    "key": "four",
+    "dur": 0.6
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "until": "and",
+    "until_nth": 1,
+    "icon": "eye",
+    "label": "TINY CHANGES",
+    "sub": "TRUNKS SHRINK AND SWELL",
+    "key": "measure",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "check",
+    "line": 3,
+    "at": "and",
+    "at_nth": 1,
+    "label": "TRUNK CHECK",
+    "key": "early",
+    "fail_text": "MAY BE THIRSTY"
+   },
+   {
+    "type": "headlines",
+    "line": 4,
+    "items": [
+     {
+      "outlet": "ABC RURAL",
+      "date": "DECEMBER 29, 2026",
+      "headline": "Irrigators hope artificial intelligence will be their next big water saver",
+      "hl": "next big water saver",
+      "key": "agent"
+     },
+     {
+      "outlet": "GIPPSLAND TIMES",
+      "date": "JUNE 17, 2026",
+      "headline": "Gippsland farmers testing irrigation systems powered by AI tech",
+      "hl": "powered by AI tech",
+      "key": "reports"
+     }
+    ]
+   },
+   {
+    "type": "notice",
+    "line": 5,
+    "outlet": "WEST GIPPSLAND CMA",
+    "date": "JUNE 10, 2026",
+    "title": "Testing the tech: How Gippsland farmers are driving irrigation into the future",
+    "quote": "The project will help give me a real-time picture of what the orchard is doing",
+    "highlight": "real-time picture",
+    "key": "look",
+    "stamp": "TRIAL"
+   },
+   {
+    "type": "ticker",
+    "line": 5,
+    "label": "NOTE",
+    "text": "STILL A TRIAL · NO WATER-SAVING FIGURE FOUND"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "until": "in",
+    "kicker": "THE LESSON",
+    "title": "GOOD DATA FIRST",
+    "visual": "globe",
+    "key": "good"
+   },
+   {
+    "type": "quote",
+    "line": 6,
+    "at": "in",
+    "who": "CHRIS DIKKENBERG, GROWER",
+    "text": "if you put rubbish information into the AI you're going to get a rubbish result",
+    "highlight": "rubbish result"
+   }
+  ]
+ },
+ "hud": [
+  "TREES ONLINE: 4",
+  "AI READING"
+ ]
+}

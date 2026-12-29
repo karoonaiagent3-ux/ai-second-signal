@@ -1,0 +1,30 @@
+{
+  "content_id": "AS2-20261230-004",
+  "topic": "Oxford AI tool measures heart inflammation from routine calcium scans (19,110 patients)",
+  "main_claim": "An AI tool estimates coronary inflammation from non-contrast CT.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "JAMA Cardiology paper via PMC, 11 Nov 2026",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13756199/"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "NIHR Oxford BRC, 11 Nov 2026",
+      "url": "https://oxfordbrc.nihr.ac.uk/standard-non-contrast-ct-scans-reveal-hidden-coronary-inflammation-research-shows/"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "The Guardian via AOL UK, 29 Dec 2026",
+      "url": "https://www.aol.co.uk/articles/ai-tool-spots-heart-inflammation-170003000.html"
+    }
+  ],
+  "event_date": "2026-11-11",
+  "verification_date": "2026-12-30",
+  "fact_check_status": "OUTDATED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: The Guardian reported it as new on 29 Dec, but the study was published on 11 Nov 2026.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

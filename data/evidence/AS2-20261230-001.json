@@ -1,0 +1,54 @@
+{
+  "content_id": "AS2-20261230-001",
+  "topic": "Moore (Oklahoma) police warn scammers send AI-made photos to people with missing pets and demand money",
+  "main_claim": "On 28-29 December 2026 media reported a Moore Police Department warning that scammers use AI-generated photos to convince owners their missing pet was found.",
+  "supporting_claims": [
+    "A resident whose cat had been missing for months got several texts and an AI-generated photo (Fox 25, KOCO)",
+    "The scammer demanded payment through Zelle, Cash App or similar before releasing the pet (Fox 25)",
+    "Police advise meeting at animal control so the microchip can be scanned (KOCO, Fox 25), or a safe exchange area / police lobby (Fox 25)",
+    "Owners should verify someone has the animal before sending money (News 9)",
+    "FTC: scammers might use AI to create fake photos or videos of a pet in distress (24 Jun 2026)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "FTC consumer alert, 24 Jun 2026",
+      "url": "https://consumer.ftc.gov/consumer-alerts/2026/06/animal-lovers-learn-spot-and-avoid-breed-pet-scams",
+      "headline_verbatim": "Animal lovers: learn to spot and avoid this breed of pet scams",
+      "quotes_verbatim": [
+        "They might even use AI to create fake photos or videos of your pet in distress."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "KOCO (Cameron Sibert), 29 Dec 2026",
+      "url": "https://www.koco.com/article/moore-missing-pet-ai-scam-warning-oklahoma/74810611",
+      "headline_verbatim": "Moore police warn of scammers using AI to generate picture of missing pets"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "KOKH Fox 25 (Kimberly Querry-Thompson), 28 Dec 2026",
+      "url": "https://okcfox.com/news/local/police-scammers-using-missing-pets-to-pull-at-heartstrings-get-cash",
+      "headline_verbatim": "Police: Scammers using missing pets to pull at heartstrings, get cash",
+      "quotes_verbatim": [
+        "Scammers look for situations where people are emotionally invested, worried, or desperate for answers."
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "News 9 (Cassidy Mudd), 28 Dec 2026",
+      "url": "https://www.news9.com/oklahoma-city-news/moore-police-warn-missing-pets-ai-scammers-photos",
+      "headline_verbatim": "Scammers are using AI to fake photos of missing pets, Moore police warn",
+      "quotes_verbatim": [
+        "Pet owners should independently verify that someone has their missing animal before sending money."
+      ]
+    }
+  ],
+  "event_date": "2026-12-28",
+  "verification_date": "2026-12-30",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Pillar A caution. The police department's own Facebook post could not be opened (blocked to automated readers); its words are used as quoted by three newsrooms, and the FTC alert is the official primary source on the scam type. News 9 suggests a live video of the pet; the clip notes the FTC warning that video can be faked.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

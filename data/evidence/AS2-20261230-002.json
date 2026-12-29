@@ -1,0 +1,55 @@
+{
+  "content_id": "AS2-20261230-002",
+  "topic": "Victorian nut orchard trial: sensors on four trees feed an AI agent that reports on past irrigation decisions",
+  "main_claim": "A walnut and hazelnut orchard at Cowwarr, Victoria, is trialling AI-supported irrigation; ABC Rural reported on 29 December 2026 that sensors on four trees feed an AI agent built by CropNexus.",
+  "supporting_claims": [
+    "Dendrometers on four trees measure tiny changes in trunk diameter (ABC Rural)",
+    "The agent reports the effects of past irrigation decisions; the aim is to predict and advise (ABC Rural)",
+    "Three-year trial funded by Agriculture Victoria and West Gippsland CMA (ABC Rural, WGCMA)",
+    "Trunks shrink and swell daily; elevated maximum daily shrinkage can indicate water deficit (Washington State University)",
+    "No measured water saving is reported in any source read"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "West Gippsland Catchment Management Authority, 10 Jun 2026",
+      "url": "https://wgcma.vic.gov.au/testing-the-tech/",
+      "headline_verbatim": "Testing the tech: How Gippsland farmers are driving irrigation into the future",
+      "quotes_verbatim": [
+        "The project will help give me a real-time picture of what the orchard is doing"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "ABC Rural (Rio Davis), 29 Dec 2026",
+      "url": "https://www.abc.net.au/news/rural/2026-12-29/irrigators-hope-artificial-intelligence-big-water-saver/107434676",
+      "headline_verbatim": "Irrigators hope artificial intelligence will be their next big water saver",
+      "quotes_verbatim": [
+        "if you put rubbish information into the AI you're going to get a rubbish result",
+        "The dendrometers measure tiny changes to the diameter of the trees as they swell throughout the day"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Gippsland Times (Stefan Bradley), 17 Jun 2026 (opening text only; rest is behind a subscription)",
+      "url": "https://www.gippslandtimes.com.au/news/2026/06/17/gippsland-farmers-testing-irrigation-systems-powered-by-ai-tech/",
+      "headline_verbatim": "Gippsland farmers testing irrigation systems powered by AI tech"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Washington State University Tree Fruit, Jun 2022",
+      "url": "https://treefruit.wsu.edu/?p=30864",
+      "headline_verbatim": "Trunk and Fruit dendrometers: Detecting early signs of water stress in fruit trees before visual cues.",
+      "quotes_verbatim": [
+        "elevated MDS values and TGR values close to zero indicates a tree under a water deficit."
+      ]
+    }
+  ],
+  "event_date": "2026-12-29",
+  "verification_date": "2026-12-30",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Water saving is a goal, not a measured result.",
+  "analyst_notes": "Pillar G positive. The trial has run since mid-2026; what is new is the 29 Dec progress report with the AI agent and lessons. The Gippsland Times article could only be read in part. CropNexus sells the service; the clip does not name or promote it.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

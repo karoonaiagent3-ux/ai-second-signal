@@ -1,0 +1,25 @@
+{
+  "content_id": "AS2-20261230-005",
+  "topic": "Google opens SynthID Detector to everyone",
+  "main_claim": "Anyone can check media for SynthID watermarks at Google's detector.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Google blog, 7 Oct 2026",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/synth-id-ai-content/"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "TechRepublic, 8 Oct 2026",
+      "url": "https://www.techrepublic.com/article/news-google-synthid-detector-public-ai-watermarks/"
+    }
+  ],
+  "event_date": "2026-10-07",
+  "verification_date": "2026-12-30",
+  "fact_check_status": "OUTDATED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: late-December articles repeat a launch from 7 Oct 2026. Good candidate for a dated evergreen.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

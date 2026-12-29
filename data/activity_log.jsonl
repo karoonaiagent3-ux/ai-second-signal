@@ -1272,3 +1272,33 @@
 {"ts": "2026-12-29T15:41:07+00:00", "event": "fields_updated", "content_id": "AS2-20261228-003", "agent": "11-publishing", "detail": "facebook_status,published_urls,error_message,facebook_post_id"}
 {"ts": "2026-12-29T15:41:07+00:00", "event": "facebook_published", "content_id": "AS2-20261228-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/1177104171350927"}
 {"ts": "2026-12-29T15:41:07+00:00", "event": "status_published", "content_id": "AS2-20261228-003", "agent": "11-publishing", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "news_discovered", "content_id": "AS2-20261230-001", "agent": "scout", "detail": "Moore (Oklahoma) police warn scammers send AI-made photos to people with missing pets and demand money"}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_researching", "content_id": "AS2-20261230-001", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_verified", "content_id": "AS2-20261230-001", "agent": "04-fact-checker", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_scripting", "content_id": "AS2-20261230-001", "agent": "05-scriptwriter", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_production", "content_id": "AS2-20261230-001", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "news_discovered", "content_id": "AS2-20261230-002", "agent": "scout", "detail": "Victorian nut orchard trial: sensors on four trees feed an AI agent that reports on past irrigation decisions"}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_researching", "content_id": "AS2-20261230-002", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_verified", "content_id": "AS2-20261230-002", "agent": "04-fact-checker", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_scripting", "content_id": "AS2-20261230-002", "agent": "05-scriptwriter", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_production", "content_id": "AS2-20261230-002", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "news_discovered", "content_id": "AS2-20261230-003", "agent": "scout", "detail": "AI companion chatbot laws start 1 January 2027 in US states including Washington and Connecticut: reminders to minors that the bot is not human"}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_researching", "content_id": "AS2-20261230-003", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_verified", "content_id": "AS2-20261230-003", "agent": "04-fact-checker", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_scripting", "content_id": "AS2-20261230-003", "agent": "05-scriptwriter", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_production", "content_id": "AS2-20261230-003", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "news_discovered", "content_id": "AS2-20261230-004", "agent": "scout", "detail": "Oxford AI tool measures heart inflammation from routine calcium scans (19,110 patients)"}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_researching", "content_id": "AS2-20261230-004", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_on_hold", "content_id": "AS2-20261230-004", "agent": "04-fact-checker", "detail": "Held: The Guardian reported it as new on 29 Dec, but the study was published on 11 Nov 2026."}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "news_discovered", "content_id": "AS2-20261230-005", "agent": "scout", "detail": "Google opens SynthID Detector to everyone"}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_researching", "content_id": "AS2-20261230-005", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_on_hold", "content_id": "AS2-20261230-005", "agent": "04-fact-checker", "detail": "Held: late-December articles repeat a launch from 7 Oct 2026. Good candidate for a dated evergreen."}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "news_discovered", "content_id": "AS2-20261230-006", "agent": "scout", "detail": "Six Taiwanese men arrested in the Philippines over AI deepfake scam targeting Americans"}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_researching", "content_id": "AS2-20261230-006", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_on_hold", "content_id": "AS2-20261230-006", "agent": "04-fact-checker", "detail": "Held: only one report was opened, no primary source, and the raid was 8 days ago."}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "news_discovered", "content_id": "AS2-20261230-007", "agent": "scout", "detail": "AI model finds beluga whale calves in drone photos after 34 labelled images"}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_researching", "content_id": "AS2-20261230-007", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_on_hold", "content_id": "AS2-20261230-007", "agent": "04-fact-checker", "detail": "Held: search results show the study was already covered in November 2026."}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "news_discovered", "content_id": "AS2-20261230-008", "agent": "scout", "detail": "Tasmanian farmers use AI to cut power bills and plan harvests"}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_researching", "content_id": "AS2-20261230-008", "agent": "02-scout", "detail": null}
+{"ts": "2026-12-29T22:46:09+00:00", "event": "status_on_hold", "content_id": "AS2-20261230-008", "agent": "04-fact-checker", "detail": "Held: one original report only; the other pages found repeat it."}
