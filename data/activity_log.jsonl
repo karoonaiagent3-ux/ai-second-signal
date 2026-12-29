@@ -1302,3 +1302,15 @@
 {"ts": "2026-12-29T22:46:09+00:00", "event": "news_discovered", "content_id": "AS2-20261230-008", "agent": "scout", "detail": "Tasmanian farmers use AI to cut power bills and plan harvests"}
 {"ts": "2026-12-29T22:46:09+00:00", "event": "status_researching", "content_id": "AS2-20261230-008", "agent": "02-scout", "detail": null}
 {"ts": "2026-12-29T22:46:09+00:00", "event": "status_on_hold", "content_id": "AS2-20261230-008", "agent": "04-fact-checker", "detail": "Held: one original report only; the other pages found repeat it."}
+{"ts": "2026-12-29T22:50:48+00:00", "event": "status_qc", "content_id": "AS2-20261230-001", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-29T22:53:21+00:00", "event": "status_qc", "content_id": "AS2-20261230-002", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-29T22:55:35+00:00", "event": "status_qc", "content_id": "AS2-20261230-003", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-29T22:55:41+00:00", "event": "fields_updated", "content_id": "AS2-20261230-001", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-29T22:55:41+00:00", "event": "fields_updated", "content_id": "AS2-20261230-001", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-29T22:55:41+00:00", "event": "youtube_private", "content_id": "AS2-20261230-001", "agent": "11-publishing", "detail": "https://youtube.com/shorts/8YGytpJzgPw"}
+{"ts": "2026-12-29T22:55:43+00:00", "event": "fields_updated", "content_id": "AS2-20261230-002", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-29T22:55:44+00:00", "event": "fields_updated", "content_id": "AS2-20261230-002", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-29T22:55:44+00:00", "event": "youtube_private", "content_id": "AS2-20261230-002", "agent": "11-publishing", "detail": "https://youtube.com/shorts/0UCZmOSfDF4"}
+{"ts": "2026-12-29T22:55:45+00:00", "event": "fields_updated", "content_id": "AS2-20261230-003", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-29T22:55:46+00:00", "event": "fields_updated", "content_id": "AS2-20261230-003", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-29T22:55:46+00:00", "event": "youtube_private", "content_id": "AS2-20261230-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/5n1jeXCP2iQ"}
