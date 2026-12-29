@@ -4237,7 +4237,7 @@
       "editorial_qc_status": "PASSED (every claim matched to evidence; attributed; headlines/quotes verbatim; no URLs in captions)",
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
-      "approval_status": "NOT_STARTED",
+      "approval_status": "APPROVED email 16:21",
       "youtube_status": "PRIVATE",
       "facebook_status": "NOT_STARTED",
       "scheduled_at": null,
@@ -4256,8 +4256,8 @@
       "evidence_file": "data/evidence/AS2-20261229-001.json",
       "event_date": "2026-12-23",
       "discovered_at": "2026-12-28T22:43:29+00:00",
-      "last_updated": "2026-12-28T22:56:02+00:00",
-      "rev": 7
+      "last_updated": "2026-12-29T09:44:27+00:00",
+      "rev": 8
     },
     {
       "content_id": "AS2-20261229-002",
@@ -4285,7 +4285,7 @@
       "editorial_qc_status": "PASSED (every claim matched to evidence; attributed; headlines/quotes verbatim; no URLs in captions)",
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
-      "approval_status": "NOT_STARTED",
+      "approval_status": "APPROVED email 16:21",
       "youtube_status": "PRIVATE",
       "facebook_status": "NOT_STARTED",
       "scheduled_at": null,
@@ -4304,8 +4304,8 @@
       "evidence_file": "data/evidence/AS2-20261229-002.json",
       "event_date": "2026-12-24",
       "discovered_at": "2026-12-28T22:43:29+00:00",
-      "last_updated": "2026-12-28T22:56:04+00:00",
-      "rev": 7
+      "last_updated": "2026-12-29T09:44:27+00:00",
+      "rev": 8
     },
     {
       "content_id": "AS2-20261229-003",
@@ -4333,7 +4333,7 @@
       "editorial_qc_status": "PASSED (every claim matched to evidence; attributed; headlines/quotes verbatim; no URLs in captions)",
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED (own assets, Apache-2.0 voice, procedural music, AI disclosure; no attack how-to; defensive advice)",
-      "approval_status": "NOT_STARTED",
+      "approval_status": "APPROVED email 16:21",
       "youtube_status": "PRIVATE",
       "facebook_status": "NOT_STARTED",
       "scheduled_at": null,
@@ -4352,8 +4352,8 @@
       "evidence_file": "data/evidence/AS2-20261229-003.json",
       "event_date": "2026-12-22",
       "discovered_at": "2026-12-28T22:43:29+00:00",
-      "last_updated": "2026-12-28T22:56:06+00:00",
-      "rev": 7
+      "last_updated": "2026-12-29T09:44:27+00:00",
+      "rev": 8
     },
     {
       "content_id": "AS2-20261229-004",
