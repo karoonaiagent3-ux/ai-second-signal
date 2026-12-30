@@ -1314,3 +1314,4 @@
 {"ts": "2026-12-29T22:55:45+00:00", "event": "fields_updated", "content_id": "AS2-20261230-003", "agent": "11-publishing", "detail": "youtube_status"}
 {"ts": "2026-12-29T22:55:46+00:00", "event": "fields_updated", "content_id": "AS2-20261230-003", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
 {"ts": "2026-12-29T22:55:46+00:00", "event": "youtube_private", "content_id": "AS2-20261230-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/5n1jeXCP2iQ"}
+{"ts": "2026-12-30T08:25:02+00:00", "event": "approval_requested", "content_id": "-", "agent": "owner-email", "detail": "3 clips"}
