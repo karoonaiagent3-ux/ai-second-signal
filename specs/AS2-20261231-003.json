@@ -1,0 +1,240 @@
+{
+ "content_id": "AS2-20261231-003",
+ "design": "B",
+ "line1": "Free AI types what you say",
+ "line2": "No internet needed",
+ "keywords": [
+  "free",
+  "ai",
+  "voice",
+  "text",
+  "offline",
+  "tiny",
+  "telegram",
+  "device",
+  "languages",
+  "english",
+  "italian",
+  "prices",
+  "check"
+ ],
+ "source_label": "SOURCES: TELEGRAM · MARKTECHPOST · COMPUTINGFORGEEKS · SULAT · DEC 29-30, 2026",
+ "lines": [
+  "This free AI turns your voice into text, offline.",
+  "Stay to the end for where it slips up.",
+  "It's called Tiny ASR, and it's from Telegram. The company's founder says anyone can now use it for free in their own projects.",
+  "Each language pack is under forty megabytes. Once it's downloaded, it can run right on a phone or laptop.",
+  "Why does that matter? Privacy. There's a demo you can try in a browser, and its page says no audio leaves the device.",
+  "Telegram claims seventy-five languages. In one outside test, it got about nine in every hundred English words wrong.",
+  "And the big slip-up? Numbers. In another test, it got ten out of ten prices right in English, but only three out of ten in Italian. So always check the numbers.",
+  "Even so,"
+ ],
+ "yt_title": "This free AI turns your voice into text, offline #Shorts",
+ "fb_title": "This free AI turns your voice into text, offline",
+ "hashtags": [
+  "#AI",
+  "#FreeTools",
+  "#SpeechToText",
+  "#Privacy",
+  "#Telegram"
+ ],
+ "sources": [
+  "Telegram, TinyASR model card on Hugging Face: https://huggingface.co/TelegramMessenger/TinyASR",
+  "TinyASR browser demo page: https://dkaraush.github.io/tinyasr/web/",
+  "TinyASR licence commit, GPL-v3 to Apache 2.0: https://github.com/dkaraush/tinyasr/commit/ded454fb883c967cbb970a866170ada4b7f85fc9",
+  "ComputingForGeeks, own test, 29 Dec 2026: https://computingforgeeks.com/telegram-tinyasr-linux/",
+  "Sulat AI & Tech News, own test, 30 Dec 2026: https://news.sulat.com/2026/12/30/telegram-tinyasr/",
+  "MarkTechPost (Asif Razzaq), 29 Dec 2026: https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition",
+  "LeBigData, 30 Dec 2026: https://www.lebigdata.fr/telegram-libere-tinyasr-son-ia-vocale-fonctionne-hors-ligne-et-transcrit-75-langues"
+ ],
+ "cover_hook": "Free voice typing with no internet?",
+ "yt_description": "Telegram's TinyASR is a free speech-to-text model that runs on your own device. It is mainly a building block for app makers, with a browser demo anyone can try. Accuracy differs by language, so check numbers before you send. Not sponsored.\n\nPresenter and narration are AI-generated.\n\n#AI #FreeTools #SpeechToText #Privacy #Telegram",
+ "fb_caption": "This free AI turns your voice into text, offline\n\nTelegram's TinyASR turns speech into text on your own device. It is mainly for app makers, with a browser demo anyone can try. Accuracy differs by language, so check the numbers. What would you use it for? Not sponsored.\n\nAI-generated presenter and narration.\n\n#AI #FreeTools #SpeechToText #Privacy #Telegram",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "COOL FREE AI · DEC 2026",
+  "hook": {
+   "accent": {
+    "free": "acc",
+    "offline": "acc"
+   },
+   "glitch_at": "voice",
+   "scan_at": "text",
+   "tag": "NO INTERNET"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "FLAW ↓ END",
+   "from_line": 1,
+   "from_key": "where",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "the"
+   ],
+   3,
+   4,
+   [
+    4,
+    "there's"
+   ],
+   5,
+   [
+    5,
+    "in"
+   ],
+   6,
+   [
+    6,
+    "so"
+   ],
+   7
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "WEAK SPOT",
+    "key": "where",
+    "label_key": "slips",
+    "sub": "WATCH FOR IT",
+    "sub_key": "slips"
+   },
+   {
+    "type": "wave",
+    "line": 2,
+    "until": "the",
+    "label": "SPEECH TO TEXT",
+    "at": "called"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "at": "the",
+    "items": [
+     {
+      "outlet": "MARKTECHPOST",
+      "date": "DECEMBER 29, 2026",
+      "headline": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model",
+      "hl": "34 MB",
+      "key": "the"
+     },
+     {
+      "outlet": "SULAT AI & TECH NEWS",
+      "date": "DECEMBER 30, 2026",
+      "headline": "Telegram's TinyASR turns speech into text offline",
+      "hl": "offline",
+      "key": "free"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "title": "RUNS ON YOUR",
+    "tag": "DEVICE",
+    "color": "good",
+    "items": [
+     {
+      "icon": "phone",
+      "text": "PHONE",
+      "key": "phone"
+     },
+     {
+      "icon": "screen",
+      "text": "LAPTOP",
+      "key": "laptop"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 4,
+    "until": "there's",
+    "icon": "lock",
+    "label": "PRIVACY",
+    "sub": "WHY IT MATTERS",
+    "key": "privacy",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "notice",
+    "line": 4,
+    "at": "there's",
+    "outlet": "TINYASR · DEMO PAGE",
+    "date": "SEEN DECEMBER 2026",
+    "title": "tinyasr on device",
+    "quote": "no audio leaves the device",
+    "highlight": "no audio leaves",
+    "key": "audio",
+    "stamp": "DEMO"
+   },
+   {
+    "type": "counter",
+    "line": 5,
+    "until": "in",
+    "to": 75,
+    "size": 420,
+    "label": "LANGUAGES, SAYS TELEGRAM",
+    "key": "seventy-five",
+    "dur": 0.7
+   },
+   {
+    "type": "check",
+    "line": 5,
+    "at": "in",
+    "label": "ENGLISH TEST",
+    "key": "nine",
+    "fail_text": "ABOUT 9 IN 100 WRONG"
+   },
+   {
+    "type": "ticker",
+    "line": 5,
+    "label": "NOTE",
+    "text": "MAINLY FOR APP MAKERS · ACCURACY VARIES"
+   },
+   {
+    "type": "iconcards",
+    "line": 6,
+    "until": "so",
+    "title": "PRICES RIGHT",
+    "tag": "TEST",
+    "color": "good",
+    "items": [
+     {
+      "icon": "money",
+      "text": "ENGLISH: 10 OF 10",
+      "key": "ten"
+     },
+     {
+      "icon": "warn",
+      "text": "ITALIAN: 3 OF 10",
+      "key": "three"
+     }
+    ]
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "at": "so",
+    "kicker": "BEFORE YOU SEND",
+    "title": "CHECK THE NUMBERS",
+    "visual": "eye",
+    "key": "check"
+   }
+  ]
+ },
+ "hud": [
+  "OFFLINE: YES",
+  "LISTENING"
+ ]
+}

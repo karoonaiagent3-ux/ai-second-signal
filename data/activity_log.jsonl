@@ -1345,3 +1345,33 @@
 {"ts": "2026-12-30T13:32:24+00:00", "event": "facebook_published", "content_id": "AS2-20261230-002", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/1215567514364320"}
 {"ts": "2026-12-30T13:32:24+00:00", "event": "status_published", "content_id": "AS2-20261230-002", "agent": "11-publishing", "detail": null}
 {"ts": "2026-12-30T15:15:57+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 2 video artifacts, 156 MB"}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "news_discovered", "content_id": "AS2-20261231-001", "agent": "scout", "detail": "1X begins home deliveries of its NEO humanoid robot, first to friends and family of the team in the San Francisco Bay Area"}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_researching", "content_id": "AS2-20261231-001", "agent": "02-research", "detail": null}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_verified", "content_id": "AS2-20261231-001", "agent": "03-fact-check", "detail": null}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "news_discovered", "content_id": "AS2-20261231-002", "agent": "scout", "detail": "Google says an attacker stole code from versions of two Gemini 4 models over Christmas; no sign of user data access"}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_researching", "content_id": "AS2-20261231-002", "agent": "02-research", "detail": null}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_verified", "content_id": "AS2-20261231-002", "agent": "03-fact-check", "detail": null}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "news_discovered", "content_id": "AS2-20261231-003", "agent": "scout", "detail": "Telegram's TinyASR: free speech-to-text AI that runs on the device, now under an open licence any app can use"}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_researching", "content_id": "AS2-20261231-003", "agent": "02-research", "detail": null}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_verified", "content_id": "AS2-20261231-003", "agent": "03-fact-check", "detail": null}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "news_discovered", "content_id": "AS2-20261231-004", "agent": "scout", "detail": "Amazon Health AI assistant accepted a made-up admin mode, researchers say"}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_researching", "content_id": "AS2-20261231-004", "agent": "02-research", "detail": null}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_on_hold", "content_id": "AS2-20261231-004", "agent": "03-fact-check", "detail": "Held: known only from a news digest listing; the research post and coverage were not opened."}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "news_discovered", "content_id": "AS2-20261231-005", "agent": "scout", "detail": "Cornell EMOTE smartglasses use sound and AI to assess facial paralysis"}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_researching", "content_id": "AS2-20261231-005", "agent": "02-research", "detail": null}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_on_hold", "content_id": "AS2-20261231-005", "agent": "03-fact-check", "detail": "Held: New Atlas ran it on 30 Dec, but the paper appeared on 17 Nov and Cornell announced it on 9 Dec."}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "news_discovered", "content_id": "AS2-20261231-006", "agent": "scout", "detail": "USF Stridor App uses AI to listen for signs of airway obstruction"}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_researching", "content_id": "AS2-20261231-006", "agent": "02-research", "detail": null}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_on_hold", "content_id": "AS2-20261231-006", "agent": "03-fact-check", "detail": "Held: one report only, and the app is about a year and a half from reaching patients."}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "news_discovered", "content_id": "AS2-20261231-007", "agent": "scout", "detail": "Vermont cheesemaker Jasper Hill Farm tests AI record-keeping tools for small farms"}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_researching", "content_id": "AS2-20261231-007", "agent": "02-research", "detail": null}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_on_hold", "content_id": "AS2-20261231-007", "agent": "03-fact-check", "detail": "Held: one original report; tools are still in testing."}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "news_discovered", "content_id": "AS2-20261231-008", "agent": "scout", "detail": "Police in India warn of malicious NewYear.apk greeting files on WhatsApp"}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_researching", "content_id": "AS2-20261231-008", "agent": "02-research", "detail": null}
+{"ts": "2026-12-30T22:42:11+00:00", "event": "status_on_hold", "content_id": "AS2-20261231-008", "agent": "03-fact-check", "detail": "Held: real warning, but no source links it to AI, so it does not fit the channel."}
+{"ts": "2026-12-30T22:44:43+00:00", "event": "status_scripting", "content_id": "AS2-20261231-001", "agent": "05-script", "detail": null}
+{"ts": "2026-12-30T22:44:43+00:00", "event": "status_production", "content_id": "AS2-20261231-001", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-30T22:44:43+00:00", "event": "status_scripting", "content_id": "AS2-20261231-002", "agent": "05-script", "detail": null}
+{"ts": "2026-12-30T22:44:43+00:00", "event": "status_production", "content_id": "AS2-20261231-002", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-30T22:44:43+00:00", "event": "status_scripting", "content_id": "AS2-20261231-003", "agent": "05-script", "detail": null}
+{"ts": "2026-12-30T22:44:43+00:00", "event": "status_production", "content_id": "AS2-20261231-003", "agent": "08-editorial-qc", "detail": null}

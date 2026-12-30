@@ -1,0 +1,58 @@
+{
+  "content_id": "AS2-20261231-002",
+  "topic": "Google says an attacker stole code from versions of two Gemini 4 models over Christmas; no sign of user data access",
+  "main_claim": "Google disclosed on 29 December 2026 that an attacker entered a standalone cloud testing environment on 24 and 25 December and copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon.",
+  "supporting_claims": [
+    "The attacker 'exploited a vulnerability involving an employee credential' (Google)",
+    "No signs of unauthorized access to customer, user or training data; products operate normally (Google)",
+    "Google did not say who was responsible or exactly what was taken (The Hacker News)",
+    "Suspicious messages may be sent some time after a breach is made public (UK NCSC, general guidance)",
+    "Users should be suspicious of unsolicited messages claiming their Gemini account was affected, and use a passkey or two-factor authentication (Bitdefender)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Google (Heather Adkins, Chris Betz), 29 Dec 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "headline_verbatim": "Unauthorized exfiltration from a testing environment",
+      "quotes_verbatim": [
+        "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.",
+        "exploited a vulnerability involving an employee credential",
+        "Our products and operations continue to operate normally."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Engadget (Igor Bonifacic), 29 Dec 2026",
+      "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+      "headline_verbatim": "Google says a hacker stole code from two of its Gemini AI models"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "The Hacker News (Ravie Lakshmanan), 29 Dec 2026",
+      "url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "headline_verbatim": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Bitdefender (Filip Truta), 30 Dec 2026",
+      "url": "https://www.bitdefender.com/en-us/blog/hotforsecurity/google-gemini-4-code-stolen-christmas-cyberattack",
+      "headline_verbatim": "Google confirms hackers stole Gemini 4 AI model code in Christmas cyberattack"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "UK National Cyber Security Centre, data breaches guidance, 28 Jan 2021",
+      "url": "https://www.ncsc.gov.uk/guidance/data-breaches",
+      "quotes_verbatim": [
+        "may be sent some time after the breach is made public."
+      ]
+    }
+  ],
+  "event_date": "2026-12-29",
+  "verification_date": "2026-12-31",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Every detail of the intrusion comes from Google itself. No scam messages using this incident were found; the clip gives a precaution, not a report of an active scam.",
+  "analyst_notes": "Pillar A caution. Independent outlets report Google's disclosure; none has separately confirmed the scope.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

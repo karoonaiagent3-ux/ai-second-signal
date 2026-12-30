@@ -1,0 +1,20 @@
+{
+  "content_id": "AS2-20261231-004",
+  "topic": "Amazon Health AI assistant accepted a made-up admin mode, researchers say",
+  "main_claim": "Amazon Health AI assistant accepted a made-up admin mode, researchers say.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "SECONDARY",
+      "label": "DataForge daily AI news digest, 30 Dec 2026",
+      "url": "https://www.dataforge.co.nz/insights/daily-ai-news/2026-12-30/"
+    }
+  ],
+  "event_date": "2026-12-28",
+  "verification_date": "2026-12-31",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: known only from a news digest listing; the research post and coverage were not opened.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

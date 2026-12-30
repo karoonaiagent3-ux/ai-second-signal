@@ -1,0 +1,67 @@
+{
+  "content_id": "AS2-20261231-003",
+  "topic": "Telegram's TinyASR: free speech-to-text AI that runs on the device, now under an open licence any app can use",
+  "main_claim": "Telegram moved its on-device speech-to-text model TinyASR to the Apache 2.0 licence, and founder Pavel Durov said anyone can use it for free in their own projects (coverage 29-30 December 2026).",
+  "supporting_claims": [
+    "Each language pack is 30 to 38 MiB and runs offline on phones, laptops and browsers (MarkTechPost)",
+    "Browser demo states that no audio leaves the device (TinyASR demo page)",
+    "Telegram claims 75 languages (model card)",
+    "Independent test: 9.01% word error rate on FLEURS English (ComputingForGeeks)",
+    "Independent price test: English 10 of 10 right, Italian 3 of 10 (Sulat)",
+    "It is a building block for developers, not yet a feature live in every Telegram chat (LeBigData)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Telegram, TinyASR model card on Hugging Face",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR"
+    },
+    {
+      "role": "PRIMARY 2",
+      "label": "TinyASR browser demo page",
+      "url": "https://dkaraush.github.io/tinyasr/web/",
+      "headline_verbatim": "tinyasr on device",
+      "quotes_verbatim": [
+        "Speech recognition running in this page (WebAssembly): no audio leaves the device."
+      ]
+    },
+    {
+      "role": "PRIMARY 3",
+      "label": "TinyASR licence commit, GPL-v3 to Apache 2.0",
+      "url": "https://github.com/dkaraush/tinyasr/commit/ded454fb883c967cbb970a866170ada4b7f85fc9"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "ComputingForGeeks, own test, 29 Dec 2026",
+      "url": "https://computingforgeeks.com/telegram-tinyasr-linux/",
+      "headline_verbatim": "Telegram TinyASR on Linux: CPU Speed and WER vs faster-whisper"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Sulat AI & Tech News, own test, 30 Dec 2026",
+      "url": "https://news.sulat.com/2026/12/30/telegram-tinyasr/",
+      "headline_verbatim": "Telegram's TinyASR turns speech into text offline",
+      "quotes_verbatim": [
+        "After the first download, nothing has to leave the phone."
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "MarkTechPost (Asif Razzaq), 29 Dec 2026",
+      "url": "https://www.marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition",
+      "headline_verbatim": "Telegram Releases TinyASR, a 34 MB Speech Recognition Model"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "LeBigData, 30 Dec 2026",
+      "url": "https://www.lebigdata.fr/telegram-libere-tinyasr-son-ia-vocale-fonctionne-hors-ligne-et-transcrit-75-langues"
+    }
+  ],
+  "event_date": "2026-12-29",
+  "verification_date": "2026-12-31",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Language count and rankings are Telegram's own claims; error rates differ by language and test.",
+  "analyst_notes": "Pillar F positive. The models first appeared on Hugging Face on 17 Dec 2026; what is new this week is the open licence and the founder's announcement. The exact time of the announcement was not shown on the pages opened. Not sponsored.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

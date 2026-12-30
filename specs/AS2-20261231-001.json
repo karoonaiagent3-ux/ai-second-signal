@@ -1,0 +1,229 @@
+{
+ "content_id": "AS2-20261231-001",
+ "design": "D",
+ "line1": "A robot moves into real homes",
+ "line2": "But not for everyone yet",
+ "keywords": [
+  "robot",
+  "homes",
+  "neo",
+  "friends",
+  "family",
+  "remotely",
+  "ai",
+  "task",
+  "twenty",
+  "developers",
+  "timeline",
+  "wait"
+ ],
+ "source_label": "SOURCES: 1X · HUMANOIDS DAILY · INTERESTING ENGINEERING · DEC 29-30, 2026",
+ "lines": [
+  "A humanoid robot just moved into its first homes.",
+  "Stay to the end for who has to wait.",
+  "This week, robot maker 1X said its robot, Neo, is now being delivered to homes near San Francisco.",
+  "But these first owners are friends and family of the team, who had pre-orders. And 1X hasn't said how many robots went out.",
+  "There's another change. A 1X worker used to be able to guide Neo remotely. The company says that's gone, and AI on board does the work.",
+  "It's not magic, though. 1X itself says task success still varies with complexity and environment.",
+  "The early access price? Twenty thousand dollars.",
+  "So who waits? Developers are next, in 2027. For everyone else, 1X says the timeline is still to be shared.",
+  "But for now,"
+ ],
+ "yt_title": "A humanoid robot just moved into its first homes #Shorts",
+ "fb_title": "A humanoid robot just moved into its first homes",
+ "hashtags": [
+  "#AI",
+  "#Robots",
+  "#Humanoid",
+  "#FutureTech",
+  "#TechNews"
+ ],
+ "sources": [
+  "1X, delivery update, 29 Dec 2026: https://www.1x.tech/discover/1x-delivery-update",
+  "1X, 2026 update letter, 29 Dec 2026: https://www.1x.tech/discover/1x-2026-update",
+  "Humanoids Daily (Pontus Armini), 29 Dec 2026: https://www.humanoidsdaily.com/news/1x-neo-deliveries-start-friends-family-developers-2027",
+  "Interesting Engineering (Aamir Khollam), 29 Dec 2026: https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery",
+  "Tech Edition (Joby Jean), 30 Dec 2026: https://www.techedt.com/1x-begins-delivering-neo-humanoid-robots-to-first-homes",
+  "Martin Cid Magazine, 30 Dec 2026 (critical view): https://www.martincid.com/technology-sv/1x-neo-home-robot-first-deliveries-friends-family-early-access-wait/"
+ ],
+ "cover_hook": "Would you let this robot in?",
+ "yt_description": "Robot maker 1X says home deliveries of its NEO humanoid have begun, starting with friends and family of the team near San Francisco. Developers are next in 2027, and there is no date yet for everyone else. This clip uses drawn graphics, not footage of the robot. Not sponsored.\n\nPresenter and narration are AI-generated.\n\n#AI #Robots #Humanoid #FutureTech #TechNews",
+ "fb_caption": "A humanoid robot just moved into its first homes\n\n1X says its NEO robot is now being delivered, first to friends and family of the team. It also says task success still varies, and there is no date yet for everyone else. Would you let one into your home? This clip uses drawn graphics, not footage of the robot. Not sponsored.\n\nAI-generated presenter and narration.\n\n#AI #Robots #Humanoid #FutureTech #TechNews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "COOL NEW AI · DEC 2026",
+  "hook": {
+   "accent": {
+    "robot": "acc",
+    "homes": "acc"
+   },
+   "glitch_at": "robot",
+   "scan_at": "moved",
+   "tag": "HOME ROBOT"
+  },
+  "teaser": {
+   "value": "?",
+   "label": "WAITS ↓ END",
+   "from_line": 1,
+   "from_key": "who",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   [
+    3,
+    "and",
+    1
+   ],
+   4,
+   [
+    4,
+    "company"
+   ],
+   5,
+   6,
+   7,
+   [
+    7,
+    "for"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "?",
+    "label": "WHO WAITS",
+    "key": "who",
+    "label_key": "wait",
+    "sub": "ANSWER AT THE END",
+    "sub_key": "wait"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "TECH EDITION",
+      "date": "DECEMBER 30, 2026",
+      "headline": "1X begins delivering NEO humanoid robots to first homes",
+      "hl": "to first homes",
+      "key": "robot"
+     },
+     {
+      "outlet": "HUMANOIDS DAILY",
+      "date": "DECEMBER 29, 2026",
+      "headline": "1X Starts NEO Deliveries With Friends and Family, Pushes Developers to 2027",
+      "hl": "Friends and Family",
+      "key": "delivered"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "until": "and",
+    "until_nth": 1,
+    "title": "FIRST OWNERS",
+    "tag": "GROUP",
+    "color": "good",
+    "items": [
+     {
+      "icon": "heart",
+      "text": "FRIENDS",
+      "key": "friends"
+     },
+     {
+      "icon": "user",
+      "text": "FAMILY",
+      "key": "family"
+     }
+    ]
+   },
+   {
+    "type": "check",
+    "line": 3,
+    "at": "and",
+    "at_nth": 1,
+    "label": "ROBOTS DELIVERED",
+    "key": "many",
+    "fail_text": "NUMBER NOT SHARED"
+   },
+   {
+    "type": "iconpop",
+    "line": 4,
+    "until": "company",
+    "icon": "user",
+    "label": "REMOTE HELPER",
+    "sub": "1X STAFF COULD GUIDE IT",
+    "key": "guide",
+    "effect": "break",
+    "color": "bad"
+   },
+   {
+    "type": "iconpop",
+    "line": 4,
+    "at": "company",
+    "icon": "robot",
+    "label": "AI ON BOARD",
+    "sub": "SAYS 1X",
+    "key": "board",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "notice",
+    "line": 5,
+    "outlet": "1X · 2026 UPDATE",
+    "date": "DECEMBER 29, 2026",
+    "title": "2026 Update",
+    "quote": "Task success still varies with complexity and environment.",
+    "highlight": "still varies",
+    "key": "varies",
+    "stamp": "FROM 1X"
+   },
+   {
+    "type": "counter",
+    "line": 6,
+    "to": 20000,
+    "prefix": "$",
+    "size": 230,
+    "label": "EARLY ACCESS PRICE",
+    "key": "twenty",
+    "dur": 0.8
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "for",
+    "kicker": "NEXT IN LINE",
+    "title": "DEVELOPERS, 2027",
+    "visual": "code",
+    "key": "developers"
+   },
+   {
+    "type": "iconpop",
+    "line": 7,
+    "at": "for",
+    "icon": "globe",
+    "label": "EVERYONE ELSE",
+    "sub": "TIMELINE TO BE SHARED",
+    "key": "timeline",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "ticker",
+    "line": 5,
+    "label": "NOTE",
+    "text": "CLAIMS ARE FROM 1X · NO INDEPENDENT TEST FOUND"
+   }
+  ]
+ }
+}

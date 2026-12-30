@@ -1,0 +1,63 @@
+{
+  "content_id": "AS2-20261231-001",
+  "topic": "1X begins home deliveries of its NEO humanoid robot, first to friends and family of the team in the San Francisco Bay Area",
+  "main_claim": "1X said on 29 December 2026 that the first NEO home deliveries have begun, starting with friends and family of the team who hold pre-orders, in the San Francisco Bay Area.",
+  "supporting_claims": [
+    "Developers are next, starting 2027; for everyone else the timeline is 'to be shared' (1X delivery update)",
+    "1X removed remote operation (Expert Mode) from the core product (1X 2026 update, Interesting Engineering, Humanoids Daily)",
+    "'Task success still varies with complexity and environment.' (1X)",
+    "Early Access price $20,000, or $499 per month (Interesting Engineering, Humanoids Daily)",
+    "1X has not said how many robots were delivered (Interesting Engineering, Humanoids Daily)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "1X, delivery update, 29 Dec 2026",
+      "url": "https://www.1x.tech/discover/1x-delivery-update",
+      "headline_verbatim": "1X Delivery Update | NEO deliveries began in 2026",
+      "quotes_verbatim": [
+        "The first deliveries are going to Friends & Family of the 1X team who hold pre-orders."
+      ]
+    },
+    {
+      "role": "PRIMARY 2",
+      "label": "1X, 2026 update letter, 29 Dec 2026",
+      "url": "https://www.1x.tech/discover/1x-2026-update",
+      "headline_verbatim": "2026 Update | 1X",
+      "quotes_verbatim": [
+        "Task success still varies with complexity and environment.",
+        "We removed remote operation from the core product."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Humanoids Daily (Pontus Armini), 29 Dec 2026",
+      "url": "https://www.humanoidsdaily.com/news/1x-neo-deliveries-start-friends-family-developers-2027",
+      "headline_verbatim": "1X Starts NEO Deliveries With Friends and Family, Pushes Developers to 2027"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Interesting Engineering (Aamir Khollam), 29 Dec 2026",
+      "url": "https://interestingengineering.com/ai-robotics/1x-neo-humanoid-robot-first-delivery"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Tech Edition (Joby Jean), 30 Dec 2026",
+      "url": "https://www.techedt.com/1x-begins-delivering-neo-humanoid-robots-to-first-homes",
+      "headline_verbatim": "1X begins delivering NEO humanoid robots to first homes"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Martin Cid Magazine, 30 Dec 2026 (critical view)",
+      "url": "https://www.martincid.com/technology-sv/1x-neo-home-robot-first-deliveries-friends-family-early-access-wait/",
+      "headline_verbatim": "1X promised its $20,000 NEO robot to early buyers first, then sent it to friends"
+    }
+  ],
+  "event_date": "2026-12-29",
+  "verification_date": "2026-12-31",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "All capability claims are 1X's own; no independent test of the delivered robots was found.",
+  "analyst_notes": "Pillar F positive. The clip attributes capability claims to 1X and states the limits. Not sponsored.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

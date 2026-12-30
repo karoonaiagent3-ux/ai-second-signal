@@ -1,0 +1,213 @@
+{
+ "content_id": "AS2-20261231-002",
+ "design": "A",
+ "line1": "Gemini AI code was stolen",
+ "line2": "What it means for you",
+ "keywords": [
+  "stole",
+  "gemini",
+  "google",
+  "christmas",
+  "credential",
+  "code",
+  "customer",
+  "user",
+  "data",
+  "scams",
+  "message",
+  "passkey",
+  "ignore"
+ ],
+ "source_label": "SOURCES: GOOGLE · ENGADGET · THE HACKER NEWS · BITDEFENDER · UK NCSC · DEC 29-30, 2026",
+ "lines": [
+  "Someone stole Gemini AI code from Google.",
+  "Stay to the end for the message you should ignore.",
+  "Google says an attacker broke into a cloud testing environment on December 24 and 25.",
+  "The way in? A vulnerability involving an employee credential. Then, code was copied from versions of two Gemini 4 models.",
+  "Now, the better news. Google says there are no signs that customer or user data was accessed.",
+  "Still unknown: who did it, and exactly what was taken.",
+  "And big breaches can bring copycat scams. The UK's cyber security centre says suspicious messages may come some time after the news.",
+  "So if a message says your Gemini account was hit, and you must act right now, don't tap the link. Open your Google account yourself, and turn on a passkey.",
+  "Because over Christmas,"
+ ],
+ "yt_title": "Someone stole Gemini AI code from Google. What it means for you #Shorts",
+ "fb_title": "Someone stole Gemini AI code from Google. What it means for you",
+ "hashtags": [
+  "#AI",
+  "#Google",
+  "#Gemini",
+  "#CyberSecurity",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "Google (Heather Adkins, Chris Betz), 29 Dec 2026: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+  "Engadget (Igor Bonifacic), 29 Dec 2026: https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/",
+  "The Hacker News (Ravie Lakshmanan), 29 Dec 2026: https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+  "Bitdefender (Filip Truta), 30 Dec 2026: https://www.bitdefender.com/en-us/blog/hotforsecurity/google-gemini-4-code-stolen-christmas-cyberattack",
+  "UK National Cyber Security Centre, data breaches guidance, 28 Jan 2021: https://www.ncsc.gov.uk/guidance/data-breaches"
+ ],
+ "cover_hook": "Is your Gemini account safe?",
+ "yt_description": "Google says an attacker copied code from versions of two Gemini 4 models on December 24 and 25. It reports no signs of access to customer or user data. As a precaution, ignore urgent messages about your Gemini account, open your account yourself, and use a passkey.\n\nPresenter and narration are AI-generated.\n\n#AI #Google #Gemini #CyberSecurity #OnlineSafety",
+ "fb_caption": "Someone stole Gemini AI code from Google. What it means for you\n\nGoogle says code from versions of two Gemini 4 models was copied over Christmas, with no signs of access to customer or user data. As a precaution, be careful with urgent messages about your Gemini account. Have you turned on a passkey yet?\n\nAI-generated presenter and narration.\n\n#AI #Google #Gemini #CyberSecurity #OnlineSafety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "⚠ AI SECURITY NEWS ⚠",
+  "hook": {
+   "accent": {
+    "stole": "bad",
+    "google": "acc"
+   },
+   "glitch_at": "stole",
+   "scan_at": "code",
+   "tag": "CODE STOLEN"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "MSG ↓ END",
+   "from_line": 1,
+   "from_key": "message",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   [
+    3,
+    "then"
+   ],
+   4,
+   5,
+   6,
+   7,
+   [
+    7,
+    "open"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "MESSAGE",
+    "key": "message",
+    "label_key": "message",
+    "sub": "YOU SHOULD IGNORE",
+    "sub_key": "should"
+   },
+   {
+    "type": "notice",
+    "line": 2,
+    "outlet": "GOOGLE · THE KEYWORD",
+    "date": "DECEMBER 29, 2026",
+    "title": "Unauthorized exfiltration from a testing environment",
+    "quote": "exploited a vulnerability involving an employee credential",
+    "highlight": "employee credential",
+    "key": "cloud",
+    "stamp": "GOOGLE"
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "until": "then",
+    "icon": "key",
+    "label": "THE WAY IN",
+    "sub": "EMPLOYEE CREDENTIAL",
+    "key": "employee",
+    "effect": "shake",
+    "color": "bad"
+   },
+   {
+    "type": "headlines",
+    "line": 3,
+    "at": "then",
+    "items": [
+     {
+      "outlet": "ENGADGET",
+      "date": "DECEMBER 29, 2026",
+      "headline": "Google says a hacker stole code from two of its Gemini AI models",
+      "hl": "stole code",
+      "key": "then"
+     },
+     {
+      "outlet": "THE HACKER NEWS",
+      "date": "DECEMBER 29, 2026",
+      "headline": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "hl": "Christmas Cyberattack",
+      "key": "versions"
+     }
+    ]
+   },
+   {
+    "type": "clipping",
+    "line": 4,
+    "outlet": "GOOGLE",
+    "date": "DECEMBER 29, 2026",
+    "headline": "Unauthorized exfiltration from a testing environment",
+    "quote": "no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data",
+    "highlight": "customer, user, or training data",
+    "key": "customer",
+    "stamp": "GOOGLE SAYS"
+   },
+   {
+    "type": "iconcards",
+    "line": 5,
+    "title": "STILL UNKNOWN",
+    "tag": "OPEN QUESTION",
+    "color": "bad",
+    "items": [
+     {
+      "icon": "user",
+      "text": "WHO DID IT",
+      "key": "who"
+     },
+     {
+      "icon": "code",
+      "text": "WHAT WAS TAKEN",
+      "key": "exactly"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 6,
+    "icon": "mail",
+    "label": "COPYCAT SCAMS",
+    "sub": "CAN COME LATER",
+    "key": "suspicious",
+    "effect": "shake",
+    "color": "bad"
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "NOTE",
+    "text": "A PRECAUTION · NO SCAM USING THIS CASE FOUND"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "open",
+    "kicker": "IT SAYS \"ACT NOW\"",
+    "title": "DON'T TAP THE LINK",
+    "visual": "link",
+    "key": "message"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "open",
+    "kicker": "DO THIS INSTEAD",
+    "title": "TURN ON A PASSKEY",
+    "visual": "shield",
+    "key": "open",
+    "from_right": true
+   }
+  ]
+ }
+}
