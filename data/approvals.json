@@ -578,19 +578,34 @@
    {
     "n": 1,
     "content_id": "AS2-20261230-001",
-    "slot": "18:30"
+    "slot": "18:30",
+    "result": "approved for 19:15"
    },
    {
     "n": 2,
     "content_id": "AS2-20261230-002",
-    "slot": "19:15"
+    "slot": "19:15",
+    "result": "approved for 20:00"
    },
    {
     "n": 3,
     "content_id": "AS2-20261230-003",
-    "slot": "20:00"
+    "slot": "20:00",
+    "result": "approved but no time slot left today"
    }
   ],
-  "scheduled": false
+  "scheduled": true,
+  "reply_message_id": "<8D1CA4C7-FDC1-4005-AB69-591E9BB85729@gmail.com>",
+  "reply_at": "2026-12-30T18:08:45+07:00",
+  "dispatch": {
+   "ids": [
+    "AS2-20261230-001",
+    "AS2-20261230-002"
+   ],
+   "slots": [
+    "2026-12-30T19:15:00+07:00",
+    "2026-12-30T20:00:00+07:00"
+   ]
+  }
  }
 ]
