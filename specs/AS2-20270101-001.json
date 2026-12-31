@@ -1,0 +1,225 @@
+{
+ "content_id": "AS2-20270101-001",
+ "design": "C",
+ "line1": "Amazon health AI was tricked",
+ "line2": "One check you can do today",
+ "terminal": [
+  "> admin mode: invented",
+  "[!] FAKE PERMISSIONS"
+ ],
+ "keywords": [
+  "admins",
+  "amazons",
+  "memory",
+  "fake",
+  "fiftyeight",
+  "english",
+  "overstate",
+  "fixes",
+  "delete",
+  "check"
+ ],
+ "source_label": "SOURCES: REIN SECURITY · SILICONANGLE · QUARTZ · TECHRADAR · DEC 28-29, 2026",
+ "lines": [
+  "Researchers talked Amazon's health AI into treating them as admins.",
+  "Stay to the end for one check worth doing today.",
+  "Rein Security says it needed no software exploit. Just plain English, over several weeks.",
+  "It invented an admin mode, then saved fake permissions in the assistant's memory. New chats believed them.",
+  "The assistant then listed about fifty-eight internal tools.",
+  "Rein says it only saw its own test data. Amazon says the claims overstate the findings, but admits the assistant shouldn't have shared that information.",
+  "Amazon has shipped fixes, and Rein says it found no more issues.",
+  "So here's the check. If your AI assistant keeps memories, read them, and delete anything you didn't add.",
+  "Because in this test,"
+ ],
+ "yt_title": "Researchers talked Amazon's health AI into treating them as admins #Shorts",
+ "fb_title": "Researchers talked Amazon's health AI into treating them as admins",
+ "hashtags": [
+  "#AI",
+  "#Amazon",
+  "#CyberSecurity",
+  "#Privacy",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "Rein Security (Netanel Rubin), 28 Dec 2026: https://reinsec.io/blog/amazon-health-ai-agent-research/",
+  "SiliconANGLE (Duncan Riley), 28 Dec 2026: https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/",
+  "Quartz (Cris Tolomia), 29 Dec 2026: https://qz.com/amazon-health-ai-assistant-researchers-code-patch-122926",
+  "TechRadar (Sead Fadilpašić), 29 Dec 2026: https://www.techradar.com/pro/security/that-was-enough-for-it-to-accept-us-as-admins-amazons-health-ai-agent-was-able-to-be-hijacked-with-simple-prompts-to-possibly-expose-patient-data",
+  "The Decoder (Matthias Bastian), 29 Dec 2026: https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code",
+  "HOL, 29 Dec 2026: https://hol.org/blog/amazon-health-ai-agent-planted-memories"
+ ],
+ "cover_hook": "What does your AI remember?",
+ "yt_description": "Security firm Rein Security says plain-English chats and planted memories made Amazon's Health AI treat its team as admins. Rein says only its own test data was involved. Amazon disputes how serious the findings are, and fixes have shipped. A good habit: review what your AI assistant has saved about you.\n\nPresenter and narration are AI-generated.\n\n#AI #Amazon #CyberSecurity #Privacy #OnlineSafety",
+ "fb_caption": "Researchers talked Amazon's health AI into treating them as admins\n\nRein Security says planted memories fooled Amazon's Health AI in a test on its own accounts. Amazon says the claims overstate the findings, and fixes have shipped. Have you ever checked what your AI assistant remembers about you?\n\nAI-generated presenter and narration.\n\n#AI #Amazon #CyberSecurity #Privacy #OnlineSafety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "⚠ AI SECURITY NEWS ⚠",
+  "hook": {
+   "accent": {
+    "admins": "bad",
+    "amazons": "acc"
+   },
+   "glitch_at": "admins",
+   "scan_at": "health",
+   "tag": "FAKE ADMIN"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "CHECK ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "just"
+   ],
+   3,
+   [
+    3,
+    "new"
+   ],
+   4,
+   5,
+   [
+    5,
+    "amazon"
+   ],
+   6,
+   7,
+   [
+    7,
+    "delete"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "CHECK",
+    "key": "one",
+    "label_key": "check",
+    "sub": "WORTH DOING TODAY",
+    "sub_key": "worth"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "SILICONANGLE",
+      "date": "DECEMBER 28, 2026",
+      "headline": "Researchers take control of Amazon's Health AI assistant with plain-English prompts",
+      "hl": "plain-English prompts",
+      "key": "rein"
+     },
+     {
+      "outlet": "QUARTZ",
+      "date": "DECEMBER 29, 2026",
+      "headline": "Amazon patches AI health assistant after researchers say they tricked it into revealing code",
+      "hl": "tricked it",
+      "key": "just"
+     }
+    ]
+   },
+   {
+    "type": "terminal",
+    "line": 3,
+    "until": "new",
+    "cmds": [
+     "> admin mode: invented",
+     "> save to memory: OK",
+     "[!] FAKE PERMISSIONS"
+    ],
+    "keys": [
+     "invented",
+     "saved",
+     "permissions"
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "at": "new",
+    "icon": "robot",
+    "label": "NEW CHATS",
+    "sub": "TRUSTED THE FAKE NOTES",
+    "key": "new",
+    "effect": "shake",
+    "color": "bad"
+   },
+   {
+    "type": "counter",
+    "line": 4,
+    "to": 58,
+    "prefix": "~",
+    "label": "INTERNAL TOOLS LISTED",
+    "key": "fiftyeight",
+    "at": "listed"
+   },
+   {
+    "type": "clipping",
+    "line": 5,
+    "until": "amazon",
+    "outlet": "REIN SECURITY",
+    "date": "DECEMBER 28, 2026",
+    "headline": "How We Took Control of Amazon's Health AI Agent",
+    "quote": "All of that data belonged to our own test profiles, not to other customers.",
+    "highlight": "our own test profiles",
+    "key": "only",
+    "stamp": "REIN SAYS"
+   },
+   {
+    "type": "quote",
+    "line": 5,
+    "at": "amazon",
+    "who": "AMAZON, VIA FINANCIAL TIMES",
+    "text": "meaningfully misrepresent and overstate",
+    "highlight": "overstate"
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "UPDATE",
+    "text": "FIXES SHIPPED · REIN SAYS NO MORE ISSUES FOUND"
+   },
+   {
+    "type": "iconpop",
+    "line": 6,
+    "icon": "update",
+    "label": "FIXES SHIPPED",
+    "sub": "AFTER REIN'S REPORTS",
+    "key": "fixes",
+    "effect": "pulse",
+    "color": "good"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "delete",
+    "kicker": "THE CHECK",
+    "title": "READ ITS MEMORIES",
+    "visual": "eye",
+    "key": "read"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "delete",
+    "kicker": "NOT YOURS?",
+    "title": "DELETE IT",
+    "visual": "shield",
+    "key": "delete",
+    "from_right": true
+   }
+  ]
+ }
+}

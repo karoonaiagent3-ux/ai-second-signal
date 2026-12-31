@@ -1,0 +1,65 @@
+{
+  "content_id": "AS2-20270101-002",
+  "topic": "New Year's Eve 2026: Bengaluru police and Bangkok's ICONSIAM announce AI cameras to watch crowds",
+  "main_claim": "Bengaluru police planned AI heat maps of crowd density for New Year's Eve 2026, and ICONSIAM in Bangkok announced AI CCTV at 240 points for its countdown event.",
+  "supporting_claims": [
+    "Heat map colours: green normal, amber increased density, red potential danger (Deccan Herald)",
+    "The aim is to identify overcrowding before it becomes unsafe (Home Minister Priyank Kharge, via Vartha Bharati)",
+    "ICONSIAM: AI CCTV at 240 points with facial recognition, more than 510 security staff (MGR Online; The Thaiger)",
+    "If people touch you on both shoulders, density is probably around six per square metre or more, where it starts becoming dangerous (Mehdi Moussaid, via KQED/NPR)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Vartha Bharati (Karnataka Home Minister Priyank Kharge on record), 25 Dec 2026",
+      "url": "https://english.varthabharati.in/karnataka/bengaluru-to-deploy-over-20000-personnel-establish-152-womens-safety-points-for-new-year-celebrations-2301439",
+      "headline_verbatim": "Bengaluru to deploy over 20,000 personnel, establish 152 women's safety points for New Year celebrations",
+      "quotes_verbatim": [
+        "The idea is to identify potential overcrowding and take preventive measures before a situation becomes unsafe",
+        "We will be using intelligent software for heat mapping and have developed AI tools for this purpose."
+      ]
+    },
+    {
+      "role": "PRIMARY",
+      "label": "MGR Online (ICONSIAM and police announcement, Thai), 26 Dec 2026",
+      "url": "https://mgronline.com/business/detail/9690000121266",
+      "quotes_verbatim": [
+        "ระบบตรวจจับและแจ้งเตือน (AI CCTV) ครอบคลุมพื้นที่จัดงานรวม 240 จุด พร้อมระบบจดจำใบหน้า"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Deccan Herald (DHNS), 26 Dec 2026",
+      "url": "https://www.deccanherald.com/india/karnataka/bengaluru/drones-watchtowers-and-ai-to-keep-vigil-in-bengaluru-on-new-years-eve-4267876",
+      "headline_verbatim": "Drones, watchtowers and AI to keep vigil in Bengaluru on New Year's Eve"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "News Karnataka, 31 Dec 2026",
+      "url": "https://newskarnataka.com/bengaluru/bengaluru-uses-ai-cameras-for-new-year-crowd-control/31122026/",
+      "headline_verbatim": "Bengaluru Uses AI Cameras for New Year Crowd Control"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "The Thaiger (Ploy Piti-isariyaporn), 26 Dec 2026",
+      "url": "https://thethaiger.com/news/bangkok/iconsiam-countdown-2027-security-river-patrols",
+      "headline_verbatim": "ICONSIAM deploys 240 AI cameras and 510 guards for Bangkok countdown"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "KQED / NPR (Bill Chappell, crowd researcher Mehdi Moussaïd), 31 Oct 2022",
+      "url": "https://kqed.org/news/11930646/8-tips-to-follow-if-youre-trapped-in-a-crushing-crowd",
+      "headline_verbatim": "8 Tips to Follow if You're Trapped in a Crushing Crowd",
+      "quotes_verbatim": [
+        "Above six persons per square meter, it starts becoming dangerous."
+      ]
+    }
+  ],
+  "event_date": "2026-12-31",
+  "verification_date": "2027-01-01",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "All reports describe plans announced before the night. No results or independent evaluation were found, and the clip says so. Extra camera counts for Bengaluru differ between reports (200 vs 2,201), so no figure is used.",
+  "analyst_notes": "The primary sources are official statements carried by news outlets (the minister on record; the ICONSIAM and police announcement), not documents on an official site. Facial recognition is mentioned with a privacy note.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

@@ -1,0 +1,221 @@
+{
+ "content_id": "AS2-20270101-002",
+ "design": "D",
+ "line1": "AI joins the crowd watch",
+ "line2": "New Year's Eve in two cities",
+ "keywords": [
+  "dangerous",
+  "crowd",
+  "ai",
+  "bengaluru",
+  "green",
+  "amber",
+  "red",
+  "unsafe",
+  "bangkok",
+  "facial",
+  "shoulders",
+  "leave"
+ ],
+ "source_label": "SOURCES: VARTHA BHARATI · DECCAN HERALD · MGR ONLINE · THE THAIGER · NPR/KQED · DEC 25-31, 2026",
+ "lines": [
+  "Can AI spot a dangerous crowd before it forms?",
+  "Stay to the end for the sign it's time to leave.",
+  "In Bengaluru, India, police planned AI heat maps for New Year's Eve, fed by city cameras.",
+  "Green means normal. Amber means it's getting fuller. Red means possible danger, so officers can step in early.",
+  "The state's home minister says the idea is to act before a situation becomes unsafe.",
+  "In Bangkok, the riverside mall Icon Siam announced AI cameras at two hundred and forty points for its countdown, alongside more than five hundred security staff.",
+  "Its system includes facial recognition, so privacy matters too. And we found no published results yet.",
+  "The sign to leave? A crowd researcher says if people touch both your shoulders, it may be getting too tight. Move away while you still can.",
+  "So, big question:"
+ ],
+ "yt_title": "Can AI spot a dangerous crowd before it forms? #Shorts",
+ "fb_title": "Can AI spot a dangerous crowd before it forms?",
+ "hashtags": [
+  "#AI",
+  "#NewYear2027",
+  "#Bangkok",
+  "#Bengaluru",
+  "#CrowdSafety"
+ ],
+ "sources": [
+  "Vartha Bharati (Karnataka Home Minister Priyank Kharge on record), 25 Dec 2026: https://english.varthabharati.in/karnataka/bengaluru-to-deploy-over-20000-personnel-establish-152-womens-safety-points-for-new-year-celebrations-2301439",
+  "MGR Online (ICONSIAM and police announcement, Thai), 26 Dec 2026: https://mgronline.com/business/detail/9690000121266",
+  "Deccan Herald (DHNS), 26 Dec 2026: https://www.deccanherald.com/india/karnataka/bengaluru/drones-watchtowers-and-ai-to-keep-vigil-in-bengaluru-on-new-years-eve-4267876",
+  "News Karnataka, 31 Dec 2026: https://newskarnataka.com/bengaluru/bengaluru-uses-ai-cameras-for-new-year-crowd-control/31122026/",
+  "The Thaiger (Ploy Piti-isariyaporn), 26 Dec 2026: https://thethaiger.com/news/bangkok/iconsiam-countdown-2027-security-river-patrols",
+  "KQED / NPR (Bill Chappell, crowd researcher Mehdi Moussaïd), 31 Oct 2022: https://kqed.org/news/11930646/8-tips-to-follow-if-youre-trapped-in-a-crushing-crowd"
+ ],
+ "cover_hook": "Can AI keep big crowds safe?",
+ "yt_description": "For New Year's Eve, police in Bengaluru planned AI heat maps that show crowd density in green, amber and red. In Bangkok, ICONSIAM announced AI cameras at 240 points for its countdown. No results have been published that we could find, and facial recognition raises fair privacy questions.\n\nPresenter and narration are AI-generated.\n\n#AI #NewYear2027 #Bangkok #Bengaluru #CrowdSafety",
+ "fb_caption": "Can AI spot a dangerous crowd before it forms?\n\nBengaluru police and Bangkok's ICONSIAM both announced AI cameras to help watch New Year crowds. Would this make you feel safer, or watched? Crowd tip: if people touch both your shoulders, move away while you can.\n\nAI-generated presenter and narration.\n\n#AI #NewYear2027 #Bangkok #Bengaluru #CrowdSafety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "AI IN REAL LIFE · NEW YEAR 2027",
+  "hook": {
+   "accent": {
+    "ai": "acc",
+    "dangerous": "bad"
+   },
+   "glitch_at": "dangerous",
+   "scan_at": "crowd",
+   "tag": "CROWD WATCH"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "SIGN ↓ END",
+   "from_line": 1,
+   "from_key": "sign",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   [
+    5,
+    "alongside"
+   ],
+   6,
+   [
+    6,
+    "and"
+   ],
+   7,
+   [
+    7,
+    "move"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "SIGN",
+    "key": "sign",
+    "label_key": "sign",
+    "sub": "IT'S TIME TO LEAVE",
+    "sub_key": "time"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "items": [
+     {
+      "outlet": "DECCAN HERALD",
+      "date": "DECEMBER 26, 2026",
+      "headline": "Drones, watchtowers and AI to keep vigil in Bengaluru on New Year's Eve",
+      "hl": "AI to keep vigil",
+      "key": "bengaluru"
+     },
+     {
+      "outlet": "NEWS KARNATAKA",
+      "date": "DECEMBER 31, 2026",
+      "headline": "Bengaluru Uses AI Cameras for New Year Crowd Control",
+      "hl": "AI Cameras",
+      "key": "heat"
+     }
+    ]
+   },
+   {
+    "type": "gauge",
+    "line": 3,
+    "label": "CROWD LEVEL",
+    "levels": [
+     "GREEN",
+     "AMBER",
+     "RED"
+    ],
+    "colors": [
+     "#3effb0",
+     "#ffb020",
+     "#ff4f7b"
+    ],
+    "value": "RED",
+    "key": "red",
+    "at": "green"
+   },
+   {
+    "type": "quote",
+    "line": 4,
+    "who": "PRIYANK KHARGE, HOME MINISTER",
+    "text": "take preventive measures before a situation becomes unsafe",
+    "highlight": "preventive measures"
+   },
+   {
+    "type": "counter",
+    "line": 5,
+    "until": "alongside",
+    "to": 240,
+    "label": "AI CAMERA POINTS AT ICONSIAM",
+    "key": "two",
+    "at": "announced"
+   },
+   {
+    "type": "headlines",
+    "line": 5,
+    "at": "alongside",
+    "items": [
+     {
+      "outlet": "THE THAIGER",
+      "date": "DECEMBER 26, 2026",
+      "headline": "ICONSIAM deploys 240 AI cameras and 510 guards for Bangkok countdown",
+      "hl": "240 AI cameras",
+      "key": "alongside"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 6,
+    "title": "STILL TO WATCH",
+    "tag": "OPEN QUESTION",
+    "color": "bad",
+    "items": [
+     {
+      "icon": "eye",
+      "text": "FACIAL RECOGNITION",
+      "key": "facial"
+     },
+     {
+      "icon": "globe",
+      "text": "NO RESULTS YET",
+      "key": "results"
+     }
+    ]
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "NOTE",
+    "text": "BASED ON PLANS ANNOUNCED DEC 25-26 · RESULTS NOT PUBLISHED"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "move",
+    "kicker": "THE SIGN",
+    "title": "BOTH SHOULDERS TOUCHED",
+    "visual": "user",
+    "key": "shoulders"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "move",
+    "kicker": "STILL ROOM?",
+    "title": "MOVE AWAY EARLY",
+    "visual": "shield",
+    "key": "move",
+    "from_right": true
+   }
+  ]
+ }
+}

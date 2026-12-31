@@ -341,7 +341,7 @@ SCN.terminal = p => {
 };
 SCN.gauge = p => {
   const el = add(`<div class="abs" style="inset:0"></div>`);
-  const lv = p.levels || ['LOW', 'MEDIUM', 'HIGH', 'CRITICAL'], cols = ['#3effb0', '#ffd60a', '#ff9a3c', SK.bad];
+  const lv = p.levels || ['LOW', 'MEDIUM', 'HIGH', 'CRITICAL'], cols = p.colors || ['#3effb0', '#ffd60a', '#ff9a3c', SK.bad];
   const arcs = lv.map((l, i) => { const a0 = Math.PI * (1 + i / lv.length), a1 = Math.PI * (1 + (i + 1) / lv.length) - .03, R = 330, cx = 540, cy = 980;
     return `<path d="M${cx + R * Math.cos(a0)} ${cy + R * Math.sin(a0)} A${R} ${R} 0 0 1 ${cx + R * Math.cos(a1)} ${cy + R * Math.sin(a1)}" stroke="${cols[i]}" stroke-width="64" fill="none"/>`; }).join('');
   const svg = add(`<svg class="abs" width="1080" height="1200" style="left:0;top:0">${arcs}<line class="nd" x1="540" y1="980" x2="540" y2="690" stroke="#fff" stroke-width="16" stroke-linecap="round"/><circle cx="540" cy="980" r="34" fill="#fff"/></svg>`, el);

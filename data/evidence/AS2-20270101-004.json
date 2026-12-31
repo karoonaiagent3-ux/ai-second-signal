@@ -1,0 +1,20 @@
+{
+  "content_id": "AS2-20270101-004",
+  "topic": "AI-assisted attacks reported on more than 50 Chinese payment firms",
+  "main_claim": "AI-assisted attacks reported on more than 50 Chinese payment firms.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "SECONDARY",
+      "label": "Interesting Engineering, 28 Dec 2026",
+      "url": "https://interestingengineering.com/ai-robotics/ai-hackers-china-banking-systems-losses"
+    }
+  ],
+  "event_date": "2026-12-26",
+  "verification_date": "2027-01-01",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: reports disagree on whether AI was used, and the original Caixin and CNA reports were not opened.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

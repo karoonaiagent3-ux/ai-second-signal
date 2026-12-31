@@ -1,0 +1,20 @@
+{
+  "content_id": "AS2-20270101-006",
+  "topic": "Alibaba releases Qwen-Image-3.5 for multi-step image editing",
+  "main_claim": "Alibaba releases Qwen-Image-3.5 for multi-step image editing.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "SECONDARY",
+      "label": "The Decoder, 30 Dec 2026",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+    }
+  ],
+  "event_date": "2026-12-30",
+  "verification_date": "2027-01-01",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: the 100-edit claim rests on Alibaba's own demos and its blog post could not be read in full.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

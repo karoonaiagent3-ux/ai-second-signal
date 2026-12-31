@@ -1,0 +1,20 @@
+{
+  "content_id": "AS2-20270101-010",
+  "topic": "Philippine police chief warns that even video calls can be faked",
+  "main_claim": "Philippine police chief warns that even video calls can be faked.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "SECONDARY",
+      "label": "Daily Tribune, 31 Dec 2026",
+      "url": "https://tribune.net.ph/2026/12/31/even-video-calls-can-be-faked-pnp-warns-vs-ai-scams"
+    }
+  ],
+  "event_date": "2026-12-31",
+  "verification_date": "2027-01-01",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: near-duplicate of AS2-20261226-001 (deepfake video call, Philippine police).",
+  "editorial_approval": null,
+  "corrections_history": []
+}

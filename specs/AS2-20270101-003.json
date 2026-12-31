@@ -1,0 +1,236 @@
+{
+ "content_id": "AS2-20270101-003",
+ "design": "A",
+ "line1": "OK to hang up on AI",
+ "line2": "South Korea's new call rules",
+ "keywords": [
+  "hang",
+  "ai",
+  "korea",
+  "government",
+  "million",
+  "wont",
+  "abusive",
+  "emergencies",
+  "identity",
+  "yourself",
+  "tax",
+  "pension"
+ ],
+ "source_label": "SOURCES: KOREA INTERIOR MINISTRY · THE DECODER · NEOWIN · PPC LAND · DEC 30, 2026",
+ "lines": [
+  "South Korea is letting public call staff hang up on AI.",
+  "Stay to the end for the calls your AI shouldn't make.",
+  "Why? AI agents now phone offices for people. The government says the main services had about one point one seven million weekly users in December.",
+  "Under the new guideline, staff can end the call if the AI won't say it's an AI, keeps calling, or gets abusive.",
+  "Emergencies are different. If someone's safety is at risk, staff still take the call and pass it on.",
+  "And this isn't a ban. The government is asking AI services to be open about who's calling.",
+  "So which calls should you make yourself? Anything that needs your identity, like a tax refund or your pension. Under the guideline, staff won't handle those with an AI.",
+  "And never tell your AI to hide that it's an AI.",
+  "Because now,"
+ ],
+ "yt_title": "South Korea is letting public call staff hang up on AI #Shorts",
+ "fb_title": "South Korea is letting public call staff hang up on AI",
+ "hashtags": [
+  "#AI",
+  "#AIAgents",
+  "#SouthKorea",
+  "#Privacy",
+  "#TechNews"
+ ],
+ "sources": [
+  "Ministry of the Interior and Safety, South Korea (Korean press release), 30 Dec 2026: https://m.korea.kr/briefing/pressReleaseView.do?newsId=156796022",
+  "The Decoder (Matthias Bastian), 30 Dec 2026: https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+  "Neowin (Paul Hill), 30 Dec 2026: https://www.neowin.net/news/south-korea-sets-rules-for-when-ai-agents-call-government-offices/",
+  "PPC Land (Luis Rijo), 30 Dec 2026: https://ppc.land/whos-calling-please-south-koreas-public-staff-may-hang-up-on-ai-agents/"
+ ],
+ "cover_hook": "Would you hang up on AI?",
+ "yt_description": "South Korea issued an emergency guideline for AI agents that phone public offices. Staff can end calls when the AI hides what it is, keeps calling or gets abusive. Calls that need your identity are ones to make yourself.\n\nPresenter and narration are AI-generated.\n\n#AI #AIAgents #SouthKorea #Privacy #TechNews",
+ "fb_caption": "South Korea is letting public call staff hang up on AI\n\nAI agents are phoning public offices for people, and South Korea now has a guideline for it. Staff can end calls when the AI hides what it is, keeps calling or gets abusive. Would you let an AI make calls for you?\n\nAI-generated presenter and narration.\n\n#AI #AIAgents #SouthKorea #Privacy #TechNews",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "⚠ AI CALL CHECK ⚠",
+  "hook": {
+   "accent": {
+    "hang": "bad",
+    "ai": "acc"
+   },
+   "glitch_at": "hang",
+   "scan_at": "staff",
+   "tag": "AI CALLER"
+  },
+  "teaser": {
+   "value": "?",
+   "label": "CALLS ↓ END",
+   "from_line": 1,
+   "from_key": "calls",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "the"
+   ],
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "anything"
+   ],
+   [
+    6,
+    "under"
+   ],
+   7,
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "?",
+    "label": "WHICH CALLS",
+    "key": "calls",
+    "label_key": "calls",
+    "sub": "YOUR AI SHOULDN'T MAKE",
+    "sub_key": "your"
+   },
+   {
+    "type": "iconpop",
+    "line": 2,
+    "until": "the",
+    "icon": "call",
+    "label": "AI ON THE LINE",
+    "sub": "CALLING FOR PEOPLE",
+    "key": "agents",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "at": "the",
+    "items": [
+     {
+      "outlet": "NEOWIN",
+      "date": "DECEMBER 30, 2026",
+      "headline": "South Korea sets rules for when AI agents call government offices",
+      "hl": "when AI agents call",
+      "key": "government"
+     },
+     {
+      "outlet": "THE DECODER",
+      "date": "DECEMBER 30, 2026",
+      "headline": "When AI agents call, South Korea says it's OK to hang up",
+      "hl": "OK to hang up",
+      "key": "million"
+     }
+    ]
+   },
+   {
+    "type": "iconcards",
+    "line": 3,
+    "title": "STAFF CAN HANG UP IF",
+    "tag": "REASON",
+    "color": "bad",
+    "items": [
+     {
+      "icon": "robot",
+      "text": "WON'T SAY IT'S AI",
+      "key": "wont"
+     },
+     {
+      "icon": "call",
+      "text": "KEEPS CALLING",
+      "key": "keeps"
+     },
+     {
+      "icon": "warn",
+      "text": "GETS ABUSIVE",
+      "key": "abusive"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 4,
+    "icon": "heart",
+    "label": "EMERGENCIES",
+    "sub": "STILL PASSED ON",
+    "key": "emergencies",
+    "effect": "pulse",
+    "color": "good"
+   },
+   {
+    "type": "notice",
+    "line": 5,
+    "outlet": "INTERIOR MINISTRY, SOUTH KOREA",
+    "date": "DECEMBER 30, 2026 · TRANSLATED",
+    "title": "Emergency guidelines for AI agent phone consultations",
+    "quote": "when the AI agent does not disclose that it is an AI agent",
+    "highlight": "does not disclose",
+    "key": "open",
+    "stamp": "GUIDELINE"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "until": "anything",
+    "kicker": "YOUR IDENTITY?",
+    "title": "CALL YOURSELF",
+    "visual": "call",
+    "key": "yourself"
+   },
+   {
+    "type": "iconcards",
+    "line": 6,
+    "at": "anything",
+    "until": "under",
+    "title": "YOU, NOT YOUR AI",
+    "tag": "CALL",
+    "color": "good",
+    "items": [
+     {
+      "icon": "money",
+      "text": "TAX REFUND",
+      "key": "tax"
+     },
+     {
+      "icon": "bank",
+      "text": "PENSION",
+      "key": "pension"
+     }
+    ]
+   },
+   {
+    "type": "check",
+    "line": 6,
+    "at": "under",
+    "label": "AI ASKS FOR YOUR FILE",
+    "key": "wont",
+    "fail_text": "STAFF WON'T HANDLE IT"
+   },
+   {
+    "type": "ticker",
+    "line": 6,
+    "label": "GUIDELINE",
+    "text": "FOR PUBLIC OFFICES IN SOUTH KOREA · NOT A BAN"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "kicker": "USING ONE?",
+    "title": "LET IT SAY \"I'M AI\"",
+    "visual": "robot",
+    "key": "hide"
+   }
+  ]
+ }
+}

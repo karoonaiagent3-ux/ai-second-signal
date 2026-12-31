@@ -1431,3 +1431,39 @@
 {"ts": "2026-12-31T13:38:06+00:00", "event": "facebook_published", "content_id": "AS2-20261231-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/3124932574521789"}
 {"ts": "2026-12-31T13:38:06+00:00", "event": "status_published", "content_id": "AS2-20261231-003", "agent": "11-publishing", "detail": null}
 {"ts": "2026-12-31T15:14:34+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 2 video artifacts, 190 MB"}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "news_discovered", "content_id": "AS2-20270101-001", "agent": "scout", "detail": "Rein Security says planted memories made Amazon's Health AI treat researchers as admins; Amazon disputes severity, fixes shipped"}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_researching", "content_id": "AS2-20270101-001", "agent": "02-research", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_verified", "content_id": "AS2-20270101-001", "agent": "03-fact-check", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_scripting", "content_id": "AS2-20270101-001", "agent": "05-script", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_production", "content_id": "AS2-20270101-001", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "news_discovered", "content_id": "AS2-20270101-002", "agent": "scout", "detail": "New Year's Eve 2026: Bengaluru police and Bangkok's ICONSIAM announce AI cameras to watch crowds"}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_researching", "content_id": "AS2-20270101-002", "agent": "02-research", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_verified", "content_id": "AS2-20270101-002", "agent": "03-fact-check", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_scripting", "content_id": "AS2-20270101-002", "agent": "05-script", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_production", "content_id": "AS2-20270101-002", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "news_discovered", "content_id": "AS2-20270101-003", "agent": "scout", "detail": "South Korea emergency guideline lets public call staff end calls from AI agents"}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_researching", "content_id": "AS2-20270101-003", "agent": "02-research", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_verified", "content_id": "AS2-20270101-003", "agent": "03-fact-check", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_scripting", "content_id": "AS2-20270101-003", "agent": "05-script", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_production", "content_id": "AS2-20270101-003", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "news_discovered", "content_id": "AS2-20270101-004", "agent": "scout", "detail": "AI-assisted attacks reported on more than 50 Chinese payment firms"}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_researching", "content_id": "AS2-20270101-004", "agent": "02-research", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_on_hold", "content_id": "AS2-20270101-004", "agent": "03-fact-check", "detail": "Held: reports disagree on whether AI was used, and the original Caixin and CNA reports were not opened."}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "news_discovered", "content_id": "AS2-20270101-005", "agent": "scout", "detail": "CAS researchers' AI models map grasshopper outbreak risk in Hulunbuir"}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_researching", "content_id": "AS2-20270101-005", "agent": "02-research", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_on_hold", "content_id": "AS2-20270101-005", "agent": "03-fact-check", "detail": "Held: first announced in Chinese on 18 December and one paper is from earlier in 2026, so it is not a story from the last 7 days."}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "news_discovered", "content_id": "AS2-20270101-006", "agent": "scout", "detail": "Alibaba releases Qwen-Image-3.5 for multi-step image editing"}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_researching", "content_id": "AS2-20270101-006", "agent": "02-research", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_on_hold", "content_id": "AS2-20270101-006", "agent": "03-fact-check", "detail": "Held: the 100-edit claim rests on Alibaba's own demos and its blog post could not be read in full."}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "news_discovered", "content_id": "AS2-20270101-007", "agent": "scout", "detail": "Taipei ambulances send AI-read ECGs ahead; hospital reports 14 minutes gained"}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_researching", "content_id": "AS2-20270101-007", "agent": "02-research", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_on_hold", "content_id": "AS2-20270101-007", "agent": "03-fact-check", "detail": "Held: announced on 21 December, older than 7 days, and no sample size was published. Good use-case story for a dated evergreen."}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "news_discovered", "content_id": "AS2-20270101-008", "agent": "scout", "detail": "Rescuers warn about hikers following AI chatbot routes"}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_researching", "content_id": "AS2-20270101-008", "agent": "02-research", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_on_hold", "content_id": "AS2-20270101-008", "agent": "03-fact-check", "detail": "Held: retells a Guardian report of 13 December about incidents from May to October 2026."}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "news_discovered", "content_id": "AS2-20270101-009", "agent": "scout", "detail": "Cornell Tech study: ordinary errors push AI agents into unsafe actions"}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_researching", "content_id": "AS2-20270101-009", "agent": "02-research", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_on_hold", "content_id": "AS2-20270101-009", "agent": "03-fact-check", "detail": "Held: ScienceDaily ran it on 29 December, but the paper is dated 18 November and was presented on 7 December."}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "news_discovered", "content_id": "AS2-20270101-010", "agent": "scout", "detail": "Philippine police chief warns that even video calls can be faked"}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_researching", "content_id": "AS2-20270101-010", "agent": "02-research", "detail": null}
+{"ts": "2026-12-31T22:45:10+00:00", "event": "status_on_hold", "content_id": "AS2-20270101-010", "agent": "03-fact-check", "detail": "Held: near-duplicate of AS2-20261226-001 (deepfake video call, Philippine police)."}
