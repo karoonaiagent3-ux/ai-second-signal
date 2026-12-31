@@ -1467,3 +1467,15 @@
 {"ts": "2026-12-31T22:45:10+00:00", "event": "news_discovered", "content_id": "AS2-20270101-010", "agent": "scout", "detail": "Philippine police chief warns that even video calls can be faked"}
 {"ts": "2026-12-31T22:45:10+00:00", "event": "status_researching", "content_id": "AS2-20270101-010", "agent": "02-research", "detail": null}
 {"ts": "2026-12-31T22:45:10+00:00", "event": "status_on_hold", "content_id": "AS2-20270101-010", "agent": "03-fact-check", "detail": "Held: near-duplicate of AS2-20261226-001 (deepfake video call, Philippine police)."}
+{"ts": "2026-12-31T22:49:00+00:00", "event": "status_qc", "content_id": "AS2-20270101-001", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-31T22:52:01+00:00", "event": "status_qc", "content_id": "AS2-20270101-002", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-31T22:55:03+00:00", "event": "status_qc", "content_id": "AS2-20270101-003", "agent": "09-technical-qc", "detail": null}
+{"ts": "2026-12-31T22:55:09+00:00", "event": "fields_updated", "content_id": "AS2-20270101-001", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-31T22:55:10+00:00", "event": "fields_updated", "content_id": "AS2-20270101-001", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-31T22:55:10+00:00", "event": "youtube_private", "content_id": "AS2-20270101-001", "agent": "11-publishing", "detail": "https://youtube.com/shorts/nzs-GRBntcE"}
+{"ts": "2026-12-31T22:55:11+00:00", "event": "fields_updated", "content_id": "AS2-20270101-002", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-31T22:55:13+00:00", "event": "fields_updated", "content_id": "AS2-20270101-002", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-31T22:55:13+00:00", "event": "youtube_private", "content_id": "AS2-20270101-002", "agent": "11-publishing", "detail": "https://youtube.com/shorts/faYOCjiiFQc"}
+{"ts": "2026-12-31T22:55:14+00:00", "event": "fields_updated", "content_id": "AS2-20270101-003", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2026-12-31T22:55:15+00:00", "event": "fields_updated", "content_id": "AS2-20270101-003", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2026-12-31T22:55:15+00:00", "event": "youtube_private", "content_id": "AS2-20270101-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/iFevbpi7To0"}
