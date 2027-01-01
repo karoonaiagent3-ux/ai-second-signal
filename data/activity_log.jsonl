@@ -1523,3 +1523,39 @@
 {"ts": "2027-01-01T13:33:51+00:00", "event": "facebook_published", "content_id": "AS2-20270101-003", "agent": "11-publishing", "detail": "https://www.facebook.com/reel/2436489106887058"}
 {"ts": "2027-01-01T13:33:51+00:00", "event": "status_published", "content_id": "AS2-20270101-003", "agent": "11-publishing", "detail": null}
 {"ts": "2027-01-01T15:15:37+00:00", "event": "storage_cleanup", "content_id": "-", "agent": "12-ops", "detail": "deleted 2 video artifacts, 186 MB"}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "news_discovered", "content_id": "AS2-20270102-001", "agent": "scout", "detail": "Xiaomi says two robots running Xiaomi-Robotics-2 folded 3,294 boxes in 20 hours at its EV factory"}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_researching", "content_id": "AS2-20270102-001", "agent": "02-research", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_verified", "content_id": "AS2-20270102-001", "agent": "03-fact-check", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_scripting", "content_id": "AS2-20270102-001", "agent": "05-script", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_production", "content_id": "AS2-20270102-001", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "news_discovered", "content_id": "AS2-20270102-002", "agent": "scout", "detail": "Italian banks pause apps and online banking until 4 January 2027 after a cyberattack on shared provider CSE"}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_researching", "content_id": "AS2-20270102-002", "agent": "02-research", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_verified", "content_id": "AS2-20270102-002", "agent": "03-fact-check", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_scripting", "content_id": "AS2-20270102-002", "agent": "05-script", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_production", "content_id": "AS2-20270102-002", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "news_discovered", "content_id": "AS2-20270102-003", "agent": "scout", "detail": "KOMCA rules let AI-assisted songs earn royalties for human-led parts from 4 January 2027"}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_researching", "content_id": "AS2-20270102-003", "agent": "02-research", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_verified", "content_id": "AS2-20270102-003", "agent": "03-fact-check", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_scripting", "content_id": "AS2-20270102-003", "agent": "05-script", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_production", "content_id": "AS2-20270102-003", "agent": "08-editorial-qc", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "news_discovered", "content_id": "AS2-20270102-004", "agent": "scout", "detail": "DrivingBench: general AI models drive a real car around a cone course"}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_researching", "content_id": "AS2-20270102-004", "agent": "02-research", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_on_hold", "content_id": "AS2-20270102-004", "agent": "03-fact-check", "detail": "Held: Axios ran it on 30 December, but the first results were reported in September and the paper is from September 2026."}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "news_discovered", "content_id": "AS2-20270102-005", "agent": "scout", "detail": "MIT uses reinforcement learning to design defects in superconducting films"}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_researching", "content_id": "AS2-20270102-005", "agent": "02-research", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_on_hold", "content_id": "AS2-20270102-005", "agent": "03-fact-check", "detail": "Held: the same 15-fold result was in a preprint of October 2025, the journal date was not confirmed, and it is simulation only."}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "news_discovered", "content_id": "AS2-20270102-006", "agent": "scout", "detail": "Tesla shows Optimus Gen 3 and says no remote operators were used"}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_researching", "content_id": "AS2-20270102-006", "agent": "02-research", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_on_hold", "content_id": "AS2-20270102-006", "agent": "03-fact-check", "detail": "Held: Tesla's own post could not be opened and the no-teleoperation claim is not independently verified."}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "news_discovered", "content_id": "AS2-20270102-007", "agent": "scout", "detail": "NBER study links teacher AI tools to slightly higher test scores"}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_researching", "content_id": "AS2-20270102-007", "agent": "02-research", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_on_hold", "content_id": "AS2-20270102-007", "agent": "03-fact-check", "detail": "Held: coverage dates from mid-December, older than 7 days, and the paper was not opened."}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "news_discovered", "content_id": "AS2-20270102-008", "agent": "scout", "detail": "California requires large platforms to show if photo data says camera or AI"}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_researching", "content_id": "AS2-20270102-008", "agent": "02-research", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_on_hold", "content_id": "AS2-20270102-008", "agent": "03-fact-check", "detail": "Held: only one source opened, and today's caution slot went to the bank story. Good candidate for tomorrow."}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "news_discovered", "content_id": "AS2-20270102-009", "agent": "scout", "detail": "Mooth says ChatGPT desktop app sent code changes despite opt-outs"}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_researching", "content_id": "AS2-20270102-009", "agent": "02-research", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_on_hold", "content_id": "AS2-20270102-009", "agent": "03-fact-check", "detail": "Held: primary report and OpenAI's reply were not opened, and it mainly affects developers."}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "news_discovered", "content_id": "AS2-20270102-010", "agent": "scout", "detail": "Samsung previews Bespoke AI appliances for CES 2027"}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_researching", "content_id": "AS2-20270102-010", "agent": "02-research", "detail": null}
+{"ts": "2027-01-01T22:47:08+00:00", "event": "status_on_hold", "content_id": "AS2-20270102-010", "agent": "03-fact-check", "detail": "Held: announced 22 December, older than 7 days, and not on sale yet."}

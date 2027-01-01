@@ -1,0 +1,56 @@
+{
+  "content_id": "AS2-20270102-003",
+  "topic": "KOMCA rules let AI-assisted songs earn royalties for human-led parts from 4 January 2027",
+  "main_claim": "From 4 January 2027 the Korea Music Copyright Association registers AI-assisted songs only for parts with substantial human-led creative contribution.",
+  "supporting_claims": [
+    "MEOMURU's 'The Adult I Dreamed Of' topped Melon's Top 100 on 13 Nov 2026 and has earned no songwriting royalties because it is not registered (Korea Times)",
+    "Two composers wrote the lyrics and used Suno for melody, arrangement and vocals (Korea Times)",
+    "If a person writes lyrics and AI composes the melody, only the lyrics qualify (Korea Times)",
+    "Creators must disclose AI use and tools, and state whether they kept work files (Sports Hankook; Kyunghyang)",
+    "One-click tracks cannot be registered (Kyunghyang; Hans Economy)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "KOMCA regulations page: song reporting and registration rule, revised 2026.12.22",
+      "url": "https://www.komca.or.kr/dat2/dat_contents_02.jsp"
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "The Korea Times (Pyo Kyung-min), 23 Dec 2026, updated 28 Dec",
+      "url": "https://www.koreatimes.co.kr/entertainment/music/20261223/ai-assisted-songs-can-now-earn-royalties-in-korea-for-human-made-parts",
+      "headline_verbatim": "AI-assisted songs can now earn royalties in Korea for human-made parts",
+      "quotes_verbatim": [
+        "The rules take effect Jan. 4."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Kyunghyang Shinmun (Seo Hyeon-Hui), 23 Dec 2026",
+      "url": "https://www.khan.co.kr/en/article/202612231727027/",
+      "headline_verbatim": "‘One-click AI songs’ are out, but what if you wrote the lyrics yourself?···Korea Music Copyright Association sets registration rules",
+      "quotes_verbatim": [
+        "So-called 'one-click' tracks with no human creative input cannot be registered."
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Sports Hankook (Cho Seong-jin), 23 Dec 2026",
+      "url": "https://www.hankooki.com/news/articleView.html?idxno=351425",
+      "headline_verbatim": "음저협, AI 음악 등록 기준 확정…4일부터 시행"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Hans Economy (Kim Jong-hyo), 23 Dec 2026",
+      "url": "https://www.hansbiz.co.kr/news/articleView.html?idxno=897659",
+      "headline_verbatim": "한국음악저작권협회, AI 음악 등록 기준 확정… 딸깍 음악 제외"
+    }
+  ],
+  "event_date": "2027-01-04",
+  "verification_date": "2027-01-02",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "Some penalties still need contract changes and ministry approval. Royalties for the chart song are possible, not confirmed.",
+  "analyst_notes": "Follow-up to AS2-20261228-004 (held for lack of a primary source). The opened KOMCA page confirms the registration rule was revised on 22 December; the rule's PDF could not be opened (robots rules), so its content comes from the press, including KOMCA's statements to them. Announced 22 December; the news date used is the start date, 4 January.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

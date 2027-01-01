@@ -1,0 +1,59 @@
+{
+  "content_id": "AS2-20270102-001",
+  "topic": "Xiaomi says two robots running Xiaomi-Robotics-2 folded 3,294 boxes in 20 hours at its EV factory",
+  "main_claim": "Xiaomi published on 30 December 2026 that two robots running its Xiaomi-Robotics-2 model worked autonomously for 20 hours and folded 3,294 boxes at its EV factory.",
+  "supporting_claims": [
+    "Separate 48-task evaluation: 54.2% success, 78.1% average progress (Xiaomi)",
+    "The model can correct a missed grasp on the next attempt (Xiaomi)",
+    "Robots took empty containers off a conveyor, flattened them and returned them (Humanoid Guide)",
+    "About 44 seconds per box per robot if work was split evenly (Humanoid Guide; explainx.ai, own arithmetic)",
+    "No error count or success rate published for the factory run (explainx.ai; not on the project page)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Xiaomi Robotics project page, 30 Dec 2026",
+      "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+      "headline_verbatim": "Xiaomi-Robotics-2",
+      "quotes_verbatim": [
+        "worked autonomously for 20 hours continuously",
+        "the model can correct the error by reaching farther on the next attempt"
+      ]
+    },
+    {
+      "role": "PRIMARY 2",
+      "label": "Xiaomi-Robotics-2 GitHub README",
+      "url": "https://github.com/XiaomiRobotics/Xiaomi-Robotics-2",
+      "quotes_verbatim": [
+        "two robots running XR-2 autonomously folded 3,294 boxes in 20 hours"
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "Interesting Engineering (Neetika Walter), 30 Dec 2026",
+      "url": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model",
+      "headline_verbatim": "Xiaomi robots fold 3,294 boxes nonstop for 20 hours on its EV factory floor"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Humanoid Guide, 31 Dec 2026",
+      "url": "https://humanoid.guide/xiaomi-humanoids-fold-3294-boxes-in-20-hours-company-says/",
+      "headline_verbatim": "Xiaomi humanoids fold 3,294 boxes in 20 hours, company says",
+      "quotes_verbatim": [
+        "Operation Error: Retrying."
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "explainx.ai (Yash Thakker), 30 Dec 2026",
+      "url": "https://explainx.ai/blog/xiaomi-robotics-2-generalist-robot-model-200-tasks-3294-boxes-robocasa365-december-2026"
+    }
+  ],
+  "event_date": "2026-12-30",
+  "verification_date": "2027-01-02",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "All performance figures come from Xiaomi; nobody outside has tested them. Humanoid Guide notes Xiaomi did not say whether an operator stepped in, and that the video runs mostly at 300x speed.",
+  "analyst_notes": "Independent outlets did their own analysis but rely on Xiaomi's data. Different from AS2-20261231-001 (1X home robot): factory use case.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

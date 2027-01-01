@@ -1,0 +1,82 @@
+{
+  "content_id": "AS2-20270102-002",
+  "topic": "Italian banks pause apps and online banking until 4 January 2027 after a cyberattack on shared provider CSE",
+  "main_claim": "Banks using Italian provider CSE suspended apps and online banking from 18:00 on 31 December 2026 to 07:00 on 4 January 2027, described as a precaution for extraordinary maintenance.",
+  "supporting_claims": [
+    "At least 12 banks named (Euronews; ANSA list)",
+    "CSE says the Christmas attack was blocked and no customer data or funds were stolen (Newsweek; The Record)",
+    "CEO Vittorio Lombardi says AI makes vulnerabilities easy to identify and exploit (Newsweek via La Repubblica)",
+    "Imprebanca and Banca Popolare Pugliese say ATM and POS keep working (bank notices)",
+    "Advice: avoid links in messages, never share credentials or codes (Imprebanca; Cassa di Ravenna via Metrotoday)"
+  ],
+  "sources": [
+    {
+      "role": "PRIMARY",
+      "label": "Imprebanca maintenance notice",
+      "url": "https://www.imprebanca.it/web/guest/w/manutenzione-programmata",
+      "headline_verbatim": "AVVISO IMPORTANTE: MANUTENZIONE PROGRAMMATA",
+      "quotes_verbatim": [
+        "i servizi POS e ATM resteranno regolarmente operativi."
+      ]
+    },
+    {
+      "role": "PRIMARY 2",
+      "label": "Banca Popolare Pugliese customer notice",
+      "url": "https://www.bpp.it/home",
+      "headline_verbatim": "AVVISO ALLA CLIENTELA",
+      "quotes_verbatim": [
+        "I servizi ATM e POS resteranno regolarmente fruibili per tutta la durata dell'intervento."
+      ]
+    },
+    {
+      "role": "PRIMARY (advice)",
+      "label": "Imprebanca online fraud page",
+      "url": "https://www.imprebanca.it/w/attenzione-alle-truffe-online",
+      "quotes_verbatim": [
+        "Il link porta a un sito falso.",
+        "Non condividere mai le tue credenziali."
+      ]
+    },
+    {
+      "role": "INDEPENDENT 1",
+      "label": "The Record (Alexander Martin), 31 Dec 2026",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "headline_verbatim": "European banks shut off online services as cyberattacks surge"
+    },
+    {
+      "role": "INDEPENDENT 2",
+      "label": "Newsweek (Will Fritz), 31 Dec 2026",
+      "url": "https://www.newsweek.com/italian-banks-face-four-day-online-service-shutdown-amid-cyberattack-fears-12905139",
+      "headline_verbatim": "Italian banks face four-day online service shutdown amid cyberattack fears",
+      "quotes_verbatim": [
+        "We don't want to take any risks"
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Euronews Italia (Gabriele Barbati), 1 Jan 2027",
+      "url": "https://it.euronews.com/2027/01/01/allarme-hacker-in-italia-home-banking-bloccato-fino-al-4-gennaio-quali-sono-le-banche-coin"
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Borsa Italiana / Radiocor, 31 Dec 2026",
+      "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/prima-pagina/dettaglio/consorzio-servizi-bancaricse-sospesi-servizi-online-per-manutenzione-straordinaria-nRC_31122026_1012_116347678.html",
+      "quotes_verbatim": [
+        "in via precauzionale"
+      ]
+    },
+    {
+      "role": "SUPPORTING",
+      "label": "Metrotoday, 31 Dec 2026",
+      "url": "https://metrotoday.it/capodanno-senza-home-banking-cse-ferma-i-canali-per-85-ore",
+      "headline_verbatim": "Capodanno senza home banking: Cse ferma i canali per 85 ore"
+    }
+  ],
+  "event_date": "2026-12-31",
+  "verification_date": "2027-01-02",
+  "fact_check_status": "VERIFIED",
+  "disputed_or_allegation": "The Record reports CSE's CEO said the attack came via AI; that is his claim and is not proven, and the clip says so. 'Nothing stolen' is CSE's statement.",
+  "analyst_notes": "The on-screen Imprebanca quote is our translation and is labelled. Situation may change before posting; recheck if banks reopen early or losses are reported.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

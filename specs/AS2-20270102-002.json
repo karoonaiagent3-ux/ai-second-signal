@@ -1,0 +1,224 @@
+{
+ "content_id": "AS2-20270102-002",
+ "design": "C",
+ "line1": "Bank apps paused on purpose",
+ "line2": "What to do if yours goes dark",
+ "keywords": [
+  "banks",
+  "purpose",
+  "twelve",
+  "monday",
+  "precaution",
+  "stolen",
+  "ai",
+  "opinion",
+  "atms",
+  "website",
+  "link",
+  "code"
+ ],
+ "source_label": "SOURCES: BANK NOTICES · THE RECORD · NEWSWEEK · EURONEWS · DEC 31, 2026 - JAN 1, 2027",
+ "lines": [
+  "Some Italian banks just switched off their apps, on purpose.",
+  "Stay to the end for two things to do if yours goes dark.",
+  "At least twelve banks are affected. They share a tech provider, called C.S.E. The pause runs until Monday morning, January fourth.",
+  "The company calls it a precaution, for extra maintenance after a Christmas cyberattack. It says no customer data or money was stolen.",
+  "Its boss says AI now makes weak spots easier to find. That's his view, not proof that AI did this.",
+  "And it isn't a full shutdown. Two of the banks say their ATMs and card terminals keep working.",
+  "So if your bank app goes dark, first, check the notice on your bank's own website.",
+  "Second, don't log in through a link in a text or email, and never share a code.",
+  "Because this week,"
+ ],
+ "yt_title": "Some Italian banks just switched off their apps, on purpose #Shorts",
+ "fb_title": "Some Italian banks just switched off their apps, on purpose",
+ "hashtags": [
+  "#AI",
+  "#CyberSecurity",
+  "#Banking",
+  "#ScamAlert",
+  "#OnlineSafety"
+ ],
+ "sources": [
+  "Banca Popolare Pugliese customer notice: https://www.bpp.it/home",
+  "Imprebanca maintenance notice: https://www.imprebanca.it/web/guest/w/manutenzione-programmata",
+  "Imprebanca online fraud advice: https://www.imprebanca.it/w/attenzione-alle-truffe-online",
+  "Borsa Italiana / Radiocor, 31 Dec 2026 (CSE note): https://www.borsaitaliana.it/borsa/notizie/radiocor/prima-pagina/dettaglio/consorzio-servizi-bancaricse-sospesi-servizi-online-per-manutenzione-straordinaria-nRC_31122026_1012_116347678.html",
+  "The Record (Alexander Martin), 31 Dec 2026: https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+  "Newsweek (Will Fritz), 31 Dec 2026: https://www.newsweek.com/italian-banks-face-four-day-online-service-shutdown-amid-cyberattack-fears-12905139",
+  "Euronews Italia (Gabriele Barbati), 1 Jan 2027: https://it.euronews.com/2027/01/01/allarme-hacker-in-italia-home-banking-bloccato-fino-al-4-gennaio-quali-sono-le-banche-coin",
+  "Metrotoday, 31 Dec 2026: https://metrotoday.it/capodanno-senza-home-banking-cse-ferma-i-canali-per-85-ore"
+ ],
+ "cover_hook": "What if your bank app goes dark?",
+ "yt_description": "Several Italian banks have paused their apps and online banking until Monday, January 4. Their shared tech provider calls it a precaution after a Christmas cyberattack, and says no customer data or money was stolen. If your bank app goes dark, check your bank's own website and don't log in through links in messages.\n\nPresenter and narration are AI-generated.\n\n#AI #CyberSecurity #Banking #ScamAlert #OnlineSafety",
+ "fb_caption": "Some Italian banks just switched off their apps, on purpose\n\nSeveral Italian banks paused their apps until January 4. Their tech provider calls it a precaution and says no customer data or money was stolen. If your app ever goes dark, check your bank's own website, and never log in through a link in a message. Do you keep a backup way to pay?\n\nAI-generated presenter and narration.\n\n#AI #CyberSecurity #Banking #ScamAlert #OnlineSafety",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "⚠ BANK APP NEWS ⚠",
+  "hook": {
+   "accent": {
+    "banks": "acc",
+    "purpose": "bad"
+   },
+   "glitch_at": "off",
+   "scan_at": "apps",
+   "tag": "APP PAUSED"
+  },
+  "teaser": {
+   "value": "2",
+   "label": "STEPS ↓ END",
+   "from_line": 1,
+   "from_key": "two",
+   "until_line": 6
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "pause"
+   ],
+   3,
+   [
+    3,
+    "says"
+   ],
+   4,
+   5,
+   6,
+   7,
+   [
+    7,
+    "never"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "2",
+    "label": "THINGS TO DO",
+    "key": "two",
+    "label_key": "things",
+    "sub": "IF YOUR APP GOES DARK",
+    "sub_key": "dark"
+   },
+   {
+    "type": "terminal",
+    "line": 2,
+    "until": "pause",
+    "cmds": [
+     "> banks named: 12+",
+     "> provider: CSE",
+     "[!] APPS PAUSED"
+    ],
+    "keys": [
+     "twelve",
+     "share",
+     "called"
+    ]
+   },
+   {
+    "type": "headlines",
+    "line": 2,
+    "at": "pause",
+    "items": [
+     {
+      "outlet": "NEWSWEEK",
+      "date": "DECEMBER 31, 2026",
+      "headline": "Italian banks face four-day online service shutdown amid cyberattack fears",
+      "hl": "four-day",
+      "key": "pause"
+     },
+     {
+      "outlet": "THE RECORD",
+      "date": "DECEMBER 31, 2026",
+      "headline": "European banks shut off online services as cyberattacks surge",
+      "hl": "shut off online services",
+      "key": "monday"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "until": "says",
+    "icon": "update",
+    "label": "A PRECAUTION",
+    "sub": "EXTRA MAINTENANCE",
+    "key": "precaution",
+    "effect": "pulse",
+    "color": "acc"
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "at": "says",
+    "icon": "shield",
+    "label": "NOTHING STOLEN",
+    "sub": "SAYS THE PROVIDER, CSE",
+    "key": "no",
+    "effect": "pulse",
+    "color": "good"
+   },
+   {
+    "type": "quote",
+    "line": 4,
+    "who": "CSE CHIEF VITTORIO LOMBARDI, VIA NEWSWEEK",
+    "text": "We don't want to take any risks",
+    "highlight": "any risks"
+   },
+   {
+    "type": "notice",
+    "line": 5,
+    "outlet": "IMPREBANCA · TRANSLATED",
+    "date": "UNTIL JANUARY 4, 2027",
+    "title": "Important notice: scheduled maintenance",
+    "quote": "POS and ATM services will remain regularly operational",
+    "highlight": "remain regularly operational",
+    "key": "two",
+    "stamp": "BANK NOTICE"
+   },
+   {
+    "type": "rule",
+    "line": 6,
+    "kicker": "FIRST",
+    "title": "CHECK YOUR BANK'S OWN SITE",
+    "visual": "bank",
+    "key": "check"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "never",
+    "kicker": "SECOND",
+    "title": "DON'T USE MESSAGE LINKS",
+    "visual": "link",
+    "key": "link",
+    "from_right": true
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "never",
+    "kicker": "AND",
+    "title": "NEVER SHARE A CODE",
+    "visual": "otp",
+    "key": "code"
+   },
+   {
+    "type": "ticker",
+    "line": 4,
+    "label": "NOTE",
+    "text": "AI'S ROLE IN THIS ATTACK IS NOT PROVEN"
+   }
+  ]
+ },
+ "terminal": [
+  "> bank app: paused",
+  "[!] CHECK THE BANK'S SITE"
+ ]
+}

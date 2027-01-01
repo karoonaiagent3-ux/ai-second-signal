@@ -1,0 +1,20 @@
+{
+  "content_id": "AS2-20270102-009",
+  "topic": "Mooth says ChatGPT desktop app sent code changes despite opt-outs",
+  "main_claim": "Mooth says ChatGPT desktop app sent code changes despite opt-outs.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "SECONDARY",
+      "label": "Mooth (seen through news digests, not opened)",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+    }
+  ],
+  "event_date": "2027-01-01",
+  "verification_date": "2027-01-02",
+  "fact_check_status": "PARTIALLY_VERIFIED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: primary report and OpenAI's reply were not opened, and it mainly affects developers.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

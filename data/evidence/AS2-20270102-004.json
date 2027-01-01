@@ -1,0 +1,20 @@
+{
+  "content_id": "AS2-20270102-004",
+  "topic": "DrivingBench: general AI models drive a real car around a cone course",
+  "main_claim": "DrivingBench: general AI models drive a real car around a cone course.",
+  "supporting_claims": [],
+  "sources": [
+    {
+      "role": "SECONDARY",
+      "label": "Axios, 30 Dec 2026",
+      "url": "https://www.axios.com/2026/12/30/ai-language-models-drive-car-test"
+    }
+  ],
+  "event_date": "2026-09-29",
+  "verification_date": "2027-01-02",
+  "fact_check_status": "OUTDATED",
+  "disputed_or_allegation": "",
+  "analyst_notes": "Held: Axios ran it on 30 December, but the first results were reported in September and the paper is from September 2026.",
+  "editorial_approval": null,
+  "corrections_history": []
+}

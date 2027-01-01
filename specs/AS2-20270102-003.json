@@ -1,0 +1,203 @@
+{
+ "content_id": "AS2-20270102-003",
+ "design": "D",
+ "line1": "AI songs can earn royalties",
+ "line2": "But only the human part",
+ "keywords": [
+  "number",
+  "one",
+  "royalties",
+  "november",
+  "lyrics",
+  "suno",
+  "monday",
+  "human",
+  "lyrics",
+  "prompt",
+  "drafts",
+  "vary"
+ ],
+ "source_label": "SOURCES: KOMCA · THE KOREA TIMES · KYUNGHYANG SHINMUN · SPORTS HANKOOK · DEC 22-28, 2026",
+ "lines": [
+  "A song made with AI hit number one, but earned no songwriting royalties.",
+  "Stay to the end for the one thing that decides who gets paid.",
+  "It topped a big Korean chart in November. Two composers wrote the lyrics, and used an AI tool, Suno, for the melody and vocals.",
+  "But it wasn't registered with the Korea Music Copyright Association. So, no songwriting royalties.",
+  "That could change. From Monday, January fourth, the group accepts songs made with AI help, but only the parts a human led.",
+  "Say you write the lyrics, and AI writes the melody. Only your lyrics count.",
+  "You also have to say which AI tools you used. And a song made just by typing a prompt? Not accepted.",
+  "So what decides? Your own creative work. Keep your drafts, too. Rules vary by country, and income isn't guaranteed.",
+  "Because last year,"
+ ],
+ "yt_title": "An AI-assisted song hit number one but earned no songwriting royalties #Shorts",
+ "fb_title": "An AI-assisted song hit number one but earned no songwriting royalties",
+ "hashtags": [
+  "#AI",
+  "#AIMusic",
+  "#KPop",
+  "#Songwriting",
+  "#Copyright"
+ ],
+ "sources": [
+  "KOMCA regulations page (song registration rule revised 22 Dec 2026): https://www.komca.or.kr/dat2/dat_contents_02.jsp",
+  "The Korea Times (Pyo Kyung-min), 23 Dec 2026, updated 28 Dec: https://www.koreatimes.co.kr/entertainment/music/20261223/ai-assisted-songs-can-now-earn-royalties-in-korea-for-human-made-parts",
+  "Kyunghyang Shinmun (Seo Hyeon-Hui), 23 Dec 2026: https://www.khan.co.kr/en/article/202612231727027/",
+  "Sports Hankook (Cho Seong-jin), 23 Dec 2026: https://www.hankooki.com/news/articleView.html?idxno=351425",
+  "Hans Economy (Kim Jong-hyo), 23 Dec 2026: https://www.hansbiz.co.kr/news/articleView.html?idxno=897659"
+ ],
+ "cover_hook": "Can you get paid for AI songs?",
+ "yt_description": "From January 4, Korea's music copyright group KOMCA will register songs made with AI help, but only the parts a person led. Songs made just by typing a prompt don't qualify, and creators must say which AI tools they used. Rules differ by country and income isn't guaranteed. Not legal advice.\n\nPresenter and narration are AI-generated.\n\n#AI #AIMusic #KPop #Songwriting #Copyright",
+ "fb_caption": "An AI-assisted song hit number one but earned no songwriting royalties\n\nFrom January 4, Korea's music copyright group KOMCA will register songs made with AI help, but only for the human-led parts. Should AI-assisted songs earn royalties? Rules differ by country and income isn't guaranteed. Not legal advice.\n\nAI-generated presenter and narration.\n\n#AI #AIMusic #KPop #Songwriting #Copyright",
+ "model_dir": "models",
+ "voice": "am_michael",
+ "ai_disclosure": true,
+ "loop": true,
+ "reel": {
+  "kick": "EARNING WITH AI · JAN 2027",
+  "hook": {
+   "accent": {
+    "one": "acc",
+    "no": "bad"
+   },
+   "glitch_at": "no",
+   "scan_at": "ai",
+   "tag": "AI HIT SONG"
+  },
+  "teaser": {
+   "value": "1",
+   "label": "RULE ↓ END",
+   "from_line": 1,
+   "from_key": "one",
+   "until_line": 7
+  },
+  "cuts": [
+   1,
+   2,
+   [
+    2,
+    "two"
+   ],
+   3,
+   4,
+   5,
+   6,
+   [
+    6,
+    "and"
+   ],
+   7,
+   [
+    7,
+    "keep"
+   ],
+   8
+  ],
+  "scenes": [
+   {
+    "type": "bignum",
+    "line": 1,
+    "value": "1",
+    "label": "THING DECIDES",
+    "key": "one",
+    "label_key": "decides",
+    "sub": "WHO GETS PAID",
+    "sub_key": "paid"
+   },
+   {
+    "type": "wave",
+    "line": 2,
+    "until": "two",
+    "label": "KOREAN CHART NO. 1",
+    "at": "topped"
+   },
+   {
+    "type": "iconcards",
+    "line": 2,
+    "at": "two",
+    "title": "WHO MADE WHAT",
+    "tag": "THE SONG",
+    "color": "acc",
+    "items": [
+     {
+      "icon": "user",
+      "text": "LYRICS: PEOPLE",
+      "key": "lyrics"
+     },
+     {
+      "icon": "robot",
+      "text": "MELODY + VOCALS: AI",
+      "key": "suno"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 3,
+    "icon": "warn",
+    "label": "NOT REGISTERED",
+    "sub": "SO NO SONGWRITING ROYALTIES",
+    "key": "wasn't",
+    "effect": "shake",
+    "color": "bad"
+   },
+   {
+    "type": "headlines",
+    "line": 4,
+    "items": [
+     {
+      "outlet": "THE KOREA TIMES",
+      "date": "DECEMBER 23, 2026",
+      "headline": "AI-assisted songs can now earn royalties in Korea for human-made parts",
+      "hl": "human-made parts",
+      "key": "change"
+     }
+    ]
+   },
+   {
+    "type": "iconpop",
+    "line": 5,
+    "icon": "user",
+    "label": "ONLY YOUR LYRICS",
+    "sub": "THE AI MELODY DOESN'T COUNT",
+    "key": "only",
+    "effect": "pulse",
+    "color": "good"
+   },
+   {
+    "type": "ticker",
+    "line": 5,
+    "label": "NOTE",
+    "text": "KOREA'S KOMCA RULE · STARTS JANUARY 4, 2027"
+   },
+   {
+    "type": "clipping",
+    "line": 6,
+    "outlet": "KYUNGHYANG SHINMUN",
+    "date": "DECEMBER 23, 2026",
+    "headline": "‘One-click AI songs’ are out, but what if you wrote the lyrics yourself? …",
+    "quote": "tracks with no human creative input cannot be registered",
+    "highlight": "cannot be registered",
+    "key": "and"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "until": "keep",
+    "kicker": "WHAT DECIDES",
+    "title": "YOUR OWN CREATIVE WORK",
+    "visual": "user",
+    "key": "creative"
+   },
+   {
+    "type": "rule",
+    "line": 7,
+    "at": "keep",
+    "kicker": "BE READY",
+    "title": "KEEP YOUR DRAFTS",
+    "visual": "shield",
+    "key": "drafts",
+    "from_right": true
+   }
+  ]
+ }
+}
