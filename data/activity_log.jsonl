@@ -1559,3 +1559,15 @@
 {"ts": "2027-01-01T22:47:08+00:00", "event": "news_discovered", "content_id": "AS2-20270102-010", "agent": "scout", "detail": "Samsung previews Bespoke AI appliances for CES 2027"}
 {"ts": "2027-01-01T22:47:08+00:00", "event": "status_researching", "content_id": "AS2-20270102-010", "agent": "02-research", "detail": null}
 {"ts": "2027-01-01T22:47:08+00:00", "event": "status_on_hold", "content_id": "AS2-20270102-010", "agent": "03-fact-check", "detail": "Held: announced 22 December, older than 7 days, and not on sale yet."}
+{"ts": "2027-01-01T22:51:45+00:00", "event": "status_qc", "content_id": "AS2-20270102-001", "agent": "09-technical-qc", "detail": null}
+{"ts": "2027-01-01T22:54:16+00:00", "event": "status_qc", "content_id": "AS2-20270102-002", "agent": "09-technical-qc", "detail": null}
+{"ts": "2027-01-01T22:57:23+00:00", "event": "status_qc", "content_id": "AS2-20270102-003", "agent": "09-technical-qc", "detail": null}
+{"ts": "2027-01-01T22:57:28+00:00", "event": "fields_updated", "content_id": "AS2-20270102-001", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2027-01-01T22:57:29+00:00", "event": "fields_updated", "content_id": "AS2-20270102-001", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2027-01-01T22:57:29+00:00", "event": "youtube_private", "content_id": "AS2-20270102-001", "agent": "11-publishing", "detail": "https://youtube.com/shorts/ESlhLDmvz3o"}
+{"ts": "2027-01-01T22:57:31+00:00", "event": "fields_updated", "content_id": "AS2-20270102-002", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2027-01-01T22:57:32+00:00", "event": "fields_updated", "content_id": "AS2-20270102-002", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2027-01-01T22:57:32+00:00", "event": "youtube_private", "content_id": "AS2-20270102-002", "agent": "11-publishing", "detail": "https://youtube.com/shorts/wIg26wf4sn4"}
+{"ts": "2027-01-01T22:57:33+00:00", "event": "fields_updated", "content_id": "AS2-20270102-003", "agent": "11-publishing", "detail": "youtube_status"}
+{"ts": "2027-01-01T22:57:34+00:00", "event": "fields_updated", "content_id": "AS2-20270102-003", "agent": "11-publishing", "detail": "youtube_status,published_urls,error_message,youtube_video_id"}
+{"ts": "2027-01-01T22:57:34+00:00", "event": "youtube_private", "content_id": "AS2-20270102-003", "agent": "11-publishing", "detail": "https://youtube.com/shorts/UVK_gLXInF4"}
