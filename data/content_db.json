@@ -5639,16 +5639,21 @@
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED",
       "approval_status": "APPROVED email 15:43",
-      "youtube_status": "PRIVATE",
-      "facebook_status": "NOT_STARTED",
-      "scheduled_at": null,
+      "youtube_status": "SCHEDULED",
+      "facebook_status": "SCHEDULED",
+      "scheduled_at": "2027-01-02T18:30:00+07:00",
       "youtube_video_id": "ESlhLDmvz3o",
-      "facebook_post_id": null,
+      "facebook_post_id": "1911678243411049",
       "published_urls": [
         {
           "platform": "youtube",
           "url": "https://youtube.com/shorts/ESlhLDmvz3o",
-          "status": "PRIVATE"
+          "status": "SCHEDULED"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1911678243411049",
+          "status": "SCHEDULED"
         }
       ],
       "performance_metrics": {},
@@ -5657,8 +5662,8 @@
       "evidence_file": "data/evidence/AS2-20270102-001.json",
       "event_date": "2026-12-30",
       "discovered_at": "2027-01-01T22:47:08+00:00",
-      "last_updated": "2027-01-02T09:19:21+00:00",
-      "rev": 8
+      "last_updated": "2027-01-02T09:29:30+00:00",
+      "rev": 14
     },
     {
       "content_id": "AS2-20270102-002",
@@ -5687,16 +5692,21 @@
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED",
       "approval_status": "APPROVED email 15:43",
-      "youtube_status": "PRIVATE",
-      "facebook_status": "NOT_STARTED",
-      "scheduled_at": null,
+      "youtube_status": "SCHEDULED",
+      "facebook_status": "SCHEDULED",
+      "scheduled_at": "2027-01-02T19:15:00+07:00",
       "youtube_video_id": "wIg26wf4sn4",
-      "facebook_post_id": null,
+      "facebook_post_id": "1196771726377084",
       "published_urls": [
         {
           "platform": "youtube",
           "url": "https://youtube.com/shorts/wIg26wf4sn4",
-          "status": "PRIVATE"
+          "status": "SCHEDULED"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1196771726377084",
+          "status": "SCHEDULED"
         }
       ],
       "performance_metrics": {},
@@ -5705,8 +5715,8 @@
       "evidence_file": "data/evidence/AS2-20270102-002.json",
       "event_date": "2026-12-31",
       "discovered_at": "2027-01-01T22:47:08+00:00",
-      "last_updated": "2027-01-02T09:19:21+00:00",
-      "rev": 8
+      "last_updated": "2027-01-02T09:30:15+00:00",
+      "rev": 14
     },
     {
       "content_id": "AS2-20270102-003",
@@ -5735,16 +5745,21 @@
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED",
       "approval_status": "APPROVED email 15:43",
-      "youtube_status": "PRIVATE",
-      "facebook_status": "NOT_STARTED",
-      "scheduled_at": null,
+      "youtube_status": "SCHEDULED",
+      "facebook_status": "SCHEDULED",
+      "scheduled_at": "2027-01-02T20:00:00+07:00",
       "youtube_video_id": "UVK_gLXInF4",
-      "facebook_post_id": null,
+      "facebook_post_id": "1730975712036036",
       "published_urls": [
         {
           "platform": "youtube",
           "url": "https://youtube.com/shorts/UVK_gLXInF4",
-          "status": "PRIVATE"
+          "status": "SCHEDULED"
+        },
+        {
+          "platform": "facebook",
+          "url": "https://www.facebook.com/reel/1730975712036036",
+          "status": "SCHEDULED"
         }
       ],
       "performance_metrics": {},
@@ -5753,8 +5768,8 @@
       "evidence_file": "data/evidence/AS2-20270102-003.json",
       "event_date": "2027-01-04",
       "discovered_at": "2027-01-01T22:47:08+00:00",
-      "last_updated": "2027-01-02T09:19:21+00:00",
-      "rev": 8
+      "last_updated": "2027-01-02T09:30:57+00:00",
+      "rev": 14
     },
     {
       "content_id": "AS2-20270102-004",
