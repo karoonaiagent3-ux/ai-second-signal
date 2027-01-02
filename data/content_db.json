@@ -5638,7 +5638,7 @@
       "editorial_qc_status": "PASSED",
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED",
-      "approval_status": "NOT_STARTED",
+      "approval_status": "APPROVED email 15:43",
       "youtube_status": "PRIVATE",
       "facebook_status": "NOT_STARTED",
       "scheduled_at": null,
@@ -5657,8 +5657,8 @@
       "evidence_file": "data/evidence/AS2-20270102-001.json",
       "event_date": "2026-12-30",
       "discovered_at": "2027-01-01T22:47:08+00:00",
-      "last_updated": "2027-01-01T22:57:29+00:00",
-      "rev": 7
+      "last_updated": "2027-01-02T09:19:21+00:00",
+      "rev": 8
     },
     {
       "content_id": "AS2-20270102-002",
@@ -5686,7 +5686,7 @@
       "editorial_qc_status": "PASSED",
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED",
-      "approval_status": "NOT_STARTED",
+      "approval_status": "APPROVED email 15:43",
       "youtube_status": "PRIVATE",
       "facebook_status": "NOT_STARTED",
       "scheduled_at": null,
@@ -5705,8 +5705,8 @@
       "evidence_file": "data/evidence/AS2-20270102-002.json",
       "event_date": "2026-12-31",
       "discovered_at": "2027-01-01T22:47:08+00:00",
-      "last_updated": "2027-01-01T22:57:32+00:00",
-      "rev": 7
+      "last_updated": "2027-01-02T09:19:21+00:00",
+      "rev": 8
     },
     {
       "content_id": "AS2-20270102-003",
@@ -5734,7 +5734,7 @@
       "editorial_qc_status": "PASSED",
       "technical_qc_status": "PASSED {\"resolution_1080x1920\": true, \"h264\": true, \"fps_30\": true, \"aac_48k\": true, \"duration_20_60s\": true, \"no_black_frames\": true, \"no_frozen_video\": true, \"no_audio_clipping\": true}",
       "compliance_status": "PASSED",
-      "approval_status": "NOT_STARTED",
+      "approval_status": "APPROVED email 15:43",
       "youtube_status": "PRIVATE",
       "facebook_status": "NOT_STARTED",
       "scheduled_at": null,
@@ -5753,8 +5753,8 @@
       "evidence_file": "data/evidence/AS2-20270102-003.json",
       "event_date": "2027-01-04",
       "discovered_at": "2027-01-01T22:47:08+00:00",
-      "last_updated": "2027-01-01T22:57:34+00:00",
-      "rev": 7
+      "last_updated": "2027-01-02T09:19:21+00:00",
+      "rev": 8
     },
     {
       "content_id": "AS2-20270102-004",
