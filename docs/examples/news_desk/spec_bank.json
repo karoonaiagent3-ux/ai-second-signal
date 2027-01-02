@@ -1,0 +1,116 @@
+{
+ "content_id": "EXAMPLE-news-bank",
+ "design": "N",
+ "voice": "am_michael",
+ "cover_hook": "What if your bank app goes dark?",
+ "lines": [
+  "Some Italian banks just switched off their apps, on purpose.",
+  "At least twelve banks are affected. They share one tech provider, and the pause runs until Monday morning.",
+  "The company calls it a precaution after a Christmas cyberattack. It says no customer data or money was stolen.",
+  "Its boss says AI now makes weak spots easier to find. That's his view, not proof that AI did this.",
+  "If your bank app goes dark, check the notice on your bank's own website first.",
+  "And don't log in through a link in a text or email. Never share a code."
+ ],
+ "news": {
+  "speed": 1.12,
+  "shots": [
+   {
+    "images": [
+     "phone_bank"
+    ],
+    "tag": "BREAKING",
+    "tone": "alert",
+    "head": [
+     "Bank apps switched off",
+     "on purpose"
+    ],
+    "card": [
+     "12+ banks affected",
+     "Apps and online banking in Italy",
+     "From December 31, 2026"
+    ]
+   },
+   {
+    "images": [
+     "bank",
+     "servers"
+    ],
+    "tag": "CYBER",
+    "head": [
+     "One shared tech provider",
+     "One four-day pause"
+    ],
+    "card": [
+     "Back January 4",
+     "Planned return: 07:00 in Italy",
+     "The Record, Dec 31, 2026"
+    ]
+   },
+   {
+    "images": [
+     "lock_open",
+     "shield"
+    ],
+    "tag": "CYBER",
+    "tone": "alert",
+    "head": [
+     "After a Christmas attack",
+     "the provider hit pause"
+    ],
+    "card": [
+     "No theft, says CSE",
+     "No data or money stolen, company says",
+     "Newsweek, Dec 31, 2026"
+    ]
+   },
+   {
+    "images": [
+     "chip",
+     "laptop_code"
+    ],
+    "tag": "AI SECURITY",
+    "head": [
+     "AI finds weak spots faster",
+     "says the provider's boss"
+    ],
+    "card": [
+     "A view, not proof",
+     "No evidence that AI did this attack",
+     "CSE chief executive, via Newsweek"
+    ]
+   },
+   {
+    "images": [
+     "documents",
+     "phone_bank"
+    ],
+    "tag": "PROTECT YOURSELF",
+    "head": [
+     "Your app goes dark?",
+     "Do this first"
+    ],
+    "card": [
+     "Check the bank site",
+     "Type the address yourself",
+     "Look for the official notice"
+    ]
+   },
+   {
+    "images": [
+     "envelope",
+     "lock"
+    ],
+    "tag": "PROTECT YOURSELF",
+    "head": [
+     "No links from messages",
+     "No codes to anyone"
+    ],
+    "card": [
+     "Never share a code",
+     "Not by text, email or phone",
+     "Follow AI Second Signal"
+    ]
+   }
+  ]
+ }
+}
