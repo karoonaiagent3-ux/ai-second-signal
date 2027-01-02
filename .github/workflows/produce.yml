@@ -33,6 +33,8 @@ jobs:
         run: npm i -g playwright@1.49.1 && npx -y playwright@1.49.1 install --with-deps chromium
       - name: Safety tests (duplicate posts, recovery, Go-Live gate)
         run: python tests/test_safety.py
+      - name: News-desk spec check (report only; a bad spec fails its own render below)
+        run: python tests/test_news_style.py || true
       - name: Cache TTS model
         uses: actions/cache@v4
         with: { path: models, key: kokoro-v1.0 }
@@ -51,12 +53,13 @@ jobs:
           BAD=0
           for id in $IDS; do
             R=pipeline/render_v3.py; python -c "import json,sys;sys.exit(0 if 'reel' in json.load(open('specs/$id.json')) else 1)" && R=pipeline/reel.py
+            NEWS=0; python -c "import json,sys;sys.exit(0 if 'news' in json.load(open('specs/$id.json')) else 1)" && NEWS=1 && R=pipeline/news_reel.py
             if ! python $R specs/$id.json out/$id.mp4; then
               python pipeline/contentq.py fail $id render; BAD=1; continue
             fi
             if python pipeline/qc_technical.py out/$id.mp4 > out/$id.qc.json; then
               python pipeline/contentq.py rendered $id out/$id.qc.json
-              python pipeline/cover.py specs/$id.json out/$id.cover.png || echo "cover failed for $id (clip still OK)"
+              { if [ $NEWS = 1 ]; then python pipeline/news_reel.py --cover specs/$id.json out/$id.cover.png; else python pipeline/cover.py specs/$id.json out/$id.cover.png; fi; } || echo "cover failed for $id (clip still OK)"
             else
               python pipeline/contentq.py fail $id qc; cat out/$id.qc.json; BAD=1
             fi

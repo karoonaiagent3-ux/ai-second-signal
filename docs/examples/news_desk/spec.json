@@ -1,14 +1,118 @@
-{"content_id":"SAMPLE-news-style","voice":"am_michael","lines":[
-"Two robots folded more than three thousand boxes in twenty hours.",
-"Xiaomi says it happened in its electric car factory, and the robots worked autonomously.",
-"The job: take empty parts boxes off a conveyor, fold them flat, and put them back.",
-"If a robot misses its grip, Xiaomi says the AI can correct itself and try again.",
-"But in a harder test of forty-eight tasks, it fully succeeded only about fifty-four percent of the time.",
-"So it's great at one repeated job, but not ready for every job."],
-"news":{"speed":1.12,"shots":[
-{"images":["img/wide.jpg"],"tag":"ROBOTICS","head":["Two robots. 20 hours.","One very boring job."],"card":["3,294 boxes folded","Xiaomi-Robotics-2, inside a car factory","Reported December 30, 2026"],"credit":"3D illustration"},
-{"images":["img/solo.jpg","img/wide.jpg"],"tag":"ROBOTICS","head":["Xiaomi puts its robot AI","to work on the factory floor"],"card":["20 hours nonstop","Worked autonomously, Xiaomi says","Figures not independently tested"],"credit":"3D illustration"},
-{"images":["img/grip.jpg","img/flat.jpg"],"tag":"ROBOTICS","head":["Take it. Fold it flat.","Put it back. Repeat."],"card":["~44 sec per box","Per robot, outside estimate","Empty parts boxes from a conveyor"],"credit":"3D illustration"},
-{"images":["img/face.jpg","img/grip.jpg"],"tag":"ROBOTICS","head":["Missed the grip?","It corrects and tries again"],"card":["Fixes its own miss","Reaches farther on the next attempt","No error count published for the run"],"credit":"3D illustration"},
-{"images":["img/grid.jpg"],"tag":"REALITY CHECK","tone":"alert","head":["The harder test","went very differently"],"card":["Only ~54% success","Across 48 different tasks","Xiaomi's own evaluation"],"credit":"3D illustration: 54 of 100"},
-{"images":["img/solo.jpg"],"tag":"THE SIGNAL","head":["Great at one repeated job","Not ready for every job"],"card":["Impressive, not magic","Follow AI Second Signal","See beyond the headlines"],"credit":"3D illustration"}]}}
+{
+ "content_id": "SAMPLE-news-style",
+ "voice": "am_michael",
+ "lines": [
+  "Two robots folded more than three thousand boxes in twenty hours.",
+  "Xiaomi says it happened in its electric car factory, and the robots worked autonomously.",
+  "The job: take empty parts boxes off a conveyor, fold them flat, and put them back.",
+  "If a robot misses its grip, Xiaomi says the AI can correct itself and try again.",
+  "But in a harder test of forty-eight tasks, it fully succeeded only about fifty-four percent of the time.",
+  "So it's great at one repeated job, but not ready for every job."
+ ],
+ "news": {
+  "speed": 1.12,
+  "shots": [
+   {
+    "images": [
+     "robots_belt"
+    ],
+    "tag": "ROBOTICS",
+    "head": [
+     "Two robots. 20 hours.",
+     "One very boring job."
+    ],
+    "card": [
+     "3,294 boxes folded",
+     "Xiaomi-Robotics-2, inside a car factory",
+     "Reported December 30, 2026"
+    ],
+    "credit": "3D illustration"
+   },
+   {
+    "images": [
+     "robot_solo",
+     "robots_belt"
+    ],
+    "tag": "ROBOTICS",
+    "head": [
+     "Xiaomi puts its robot AI",
+     "to work on the factory floor"
+    ],
+    "card": [
+     "20 hours nonstop",
+     "Worked autonomously, Xiaomi says",
+     "Interesting Engineering, Dec 30, 2026"
+    ],
+    "credit": "3D illustration"
+   },
+   {
+    "images": [
+     "robot_box",
+     "robot_stack"
+    ],
+    "tag": "ROBOTICS",
+    "head": [
+     "Take it. Fold it flat.",
+     "Put it back. Repeat."
+    ],
+    "card": [
+     "~44 sec per box",
+     "Per robot, outside estimate",
+     "Humanoid Guide, Dec 31, 2026"
+    ],
+    "credit": "3D illustration"
+   },
+   {
+    "images": [
+     "robot_face",
+     "robot_box"
+    ],
+    "tag": "ROBOTICS",
+    "head": [
+     "Missed the grip?",
+     "It corrects and tries again"
+    ],
+    "card": [
+     "Fixes its own miss",
+     "Reaches farther on the next attempt",
+     "No error count published for the run"
+    ],
+    "credit": "3D illustration"
+   },
+   {
+    "images": [
+     "grid_54"
+    ],
+    "tag": "REALITY CHECK",
+    "tone": "alert",
+    "head": [
+     "The harder test",
+     "went very differently"
+    ],
+    "card": [
+     "Only ~54% success",
+     "Across 48 different tasks",
+     "Xiaomi's own evaluation"
+    ],
+    "credit": "3D illustration: 54 of 100"
+   },
+   {
+    "images": [
+     "robot_solo"
+    ],
+    "tag": "THE SIGNAL",
+    "head": [
+     "Great at one repeated job",
+     "Not ready for every job"
+    ],
+    "card": [
+     "Impressive, not magic",
+     "Follow AI Second Signal",
+     "See beyond the headlines"
+    ],
+    "credit": "3D illustration"
+   }
+  ]
+ },
+ "cover_hook": "Two robots. 3,294 boxes?"
+}

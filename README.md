@@ -11,13 +11,13 @@
      (only From slowpaceloudmouth@gmail.com), sets approval_status and dispatches `publish=schedule` with slots
      18:30 / 19:15 / 20:00 Asia/Bangkok in the order of the email; 18:20 emails the result. The morning run must finish staging by 14:00.
    - No approval by 17:45 = nothing is posted that day; say so in the next report.
-   - Every clip needs at least 2 news inserts (`headlines`, `notice`, `clipping`, `ticker`) with headlines/quotes copied word for word from the evidence.
+   - At least 2 fact cards per clip name the outlet and date on their last line (e.g. "The Record, Dec 31, 2026"). Any quote is copied word for word from the evidence.
 6. **Story mix (owner rule 14 Dec 2026):** not only bad news. Alternate every day: 15 Dec 2026 and every 2nd day after (15, 17, 19...) = 2 positive + 1 caution; the days between (16, 18, 20...) = 1 positive + 2 caution. Positive = cool new AI tools/features, impressive real use cases, or real ways people earn money with AI; caution = threats / protect yourself. If not enough verified fresh stories of a kind, use an evergreen of that kind and say so in the report. Earning stories: verified real examples only, no income promises, no investment/crypto/trading tips, no course or affiliate promotion. See `tone_mix_rule` and `pillar_target_mix` in config/editorial.json. Same verification and freshness rules apply.
 1. **Captions (14 Dec 2026):** `yt_description` and `fb_caption` contain NO URLs, NO source list, NO reference credits and NO channel links. Only: short text + "Presenter and narration are AI-generated." (YT) / "AI-generated presenter and narration." (FB) + hashtags. Copy the format of `specs/AS2-20261214-003.json`. Sources stay in the `sources` field, evidence files and the DB.
 2. **Evergreen backups:** if fewer than 3 fresh stories verify, use a ready `AS2-EG-NNN` clip first (see below). Keep at most 2-3 ready.
-5. **Clip style (owner approved 14 Dec 2026): motion engine v5 + news inserts (v6). Reference clips: docs/examples/reel_{A,B,C,D}.spec.json = owner-approved `motion_v6_news_{A..D}.mp4`.** Every new spec must include a `"reel"` block and follow docs/MOTION_REEL.md
-   (hook line 0, open loop line 1, payoff, last line bridges back to line 0, `loop` true, 5+ scene types, rotate designs A-D,
-   never repeat the scene order of the previous 3 clips). Clippings and quotes must match the evidence word for word; no news screenshots, logos or photos.
+5. **Clip style (owner rule 2 Jan 2027, replaces motion engine v5 and the A-D rotation): every daily clip uses the news-desk style.**
+   Every new spec has `"design": "N"` and a `"news"` block, and no `"reel"` block. Follow docs/NEWS_DESK_STYLE.md and copy docs/examples/news_desk/spec_bank.json.
+   Run `python3 pipeline/news_reel.py --check specs/<id>.json` and fix everything it lists before committing. No press photos, screenshots or logos.
 3. **YouTube token:** the OAuth app is in Testing mode, so `YT_REFRESH_TOKEN` expires 7 days after the owner created it. On `invalid_grant`/401, tell the owner in the report to redo the OAuth Playground step. Never retry an item left in `UPLOADING`.
 4. Add `cover_hook` (short question or hook, 5-7 words) to every spec; the workflow makes `out/<id>.cover.png`.
 
@@ -35,6 +35,7 @@ Zero-cost pipeline: research and verification (Claude scheduled task), then rend
 | `data/evergreen_bank.json` | Backup topics for slow news days. Each must pass verification before use |
 | `specs/<content_id>.json` | Approved script, design, and platform metadata |
 | `pipeline/templates.py` | **Master Templates A–D** (approved by the owner 14 Dec 2026, presenter centred) |
+| `pipeline/news_reel.py` | **Current style**: news-desk clips from a `"news"` block. Pictures come from `assets/stills/` |
 | `pipeline/motion.py` | Motion: animated backgrounds, text entrances, karaoke captions, camera push-in |
 | `pipeline/render_v3.py` | Renders a spec with Kokoro TTS and ffmpeg into a 1080×1920 H.264/AAC MP4 |
 | `pipeline/qc_technical.py` | Agent 09 technical QC (format, black frames, frozen frames, clipping, duration) |

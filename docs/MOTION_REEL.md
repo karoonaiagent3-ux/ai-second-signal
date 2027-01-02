@@ -1,5 +1,7 @@
 # Motion engine (renderer v5): skins A–D + scene library
 
+> Older style. Since 2 Jan 2027 the daily clips use docs/NEWS_DESK_STYLE.md.
+
 Owner approved this style on 14 Dec 2026 as the default for every clip. `pipeline/reel.py spec.json out.mp4`
 renders any spec that has a `"reel"` block. Specs without it still use `render_v3.py`.
 

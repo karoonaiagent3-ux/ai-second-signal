@@ -28,6 +28,7 @@
     "B_latest_ai_news": 0.1
   },
   "daily_slots": 3,
+  "clip_style": "news_desk (owner rule 2 Jan 2027: all 3 daily clips, design \"N\"; see docs/NEWS_DESK_STYLE.md). design_rotation_start below is no longer used.",
   "design_rotation_start": {
     "date": "2026-12-14",
     "sequence": [
